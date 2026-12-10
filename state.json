@@ -2,7 +2,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "meh": {
     "last_change_utc": "2026-12-10T13:57:10+00:00",
@@ -169,7 +169,10 @@
       "imou-rv1-pro-max-slim-robot-vacuum-mop-combo",
       "cuisinart-12-cup-burr-grind-brew-coffeemaker-ndo",
       "cuisinart-6-in-1-griddler-elite-eln",
-      "thule-uptake-8l-hydration-pack-hlr"
+      "thule-uptake-8l-hydration-pack-hlr",
+      "crochet-pals-by-joyberri-parker-the-pear-learn-to-crochet-kit-eyw",
+      "cuisinart-10-piece-primary-tool-gadget-set-with-stainless-steel-crock-vkg",
+      "cuisinart-2-slice-compact-toaster-sdf"
     ],
     "slickdeals": [
       "20497233",
@@ -405,7 +408,9 @@
       "20509722",
       "20509719",
       "20509716",
-      "20509713"
+      "20509713",
+      "20509749",
+      "20509746"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
