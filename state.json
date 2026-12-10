@@ -1,5 +1,14 @@
 {
-  "alerts": [],
+  "alerts": [
+    {
+      "id": "20511978",
+      "sent": 1796937130,
+      "seq": "toy-f0aa7f86d0420a52",
+      "site": "slickdeals",
+      "title": "Sonic The Hedgehog 2 [Blu-ray] $5 Amazon.com",
+      "url": "https://slickdeals.net/f/20511978-sonic-the-hedgehog-2-blu-ray-5-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
+    }
+  ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
@@ -187,9 +196,6 @@
       "cuisinart-6-quart-digital-air-fryer-oven-uxg"
     ],
     "slickdeals": [
-      "20507607",
-      "20510055",
-      "20510049",
       "20510046",
       "20510043",
       "20507145",
@@ -786,7 +792,10 @@
       "20492886",
       "20511960",
       "20511966",
-      "20511963"
+      "20511963",
+      "20507988",
+      "20496882",
+      "20511978"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
@@ -1310,7 +1319,8 @@
       "forums.woot.com-topic-2737764",
       "forums.woot.com-topic-2737763",
       "forums.woot.com-topic-2737762",
-      "forums.woot.com-topic-2737761"
+      "forums.woot.com-topic-2737761",
+      "forums.woot.com-topic-2737782"
     ]
   }
 }
