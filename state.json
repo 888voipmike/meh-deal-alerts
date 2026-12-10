@@ -46,7 +46,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796940344,
+  "last_expiry_check": 1796941583,
   "meh": {
     "last_change_utc": "2026-12-10T13:57:10+00:00",
     "last_key": "Thule AllTrail X 15L Hiking Backpack $59.99|https://meh.com/deals/thule-alltrail-x-15l-hiking-backpack-agr?utm_source=deals&utm_medium=rss&utm_campaign=thule-alltrail-x-15l-hiking-backpack-agr",
@@ -229,9 +229,6 @@
       "2-pack-crazy-forts-building-set-for-kids-sfz"
     ],
     "slickdeals": [
-      "20510310",
-      "20510307",
-      "20510304",
       "20510301",
       "20510298",
       "20467608",
@@ -828,7 +825,10 @@
       "20510091",
       "20512194",
       "20512209",
-      "20512206"
+      "20512206",
+      "20512218",
+      "20512215",
+      "20512212"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
