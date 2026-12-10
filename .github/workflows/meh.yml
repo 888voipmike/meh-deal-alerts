@@ -1,7 +1,7 @@
 name: Meh deal alerts
 on:
   schedule:
-    - cron: "*/5 * * * *"   # GitHub runs this roughly every 5-15 minutes
+    - cron: "3-58/5 * * * *"   # every 5 min, off the busy top of the hour; GitHub may run it late
   workflow_dispatch: {}
   push:
     branches: [main]
