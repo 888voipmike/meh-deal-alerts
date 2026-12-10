@@ -6,6 +6,10 @@ Checks meh.com and pushes an alert to your phone through the free ntfy app.
 - Deal changes at any other time (Meh-a-thon): urgent, loud alert, "MEH-A-THON: new item!".
 - Tap the alert to open the deal.
 
+## Toy deal alerts
+
+New deals on Slickdeals (front page, popular and hot deals), SideDeal and Woot alert you (high priority, gift icon) when the title matches a line in `keywords.txt`. Edit that file on GitHub to change what you watch; the change is tested right away.
+
 ## Phone setup (2 minutes)
 1. Install **ntfy** (App Store or Google Play). No account needed.
 2. Tap **+**, subscribe to your topic name (stored here only as the NTFY_TOPIC secret) (keep it secret; anyone with the name can see or send alerts).

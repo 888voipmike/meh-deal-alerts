@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Meh deal tracker: checks meh.com and pushes a phone alert (ntfy) when the deal changes.
+Also runs the keyword watchers in watchers.py (Slickdeals, SideDeal, Woot).
 
 Needs only the Python standard library.
 
@@ -28,6 +29,7 @@ from zoneinfo import ZoneInfo
 UA = "meh-deal-tracker/1.0 (personal use)"
 ET_ZONE = ZoneInfo("America/New_York")
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
 
 
 def fetch(url, timeout=20):
@@ -115,32 +117,32 @@ def is_daily_rollover(now_et):
     return now_et.hour == 0 and now_et.minute < 45
 
 
-def notify(deal, urgent):
+def send_push(title, body, priority="3", tags="", url="https://meh.com/"):
     server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
     topic = os.environ["NTFY_TOPIC"]
-    price = f" for {deal['price']}" if deal.get("price") else ""
-    if urgent:
-        header_title = "MEH-A-THON: new item!"
-        priority, tags = "5", "rotating_light,shopping_cart"
-    else:
-        header_title = "Today's Meh deal"
-        priority, tags = "3", "shopping_cart"
-    body = f"{deal['title']}{price}"
-    req = urllib.request.Request(
-        f"{server}/{topic}",
-        data=body.encode("utf-8"),
-        headers={
-            "User-Agent": UA,
-            "Title": header_title,
-            "Priority": priority,
-            "Tags": tags,
-            "Click": deal.get("url") or "https://meh.com/",
-            "Actions": f"view, Open Meh, {deal.get('url') or 'https://meh.com/'}",
-        },
-        method="POST",
-    )
+    headers = {"User-Agent": UA, "Title": title, "Priority": priority, "Click": url,
+               "Actions": f"view, Open deal, {url}"}
+    if tags:
+        headers["Tags"] = tags
+    # HTTP headers must be latin-1; ntfy accepts RFC 2047 encoded titles.
+    try:
+        title.encode("latin-1")
+    except UnicodeEncodeError:
+        import base64
+        headers["Title"] = "=?UTF-8?B?" + base64.b64encode(title.encode()).decode() + "?="
+    req = urllib.request.Request(f"{server}/{topic}", data=body.encode("utf-8"), headers=headers, method="POST")
     with urllib.request.urlopen(req, timeout=20) as r:
         r.read()
+
+
+def notify(deal, urgent):
+    price = f" for {deal['price']}" if deal.get("price") else ""
+    if urgent:
+        send_push("MEH-A-THON: new item!", f"{deal['title']}{price}", "5", "rotating_light,shopping_cart",
+                  deal.get("url") or "https://meh.com/")
+    else:
+        send_push("Today's Meh deal", f"{deal['title']}{price}", "3", "shopping_cart",
+                  deal.get("url") or "https://meh.com/")
 
 
 def load_state(path):
@@ -157,23 +159,42 @@ def save_state(path, state):
         f.write("\n")
 
 
-def check_once(state_path):
-    state = load_state(state_path)
+def check_meh(state):
     deal = current_deal()
     now = datetime.now(timezone.utc)
     now_et = now.astimezone(ET_ZONE)
     key = f"{deal['title']}|{deal['id']}"
     if key == state.get("last_key"):
-        print(f"No change: {deal['title']} ({deal['source']})")
+        print(f"Meh: no change: {deal['title']} ({deal['source']})")
         return False
     first_run = "last_key" not in state
     urgent = not first_run and not is_daily_rollover(now_et)
     notify(deal, urgent)
     state.update({"last_key": key, "last_title": deal["title"], "last_price": deal["price"],
                   "last_change_utc": now.isoformat(timespec="seconds"), "source": deal["source"]})
-    save_state(state_path, state)
-    print(f"Alert sent ({'urgent' if urgent else 'normal'}): {deal['title']} {deal['price']}")
+    print(f"Meh: alert sent ({'urgent' if urgent else 'normal'}): {deal['title']} {deal['price']}")
     return True
+
+
+def check_once(state_path):
+    state = load_state(state_path)
+    if "last_key" in state and "meh" not in state:  # migrate the original flat format
+        state = {"meh": state}
+    state.setdefault("meh", {})
+    errors = []
+    try:
+        check_meh(state["meh"])
+    except Exception as e:
+        errors.append(f"meh: {e}")
+    try:
+        import watchers
+        errors += watchers.run_all(state, send_push, fetch)
+    except Exception as e:
+        errors.append(f"watchers: {e}")
+    save_state(state_path, state)
+    if errors:
+        print("Problems: " + "; ".join(errors), file=sys.stderr)
+    return errors
 
 
 def main():
@@ -183,11 +204,12 @@ def main():
     loop = int(os.environ.get("LOOP_SECONDS", "0") or 0)
     while True:
         try:
-            check_once(state_path)
+            errors = check_once(state_path)
         except Exception as e:
+            errors = [str(e)]
             print(f"Check failed: {e}", file=sys.stderr)
-            if not loop:
-                sys.exit(1)
+        if errors and not loop and any(e.startswith("meh") for e in errors):
+            sys.exit(1)
         if not loop:
             return
         time.sleep(max(60, loop))

@@ -1,0 +1,47 @@
+# Toy alerts: a deal on Slickdeals, SideDeal or Woot alerts you if its title
+# contains any line below (not case sensitive). Edit freely: one per line, # for notes.
+# Picked for boys about 5 to 8.
+LEGO
+Ninjago
+Hot Wheels
+Matchbox
+Monster Jam
+Nerf
+Pokemon
+Pokémon
+Minecraft
+Roblox
+Super Mario
+Mario Kart
+Nintendo Switch
+Sonic the Hedgehog
+Paw Patrol
+Bluey
+Spider-Man
+Spiderman
+Avengers
+Marvel
+Batman
+Star Wars
+Transformers
+Ninja Turtles
+TMNT
+Jurassic World
+Dinosaur
+Beyblade
+Magna-Tiles
+Magnatiles
+Picasso Tiles
+Snap Circuits
+K'NEX
+Lincoln Logs
+Play-Doh
+Melissa & Doug
+Yoto
+Tonies
+RC car
+remote control car
+RC truck
+walkie talkie
+kids scooter
+kids bike

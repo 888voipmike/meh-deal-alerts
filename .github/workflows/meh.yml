@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "*/5 * * * *"   # GitHub runs this roughly every 5-15 minutes
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["meh_tracker.py", "watchers.py", "keywords.txt"]
 permissions:
   contents: write
 concurrency:
@@ -23,11 +26,13 @@ jobs:
           MEH_API_KEY: ${{ secrets.MEH_API_KEY }}
         run: python meh_tracker.py
       - name: Save last-seen deal
+        if: always()
         run: |
           if [ -n "$(git status --porcelain state.json)" ]; then
             git config user.name "meh-tracker"
             git config user.email "meh-tracker@users.noreply.github.com"
             git add state.json
-            git commit -m "Seen: $(python -c 'import json;print(json.load(open("state.json"))["last_title"][:60])')"
+            git commit -m "Update deals seen"
+            git pull --rebase -q
             git push
           fi
