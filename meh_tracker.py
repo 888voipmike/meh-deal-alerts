@@ -1,0 +1,197 @@
+#!/usr/bin/env python3
+"""Meh deal tracker: checks meh.com and pushes a phone alert (ntfy) when the deal changes.
+
+Needs only the Python standard library.
+
+Environment variables:
+  NTFY_TOPIC   (required) your private ntfy topic, e.g. meh-mike-xxxxxxxxxx
+  NTFY_SERVER  (optional) default https://ntfy.sh
+  MEH_API_KEY  (optional) key from https://meh.com/api ; most precise source if set
+  STATE_FILE   (optional) default state.json next to this script
+  LOOP_SECONDS (optional) if set, keep running and check every N seconds (for a home computer)
+
+Alert rules:
+  - A new deal that shows up just after midnight Eastern is the normal daily deal: normal priority.
+  - A deal that changes at any other time is almost always Meh-a-thon: urgent priority (loud).
+"""
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+
+UA = "meh-deal-tracker/1.0 (personal use)"
+ET_ZONE = ZoneInfo("America/New_York")
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def fetch(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def from_api(key):
+    data = json.loads(fetch(f"https://meh.com/api/1/current.json?apikey={key}"))
+    d = data["deal"]
+    prices = sorted({i.get("price") for i in d.get("items", []) if i.get("price") is not None})
+    price = ""
+    if prices:
+        price = f"${prices[0]:g}" if len(prices) == 1 else f"${prices[0]:g}-${prices[-1]:g}"
+    return {
+        "id": d.get("id") or d.get("title"),
+        "title": d.get("title", "").strip(),
+        "price": price,
+        "url": d.get("url") or "https://meh.com/",
+        "sold_out": bool(d.get("soldOutAt")),
+        "source": "api",
+    }
+
+
+def parse_rss(text):
+    root = ET.fromstring(text)
+    item = root.find("./channel/item")
+    if item is None:
+        raise ValueError("no <item> in RSS")
+    title = html.unescape((item.findtext("title") or "").strip())
+    link = (item.findtext("link") or "https://meh.com/").strip()
+    guid = (item.findtext("guid") or link or title).strip()
+    desc = html.unescape(item.findtext("description") or "")
+    m = re.search(r"\$\s?\d[\d,]*(?:\.\d{2})?", title + " " + desc)
+    return {"id": guid, "title": title, "price": m.group(0).replace(" ", "") if m else "",
+            "url": link, "sold_out": False, "source": "rss"}
+
+
+def from_rss():
+    return parse_rss(fetch("https://meh.com/deals.rss"))
+
+
+def parse_home(text):
+    def meta(prop):
+        m = re.search(r'<meta[^>]+property=["\']%s["\'][^>]+content=["\']([^"\']*)' % re.escape(prop), text, re.I)
+        if not m:
+            m = re.search(r'<meta[^>]+content=["\']([^"\']*)["\'][^>]+property=["\']%s["\']' % re.escape(prop), text, re.I)
+        return html.unescape(m.group(1)).strip() if m else ""
+    title = meta("og:title")
+    if not title:
+        m = re.search(r"<title>(.*?)</title>", text, re.I | re.S)
+        title = html.unescape(m.group(1)).strip() if m else ""
+    title = re.sub(r"^\s*Meh\s*[:\-|]\s*", "", title)
+    if not title:
+        raise ValueError("no title on meh.com page")
+    m = re.search(r"\$\s?\d[\d,]*(?:\.\d{2})?", text)
+    return {"id": meta("og:url") + "|" + title, "title": title,
+            "price": m.group(0).replace(" ", "") if m else "",
+            "url": "https://meh.com/", "sold_out": False, "source": "page"}
+
+
+def from_home():
+    return parse_home(fetch("https://meh.com/"))
+
+
+def current_deal():
+    errors = []
+    sources = []
+    if os.environ.get("MEH_API_KEY"):
+        sources.append(lambda: from_api(os.environ["MEH_API_KEY"]))
+    sources += [from_rss, from_home]
+    for src in sources:
+        try:
+            deal = src()
+            if deal.get("title"):
+                return deal
+        except Exception as e:  # try the next source
+            errors.append(f"{getattr(src, '__name__', 'api')}: {e}")
+    raise RuntimeError("could not read meh.com: " + "; ".join(errors))
+
+
+def is_daily_rollover(now_et):
+    # Meh's daily deal launches at 12:00 AM Eastern. Allow for scheduler delays.
+    return now_et.hour == 0 and now_et.minute < 45
+
+
+def notify(deal, urgent):
+    server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
+    topic = os.environ["NTFY_TOPIC"]
+    price = f" for {deal['price']}" if deal.get("price") else ""
+    if urgent:
+        header_title = "MEH-A-THON: new item!"
+        priority, tags = "5", "rotating_light,shopping_cart"
+    else:
+        header_title = "Today's Meh deal"
+        priority, tags = "3", "shopping_cart"
+    body = f"{deal['title']}{price}"
+    req = urllib.request.Request(
+        f"{server}/{topic}",
+        data=body.encode("utf-8"),
+        headers={
+            "User-Agent": UA,
+            "Title": header_title,
+            "Priority": priority,
+            "Tags": tags,
+            "Click": deal.get("url") or "https://meh.com/",
+            "Actions": f"view, Open Meh, {deal.get('url') or 'https://meh.com/'}",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=20) as r:
+        r.read()
+
+
+def load_state(path):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def save_state(path, state):
+    with open(path, "w") as f:
+        json.dump(state, f, indent=2, sort_keys=True)
+        f.write("\n")
+
+
+def check_once(state_path):
+    state = load_state(state_path)
+    deal = current_deal()
+    now = datetime.now(timezone.utc)
+    now_et = now.astimezone(ET_ZONE)
+    key = f"{deal['title']}|{deal['id']}"
+    if key == state.get("last_key"):
+        print(f"No change: {deal['title']} ({deal['source']})")
+        return False
+    first_run = "last_key" not in state
+    urgent = not first_run and not is_daily_rollover(now_et)
+    notify(deal, urgent)
+    state.update({"last_key": key, "last_title": deal["title"], "last_price": deal["price"],
+                  "last_change_utc": now.isoformat(timespec="seconds"), "source": deal["source"]})
+    save_state(state_path, state)
+    print(f"Alert sent ({'urgent' if urgent else 'normal'}): {deal['title']} {deal['price']}")
+    return True
+
+
+def main():
+    if not os.environ.get("NTFY_TOPIC"):
+        sys.exit("Set NTFY_TOPIC first.")
+    state_path = os.environ.get("STATE_FILE", os.path.join(HERE, "state.json"))
+    loop = int(os.environ.get("LOOP_SECONDS", "0") or 0)
+    while True:
+        try:
+            check_once(state_path)
+        except Exception as e:
+            print(f"Check failed: {e}", file=sys.stderr)
+            if not loop:
+                sys.exit(1)
+        if not loop:
+            return
+        time.sleep(max(60, loop))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,33 @@
+name: Meh deal alerts
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # GitHub runs this roughly every 5-15 minutes
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: meh-tracker
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check meh.com and alert
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          MEH_API_KEY: ${{ secrets.MEH_API_KEY }}
+        run: python meh_tracker.py
+      - name: Save last-seen deal
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "meh-tracker"
+            git config user.email "meh-tracker@users.noreply.github.com"
+            git add state.json
+            git commit -m "Seen: $(python -c 'import json;print(json.load(open("state.json"))["last_title"][:60])')"
+            git push
+          fi
