@@ -117,9 +117,20 @@ def is_daily_rollover(now_et):
     return now_et.hour == 0 and now_et.minute < 45
 
 
-def send_push(title, body, priority="3", tags="", url="https://meh.com/"):
+def ntfy_url(seq=None):
     server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
-    topic = os.environ["NTFY_TOPIC"]
+    base = f"{server}/{os.environ['NTFY_TOPIC']}"
+    return f"{base}/{seq}" if seq else base
+
+
+def delete_push(seq):
+    """Remove a notification sent with this sequence ID from your phone (ntfy message_delete)."""
+    req = urllib.request.Request(ntfy_url(seq), headers={"User-Agent": UA}, method="DELETE")
+    with urllib.request.urlopen(req, timeout=20) as r:
+        r.read()
+
+
+def send_push(title, body, priority="3", tags="", url="https://meh.com/", seq=None):
     headers = {"User-Agent": UA, "Title": title, "Priority": priority, "Click": url,
                "Actions": f"view, Open deal, {url}"}
     if tags:
@@ -130,19 +141,19 @@ def send_push(title, body, priority="3", tags="", url="https://meh.com/"):
     except UnicodeEncodeError:
         import base64
         headers["Title"] = "=?UTF-8?B?" + base64.b64encode(title.encode()).decode() + "?="
-    req = urllib.request.Request(f"{server}/{topic}", data=body.encode("utf-8"), headers=headers, method="POST")
+    req = urllib.request.Request(ntfy_url(seq), data=body.encode("utf-8"), headers=headers, method="POST")
     with urllib.request.urlopen(req, timeout=20) as r:
         r.read()
 
 
-def notify(deal, urgent):
+def notify(deal, urgent, seq=None):
     price = f" for {deal['price']}" if deal.get("price") else ""
     if urgent:
         send_push("MEH-A-THON: new item!", f"{deal['title']}{price}", "5", "rotating_light,shopping_cart",
-                  deal.get("url") or "https://meh.com/")
+                  deal.get("url") or "https://meh.com/", seq=seq)
     else:
         send_push("Today's Meh deal", f"{deal['title']}{price}", "3", "shopping_cart",
-                  deal.get("url") or "https://meh.com/")
+                  deal.get("url") or "https://meh.com/", seq=seq)
 
 
 def load_state(path):
@@ -174,7 +185,15 @@ def check_meh(state):
         prev_et = datetime.fromisoformat(state["last_change_utc"]).astimezone(ET_ZONE)
         same_day = prev_et.date() == now_et.date()
     urgent = not first_run and same_day and not is_daily_rollover(now_et)
-    notify(deal, urgent)
+    import hashlib
+    seq = "meh-" + hashlib.sha1(key.encode()).hexdigest()[:16]
+    notify(deal, urgent, seq)
+    if state.get("seq"):  # the previous Meh deal is gone now, so clear its alert
+        try:
+            delete_push(state["seq"])
+        except Exception as e:
+            print(f"Meh: could not remove old alert: {e}")
+    state["seq"] = seq
     state.update({"last_key": key, "last_title": deal["title"], "last_price": deal["price"],
                   "last_change_utc": now.isoformat(timespec="seconds"), "source": deal["source"]})
     print(f"Meh: alert sent ({'urgent' if urgent else 'normal'}): {deal['title']} {deal['price']}")
@@ -193,7 +212,7 @@ def check_once(state_path):
         errors.append(f"meh: {e}")
     try:
         import watchers
-        errors += watchers.run_all(state, send_push, fetch)
+        errors += watchers.run_all(state, send_push, fetch, delete_push)
     except Exception as e:
         errors.append(f"watchers: {e}")
     save_state(state_path, state)
