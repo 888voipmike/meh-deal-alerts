@@ -2,7 +2,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
   "meh": {
     "last_change_utc": "2026-12-10T13:57:10+00:00",
@@ -725,7 +725,12 @@
       "20510676",
       "20504478",
       "20510697",
-      "20510694"
+      "20510694",
+      "20498364",
+      "20474553",
+      "20507001",
+      "20510703",
+      "20510700"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
