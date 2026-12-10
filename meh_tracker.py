@@ -168,7 +168,12 @@ def check_meh(state):
         print(f"Meh: no change: {deal['title']} ({deal['source']})")
         return False
     first_run = "last_key" not in state
-    urgent = not first_run and not is_daily_rollover(now_et)
+    # Meh-a-thon = a second product on the same Eastern-time day. The first change of a new day is the daily deal.
+    same_day = False
+    if state.get("last_change_utc"):
+        prev_et = datetime.fromisoformat(state["last_change_utc"]).astimezone(ET_ZONE)
+        same_day = prev_et.date() == now_et.date()
+    urgent = not first_run and same_day and not is_daily_rollover(now_et)
     notify(deal, urgent)
     state.update({"last_key": key, "last_title": deal["title"], "last_price": deal["price"],
                   "last_change_utc": now.isoformat(timespec="seconds"), "source": deal["source"]})
