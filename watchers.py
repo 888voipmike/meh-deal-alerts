@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MAX_SEEN = 600
-MAX_SINGLE_ALERTS = 4
+MAX_ALERTS_PER_CHECK = 15  # safety cap per site per check
 
 SLICKDEALS_FEEDS = [
     "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
@@ -115,12 +115,9 @@ def run_all(state, send_push, fetch):
                 hits.append((it, m.group(0)))
             seen.append(it["id"])
         del seen[:-MAX_SEEN]
-        if len(hits) > MAX_SINGLE_ALERTS:
-            body = "\n".join(f"- {it['title']}" for it, _ in hits[:10])
-            send_push(f"{label}: {len(hits)} new toy deals", body, "4", "gift", hits[0][0]["url"])
-        else:
-            for it, kw in hits:
-                send_push(f"{label} toy deal: {kw}", it["title"], "4", "gift", it["url"] or "https://slickdeals.net/")
+        # One notification per deal, so each one opens its own link when tapped.
+        for it, kw in hits[:MAX_ALERTS_PER_CHECK]:
+            send_push(f"{label} toy deal: {kw}", it["title"], "4", "gift", it["url"] or "https://slickdeals.net/")
         print(f"{label}: {len(items)} listed, {len(new)} new, {len(hits)} toy alerts"
               + (" (first run: recorded only)" if first_run else ""))
     return errors
