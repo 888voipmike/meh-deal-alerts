@@ -31,6 +31,14 @@
       "site": "slickdeals",
       "title": "$7.49 | BioShock: Legacy Collection (Nintendo Switch Digital Download)",
       "url": "https://slickdeals.net/f/20512089-7-49-bioshock-legacy-collection-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20508684",
+      "sent": 1796940220,
+      "seq": "toy-dfec81ed4cebf828",
+      "site": "slickdeals",
+      "title": "The LEGO Movie 2 Videogame (Nintendo Switch) $13",
+      "url": "https://slickdeals.net/f/20508684-the-lego-movie-2-videogame-nintendo-switch-13-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -221,8 +229,6 @@
       "2-pack-crazy-forts-building-set-for-kids-sfz"
     ],
     "slickdeals": [
-      "20506116",
-      "20506347",
       "20510220",
       "20510217",
       "20510214",
@@ -820,7 +826,9 @@
       "20506308",
       "20512140",
       "20510169",
-      "20512143"
+      "20512143",
+      "20508684",
+      "20512158"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
