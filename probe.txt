@@ -1,0 +1,52 @@
+## https://sidedeal.com/deals.rss
+ERROR HTTP Error 404: Not Found
+
+## https://sidedeal.com/
+status 200 type text/html; charset=utf-8 len 283016 items 0
+titles ['SideDeal: All Deals, No BS', 'Layered animated wave background']
+og []
+
+## https://morningsave.com/deals.rss
+ERROR HTTP Error 404: Not Found
+
+## https://www.woot.com/
+status 200 type text/html; charset=utf-8 len 31697 items 0
+titles ['Woot']
+og ['Woot']
+
+## https://api.woot.com/1/sales/current.rss
+ERROR HTTP Error 403: Forbidden
+
+## https://forums.woot.com/c/daily-deal.rss
+ERROR HTTP Error 404: Not Found
+
+## https://forums.woot.com/latest.rss
+status 200 type application/rss+xml; charset=utf-8 len 45007 items 30
+titles ['Woot - Latest topics', 'Item condition issue', 'Return', 'Thor PJ Set']
+og []
+
+## https://www.woot.com/category/toys
+ERROR HTTP Error 404: Not Found
+
+## https://www.woot.com/blog/feed
+ERROR HTTP Error 404: Not Found
+
+## https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1
+status 200 type text/xml; charset=UTF-8 len 88995 items 25
+titles ['Slickdeals Frontpage RSS Feed', 'Slickdeals Frontpage RSS Feed', 'Dreame Aqua10 Ultra Roller Robot Vacuum & Mop $500 + Free S&H', 'Prime Members: HAMUNI Unisex Slouchy Beanie w/ Double-Layer Knit & Stretch Fit $6 + Free S&H']
+og []
+
+## https://slickdeals.net/newsearch.php?mode=popdeals&searcharea=deals&searchin=first&rss=1
+status 200 type text/xml; charset=UTF-8 len 72089 items 25
+titles ['Slickdeals Popular Deals RSS Feed', 'Slickdeals Popular Deals RSS Feed', 'Nintendo Switch 2 - Super Mario Star - wireless controller', '20-Oz Contigo SnapSeal Vacuum-Insulated Stainless Steel Water Bottle (Licorice Bronze) $13.43 + Free Shipping w/ Prime or on $35+']
+og []
+
+## https://slickdeals.net/forums/external.php?type=rss&forumids=9
+status 200 type text/xml; charset=UTF-8 len 93274 items 25
+titles ['Slickdeals Hot Deals Forum', 'Slickdeals Hot Deals Forum', "3-Pack LessonZoo Girls' Drawstring Jogger Sweatpants (Various) $11.99 + Free Shipping w/ Prime or on $35+", "Levi's Women's Cinch Baggy Jeans (Various Sizes) $34.98"]
+og []
+
+## https://slickdeals.net/newsearch.php?q=lego&searcharea=deals&searchin=first&rss=1
+status 200 type text/xml; charset=UTF-8 len 77813 items 25
+titles ["Slickdeals - 'lego' search", "Slickdeals - 'lego' search", 'LEGO Sonic the Hedgehog Shadow’s Mech vs. G.U.N. Trooper 77120 TODAY ONLY $29.99', "LEGO Disney Sally's Flowerpot Set 43288 $27.99 at Target YMMV In store only"]
+og []
