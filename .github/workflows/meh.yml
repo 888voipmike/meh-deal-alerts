@@ -1,38 +1,49 @@
 name: Meh deal alerts
+# GitHub's own 5-minute schedule proved unreliable for this repo, so each run
+# keeps checking every 2 minutes for about 5.5 hours, then starts the next run.
+# The schedule below is only a backup that restarts the chain if it ever breaks.
 on:
   schedule:
-    - cron: "3-58/5 * * * *"   # every 5 min, off the busy top of the hour; GitHub may run it late
+    - cron: "17 */2 * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["meh_tracker.py", "watchers.py", "keywords.txt"]
+    paths: ["meh_tracker.py", "watchers.py", "keywords.txt", ".github/workflows/meh.yml"]
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: meh-tracker
   cancel-in-progress: false
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check meh.com and alert
+      - name: Check meh.com and toy deals every 2 minutes
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           MEH_API_KEY: ${{ secrets.MEH_API_KEY }}
-        run: python meh_tracker.py
-      - name: Save last-seen deal
-        if: always()
         run: |
-          if [ -n "$(git status --porcelain state.json)" ]; then
-            git config user.name "meh-tracker"
-            git config user.email "meh-tracker@users.noreply.github.com"
-            git add state.json
-            git commit -m "Update deals seen"
-            git pull --rebase -q
-            git push
-          fi
+          git config user.name "meh-tracker"
+          git config user.email "meh-tracker@users.noreply.github.com"
+          end=$(( $(date +%s) + 330*60 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            python meh_tracker.py || echo "check had a problem, will retry"
+            if [ -n "$(git status --porcelain state.json)" ]; then
+              git add state.json
+              git commit -q -m "Update deals seen"
+              git pull --rebase -q -X ours || git rebase --abort
+              git push -q || echo "push failed, will retry next round"
+            fi
+            sleep 120
+          done
+      - name: Start the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/meh.yml/dispatches" -f ref=main
