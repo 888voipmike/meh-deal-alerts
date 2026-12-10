@@ -2,7 +2,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "meh": {
     "last_change_utc": "2026-12-10T13:57:10+00:00",
@@ -178,8 +178,6 @@
       "hampton-forge-13-piece-knight-copper-cutlery-block-set-zsu"
     ],
     "slickdeals": [
-      "20507919",
-      "20507916",
       "20507913",
       "20509095",
       "20504223",
@@ -777,7 +775,9 @@
       "20508378",
       "20504538",
       "20511057",
-      "20511054"
+      "20511054",
+      "20494164",
+      "20511060"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
