@@ -1,3 +1,0 @@
-(200, '{"id":"MmRYudXyYrXS","sequence_id":"toy-test123","time":1796933945,"expires":1796977145,"event":"message","topic":"probe-f911edddbdf85de3","message":"hello"}\n')
-(200, '{"id":"NKUkQAfk8vcS","sequence_id":"toy-test123","time":1796933945,"expires":1796977145,"event":"message_delete","topic":"probe-f911edddbdf85de3"}\n')
-(200, '')
