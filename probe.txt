@@ -1,52 +1,97 @@
-## https://sidedeal.com/deals.rss
+## sidedeal anchors to /deals/ or /products/:
+/categories :: Categories
+/categories/apparel-and-accessories :: Apparel & Accessories
+/categories/electronics :: Electronics
+/categories/furniture :: Furniture
+/categories/hardware :: Hardware
+/categories/health-and-beauty :: Health & Beauty
+/categories/home-and-garden :: Home & Garden
+/categories/luggage-and-bags :: Luggage & Bags
+/categories/pets :: Pets
+/categories/sporting-goods :: Sporting Goods
+/categories/toys-and-games :: Toys & Games
+/categories/vehicles-and-parts :: Vehicles & Parts
+/categories/apparel-and-accessories/clothing :: Clothing
+/categories/apparel-and-accessories/clothing-accessories :: Clothing Accessories
+/categories/apparel-and-accessories/handbag-and-wallet-accessories :: Handbag & Wallet Accessories
+/categories/apparel-and-accessories/handbags-wallets-and-cases :: Handbags, Wallets & Cases
+/categories/apparel-and-accessories/jewelry :: Jewelry
+/categories/apparel-and-accessories/shoes :: Shoes
+/categories/electronics/audio :: Audio
+/categories/electronics/communications :: Communications
+/categories/electronics/electronics-accessories :: Electronics Accessories
+/categories/electronics/gps-tracking-devices :: GPS Tracking Devices
+/categories/electronics/networking :: Networking
+/categories/electronics/video :: Video
+/categories/furniture/cabinets-and-storage :: Cabinets & Storage
+/categories/furniture/carts-and-islands :: Carts & Islands
+/categories/furniture/chair-accessories :: Chair Accessories
+/categories/furniture/chairs :: Chairs
+/categories/furniture/tables :: Tables
+/categories/hardware/locks-and-keys :: Locks & Keys
+/categories/hardware/plumbing :: Plumbing
+/categories/hardware/power-and-electrical-supplies :: Power & Electrical Supplies
+/categories/hardware/tool-accessories :: Tool Accessories
+/categories/hardware/tools :: Tools
+/categories/health-and-beauty/health-care :: Health Care
+/categories/health-and-beauty/jewelry-cleaning-and-care :: Jewelry Cleaning & Care
+/categories/health-and-beauty/personal-care :: Personal Care
+/categories/home-and-garden/bathroom-accessories :: Bathroom Accessories
+/categories/home-and-garden/business-and-home-security :: Business & Home Security
+/categories/home-and-garden/decor :: Decor
+/categories/home-and-garden/flood-fire-and-gas-safety :: Flood, Fire & Gas Safety
+/categories/home-and-garden/household-appliance-accessories :: Household Appliance Accessories
+/categories/home-and-garden/household-appliances :: Household Appliances
+/categories/home-and-garden/household-supplies :: Household Supplies
+/categories/home-and-garden/kitchen-and-dining :: Kitchen & Dining
+/categories/home-and-garden/lawn-and-garden :: Lawn & Garden
+/categories/home-and-garden/lighting :: Lighting
+/categories/home-and-garden/lighting-accessories :: Lighting Accessories
+/categories/home-and-garden/linens-and-bedding :: Linens & Bedding
+/categories/home-and-garden/plants :: Plants
+/categories/home-and-garden/pool-and-spa :: Pool & Spa
+/categories/luggage-and-bags/backpacks :: Backpacks
+/categories/luggage-and-bags/duffel-bags :: Duffel Bags
+/categories/luggage-and-bags/fanny-packs :: Fanny Packs
+/categories/luggage-and-bags/messenger-bags :: Messenger Bags
+/categories/luggage-and-bags/shopping-totes :: Shopping Totes
+/categories/luggage-and-bags/suitcases :: Suitcases
+/categories/pets/pet-supplies :: Pet Supplies
+/categories/sporting-goods/athletics :: Athletics
+/categories/sporting-goods/exercise-and-fitness :: Exercise & Fitness
+/categories/sporting-goods/outdoor-recreation :: Outdoor Recreation
+## sidedeal json-ish keys: []
+## next_data: none
+## https://www.woot.com/alldeals
+status 200 text/html; charset=utf-8 len 26999 items 0
+(function (n, i, v, r, s, c, x, z) { x = window.AwsRumClient = { q: [], n: n, i: i, v: v, r: r, c: c }; window[n] = function (c, p) { x.q.push({ c: c, p: p }); }; z = document.createElement('script'); z.async = true; z.src = s; document.head.insertBefore(z, document.head.getElementsByTagName('script')[0]); })('cwr', 'f3691888-3da1-4d69-a78a-bbc88c499553', '1.0.0', 'us-east-1', 'https://client.rum.us-east-1.amazonaws.com/1.5.0/cwr.js', { guestRoleArn: "arn:aws:iam::525508281157:role/RUM-Monitor-us-east-1-525508281157-0063818041461-Unauth", identityPoolId: "us-east-1:9d0ab28f-ed32-4a67-84b0-1a98
+
+## https://www.woot.com/sitemap.xml
+status 200 application/xml; charset=utf-8 len 21359 items 0
+https://www.woot.com/ 2026-12-10T04:23:38.2904035Z always 1 https://www.woot.com/alldeals 2026-12-10T04:23:38.2904035Z always 0.9 https://www.woot.com/category/home 2026-12-10T04:23:38.3733483Z always 0.7 https://www.woot.com/category/home/beauty 2026-12-10T04:23:38.3733483Z daily 0.5 https://www.woot.com/category/home/toys-games 2026-12-10T04:23:38.3733483Z daily 0.5 https://www.woot.com/category/home/storage-organization 2026-12-10T04:23:38.3733483Z daily 0.5 https://www.woot.com/category/home/health-personal-care 2026-12-10T04:23:38.3733483Z daily 0.5 https://www.woot.com/category/home/plum
+
+## https://www.woot.com/robots.txt
+status 200 text/plain; charset=utf-8 len 306 items 0
+User-agent: * Disallow: /accessories/ Disallow: /account/ Disallow: /computers/ Disallow: /electronics/ Disallow: /home/ Disallow: /kids/ Disallow: /sellout/ Disallow: /shirt/ Disallow: /sport/ Disallow: /tech/ Disallow: /tools/ Disallow: /wine/ Sitemap: https://www.woot.com/sitemap.xml
+
+## https://home.woot.com/
+status 200 text/html; charset=utf-8 len 27176 items 0
+(function (n, i, v, r, s, c, x, z) { x = window.AwsRumClient = { q: [], n: n, i: i, v: v, r: r, c: c }; window[n] = function (c, p) { x.q.push({ c: c, p: p }); }; z = document.createElement('script'); z.async = true; z.src = s; document.head.insertBefore(z, document.head.getElementsByTagName('script')[0]); })('cwr', 'f3691888-3da1-4d69-a78a-bbc88c499553', '1.0.0', 'us-east-1', 'https://client.rum.us-east-1.amazonaws.com/1.5.0/cwr.js', { guestRoleArn: "arn:aws:iam::525508281157:role/RUM-Monitor-us-east-1-525508281157-0063818041461-Unauth", identityPoolId: "us-east-1:9d0ab28f-ed32-4a67-84b0-1a98
+
+## https://www.woot.com/category/home
+status 200 text/html; charset=utf-8 len 27176 items 0
+(function (n, i, v, r, s, c, x, z) { x = window.AwsRumClient = { q: [], n: n, i: i, v: v, r: r, c: c }; window[n] = function (c, p) { x.q.push({ c: c, p: p }); }; z = document.createElement('script'); z.async = true; z.src = s; document.head.insertBefore(z, document.head.getElementsByTagName('script')[0]); })('cwr', 'f3691888-3da1-4d69-a78a-bbc88c499553', '1.0.0', 'us-east-1', 'https://client.rum.us-east-1.amazonaws.com/1.5.0/cwr.js', { guestRoleArn: "arn:aws:iam::525508281157:role/RUM-Monitor-us-east-1-525508281157-0063818041461-Unauth", identityPoolId: "us-east-1:9d0ab28f-ed32-4a67-84b0-1a98
+
+## https://www.woot.com/plus
 ERROR HTTP Error 404: Not Found
 
-## https://sidedeal.com/
-status 200 type text/html; charset=utf-8 len 283016 items 0
-titles ['SideDeal: All Deals, No BS', 'Layered animated wave background']
-og []
-
-## https://morningsave.com/deals.rss
+## https://forums.woot.com/c/deals.rss
 ERROR HTTP Error 404: Not Found
 
-## https://www.woot.com/
-status 200 type text/html; charset=utf-8 len 31697 items 0
-titles ['Woot']
-og ['Woot']
+## https://forums.woot.com/c/daily-deal/1.rss
+status 200 application/rss+xml; charset=utf-8 len 37694 items 25
+Everything but Woot - Woot https://forums.woot.com/c/everything-but-woot/1 Topics in the &#39;Everything but Woot&#39; category Wed, 09 Dec 2026 21:42:00 +0000 RE: Thanks for spending time with us Everything but Woot https://forums.woot.com/t/thanks-for-spending-time-with-us/1082157 2 posts - 2 participants Read full topic ]]> https://forums.woot.com/t/re-thanks-for-spending-time-with-us/2735140 Wed, 09 Dec 2026 21:42:00 +0000 No No No forums.woot.com-topic-2735140 RE: Thanks for spending time with us Please help with Woot Order Everything but Woot Delete 1 post - 2 participants Read full topi
 
-## https://api.woot.com/1/sales/current.rss
-ERROR HTTP Error 403: Forbidden
-
-## https://forums.woot.com/c/daily-deal.rss
-ERROR HTTP Error 404: Not Found
-
-## https://forums.woot.com/latest.rss
-status 200 type application/rss+xml; charset=utf-8 len 45007 items 30
-titles ['Woot - Latest topics', 'Item condition issue', 'Return', 'Thor PJ Set']
-og []
-
-## https://www.woot.com/category/toys
-ERROR HTTP Error 404: Not Found
-
-## https://www.woot.com/blog/feed
-ERROR HTTP Error 404: Not Found
-
-## https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1
-status 200 type text/xml; charset=UTF-8 len 88995 items 25
-titles ['Slickdeals Frontpage RSS Feed', 'Slickdeals Frontpage RSS Feed', 'Dreame Aqua10 Ultra Roller Robot Vacuum & Mop $500 + Free S&H', 'Prime Members: HAMUNI Unisex Slouchy Beanie w/ Double-Layer Knit & Stretch Fit $6 + Free S&H']
-og []
-
-## https://slickdeals.net/newsearch.php?mode=popdeals&searcharea=deals&searchin=first&rss=1
-status 200 type text/xml; charset=UTF-8 len 72089 items 25
-titles ['Slickdeals Popular Deals RSS Feed', 'Slickdeals Popular Deals RSS Feed', 'Nintendo Switch 2 - Super Mario Star - wireless controller', '20-Oz Contigo SnapSeal Vacuum-Insulated Stainless Steel Water Bottle (Licorice Bronze) $13.43 + Free Shipping w/ Prime or on $35+']
-og []
-
-## https://slickdeals.net/forums/external.php?type=rss&forumids=9
-status 200 type text/xml; charset=UTF-8 len 93274 items 25
-titles ['Slickdeals Hot Deals Forum', 'Slickdeals Hot Deals Forum', "3-Pack LessonZoo Girls' Drawstring Jogger Sweatpants (Various) $11.99 + Free Shipping w/ Prime or on $35+", "Levi's Women's Cinch Baggy Jeans (Various Sizes) $34.98"]
-og []
-
-## https://slickdeals.net/newsearch.php?q=lego&searcharea=deals&searchin=first&rss=1
-status 200 type text/xml; charset=UTF-8 len 77813 items 25
-titles ["Slickdeals - 'lego' search", "Slickdeals - 'lego' search", 'LEGO Sonic the Hedgehog Shadow’s Mech vs. G.U.N. Trooper 77120 TODAY ONLY $29.99', "LEGO Disney Sally's Flowerpot Set 43288 $27.99 at Target YMMV In store only"]
-og []
+## https://forums.woot.com/categories.json
+status 200 application/json; charset=utf-8 len 28620 items 0
+{"category_list":{"can_create_category":false,"can_create_topic":false,"categories":[{"id":6,"name":"Deal Chatter","color":"05413A","text_color":"FFFFFF","style_type":"square","icon":null,"emoji":null,"slug":"deal-chatter","topic_count":11,"post_count":204,"position":0,"description":"Wanna know more about a great deal? Jump in here to see what others are saying, compare reviews, and offer your own!","description_text":"Wanna know more about a great deal? Jump in here to see what others are saying, compare reviews, and offer your own!","description_excerpt":"Wanna know more about a great deal? 
