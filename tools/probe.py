@@ -9,23 +9,20 @@ def get(u):
         return e.code, u, ""
 def ctx(t, word, n=3):
     return [" ".join(re.sub(r"<[^>]+>", " ", t[max(0, m.start()-120):m.end()+80]).split())[:200] for m in re.finditer(word, t, re.I)][:n]
-s = json.load(open("state.json"))
 out = []
-for i in s["seen"]["slickdeals"][:12]:
-    st, u, t = get(f"https://slickdeals.net/f/{i}")
-    title = re.search(r"<title>(.*?)</title>", t, re.S)
-    out.append(f"SD {i} {st} {u[:80]} | {title.group(1).strip()[:90] if title else ''} | expired:{len(re.findall('expired', t, re.I))} {ctx(t,'expired',2)}")
-for slug in s["seen"]["sidedeal"][:3] + ["not-a-real-deal-xyz"]:
+for slug in ["6-pack-tommy-john-men-s-360-sport-micro-boxer-briefs-trunks-gid"]:
     st, u, t = get(f"https://sidedeal.com/deals/{slug}")
-    out.append(f"SIDE {slug[:40]} {st} {u[:70]} soldout:{ctx(t,'sold out',2)} ended:{ctx(t,'ended|no longer',2)}")
-st, u, t = get("https://forums.woot.com/t/2735144.json")
-try:
-    j = json.loads(t); post = j["post_stream"]["posts"][0]["cooked"]
-    links = re.findall(r'href="(https?://[^"]*woot\.com/(?:offers|plus)/[^"]*)"', post)
-    out.append(f"WOOT topic links {links[:3]}")
-    for l in links[:1]:
-        st2, u2, t2 = get(l)
-        out.append(f"WOOT offer {st2} {u2[:90]} soldout:{ctx(t2,'sold out',2)} ended:{ctx(t2,'ended|expired',2)} len {len(t2)}")
-except Exception as e:
-    out.append(f"WOOT err {e} {st} {t[:200]}")
+    out.append(f"SIDE {st} markers: " + str({w: ctx(t, w, 2) for w in ["availability", "InStock", "OutOfStock", "soldOut", "sold_out", "Buy it", "Add to cart", "Sold out"]}))
+    i = t.find('<h1'); out.append("SIDE h1 region: " + " ".join(re.sub(r"<[^>]+>", " ", t[i:i+3000]).split())[:700])
+for tid in ["2735132", "2700000", "2650000"]:
+    st, u, t = get(f"https://forums.woot.com/t/{tid}.json")
+    try:
+        j = json.loads(t); post = j["post_stream"]["posts"][0]["cooked"]
+        links = re.findall(r'href="(https?://[^"]*woot\.com/offers/[^"]*)"', post)
+        for l in links[:1]:
+            st2, u2, t2 = get(l)
+            out.append(f"WOOT {tid} {st2} {u2[:90]} left:{ctx(t2,'left - OR',1)} soldout:{ctx(t2,'sold out',3)} ended:{ctx(t2,'ended|expired|no longer',2)}")
+        if not links: out.append(f"WOOT {tid} no offer link")
+    except Exception as e:
+        out.append(f"WOOT {tid} err {e} {st}")
 open("probe.txt", "w").write("\n".join(out))
