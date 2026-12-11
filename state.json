@@ -231,6 +231,22 @@
       "site": "slickdeals",
       "title": "292-Pc LEGO Speed Champions The Fast & The Furious Toyota Supra MK4 $23.99 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20509728-292-pc-lego-speed-champions-the-fast-the-furious-toyota-supra-mk4-23-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20509629",
+      "sent": 1796963711,
+      "seq": "toy-55381a44337cf243",
+      "site": "slickdeals",
+      "title": "LEGO Harry Potter Hogwarts Castle and Grounds 76419 $137",
+      "url": "https://slickdeals.net/f/20509629-lego-harry-potter-hogwarts-castle-and-grounds-76419-137?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20513538",
+      "sent": 1796963712,
+      "seq": "toy-626a118d010b610b",
+      "site": "slickdeals",
+      "title": "[Prime] Hori Piranha Plant USB Camera for Nintendo Switch 2 $19.89 + Free Shipping",
+      "url": "https://slickdeals.net/f/20513538-prime-hori-piranha-plant-usb-camera-for-nintendo-switch-2-19-89-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -427,9 +443,6 @@
       "bulbhead-horsepower-waterproof-power-scrubber-deluxe-ywh"
     ],
     "slickdeals": [
-      "20507874",
-      "20511483",
-      "20511480",
       "20511477",
       "20511474",
       "20511504",
@@ -1026,7 +1039,10 @@
       "20513511",
       "20513508",
       "20509728",
-      "20513529"
+      "20513529",
+      "20509629",
+      "20513538",
+      "20513535"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
