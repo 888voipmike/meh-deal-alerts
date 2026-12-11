@@ -472,14 +472,6 @@
       "url": "https://slickdeals.net/f/20514609-29-99-farming-simulator-26-nintendo-switch-edition-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20514684",
-      "sent": 1796987320,
-      "seq": "toy-6f39e3377d09d3d5",
-      "site": "slickdeals",
-      "title": "Horizon Group USA Bluey 90-Page Coloring & Activity Book w/ Markers & Sticker Sheet $4.37 + Free Shipping w/ Prime or on",
-      "url": "https://slickdeals.net/f/20514684-horizon-group-usa-bluey-90-page-coloring-activity-book-w-markers-sticker-sheet-4-37-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20514762",
       "sent": 1796989874,
       "seq": "toy-87c63d0d539ba67a",
@@ -662,6 +654,14 @@
       "site": "slickdeals",
       "title": "LEGO Pok\u00e9mon SMART Play: Training House with Pikachu 72164 $57",
       "url": "https://slickdeals.net/f/20517072-lego-pok-mon-smart-play-training-house-with-pikachu-72164-57?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20513538",
+      "sent": 1797011556,
+      "seq": "toy-626a118d010b610b",
+      "site": "slickdeals",
+      "title": "[Prime] Hori Piranha Plant USB Camera for Nintendo Switch 2 $19.89 + Free Shipping",
+      "url": "https://slickdeals.net/f/20513538-prime-hori-piranha-plant-usb-camera-for-nintendo-switch-2-19-89-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -669,7 +669,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797010247,
+  "last_expiry_check": 1797011557,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -876,10 +876,6 @@
       "u-s-traveler-boren-22-carry-on-with-8-spinner-wheels-hvs"
     ],
     "slickdeals": [
-      "20515131",
-      "20515155",
-      "20515152",
-      "20515149",
       "20515146",
       "20515143",
       "20515140",
@@ -1475,7 +1471,11 @@
       "20517072",
       "20517069",
       "20517066",
-      "20517063"
+      "20517063",
+      "20513538",
+      "20517093",
+      "20517078",
+      "20517075"
     ],
     "woot": [
       "forums.woot.com-topic-2736733",
