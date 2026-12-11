@@ -151,6 +151,14 @@
       "site": "slickdeals",
       "title": "Star Wars Galactic Racer: Collector's Edition (PS5) - $99.99 @ Amazon",
       "url": "https://slickdeals.net/f/20512983-star-wars-galactic-racer-collector-s-edition-ps5-99-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20513022",
+      "sent": 1796956016,
+      "seq": "toy-fc8c582bbae2c5ca",
+      "site": "slickdeals",
+      "title": "$16.09: [Prime] Marvel vs. Capcom Fighting Collection: Arcade Classics - PlayStation PS4 at Amazon",
+      "url": "https://slickdeals.net/f/20513022-16-09-prime-marvel-vs-capcom-fighting-collection-arcade-classics-playstation-ps4-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -344,8 +352,6 @@
       "air-5-true-wireless-earbuds-with-led-charging-case-bun"
     ],
     "slickdeals": [
-      "20508141",
-      "20510961",
       "20510958",
       "20510955",
       "20510952",
@@ -943,7 +949,9 @@
       "20512992",
       "20512989",
       "20513013",
-      "20513010"
+      "20513010",
+      "20513022",
+      "20513019"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
