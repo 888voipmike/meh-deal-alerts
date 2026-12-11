@@ -410,6 +410,14 @@
       "site": "slickdeals",
       "title": "Bluey Studio Collection Frozen Bandit 6\" Collector Figure $5.40 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20513958-bluey-studio-collection-frozen-bandit-6-collector-figure-5-40-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20514108",
+      "sent": 1796973024,
+      "seq": "toy-8842013badb84211",
+      "site": "slickdeals",
+      "title": "Batman Beyond: Return of the Joker - The Original, Uncut Version (Blu-ray) $8.99 Amazon.com",
+      "url": "https://slickdeals.net/f/20514108-batman-beyond-return-of-the-joker-the-original-uncut-version-blu-ray-8-99-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -417,7 +425,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796971760,
+  "last_expiry_check": 1796973024,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -618,7 +626,6 @@
       "visionair-beverage-pal-22-hardside-carry-on-luggage-jpb"
     ],
     "slickdeals": [
-      "20512098",
       "20512092",
       "20503170",
       "20493996",
@@ -1217,7 +1224,8 @@
       "20514066",
       "20497740",
       "20514087",
-      "20514096"
+      "20514096",
+      "20514108"
     ],
     "woot": [
       "forums.woot.com-topic-2736699",
