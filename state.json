@@ -250,15 +250,6 @@
       "url": "https://slickdeals.net/f/20513604-paw-patrol-the-dino-movie-dino-mobile-headquarters?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "forums.woot.com-topic-2737973",
-      "offer_url": "https://home.woot.com/offers/rhode-island-novelty-squishy-mix-dinosaur-putty-6",
-      "sent": 1796965224,
-      "seq": "toy-6bb7226ea2b79abc",
-      "site": "woot",
-      "title": "Rhode Island Novelty Squishy-Mix Dinosaur Putty",
-      "url": "https://forums.woot.com/t/rhode-island-novelty-squishy-mix-dinosaur-putty/2737973"
-    },
-    {
       "id": "forums.woot.com-topic-2737952",
       "offer_url": "https://home.woot.com/offers/snap-circuits-snap-draw-stem-steam-art-science-toy-1",
       "sent": 1796965224,
@@ -583,7 +574,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797005043,
+  "last_expiry_check": 1797006344,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -785,7 +776,6 @@
       "laegendary-4x4-off-road-remote-control-truck-pif"
     ],
     "slickdeals": [
-      "20514516",
       "20514528",
       "20514534",
       "20514531",
@@ -1384,7 +1374,8 @@
       "20516469",
       "20485284",
       "20510949",
-      "20516481"
+      "20516481",
+      "20516487"
     ],
     "woot": [
       "forums.woot.com-topic-2736742",
