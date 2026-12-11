@@ -167,6 +167,14 @@
       "site": "slickdeals",
       "title": "$28.49: [Prime] STORY OF SEASONS: Grand Bazaar - Premium Edition - Nintendo Switch at Amazon",
       "url": "https://slickdeals.net/f/20513040-28-49-prime-story-of-seasons-grand-bazaar-premium-edition-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20508393",
+      "sent": 1796957152,
+      "seq": "toy-9739b827b27aee48",
+      "site": "slickdeals",
+      "title": "$29.99: EA SPORTS FC 27 - Nintendo Switch 2 at BestBuy",
+      "url": "https://slickdeals.net/f/20508393-29-99-ea-sports-fc-27-nintendo-switch-2-at-bestbuy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -362,9 +370,6 @@
       "somapedic-12-piece-complete-king-size-bedding-bundle-htz"
     ],
     "slickdeals": [
-      "20511042",
-      "20511039",
-      "20511036",
       "20509419",
       "20508378",
       "20504538",
@@ -961,7 +966,10 @@
       "20513067",
       "20513064",
       "20510046",
-      "20513088"
+      "20513088",
+      "20508393",
+      "20513094",
+      "20513091"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
