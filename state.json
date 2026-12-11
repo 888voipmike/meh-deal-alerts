@@ -326,15 +326,6 @@
       "url": "https://forums.woot.com/t/bluey-big-heeler-4wd-toy-car-staff-only/2738236"
     },
     {
-      "id": "forums.woot.com-topic-2738228",
-      "offer_url": "https://home.woot.com/offers/dc-comics-batman-ninja-strike-6-3-pack-8",
-      "sent": 1796966265,
-      "seq": "toy-3d982d39dc8e478b",
-      "site": "woot",
-      "title": "DC Comics, Batman Ninja Strike 6\" 3-Pack",
-      "url": "https://forums.woot.com/t/dc-comics-batman-ninja-strike-6-3-pack/2738228"
-    },
-    {
       "id": "forums.woot.com-topic-2738215",
       "offer_url": "https://home.woot.com/offers/funko-funko-pop-comic-cover-marvel-age-of-apocalypse-sab-3",
       "sent": 1796966265,
@@ -568,7 +559,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797002457,
+  "last_expiry_check": 1797003753,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -770,11 +761,6 @@
       "laegendary-4x4-off-road-remote-control-truck-pif"
     ],
     "slickdeals": [
-      "20514243",
-      "20514240",
-      "20514237",
-      "20514252",
-      "20514249",
       "20484714",
       "20514261",
       "20512089",
@@ -1369,7 +1355,12 @@
       "20516169",
       "20516166",
       "20516163",
-      "20516160"
+      "20516160",
+      "20501037",
+      "20516184",
+      "20516181",
+      "20516178",
+      "20516172"
     ],
     "woot": [
       "forums.woot.com-topic-2736698",
