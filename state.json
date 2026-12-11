@@ -334,15 +334,6 @@
       "url": "https://slickdeals.net/f/20513685-lego-speed-champions-ken-block-s-65-ford-mustang-hoonicorn-v1-77262-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "forums.woot.com-topic-2738471",
-      "offer_url": "https://home.woot.com/offers/paw-patrol-pup-squad-octopus-rescue-playset-2",
-      "sent": 1796967046,
-      "seq": "toy-62e2846843bf019e",
-      "site": "woot",
-      "title": "PAW Patrol Pup Squad Octopus Rescue Playset",
-      "url": "https://forums.woot.com/t/paw-patrol-pup-squad-octopus-rescue-playset/2738471"
-    },
-    {
       "id": "forums.woot.com-topic-2738458",
       "offer_url": "https://home.woot.com/offers/marvel-spider-man-youth-costume-dress-m-4",
       "sent": 1796967046,
@@ -646,7 +637,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797008948,
+  "last_expiry_check": 1797010247,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -852,10 +843,6 @@
       "18-pack-russell-stover-milk-chocolate-marshmallow-or-caramel-bars-hso"
     ],
     "slickdeals": [
-      "20515002",
-      "20515032",
-      "20515029",
-      "20515017",
       "20515014",
       "20509062",
       "20515056",
@@ -1451,7 +1438,11 @@
       "20516940",
       "20516937",
       "20516934",
-      "20516916"
+      "20516916",
+      "20516952",
+      "20516949",
+      "20516946",
+      "20516943"
     ],
     "woot": [
       "forums.woot.com-topic-2736733",
