@@ -111,6 +111,30 @@
       "site": "slickdeals",
       "title": "Star Wars Zero Company (PS5, XSX) - $41.49 @ Amazon",
       "url": "https://slickdeals.net/f/20512872-star-wars-zero-company-ps5-xsx-41-49-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20512953",
+      "sent": 1796955393,
+      "seq": "toy-5b7dd52a4d6150bd",
+      "site": "slickdeals",
+      "title": "$18.99: [Prime] Marvel vs. Capcom Fighting Collection: Arcade Classics - Nintendo Switch at Amazon",
+      "url": "https://slickdeals.net/f/20512953-18-99-prime-marvel-vs-capcom-fighting-collection-arcade-classics-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20512947",
+      "sent": 1796955394,
+      "seq": "toy-ed38409d41e49267",
+      "site": "slickdeals",
+      "title": "Onimusha: Way of the Sword (Nintendo Switch) - $49.99 @ Amazon",
+      "url": "https://slickdeals.net/f/20512947-onimusha-way-of-the-sword-nintendo-switch-49-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20512944",
+      "sent": 1796955394,
+      "seq": "toy-7fef38f711cdb111",
+      "site": "slickdeals",
+      "title": "$29.99: [Prime] Marvel T\u014dkon: Fighting Souls- PlayStation 5 at Amazon",
+      "url": "https://slickdeals.net/f/20512944-29-99-prime-marvel-t-kon-fighting-souls-playstation-5-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -304,10 +328,6 @@
       "air-5-true-wireless-earbuds-with-led-charging-case-bun"
     ],
     "slickdeals": [
-      "20508408",
-      "20508402",
-      "20508396",
-      "20508381",
       "20498928",
       "20508597",
       "20508528",
@@ -903,7 +923,11 @@
       "20512923",
       "20512920",
       "20512938",
-      "20512935"
+      "20512935",
+      "20476764",
+      "20512953",
+      "20512947",
+      "20512944"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
