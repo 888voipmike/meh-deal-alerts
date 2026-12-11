@@ -399,6 +399,14 @@
       "site": "woot",
       "title": "MARVEL Spider-Man Official Youth Halloween Dress (XS)",
       "url": "https://forums.woot.com/t/marvel-spider-man-official-youth-halloween-dress-xs/2738455"
+    },
+    {
+      "id": "20513733",
+      "sent": 1796967295,
+      "seq": "toy-97b9d36aee86fcbd",
+      "site": "slickdeals",
+      "title": "LEGO Creator 3 in 1 Floral Decor Perfume Bottle 31383 $24",
+      "url": "https://slickdeals.net/f/20513733-lego-creator-3-in-1-floral-decor-perfume-bottle-31383-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -594,13 +602,10 @@
       "cuisinart-espresso-coffee-conical-burr-grinder-iae",
       "somapedic-12-piece-complete-king-size-bedding-bundle-htz",
       "bulbhead-horsepower-waterproof-power-scrubber-deluxe-ywh",
-      "bush-home-west-end-45w-round-trestle-dining-table-with-optional-4-chairs"
+      "bush-home-west-end-45w-round-trestle-dining-table-with-optional-4-chairs",
+      "u-s-traveler-new-yorker-4-piece-lightweight-expandable-rolling-luggage-set-ghg"
     ],
     "slickdeals": [
-      "20511663",
-      "20511660",
-      "20511654",
-      "20511645",
       "20498886",
       "20509764",
       "20511672",
@@ -1196,7 +1201,11 @@
       "20513700",
       "20513718",
       "20513721",
-      "20513724"
+      "20513724",
+      "20507358",
+      "20513736",
+      "20513733",
+      "20513730"
     ],
     "woot": [
       "forums.woot.com-topic-2736438",
