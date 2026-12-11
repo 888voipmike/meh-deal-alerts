@@ -712,28 +712,12 @@
       "url": "https://slickdeals.net/f/20518308-12-inch-mattel-minecraft-steve-action-figure-11-14?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20518338",
-      "sent": 1797028639,
-      "seq": "toy-043807c48f38e011",
-      "site": "slickdeals",
-      "title": "Bluey Play Date: Plush Surprise Toddler House Playset w/ Exclusive Stuffed Figure $5.70 + Free Shipping w/ Prime or on $",
-      "url": "https://slickdeals.net/f/20518338-bluey-play-date-plush-surprise-toddler-house-playset-w-exclusive-stuffed-figure-5-70-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20518350",
       "sent": 1797028763,
       "seq": "toy-912d659c73c4f35b",
       "site": "slickdeals",
       "title": "Melissa & Doug Mine to Love Doll Carrier Pretend Play Set $11.35",
       "url": "https://slickdeals.net/f/20518350-melissa-doug-mine-to-love-doll-carrier-pretend-play-set-11-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20518362",
-      "sent": 1797028888,
-      "seq": "toy-b351fe238716b0e2",
-      "site": "slickdeals",
-      "title": "21\" McFarlane Toys DC Direct Batman Classic TV Series 1966 Cowl Replica (1:1 Scale) $24.67 + Free Shipping w/ Prime or o",
-      "url": "https://slickdeals.net/f/20518362-21-mcfarlane-toys-dc-direct-batman-classic-tv-series-1966-cowl-replica-1-1-scale-24-67-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20518380",
@@ -776,14 +760,6 @@
       "url": "https://slickdeals.net/f/20516571-342-piece-lego-christmas-stocking-17-49-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20502576",
-      "sent": 1797030835,
-      "seq": "toy-b005a579c8e4723e",
-      "site": "slickdeals",
-      "title": "RIG - R8 SPECTRE PRO HS Wireless Gaming Headset with Bluetooth and Base Station for PS5, PS4, PC, Nintendo Switch, Mobil",
-      "url": "https://slickdeals.net/f/20502576-rig-r8-spectre-pro-hs-wireless-gaming-headset-with-bluetooth-and-base-station-for-ps5-ps4-pc-nintendo-switch-mobile-black-129-99-bestbuy-com?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20516637",
       "sent": 1797031908,
       "seq": "toy-5967604d9c3bd6ad",
@@ -822,6 +798,22 @@
       "site": "slickdeals",
       "title": "Mattel Minecraft Diamond Level Sheep Action Figure (Sheep) $10.92",
       "url": "https://slickdeals.net/f/20518728-mattel-minecraft-diamond-level-sheep-action-figure-sheep-10-92?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20516385",
+      "sent": 1797033480,
+      "seq": "toy-6b52822b8c6c0d76",
+      "site": "slickdeals",
+      "title": "Prime: RDS Game Traveler Deluxe Licensed Travel Case for Nintendo Switch / 2 / OLED $19 + Free S&H",
+      "url": "https://slickdeals.net/f/20516385-rds-game-traveler-deluxe-licensed-travel-case-for-nintendo-switch-2-18-99-18-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20518743",
+      "sent": 1797033480,
+      "seq": "toy-98404229a2fcf7ef",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Water Wow! Seasons Water-Reveal Pad $5.00",
+      "url": "https://slickdeals.net/f/20518743-melissa-doug-water-wow-seasons-water-reveal-pad-5-00?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -829,7 +821,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797032160,
+  "last_expiry_check": 1797033481,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -1040,10 +1032,6 @@
       "bodhi-athleisure-luxe-essential-backpack-with-trolley-sleeve-jsn"
     ],
     "slickdeals": [
-      "20516844",
-      "20516841",
-      "20516838",
-      "20516808",
       "20516859",
       "20516856",
       "20516853",
@@ -1639,7 +1627,11 @@
       "20518734",
       "20518731",
       "20518728",
-      "20518725"
+      "20518725",
+      "20516385",
+      "20518749",
+      "20518746",
+      "20518743"
     ],
     "woot": [
       "forums.woot.com-topic-2736771",
