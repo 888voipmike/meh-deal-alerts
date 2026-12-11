@@ -206,7 +206,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796957776,
+  "last_expiry_check": 1796959040,
   "meh": {
     "last_change_utc": "2026-12-10T13:57:10+00:00",
     "last_key": "Thule AllTrail X 15L Hiking Backpack $59.99|https://meh.com/deals/thule-alltrail-x-15l-hiking-backpack-agr?utm_source=deals&utm_medium=rss&utm_campaign=thule-alltrail-x-15l-hiking-backpack-agr",
@@ -394,9 +394,6 @@
       "somapedic-12-piece-complete-king-size-bedding-bundle-htz"
     ],
     "slickdeals": [
-      "20511168",
-      "20511165",
-      "20504823",
       "20506176",
       "20505897",
       "20511183",
@@ -993,7 +990,10 @@
       "20508357",
       "20504868",
       "20503671",
-      "20513235"
+      "20513235",
+      "20506224",
+      "20513244",
+      "20513241"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
