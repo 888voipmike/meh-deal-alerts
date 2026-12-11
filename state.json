@@ -183,6 +183,14 @@
       "site": "slickdeals",
       "title": "StarWars Galactic racer, steam code $32.69",
       "url": "https://slickdeals.net/f/20508579-starwars-galactic-racer-steam-code-32-69?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20509251",
+      "sent": 1796958665,
+      "seq": "toy-a900dbe2349d83f1",
+      "site": "slickdeals",
+      "title": "LEGO Christmas Tree Building Set 40573 $26.99",
+      "url": "https://slickdeals.net/f/20509251-lego-christmas-tree-building-set-40573-26-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -378,8 +386,6 @@
       "somapedic-12-piece-complete-king-size-bedding-bundle-htz"
     ],
     "slickdeals": [
-      "20511147",
-      "20511162",
       "20511156",
       "20511177",
       "20511174",
@@ -977,7 +983,9 @@
       "20513211",
       "20513208",
       "20474364",
-      "20513229"
+      "20513229",
+      "20503125",
+      "20509251"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
