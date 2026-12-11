@@ -372,6 +372,14 @@
       "site": "woot",
       "title": "Funko Funko Pop Comic Cover: Marvel - Age of Apocalypse Sab",
       "url": "https://forums.woot.com/t/funko-funko-pop-comic-cover-marvel-age-of-apocalypse-sab/2738215"
+    },
+    {
+      "id": "20513685",
+      "sent": 1796966513,
+      "seq": "toy-c97a529042783ded",
+      "site": "slickdeals",
+      "title": "LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 77262 $24",
+      "url": "https://slickdeals.net/f/20513685-lego-speed-champions-ken-block-s-65-ford-mustang-hoonicorn-v1-77262-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -570,7 +578,6 @@
       "bush-home-west-end-45w-round-trestle-dining-table-with-optional-4-chairs"
     ],
     "slickdeals": [
-      "20509749",
       "20511624",
       "20511621",
       "20511609",
@@ -1169,7 +1176,8 @@
       "20513664",
       "20513682",
       "20513679",
-      "20513676"
+      "20513676",
+      "20513685"
     ],
     "woot": [
       "forums.woot.com-topic-2735109",
