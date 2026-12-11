@@ -332,12 +332,52 @@
       "site": "slickdeals",
       "title": "LEGO Creator 3 in 1 Cute Hamster with a Flower, 166 Pcs, 31376 $7",
       "url": "https://slickdeals.net/f/20513661-lego-creator-3-in-1-cute-hamster-with-a-flower-166-pcs-31376-7?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20513673",
+      "sent": 1796966264,
+      "seq": "toy-e17eae57b3773724",
+      "site": "slickdeals",
+      "title": "Prime Members: HORI Compact Adjustable Playstand for Nintendo Switch $9.29 + Free Shipping",
+      "url": "https://slickdeals.net/f/20513673-prime-members-hori-compact-adjustable-playstand-for-nintendo-switch-9-29-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "forums.woot.com-topic-2738237",
+      "sent": 1796966265,
+      "seq": "toy-8e5c4ff5c8c9495b",
+      "site": "woot",
+      "title": "STEAM Life Walking Robot Dinosaur 2pk w/ Minis",
+      "url": "https://forums.woot.com/t/steam-life-walking-robot-dinosaur-2pk-w-minis/2738237"
+    },
+    {
+      "id": "forums.woot.com-topic-2738236",
+      "sent": 1796966265,
+      "seq": "toy-636cf42baee0b6d3",
+      "site": "woot",
+      "title": "Bluey Big Heeler 4WD Toy Car (staff-only)",
+      "url": "https://forums.woot.com/t/bluey-big-heeler-4wd-toy-car-staff-only/2738236"
+    },
+    {
+      "id": "forums.woot.com-topic-2738228",
+      "sent": 1796966265,
+      "seq": "toy-3d982d39dc8e478b",
+      "site": "woot",
+      "title": "DC Comics, Batman Ninja Strike 6\" 3-Pack",
+      "url": "https://forums.woot.com/t/dc-comics-batman-ninja-strike-6-3-pack/2738228"
+    },
+    {
+      "id": "forums.woot.com-topic-2738215",
+      "sent": 1796966265,
+      "seq": "toy-5d99e4da22db6876",
+      "site": "woot",
+      "title": "Funko Funko Pop Comic Cover: Marvel - Age of Apocalypse Sab",
+      "url": "https://forums.woot.com/t/funko-funko-pop-comic-cover-marvel-age-of-apocalypse-sab/2738215"
     }
   ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 503: Service Unavailable"
+    "woot": "ok"
   },
   "last_expiry_check": 1796965349,
   "meh": {
@@ -530,9 +570,6 @@
       "bush-home-west-end-45w-round-trestle-dining-table-with-optional-4-chairs"
     ],
     "slickdeals": [
-      "20511579",
-      "20506593",
-      "20500059",
       "20511606",
       "20511603",
       "20511594",
@@ -1129,27 +1166,12 @@
       "20513655",
       "20513652",
       "20508303",
-      "20513661"
+      "20513661",
+      "20513673",
+      "20513670",
+      "20513664"
     ],
     "woot": [
-      "forums.woot.com-topic-2735144",
-      "forums.woot.com-topic-2735132",
-      "forums.woot.com-topic-2735129",
-      "forums.woot.com-topic-2735128",
-      "forums.woot.com-topic-2735123",
-      "forums.woot.com-topic-2735122",
-      "forums.woot.com-topic-2735121",
-      "forums.woot.com-topic-2735120",
-      "forums.woot.com-topic-2735119",
-      "forums.woot.com-topic-2735118",
-      "forums.woot.com-topic-2735117",
-      "forums.woot.com-topic-2735116",
-      "forums.woot.com-topic-2735115",
-      "forums.woot.com-topic-2735114",
-      "forums.woot.com-topic-2735113",
-      "forums.woot.com-topic-2735112",
-      "forums.woot.com-topic-2735111",
-      "forums.woot.com-topic-2735110",
       "forums.woot.com-topic-2735109",
       "forums.woot.com-topic-2736427",
       "forums.woot.com-topic-2736422",
@@ -1719,7 +1741,37 @@
       "forums.woot.com-topic-2737955",
       "forums.woot.com-topic-2737954",
       "forums.woot.com-topic-2737953",
-      "forums.woot.com-topic-2737952"
+      "forums.woot.com-topic-2737952",
+      "forums.woot.com-topic-2738240",
+      "forums.woot.com-topic-2738239",
+      "forums.woot.com-topic-2738238",
+      "forums.woot.com-topic-2738237",
+      "forums.woot.com-topic-2738236",
+      "forums.woot.com-topic-2738235",
+      "forums.woot.com-topic-2738234",
+      "forums.woot.com-topic-2738233",
+      "forums.woot.com-topic-2738232",
+      "forums.woot.com-topic-2738230",
+      "forums.woot.com-topic-2738231",
+      "forums.woot.com-topic-2738229",
+      "forums.woot.com-topic-2738228",
+      "forums.woot.com-topic-2738227",
+      "forums.woot.com-topic-2738226",
+      "forums.woot.com-topic-2738225",
+      "forums.woot.com-topic-2738224",
+      "forums.woot.com-topic-2738223",
+      "forums.woot.com-topic-2738222",
+      "forums.woot.com-topic-2738221",
+      "forums.woot.com-topic-2738220",
+      "forums.woot.com-topic-2738219",
+      "forums.woot.com-topic-2738218",
+      "forums.woot.com-topic-2738217",
+      "forums.woot.com-topic-2738216",
+      "forums.woot.com-topic-2738215",
+      "forums.woot.com-topic-2738214",
+      "forums.woot.com-topic-2738213",
+      "forums.woot.com-topic-2738212",
+      "forums.woot.com-topic-2738211"
     ]
   }
 }
