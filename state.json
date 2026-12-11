@@ -258,15 +258,6 @@
       "url": "https://forums.woot.com/t/star-wars-unlimited-cassian-andor-game-mat/2737877"
     },
     {
-      "id": "forums.woot.com-topic-2737875",
-      "offer_url": "https://home.woot.com/offers/melissa-doug-musical-instruments-sound-puzzle-6",
-      "sent": 1796964356,
-      "seq": "toy-7ebfcd947efa778f",
-      "site": "woot",
-      "title": "Melissa & Doug Musical Instruments Sound Puzzle",
-      "url": "https://forums.woot.com/t/melissa-doug-musical-instruments-sound-puzzle/2737875"
-    },
-    {
       "id": "20513604",
       "sent": 1796964604,
       "seq": "toy-3b2a2eff423432bf",
@@ -343,6 +334,7 @@
     },
     {
       "id": "forums.woot.com-topic-2738237",
+      "offer_url": "https://home.woot.com/offers/steam-life-walking-robot-dinosaur-2pk-w-minis-1",
       "sent": 1796966265,
       "seq": "toy-8e5c4ff5c8c9495b",
       "site": "woot",
@@ -351,6 +343,7 @@
     },
     {
       "id": "forums.woot.com-topic-2738236",
+      "offer_url": "https://home.woot.com/offers/bluey-big-heeler-4wd-toy-car-staff-only-1",
       "sent": 1796966265,
       "seq": "toy-636cf42baee0b6d3",
       "site": "woot",
@@ -359,6 +352,7 @@
     },
     {
       "id": "forums.woot.com-topic-2738228",
+      "offer_url": "https://home.woot.com/offers/dc-comics-batman-ninja-strike-6-3-pack-8",
       "sent": 1796966265,
       "seq": "toy-3d982d39dc8e478b",
       "site": "woot",
@@ -367,6 +361,7 @@
     },
     {
       "id": "forums.woot.com-topic-2738215",
+      "offer_url": "https://home.woot.com/offers/funko-funko-pop-comic-cover-marvel-age-of-apocalypse-sab-3",
       "sent": 1796966265,
       "seq": "toy-5d99e4da22db6876",
       "site": "woot",
@@ -387,7 +382,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796965349,
+  "last_expiry_check": 1796966638,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -578,10 +573,6 @@
       "bush-home-west-end-45w-round-trestle-dining-table-with-optional-4-chairs"
     ],
     "slickdeals": [
-      "20511624",
-      "20511621",
-      "20511609",
-      "20469363",
       "20511630",
       "20511627",
       "20507535",
@@ -1177,7 +1168,11 @@
       "20513682",
       "20513679",
       "20513676",
-      "20513685"
+      "20513685",
+      "20513697",
+      "20513694",
+      "20513691",
+      "20513688"
     ],
     "woot": [
       "forums.woot.com-topic-2735109",
