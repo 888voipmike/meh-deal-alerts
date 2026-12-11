@@ -717,7 +717,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797027159,
+  "last_expiry_check": 1797028457,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -927,8 +927,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-xfa"
     ],
     "slickdeals": [
-      "20516361",
-      "20516358",
       "20516355",
       "20514396",
       "20516376",
@@ -1526,7 +1524,9 @@
       "20518308",
       "20518305",
       "20518302",
-      "20518299"
+      "20518299",
+      "20518329",
+      "20518326"
     ],
     "woot": [
       "forums.woot.com-topic-2736732",
