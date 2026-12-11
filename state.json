@@ -631,6 +631,14 @@
       "site": "slickdeals",
       "title": "Target Deal of the Day 12/16: 40% off Star Wars Toys + more",
       "url": "https://slickdeals.net/f/20514558-target-deal-of-the-day-12-16-40-off-star-wars-toys-more?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20516895",
+      "sent": 1797009749,
+      "seq": "toy-12726299dc291b65",
+      "site": "slickdeals",
+      "title": "Play-Doh 14-Day Advent Calendar Playset w/ 17 Cans & 26 Tools $4.99 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20516895-play-doh-14-day-advent-calendar-playset-w-17-cans-26-tools-4-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -844,8 +852,6 @@
       "18-pack-russell-stover-milk-chocolate-marshmallow-or-caramel-bars-hso"
     ],
     "slickdeals": [
-      "20514936",
-      "20513019",
       "20509695",
       "20514969",
       "20514957",
@@ -1443,11 +1449,11 @@
       "20516874",
       "20504838",
       "20490303",
-      "20516883"
+      "20516883",
+      "20516895",
+      "20516892"
     ],
     "woot": [
-      "forums.woot.com-topic-2736735",
-      "forums.woot.com-topic-2736734",
       "forums.woot.com-topic-2736733",
       "forums.woot.com-topic-2736732",
       "forums.woot.com-topic-2736731",
@@ -2045,7 +2051,9 @@
       "forums.woot.com-topic-2739376",
       "forums.woot.com-topic-2739379",
       "forums.woot.com-topic-2739380",
-      "forums.woot.com-topic-2739381"
+      "forums.woot.com-topic-2739381",
+      "forums.woot.com-topic-2739383",
+      "forums.woot.com-topic-2739382"
     ]
   }
 }
