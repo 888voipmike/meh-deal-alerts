@@ -473,6 +473,22 @@
       "site": "slickdeals",
       "title": "Target Deal of the Day 12/16: 40% off Star Wars Toys + more",
       "url": "https://slickdeals.net/f/20514558-target-deal-of-the-day-12-16-40-off-star-wars-toys-more?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20510547",
+      "sent": 1796985767,
+      "seq": "toy-05bb3a564d98a0b0",
+      "site": "slickdeals",
+      "title": "LEGO One Piece Windmill Village Hut Building Set (75636) $16.80 + Free S&H",
+      "url": "https://slickdeals.net/f/20510547-lego-one-piece-windmill-village-hut-75636-16-79?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20514600",
+      "sent": 1796985767,
+      "seq": "toy-2c965e7f542a1a59",
+      "site": "slickdeals",
+      "title": "LEGO - ONE PIECE Showdown with Captain Smoker 75642 $56",
+      "url": "https://slickdeals.net/f/20514600-lego-one-piece-showdown-with-captain-smoker-75642-56?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -480,7 +496,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796984487,
+  "last_expiry_check": 1796985768,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -681,11 +697,6 @@
       "visionair-beverage-pal-22-hardside-carry-on-luggage-jpb"
     ],
     "slickdeals": [
-      "20509188",
-      "20504475",
-      "20478060",
-      "20512611",
-      "20506995",
       "20493903",
       "20512620",
       "20512614",
@@ -1280,7 +1291,12 @@
       "20514582",
       "20514576",
       "20514573",
-      "20514570"
+      "20514570",
+      "20510547",
+      "20514600",
+      "20514597",
+      "20514591",
+      "20514588"
     ],
     "woot": [
       "forums.woot.com-topic-2736699",
