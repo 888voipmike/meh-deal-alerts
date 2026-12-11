@@ -71,6 +71,14 @@
       "site": "slickdeals",
       "title": "Marvel's Wolverine PS5",
       "url": "https://slickdeals.net/f/20512698-marvel-s-wolverine-ps5?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20512737",
+      "sent": 1796952137,
+      "seq": "toy-c8858194e3790779",
+      "site": "slickdeals",
+      "title": "Marvel's Wolverine PS5",
+      "url": "https://slickdeals.net/f/20512737-marvel-s-wolverine-ps5?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -264,8 +272,6 @@
       "air-5-true-wireless-earbuds-with-led-charging-case-bun"
     ],
     "slickdeals": [
-      "20510763",
-      "20510760",
       "20469393",
       "20509131",
       "20510772",
@@ -863,7 +869,9 @@
       "20512725",
       "20512719",
       "20512716",
-      "20510769"
+      "20510769",
+      "20510607",
+      "20512737"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
