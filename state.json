@@ -86,7 +86,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796951509,
+  "last_expiry_check": 1796952759,
   "meh": {
     "last_change_utc": "2026-12-10T13:57:10+00:00",
     "last_key": "Thule AllTrail X 15L Hiking Backpack $59.99|https://meh.com/deals/thule-alltrail-x-15l-hiking-backpack-agr?utm_source=deals&utm_medium=rss&utm_campaign=thule-alltrail-x-15l-hiking-backpack-agr",
@@ -272,8 +272,6 @@
       "air-5-true-wireless-earbuds-with-led-charging-case-bun"
     ],
     "slickdeals": [
-      "20510781",
-      "20510778",
       "20510775",
       "20495358",
       "20492961",
@@ -871,7 +869,9 @@
       "20512743",
       "20512740",
       "20508060",
-      "20512749"
+      "20512749",
+      "20510598",
+      "20512767"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
