@@ -263,6 +263,14 @@
       "site": "woot",
       "title": "Melissa & Doug Musical Instruments Sound Puzzle",
       "url": "https://forums.woot.com/t/melissa-doug-musical-instruments-sound-puzzle/2737875"
+    },
+    {
+      "id": "20513604",
+      "sent": 1796964604,
+      "seq": "toy-3b2a2eff423432bf",
+      "site": "slickdeals",
+      "title": "PAW Patrol: The Dino Movie Dino Mobile Headquarters",
+      "url": "https://slickdeals.net/f/20513604-paw-patrol-the-dino-movie-dino-mobile-headquarters?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -459,10 +467,6 @@
       "bulbhead-horsepower-waterproof-power-scrubber-deluxe-ywh"
     ],
     "slickdeals": [
-      "20511546",
-      "20511540",
-      "20511537",
-      "20511534",
       "20511528",
       "20511564",
       "20511561",
@@ -1058,7 +1062,11 @@
       "20513586",
       "20513583",
       "20513580",
-      "20513553"
+      "20513553",
+      "20513604",
+      "20513601",
+      "20513598",
+      "20513595"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
