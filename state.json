@@ -324,12 +324,20 @@
       "site": "slickdeals",
       "title": "1000-Count Just Play LEGO Ideas Vending Machine Jigsaw Puzzle $6.33 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20513658-1000-count-just-play-lego-ideas-vending-machine-jigsaw-puzzle-6-33-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20513661",
+      "sent": 1796966126,
+      "seq": "toy-f3edfbf089a37179",
+      "site": "slickdeals",
+      "title": "LEGO Creator 3 in 1 Cute Hamster with a Flower, 166 Pcs, 31376 $7",
+      "url": "https://slickdeals.net/f/20513661-lego-creator-3-in-1-cute-hamster-with-a-flower-166-pcs-31376-7?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 503: Service Unavailable"
   },
   "last_expiry_check": 1796965349,
   "meh": {
@@ -522,8 +530,6 @@
       "bush-home-west-end-45w-round-trestle-dining-table-with-optional-4-chairs"
     ],
     "slickdeals": [
-      "20511591",
-      "20511588",
       "20511579",
       "20506593",
       "20500059",
@@ -1121,7 +1127,9 @@
       "20513646",
       "20513658",
       "20513655",
-      "20513652"
+      "20513652",
+      "20508303",
+      "20513661"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
