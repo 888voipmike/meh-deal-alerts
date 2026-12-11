@@ -185,14 +185,6 @@
       "url": "https://slickdeals.net/f/20513367-18-35-walmart-fs-marvel-cpsc-certified-spider-man-spidey-eyes-bell-bike-helmet-red-toddler-3-48-52cm?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20511330",
-      "sent": 1796961185,
-      "seq": "toy-d28855c3f7b076cc",
-      "site": "slickdeals",
-      "title": "749-Pc LEGO Botanicals Pretty Pink Flower Bouquet Building Set $27.60 + Free S&H",
-      "url": "https://slickdeals.net/f/20511330-lego-botanicals-pretty-pink-flower-bouquet-for-home-decor-10342-27-6?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20513481",
       "sent": 1796962695,
       "seq": "toy-19ee711ae6bc8b60",
@@ -480,14 +472,6 @@
       "url": "https://slickdeals.net/f/20514762-hasbro-gaming-guess-who-bluey-edition-board-game-11-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20515212",
-      "sent": 1796996293,
-      "seq": "toy-552396c50dcc588e",
-      "site": "slickdeals",
-      "title": "10% off Lego gift cards, giftcards.com",
-      "url": "https://slickdeals.net/f/20515212-10-off-lego-gift-cards-giftcards-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20503218",
       "sent": 1796998745,
       "seq": "toy-890c2de624403139",
@@ -717,7 +701,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797025857,
+  "last_expiry_check": 1797027159,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -927,10 +911,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-xfa"
     ],
     "slickdeals": [
-      "20516238",
-      "20516235",
-      "20512821",
-      "20516271",
       "20516268",
       "20516265",
       "20516262",
@@ -1526,7 +1506,11 @@
       "20518179",
       "20518194",
       "20518191",
-      "20518185"
+      "20518185",
+      "20504247",
+      "20518209",
+      "20518206",
+      "20518203"
     ],
     "woot": [
       "forums.woot.com-topic-2736732",
