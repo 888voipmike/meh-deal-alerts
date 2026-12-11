@@ -185,14 +185,6 @@
       "url": "https://slickdeals.net/f/20508579-starwars-galactic-racer-steam-code-32-69?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20509251",
-      "sent": 1796958665,
-      "seq": "toy-a900dbe2349d83f1",
-      "site": "slickdeals",
-      "title": "LEGO Christmas Tree Building Set 40573 $26.99",
-      "url": "https://slickdeals.net/f/20509251-lego-christmas-tree-building-set-40573-26-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20508357",
       "sent": 1796958790,
       "seq": "toy-7d6e5ba342620c83",
@@ -222,7 +214,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796960298,
+  "last_expiry_check": 1796961559,
   "meh": {
     "last_change_utc": "2026-12-10T13:57:10+00:00",
     "last_key": "Thule AllTrail X 15L Hiking Backpack $59.99|https://meh.com/deals/thule-alltrail-x-15l-hiking-backpack-agr?utm_source=deals&utm_medium=rss&utm_campaign=thule-alltrail-x-15l-hiking-backpack-agr",
@@ -411,9 +403,6 @@
       "bulbhead-horsepower-waterproof-power-scrubber-deluxe-ywh"
     ],
     "slickdeals": [
-      "20506761",
-      "20470569",
-      "20511375",
       "20511390",
       "20511387",
       "20511384",
@@ -1010,7 +999,10 @@
       "20513397",
       "20513412",
       "20513409",
-      "20513406"
+      "20513406",
+      "20489364",
+      "20513421",
+      "20513415"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
