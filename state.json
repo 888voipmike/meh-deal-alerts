@@ -259,15 +259,6 @@
       "url": "https://forums.woot.com/t/rhode-island-novelty-squishy-mix-dinosaur-putty/2737973"
     },
     {
-      "id": "forums.woot.com-topic-2737955",
-      "offer_url": "https://home.woot.com/offers/play-doh-captain-america-moto-slicer-playset-18",
-      "sent": 1796965224,
-      "seq": "toy-3da1d82c13776200",
-      "site": "woot",
-      "title": "Play-Doh Captain America Moto-Slicer Playset",
-      "url": "https://forums.woot.com/t/play-doh-captain-america-moto-slicer-playset/2737955"
-    },
-    {
       "id": "forums.woot.com-topic-2737952",
       "offer_url": "https://home.woot.com/offers/snap-circuits-snap-draw-stem-steam-art-science-toy-1",
       "sent": 1796965224,
@@ -473,7 +464,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796983214,
+  "last_expiry_check": 1796984487,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -674,7 +665,6 @@
       "visionair-beverage-pal-22-hardside-carry-on-luggage-jpb"
     ],
     "slickdeals": [
-      "20512545",
       "20512542",
       "20512539",
       "20506974",
@@ -1273,7 +1263,8 @@
       "20514525",
       "20514519",
       "20499144",
-      "20514516"
+      "20514516",
+      "20514528"
     ],
     "woot": [
       "forums.woot.com-topic-2736699",
