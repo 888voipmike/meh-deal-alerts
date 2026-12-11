@@ -378,6 +378,7 @@
     },
     {
       "id": "forums.woot.com-topic-2738471",
+      "offer_url": "https://home.woot.com/offers/paw-patrol-pup-squad-octopus-rescue-playset-2",
       "sent": 1796967046,
       "seq": "toy-62e2846843bf019e",
       "site": "woot",
@@ -386,6 +387,7 @@
     },
     {
       "id": "forums.woot.com-topic-2738458",
+      "offer_url": "https://home.woot.com/offers/marvel-spider-man-youth-costume-dress-m-4",
       "sent": 1796967046,
       "seq": "toy-5ecb6b9f9efa4afd",
       "site": "woot",
@@ -394,6 +396,7 @@
     },
     {
       "id": "forums.woot.com-topic-2738455",
+      "offer_url": "https://home.woot.com/offers/marvel-spider-man-official-youth-halloween-dress-xs-2",
       "sent": 1796967047,
       "seq": "toy-648d9701d9eeb403",
       "site": "woot",
@@ -414,7 +417,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796966638,
+  "last_expiry_check": 1796967915,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -606,9 +609,6 @@
       "u-s-traveler-new-yorker-4-piece-lightweight-expandable-rolling-luggage-set-ghg"
     ],
     "slickdeals": [
-      "20511681",
-      "20511678",
-      "20511657",
       "20511684",
       "20511693",
       "20506002",
@@ -1205,7 +1205,10 @@
       "20504880",
       "20472000",
       "20513754",
-      "20513748"
+      "20513748",
+      "20504490",
+      "20479497",
+      "20513757"
     ],
     "woot": [
       "forums.woot.com-topic-2736438",
