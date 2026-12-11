@@ -568,6 +568,14 @@
       "site": "slickdeals",
       "title": "[Clearance]LEGO Creator Orange Cat 30714 $2.50",
       "url": "https://slickdeals.net/f/20505672-clearance-lego-creator-orange-cat-30714-2-50?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20516385",
+      "sent": 1797005225,
+      "seq": "toy-6b52822b8c6c0d76",
+      "site": "slickdeals",
+      "title": "RDS Game Traveler Deluxe Licensed Travel Case for Nintendo Switch 2 - 18.99 $18.99",
+      "url": "https://slickdeals.net/f/20516385-rds-game-traveler-deluxe-licensed-travel-case-for-nintendo-switch-2-18-99-18-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -777,8 +785,6 @@
       "laegendary-4x4-off-road-remote-control-truck-pif"
     ],
     "slickdeals": [
-      "20514426",
-      "20514432",
       "20514429",
       "20514435",
       "20514447",
@@ -1376,7 +1382,9 @@
       "20516370",
       "20516364",
       "20516382",
-      "20516379"
+      "20516379",
+      "20516388",
+      "20516385"
     ],
     "woot": [
       "forums.woot.com-topic-2736697",
