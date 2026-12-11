@@ -488,14 +488,6 @@
       "url": "https://slickdeals.net/f/20515212-10-off-lego-gift-cards-giftcards-com?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20515266",
-      "sent": 1796996665,
-      "seq": "toy-21683e3a6b231576",
-      "site": "slickdeals",
-      "title": "$37.99: [Prime] Monster Hunter Stories 3: Twisted Reflection - Nintendo Switch 2 at Amazon",
-      "url": "https://slickdeals.net/f/20515266-37-99-prime-monster-hunter-stories-3-twisted-reflection-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20503218",
       "sent": 1796998745,
       "seq": "toy-890c2de624403139",
@@ -693,7 +685,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797021965,
+  "last_expiry_check": 1797023258,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -902,8 +894,6 @@
       "2-pack-xo-poppy-5000mah-magsafe-power-banks-jef"
     ],
     "slickdeals": [
-      "20515965",
-      "20515962",
       "20515959",
       "20507184",
       "20516001",
@@ -1501,7 +1491,9 @@
       "20506119",
       "20514177",
       "20517891",
-      "20517888"
+      "20517888",
+      "20515971",
+      "20517897"
     ],
     "woot": [
       "forums.woot.com-topic-2736733",
