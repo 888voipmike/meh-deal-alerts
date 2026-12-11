@@ -742,6 +742,22 @@
       "site": "slickdeals",
       "title": "Select Meijer Stores: LEGO Pok\u00e9mon Pikachu and Pok\u00e9 Ball (72152) for $105.99!",
       "url": "https://slickdeals.net/f/20518380-select-meijer-stores-lego-pok-mon-pikachu-and-pok-ball-72152-for-105-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20518443",
+      "sent": 1797029756,
+      "seq": "toy-4f53b3385e9ffe54",
+      "site": "slickdeals",
+      "title": "Teenage Mutant Ninja Turtles: Tales of the TMNT Sewer Cap Striker RC Car w/ 10 Foam Sewer Caps $6.41 + Free Shipping w/ ",
+      "url": "https://slickdeals.net/f/20518443-teenage-mutant-ninja-turtles-tales-of-the-tmnt-sewer-cap-striker-rc-car-w-10-foam-sewer-caps-6-41-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20518437",
+      "sent": 1797029756,
+      "seq": "toy-a3235d6645616794",
+      "site": "slickdeals",
+      "title": "Pok\u00e9mon Trainer Guess Sinnoh Electronic Guessing Game $9.42",
+      "url": "https://slickdeals.net/f/20518437-pok-mon-trainer-guess-sinnoh-electronic-guessing-game-9-42?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -749,7 +765,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797028457,
+  "last_expiry_check": 1797029757,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -960,11 +976,6 @@
       "bodhi-athleisure-luxe-essential-backpack-with-trolley-sleeve-jsn"
     ],
     "slickdeals": [
-      "20516481",
-      "20516487",
-      "20498379",
-      "20512368",
-      "20505723",
       "20476311",
       "20516496",
       "20516493",
@@ -1559,7 +1570,12 @@
       "20518431",
       "20518428",
       "20518422",
-      "20518419"
+      "20518419",
+      "20479239",
+      "20518446",
+      "20518443",
+      "20518440",
+      "20518437"
     ],
     "woot": [
       "forums.woot.com-topic-2736732",
