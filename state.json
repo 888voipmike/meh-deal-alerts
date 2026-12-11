@@ -135,6 +135,14 @@
       "site": "slickdeals",
       "title": "$29.99: [Prime] Marvel T\u014dkon: Fighting Souls- PlayStation 5 at Amazon",
       "url": "https://slickdeals.net/f/20512944-29-99-prime-marvel-t-kon-fighting-souls-playstation-5-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20512965",
+      "sent": 1796955518,
+      "seq": "toy-24de38e0d96831e9",
+      "site": "slickdeals",
+      "title": "$14.49: STORY OF SEASONS: Grand Bazaar - Nintendo Switch at Amazon",
+      "url": "https://slickdeals.net/f/20512965-14-49-story-of-seasons-grand-bazaar-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -328,8 +336,6 @@
       "air-5-true-wireless-earbuds-with-led-charging-case-bun"
     ],
     "slickdeals": [
-      "20498928",
-      "20508597",
       "20508528",
       "20510946",
       "20510943",
@@ -927,7 +933,9 @@
       "20476764",
       "20512953",
       "20512947",
-      "20512944"
+      "20512944",
+      "20512971",
+      "20512965"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
