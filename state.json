@@ -191,6 +191,14 @@
       "site": "slickdeals",
       "title": "LEGO Christmas Tree Building Set 40573 $26.99",
       "url": "https://slickdeals.net/f/20509251-lego-christmas-tree-building-set-40573-26-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20508357",
+      "sent": 1796958790,
+      "seq": "toy-7d6e5ba342620c83",
+      "site": "slickdeals",
+      "title": "$27.99: Sonic Racing: CrossWorlds Launch Edition - Nintendo Switch / PS5 at BestBuy",
+      "url": "https://slickdeals.net/f/20508357-27-99-sonic-racing-crossworlds-launch-edition-nintendo-switch-ps5-at-bestbuy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -386,7 +394,6 @@
       "somapedic-12-piece-complete-king-size-bedding-bundle-htz"
     ],
     "slickdeals": [
-      "20511156",
       "20511177",
       "20511174",
       "20511171",
@@ -985,7 +992,8 @@
       "20474364",
       "20513229",
       "20503125",
-      "20509251"
+      "20509251",
+      "20508357"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
