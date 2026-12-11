@@ -175,6 +175,14 @@
       "site": "slickdeals",
       "title": "$29.99: EA SPORTS FC 27 - Nintendo Switch 2 at BestBuy",
       "url": "https://slickdeals.net/f/20508393-29-99-ea-sports-fc-27-nintendo-switch-2-at-bestbuy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20508579",
+      "sent": 1796957277,
+      "seq": "toy-a5ffc558b8694c4e",
+      "site": "slickdeals",
+      "title": "StarWars Galactic racer, steam code $32.69",
+      "url": "https://slickdeals.net/f/20508579-starwars-galactic-racer-steam-code-32-69?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -370,10 +378,6 @@
       "somapedic-12-piece-complete-king-size-bedding-bundle-htz"
     ],
     "slickdeals": [
-      "20509419",
-      "20508378",
-      "20504538",
-      "20511057",
       "20511054",
       "20494164",
       "20511060",
@@ -969,7 +973,11 @@
       "20513088",
       "20508393",
       "20513094",
-      "20513091"
+      "20513091",
+      "20508579",
+      "20501790",
+      "20513106",
+      "20513097"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
