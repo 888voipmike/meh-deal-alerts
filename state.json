@@ -607,6 +607,14 @@
       "site": "slickdeals",
       "title": "LEGO Technic Batmobile Tumbler - 42239 $145",
       "url": "https://slickdeals.net/f/20516637-lego-technic-batmobile-tumbler-42239-145?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20514486",
+      "sent": 1797008075,
+      "seq": "toy-0e9df06eb18dd679",
+      "site": "slickdeals",
+      "title": "LEGO Sunflowers 40524, 191 Pcs $9",
+      "url": "https://slickdeals.net/f/20514486-lego-sunflowers-40524-191-pcs-9?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -820,10 +828,6 @@
       "18-pack-russell-stover-milk-chocolate-marshmallow-or-caramel-bars-hso"
     ],
     "slickdeals": [
-      "20514747",
-      "20510301",
-      "20514750",
-      "20508060",
       "20514759",
       "20514762",
       "20514768",
@@ -1419,7 +1423,11 @@
       "20514717",
       "20516676",
       "20516673",
-      "20516649"
+      "20516649",
+      "20514486",
+      "20516685",
+      "20516682",
+      "20516679"
     ],
     "woot": [
       "forums.woot.com-topic-2736738",
