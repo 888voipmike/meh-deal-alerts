@@ -458,6 +458,14 @@
       "site": "slickdeals",
       "title": "$13.49 | STAR WARS\u2122: Dark Forces Remaster (Nintendo Switch Digital Download)",
       "url": "https://slickdeals.net/f/20511045-13-49-star-wars-dark-forces-remaster-nintendo-switch-digital-download?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20514513",
+      "sent": 1796983865,
+      "seq": "toy-0447bd6d73438be7",
+      "site": "slickdeals",
+      "title": "LEGO Creator 3 in 1 Fierce Dinosaur Kids Toy, 283 Pcs, 31379 $16",
+      "url": "https://slickdeals.net/f/20514513-lego-creator-3-in-1-fierce-dinosaur-kids-toy-283-pcs-31379-16?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -666,7 +674,6 @@
       "visionair-beverage-pal-22-hardside-carry-on-luggage-jpb"
     ],
     "slickdeals": [
-      "20512527",
       "20512524",
       "20512530",
       "20512536",
@@ -1265,7 +1272,8 @@
       "20508753",
       "20511045",
       "20514504",
-      "20514510"
+      "20514510",
+      "20514513"
     ],
     "woot": [
       "forums.woot.com-topic-2736699",
