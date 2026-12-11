@@ -271,6 +271,30 @@
       "site": "slickdeals",
       "title": "PAW Patrol: The Dino Movie Dino Mobile Headquarters",
       "url": "https://slickdeals.net/f/20513604-paw-patrol-the-dino-movie-dino-mobile-headquarters?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "forums.woot.com-topic-2737973",
+      "sent": 1796965224,
+      "seq": "toy-6bb7226ea2b79abc",
+      "site": "woot",
+      "title": "Rhode Island Novelty Squishy-Mix Dinosaur Putty",
+      "url": "https://forums.woot.com/t/rhode-island-novelty-squishy-mix-dinosaur-putty/2737973"
+    },
+    {
+      "id": "forums.woot.com-topic-2737955",
+      "sent": 1796965224,
+      "seq": "toy-3da1d82c13776200",
+      "site": "woot",
+      "title": "Play-Doh Captain America Moto-Slicer Playset",
+      "url": "https://forums.woot.com/t/play-doh-captain-america-moto-slicer-playset/2737955"
+    },
+    {
+      "id": "forums.woot.com-topic-2737952",
+      "sent": 1796965224,
+      "seq": "toy-3adc36dcd99d666d",
+      "site": "woot",
+      "title": "SNAP CIRCUITS Snap & Draw STEM STEAM Art & Science Toy",
+      "url": "https://forums.woot.com/t/snap-circuits-snap-draw-stem-steam-art-science-toy/2737952"
     }
   ],
   "health": {
@@ -280,10 +304,11 @@
   },
   "last_expiry_check": 1796964086,
   "meh": {
-    "last_change_utc": "2026-12-10T13:57:10+00:00",
-    "last_key": "Thule AllTrail X 15L Hiking Backpack $59.99|https://meh.com/deals/thule-alltrail-x-15l-hiking-backpack-agr?utm_source=deals&utm_medium=rss&utm_campaign=thule-alltrail-x-15l-hiking-backpack-agr",
-    "last_price": "$59.99",
-    "last_title": "Thule AllTrail X 15L Hiking Backpack $59.99",
+    "last_change_utc": "2026-12-11T05:00:21+00:00",
+    "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
+    "last_price": "$279",
+    "last_title": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549",
+    "seq": "meh-368591012f6cf156",
     "source": "rss"
   },
   "seen": {
@@ -464,7 +489,8 @@
       "air-5-true-wireless-earbuds-with-led-charging-case-bun",
       "cuisinart-espresso-coffee-conical-burr-grinder-iae",
       "somapedic-12-piece-complete-king-size-bedding-bundle-htz",
-      "bulbhead-horsepower-waterproof-power-scrubber-deluxe-ywh"
+      "bulbhead-horsepower-waterproof-power-scrubber-deluxe-ywh",
+      "bush-home-west-end-45w-round-trestle-dining-table-with-optional-4-chairs"
     ],
     "slickdeals": [
       "20511558",
@@ -1626,7 +1652,37 @@
       "forums.woot.com-topic-2737868",
       "forums.woot.com-topic-2737867",
       "forums.woot.com-topic-2737866",
-      "forums.woot.com-topic-2737865"
+      "forums.woot.com-topic-2737865",
+      "forums.woot.com-topic-2737981",
+      "forums.woot.com-topic-2737980",
+      "forums.woot.com-topic-2737979",
+      "forums.woot.com-topic-2737978",
+      "forums.woot.com-topic-2737977",
+      "forums.woot.com-topic-2737976",
+      "forums.woot.com-topic-2737975",
+      "forums.woot.com-topic-2737974",
+      "forums.woot.com-topic-2737973",
+      "forums.woot.com-topic-2737972",
+      "forums.woot.com-topic-2737971",
+      "forums.woot.com-topic-2737970",
+      "forums.woot.com-topic-2737969",
+      "forums.woot.com-topic-2737968",
+      "forums.woot.com-topic-2737967",
+      "forums.woot.com-topic-2737966",
+      "forums.woot.com-topic-2737965",
+      "forums.woot.com-topic-2737964",
+      "forums.woot.com-topic-2737963",
+      "forums.woot.com-topic-2737962",
+      "forums.woot.com-topic-2737961",
+      "forums.woot.com-topic-2737960",
+      "forums.woot.com-topic-2737959",
+      "forums.woot.com-topic-2737958",
+      "forums.woot.com-topic-2737957",
+      "forums.woot.com-topic-2737956",
+      "forums.woot.com-topic-2737955",
+      "forums.woot.com-topic-2737954",
+      "forums.woot.com-topic-2737953",
+      "forums.woot.com-topic-2737952"
     ]
   }
 }
