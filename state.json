@@ -95,6 +95,14 @@
       "site": "slickdeals",
       "title": "Marvel T\u014dkon: Fighting Souls (PlayStation 5) - $29.99 @ Amazon",
       "url": "https://slickdeals.net/f/20512833-marvel-t-kon-fighting-souls-playstation-5-29-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20512857",
+      "sent": 1796954009,
+      "seq": "toy-b5841baf11794d30",
+      "site": "slickdeals",
+      "title": "LEGO Batman: Legacy of the Dark Knight (PS5, XSX) - $47.49 @ Amazon",
+      "url": "https://slickdeals.net/f/20512857-lego-batman-legacy-of-the-dark-knight-ps5-xsx-47-49-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -102,7 +110,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796952759,
+  "last_expiry_check": 1796954010,
   "meh": {
     "last_change_utc": "2026-12-10T13:57:10+00:00",
     "last_key": "Thule AllTrail X 15L Hiking Backpack $59.99|https://meh.com/deals/thule-alltrail-x-15l-hiking-backpack-agr?utm_source=deals&utm_medium=rss&utm_campaign=thule-alltrail-x-15l-hiking-backpack-agr",
@@ -288,10 +296,6 @@
       "air-5-true-wireless-earbuds-with-led-charging-case-bun"
     ],
     "slickdeals": [
-      "20510865",
-      "20509287",
-      "20509257",
-      "20509212",
       "20509158",
       "20509125",
       "20510895",
@@ -887,7 +891,11 @@
       "20498199",
       "20512833",
       "20512842",
-      "20512839"
+      "20512839",
+      "20512857",
+      "20512854",
+      "20512851",
+      "20512845"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
