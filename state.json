@@ -103,6 +103,14 @@
       "site": "slickdeals",
       "title": "LEGO Batman: Legacy of the Dark Knight (PS5, XSX) - $47.49 @ Amazon",
       "url": "https://slickdeals.net/f/20512857-lego-batman-legacy-of-the-dark-knight-ps5-xsx-47-49-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20512872",
+      "sent": 1796954390,
+      "seq": "toy-e380d480fd1da37c",
+      "site": "slickdeals",
+      "title": "Star Wars Zero Company (PS5, XSX) - $41.49 @ Amazon",
+      "url": "https://slickdeals.net/f/20512872-star-wars-zero-company-ps5-xsx-41-49-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -296,8 +304,6 @@
       "air-5-true-wireless-earbuds-with-led-charging-case-bun"
     ],
     "slickdeals": [
-      "20510895",
-      "20510892",
       "20510889",
       "20495610",
       "20509002",
@@ -895,7 +901,9 @@
       "20512851",
       "20512845",
       "20512860",
-      "20512866"
+      "20512866",
+      "20512878",
+      "20512872"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
