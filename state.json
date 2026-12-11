@@ -433,7 +433,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796976840,
+  "last_expiry_check": 1796978111,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -634,8 +634,6 @@
       "visionair-beverage-pal-22-hardside-carry-on-luggage-jpb"
     ],
     "slickdeals": [
-      "20512314",
-      "20512311",
       "20502837",
       "20512323",
       "20512320",
@@ -1233,7 +1231,9 @@
       "20508639",
       "20514303",
       "20514300",
-      "20514291"
+      "20514291",
+      "20514312",
+      "20514309"
     ],
     "woot": [
       "forums.woot.com-topic-2736699",
