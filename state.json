@@ -215,6 +215,14 @@
       "site": "slickdeals",
       "title": "Disney Store Kids' Backpacks (Star Wars - Boba Fett, Little Mermaid, Stitch or Toy Story 5) $14.99 + Free Shipping w/ Pr",
       "url": "https://slickdeals.net/f/20513481-disney-store-kids-backpacks-star-wars-boba-fett-little-mermaid-stitch-or-toy-story-5-14-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20513493",
+      "sent": 1796962820,
+      "seq": "toy-a41d29be109a9999",
+      "site": "slickdeals",
+      "title": "$41.99* | LEGO Batman: Legacy of the Dark Knight (Nintendo Switch 2 Game-Key Card) at Amazon",
+      "url": "https://slickdeals.net/f/20513493-41-99-lego-batman-legacy-of-the-dark-knight-nintendo-switch-2-game-key-card-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -222,7 +230,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796961559,
+  "last_expiry_check": 1796962821,
   "meh": {
     "last_change_utc": "2026-12-10T13:57:10+00:00",
     "last_key": "Thule AllTrail X 15L Hiking Backpack $59.99|https://meh.com/deals/thule-alltrail-x-15l-hiking-backpack-agr?utm_source=deals&utm_medium=rss&utm_campaign=thule-alltrail-x-15l-hiking-backpack-agr",
@@ -411,9 +419,6 @@
       "bulbhead-horsepower-waterproof-power-scrubber-deluxe-ywh"
     ],
     "slickdeals": [
-      "20509551",
-      "20511432",
-      "20511429",
       "20505540",
       "20511450",
       "20511447",
@@ -1010,7 +1015,10 @@
       "20513469",
       "20513484",
       "20513481",
-      "20513475"
+      "20513475",
+      "20513493",
+      "20513490",
+      "20513487"
     ],
     "woot": [
       "forums.woot.com-topic-2735144",
