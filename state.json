@@ -89,14 +89,6 @@
       "url": "https://slickdeals.net/f/20512782-google-fitbit-air-special-edition-pok-mon-sleep-band-99-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20512833",
-      "sent": 1796953760,
-      "seq": "toy-0d0b2430be4c8b48",
-      "site": "slickdeals",
-      "title": "Marvel T\u014dkon: Fighting Souls (PlayStation 5) - $29.99 @ Amazon",
-      "url": "https://slickdeals.net/f/20512833-marvel-t-kon-fighting-souls-playstation-5-29-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20512857",
       "sent": 1796954009,
       "seq": "toy-b5841baf11794d30",
@@ -127,14 +119,6 @@
       "site": "slickdeals",
       "title": "Onimusha: Way of the Sword (Nintendo Switch) - $49.99 @ Amazon",
       "url": "https://slickdeals.net/f/20512947-onimusha-way-of-the-sword-nintendo-switch-49-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20512944",
-      "sent": 1796955394,
-      "seq": "toy-7fef38f711cdb111",
-      "site": "slickdeals",
-      "title": "$29.99: [Prime] Marvel T\u014dkon: Fighting Souls- PlayStation 5 at Amazon",
-      "url": "https://slickdeals.net/f/20512944-29-99-prime-marvel-t-kon-fighting-souls-playstation-5-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20512983",
@@ -433,7 +417,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796970471,
+  "last_expiry_check": 1796971760,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -634,7 +618,6 @@
       "visionair-beverage-pal-22-hardside-carry-on-luggage-jpb"
     ],
     "slickdeals": [
-      "20512065",
       "20512056",
       "20502327",
       "20512089",
@@ -1233,7 +1216,8 @@
       "20512053",
       "20514054",
       "20514051",
-      "20514057"
+      "20514057",
+      "20501448"
     ],
     "woot": [
       "forums.woot.com-topic-2736699",
