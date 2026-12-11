@@ -426,6 +426,14 @@
       "site": "slickdeals",
       "title": "Mattel Jurassic World Minis Mosasaurus Mayhem Playset w/ 2 Mini Dinosaur Figures $9.99",
       "url": "https://slickdeals.net/f/20514201-mattel-jurassic-world-minis-mosasaurus-mayhem-playset-w-2-mini-dinosaur-figures-9-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20514429",
+      "sent": 1796980661,
+      "seq": "toy-976f3487c9cd5ca2",
+      "site": "slickdeals",
+      "title": "4-Inch Transformers EarthSpark Bumblebee Action Figure $6.49",
+      "url": "https://slickdeals.net/f/20514429-4-inch-transformers-earthspark-bumblebee-action-figure-6-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -433,7 +441,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1796979387,
+  "last_expiry_check": 1796980662,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -634,8 +642,6 @@
       "visionair-beverage-pal-22-hardside-carry-on-luggage-jpb"
     ],
     "slickdeals": [
-      "20512437",
-      "20505321",
       "20512443",
       "20510292",
       "20509533",
@@ -1233,7 +1239,9 @@
       "20514414",
       "20514423",
       "20490969",
-      "20514426"
+      "20514426",
+      "20514432",
+      "20514429"
     ],
     "woot": [
       "forums.woot.com-topic-2736699",
