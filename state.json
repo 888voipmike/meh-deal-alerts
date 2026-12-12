@@ -1170,6 +1170,14 @@
       "site": "woot",
       "title": "Star Wars Baby Yoda Glasses w-Pouch",
       "url": "https://forums.woot.com/t/star-wars-baby-yoda-glasses-w-pouch/2742221"
+    },
+    {
+      "id": "20522745",
+      "sent": 1797119905,
+      "seq": "toy-d7932e55732b9dc3",
+      "site": "slickdeals",
+      "title": "Amazon Limited Time Deal: DC Comics, Batman Ninja Strike 6\" 3-Pack Battle Set Action Figures $8.01",
+      "url": "https://slickdeals.net/f/20522745-amazon-limited-time-deal-dc-comics-batman-ninja-strike-6-3-pack-battle-set-action-figures-8-01?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1394,7 +1402,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20520585",
       "20520582",
       "20520594",
       "20520591",
@@ -1993,7 +2000,8 @@
       "20522730",
       "20501586",
       "20522739",
-      "20493378"
+      "20493378",
+      "20522745"
     ],
     "woot": [
       "forums.woot.com-topic-2738477",
