@@ -1127,6 +1127,14 @@
       "site": "slickdeals",
       "title": "Nintendo amiibo (Super Mario Bros, Metroid) from $7.99 + Free Store Pickup at Best Buy",
       "url": "https://slickdeals.net/f/20522265-nintendo-amiibo-super-mario-bros-metroid-from-7-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20522292",
+      "sent": 1797109343,
+      "seq": "toy-79aef34afb955772",
+      "site": "slickdeals",
+      "title": "LEGO Technic Mack LR Electric Garbage Truck (42167) $23.09",
+      "url": "https://slickdeals.net/f/20522292-lego-technic-mack-lr-electric-garbage-truck-42167-23-09?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1351,8 +1359,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20520213",
-      "20515035",
       "20505459",
       "20515911",
       "20520228",
@@ -1950,7 +1956,9 @@
       "20522274",
       "20522283",
       "20522280",
-      "20522286"
+      "20522286",
+      "20519502",
+      "20522292"
     ],
     "woot": [
       "forums.woot.com-topic-2738223",
