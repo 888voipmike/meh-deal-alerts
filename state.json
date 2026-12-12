@@ -918,6 +918,87 @@
       "site": "slickdeals",
       "title": "LEGO Star Wars Grogu (Mandalorian Apprentice), 1200 Pcs - 75446 $81",
       "url": "https://slickdeals.net/f/20517003-lego-star-wars-grogu-mandalorian-apprentice-1200-pcs-75446-81?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "forums.woot.com-topic-2739454",
+      "offer_url": "https://home.woot.com/offers/lego-71043-hogwarts-castle-12",
+      "sent": 1797048083,
+      "seq": "toy-fae89c5279d4c0dc",
+      "site": "woot",
+      "title": "LEGO 71043 Hogwarts Castle",
+      "url": "https://forums.woot.com/t/lego-71043-hogwarts-castle/2739454"
+    },
+    {
+      "id": "forums.woot.com-topic-2739453",
+      "offer_url": "https://home.woot.com/offers/lego-75409-star-wars-jango-fetts-starship-7",
+      "sent": 1797048083,
+      "seq": "toy-649083e048e99835",
+      "site": "woot",
+      "title": "LEGO 75409 Star Wars Jango Fett's Starship",
+      "url": "https://forums.woot.com/t/lego-75409-star-wars-jango-fetts-starship/2739453"
+    },
+    {
+      "id": "forums.woot.com-topic-2739452",
+      "offer_url": "https://home.woot.com/offers/lego-icons-stranger-things-the-creel-house-11370z-3",
+      "sent": 1797048083,
+      "seq": "toy-cc818b69c86fa79f",
+      "site": "woot",
+      "title": "LEGO Icons Stranger Things: The Creel House 11370",
+      "url": "https://forums.woot.com/t/lego-icons-stranger-things-the-creel-house-11370/2739452"
+    },
+    {
+      "id": "forums.woot.com-topic-2739451",
+      "offer_url": "https://home.woot.com/offers/lego-42182-nasa-apollo-lunar-roving-vehicle-8",
+      "sent": 1797048083,
+      "seq": "toy-3847769be1014215",
+      "site": "woot",
+      "title": "LEGO 42182 NASA Apollo Lunar Roving Vehicle",
+      "url": "https://forums.woot.com/t/lego-42182-nasa-apollo-lunar-roving-vehicle/2739451"
+    },
+    {
+      "id": "forums.woot.com-topic-2739450",
+      "offer_url": "https://home.woot.com/offers/lego-10300-icons-back-to-the-future-time-machine-2",
+      "sent": 1797048083,
+      "seq": "toy-1497e2d912cbff6b",
+      "site": "woot",
+      "title": "LEGO 10300 Icons Back to the Future Time Machine",
+      "url": "https://forums.woot.com/t/lego-10300-icons-back-to-the-future-time-machine/2739450"
+    },
+    {
+      "id": "forums.woot.com-topic-2739449",
+      "offer_url": "https://home.woot.com/offers/lego-pokmon-eevee-3",
+      "sent": 1797048083,
+      "seq": "toy-a669a39dd081487b",
+      "site": "woot",
+      "title": "LEGO Pok\u00e9mon Eevee",
+      "url": "https://forums.woot.com/t/lego-pokemon-eevee/2739449"
+    },
+    {
+      "id": "forums.woot.com-topic-2739448",
+      "offer_url": "https://home.woot.com/offers/lego-71837-ninjago-city-workshops-2",
+      "sent": 1797048083,
+      "seq": "toy-14bd9c060e38271a",
+      "site": "woot",
+      "title": "LEGO 71837 NINJAGO City Workshops",
+      "url": "https://forums.woot.com/t/lego-71837-ninjago-city-workshops/2739448"
+    },
+    {
+      "id": "forums.woot.com-topic-2739447",
+      "offer_url": "https://home.woot.com/offers/lego-dreamzzz-sandmerchants-tower-castle",
+      "sent": 1797048084,
+      "seq": "toy-c3580c222671e2e2",
+      "site": "woot",
+      "title": "Lego DREAMZzz Sandmerchant's Tower Castle",
+      "url": "https://forums.woot.com/t/lego-dreamzzz-sandmerchants-tower-castle/2739447"
+    },
+    {
+      "id": "forums.woot.com-topic-2739446",
+      "offer_url": "https://home.woot.com/offers/lego-disney-peter-pan-wendys-flight",
+      "sent": 1797048084,
+      "seq": "toy-2d3e77e2fcc69eb6",
+      "site": "woot",
+      "title": "LEGO Disney - Peter Pan & Wendy's Flight",
+      "url": "https://forums.woot.com/t/lego-disney-peter-pan-wendys-flight/2739446"
     }
   ],
   "health": {
@@ -925,7 +1006,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797046877,
+  "last_expiry_check": 1797048084,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -1140,8 +1221,6 @@
       "iwalk-standme-auto-15w-foldable-3-in-1-wireless-charging-stand-gyn"
     ],
     "slickdeals": [
-      "20517843",
-      "20510619",
       "20511171",
       "20513637",
       "20517852",
@@ -1739,18 +1818,11 @@
       "20519733",
       "20513619",
       "20519742",
-      "20519745"
+      "20519745",
+      "20519763",
+      "20519760"
     ],
     "woot": [
-      "forums.woot.com-topic-2736771",
-      "forums.woot.com-topic-2736770",
-      "forums.woot.com-topic-2736769",
-      "forums.woot.com-topic-2736768",
-      "forums.woot.com-topic-2736767",
-      "forums.woot.com-topic-2736766",
-      "forums.woot.com-topic-2736765",
-      "forums.woot.com-topic-2736774",
-      "forums.woot.com-topic-2736775",
       "forums.woot.com-topic-2736776",
       "forums.woot.com-topic-2736778",
       "forums.woot.com-topic-2736779",
@@ -2341,7 +2413,16 @@
       "forums.woot.com-topic-2739411",
       "forums.woot.com-topic-2739410",
       "forums.woot.com-topic-2739409",
-      "forums.woot.com-topic-2739439"
+      "forums.woot.com-topic-2739439",
+      "forums.woot.com-topic-2739454",
+      "forums.woot.com-topic-2739453",
+      "forums.woot.com-topic-2739452",
+      "forums.woot.com-topic-2739451",
+      "forums.woot.com-topic-2739450",
+      "forums.woot.com-topic-2739449",
+      "forums.woot.com-topic-2739448",
+      "forums.woot.com-topic-2739447",
+      "forums.woot.com-topic-2739446"
     ]
   }
 }
