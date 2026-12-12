@@ -966,15 +966,6 @@
       "url": "https://forums.woot.com/t/lego-pokemon-eevee/2739449"
     },
     {
-      "id": "forums.woot.com-topic-2739448",
-      "offer_url": "https://home.woot.com/offers/lego-71837-ninjago-city-workshops-2",
-      "sent": 1797048083,
-      "seq": "toy-14bd9c060e38271a",
-      "site": "woot",
-      "title": "LEGO 71837 NINJAGO City Workshops",
-      "url": "https://forums.woot.com/t/lego-71837-ninjago-city-workshops/2739448"
-    },
-    {
       "id": "forums.woot.com-topic-2739447",
       "offer_url": "https://home.woot.com/offers/lego-dreamzzz-sandmerchants-tower-castle",
       "sent": 1797048084,
@@ -1023,6 +1014,14 @@
       "site": "slickdeals",
       "title": "Teenage Mutant Ninja Turtles Arcade Cruisers Raphael Edition, 2-in-1 Arcade Cabinet to Transforming Vehicle w/ Lights & ",
       "url": "https://slickdeals.net/f/20520255-teenage-mutant-ninja-turtles-arcade-cruisers-raphael-edition-2-in-1-arcade-cabinet-to-transforming-vehicle-w-lights-sounds-6-65-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20520381",
+      "sent": 1797061098,
+      "seq": "toy-816c996bcf35e6f5",
+      "site": "slickdeals",
+      "title": "Mattel Games UNO Minecraft Card Game w/ Storage Tin $8.49 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20520381-mattel-games-uno-minecraft-card-game-w-storage-tin-8-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1030,7 +1029,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797059801,
+  "last_expiry_check": 1797061098,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1247,9 +1246,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20500218",
-      "20515833",
-      "20518485",
       "20518482",
       "20518479",
       "20518500",
@@ -1846,7 +1842,10 @@
       "20520348",
       "20515443",
       "20520366",
-      "20520363"
+      "20520363",
+      "20520387",
+      "20520384",
+      "20520381"
     ],
     "woot": [
       "forums.woot.com-topic-2737403",
