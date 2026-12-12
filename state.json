@@ -1038,6 +1038,14 @@
       "site": "slickdeals",
       "title": "LEGO ONE PIECE Tony Tony Chopper 75643 Building Kit (577 Pieces) $41.99",
       "url": "https://slickdeals.net/f/20520654-lego-one-piece-tony-tony-chopper-75643-building-kit-577-pieces-41-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20520663",
+      "sent": 1797071334,
+      "seq": "toy-eecb74cc131b14a7",
+      "site": "slickdeals",
+      "title": "Lego Chinese Festivals Prosperity Carp Leaping 80120 736-Piece Building Set $41.99",
+      "url": "https://slickdeals.net/f/20520663-lego-chinese-festivals-prosperity-carp-leaping-80120-736-piece-building-set-41-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1262,7 +1270,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20518731",
       "20518728",
       "20518725",
       "20516385",
@@ -1861,7 +1868,8 @@
       "20520645",
       "20520642",
       "20520654",
-      "20517867"
+      "20517867",
+      "20520663"
     ],
     "woot": [
       "forums.woot.com-topic-2737403",
