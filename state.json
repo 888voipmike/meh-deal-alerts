@@ -1146,6 +1146,7 @@
     },
     {
       "id": "forums.woot.com-topic-2742225",
+      "offer_url": "https://sport.woot.com/offers/minecraft-kids-sunglasses-w-case-4",
       "sent": 1797112873,
       "seq": "toy-4db19c4fdceaa647",
       "site": "woot",
@@ -1154,6 +1155,7 @@
     },
     {
       "id": "forums.woot.com-topic-2742224",
+      "offer_url": "https://sport.woot.com/offers/batman-ski-goggles-for-boys-4",
       "sent": 1797112874,
       "seq": "toy-0189130f86124c1f",
       "site": "woot",
@@ -1162,6 +1164,7 @@
     },
     {
       "id": "forums.woot.com-topic-2742221",
+      "offer_url": "https://sport.woot.com/offers/star-wars-baby-yoda-glasses-w-pouch-5",
       "sent": 1797112874,
       "seq": "toy-e82cf60f3facb5e0",
       "site": "woot",
@@ -1174,7 +1177,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797112279,
+  "last_expiry_check": 1797113494,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1391,9 +1394,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20520390",
-      "20517456",
-      "20517384",
       "20517129",
       "20520414",
       "20509722",
@@ -1990,7 +1990,10 @@
       "20522463",
       "20517858",
       "20522472",
-      "20495556"
+      "20495556",
+      "20519637",
+      "20522475",
+      "20520003"
     ],
     "woot": [
       "forums.woot.com-topic-2738478",
