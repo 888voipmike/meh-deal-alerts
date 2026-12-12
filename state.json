@@ -65,22 +65,6 @@
       "url": "https://slickdeals.net/f/20506518-belkin-nintendo-switch-2-case-w-airtag-holder-12-game-storage-sleeve-from-23-98-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20512698",
-      "sent": 1796951763,
-      "seq": "toy-4aebb2cfbcbe6368",
-      "site": "slickdeals",
-      "title": "Marvel's Wolverine PS5",
-      "url": "https://slickdeals.net/f/20512698-marvel-s-wolverine-ps5?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20512737",
-      "sent": 1796952137,
-      "seq": "toy-c8858194e3790779",
-      "site": "slickdeals",
-      "title": "Marvel's Wolverine PS5",
-      "url": "https://slickdeals.net/f/20512737-marvel-s-wolverine-ps5?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20512782",
       "sent": 1796952890,
       "seq": "toy-de554b4c0d1668c4",
@@ -574,14 +558,6 @@
       "site": "slickdeals",
       "title": "LEGO Star Wars Grogu (Mandalorian Apprentice), 1200 Pcs - 75446 $81",
       "url": "https://slickdeals.net/f/20517003-lego-star-wars-grogu-mandalorian-apprentice-1200-pcs-75446-81?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20512833",
-      "sent": 1797011306,
-      "seq": "toy-0d0b2430be4c8b48",
-      "site": "slickdeals",
-      "title": "Marvel T\u014dkon: Fighting Souls (PlayStation 5) - $29.99 @ Amazon",
-      "url": "https://slickdeals.net/f/20512833-marvel-t-kon-fighting-souls-playstation-5-29-99-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20517072",
@@ -1093,7 +1069,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797083151,
+  "last_expiry_check": 1797084360,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1310,8 +1286,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20518998",
-      "20519019",
       "20516355",
       "20514498",
       "20519031",
@@ -1909,7 +1883,9 @@
       "20515962",
       "20517093",
       "20516010",
-      "20521002"
+      "20521002",
+      "20521008",
+      "20521005"
     ],
     "woot": [
       "forums.woot.com-topic-2737403",
