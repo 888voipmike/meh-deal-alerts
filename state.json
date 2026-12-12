@@ -816,14 +816,6 @@
       "url": "https://slickdeals.net/f/20518791-funko-transformers-classic-rhinox-pop-vinyl-figure-4-87?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20518818",
-      "sent": 1797034433,
-      "seq": "toy-f2b541b17a076f98",
-      "site": "slickdeals",
-      "title": "Fisher-Price Imaginext Jurassic World Rebirth T. Rex Pack w/ 2 Dinosaur Figures & Human Action Figure $5 + Free Shipping",
-      "url": "https://slickdeals.net/f/20518818-fisher-price-imaginext-jurassic-world-rebirth-t-rex-pack-w-2-dinosaur-figures-human-action-figure-5-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20518938",
       "sent": 1797036352,
       "seq": "toy-48e65279f5af4920",
@@ -1022,7 +1014,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797053226,
+  "last_expiry_check": 1797054535,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1239,8 +1231,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20518149",
-      "20515866",
       "20490660",
       "20498610",
       "20518182",
@@ -1838,7 +1828,9 @@
       "20520045",
       "20516415",
       "20504112",
-      "20520051"
+      "20520051",
+      "20516958",
+      "20514405"
     ],
     "woot": [
       "forums.woot.com-topic-2737173",
