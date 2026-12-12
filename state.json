@@ -1070,6 +1070,14 @@
       "site": "slickdeals",
       "title": "LEGO Technic Fast & Furious Mitsubishi Eclipse Car Kit + $11.70 Walmart Cash $52 + Free S/H",
       "url": "https://slickdeals.net/f/20517288-11-70-wm-cash-lego-technic-fast-and-furious-mitsubishi-eclipse-42229-52?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20503353",
+      "sent": 1797083151,
+      "seq": "toy-f3feb054b2a15acb",
+      "site": "slickdeals",
+      "title": "1705 Pcs LEGO ONE PIECE Garp's Marine Battleship Building Toys (75646) $143.99 + Free Shipping",
+      "url": "https://slickdeals.net/f/20503353-1705-pcs-lego-one-piece-garp-s-marine-battleship-building-toys-75646-143-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1077,7 +1085,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797081948,
+  "last_expiry_check": 1797083151,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1294,8 +1302,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20518944",
-      "20515002",
       "20518947",
       "20516109",
       "20518959",
@@ -1893,7 +1899,9 @@
       "20520924",
       "20487486",
       "20516073",
-      "20520945"
+      "20520945",
+      "20503353",
+      "20516505"
     ],
     "woot": [
       "forums.woot.com-topic-2737403",
