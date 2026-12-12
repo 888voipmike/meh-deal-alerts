@@ -121,14 +121,6 @@
       "url": "https://slickdeals.net/f/20512947-onimusha-way-of-the-sword-nintendo-switch-49-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20512983",
-      "sent": 1796955643,
-      "seq": "toy-7fc96de83f3b56fd",
-      "site": "slickdeals",
-      "title": "Star Wars Galactic Racer: Collector's Edition (PS5) - $99.99 @ Amazon",
-      "url": "https://slickdeals.net/f/20512983-star-wars-galactic-racer-collector-s-edition-ps5-99-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20513022",
       "sent": 1796956016,
       "seq": "toy-fc8c582bbae2c5ca",
@@ -1037,7 +1029,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797065038,
+  "last_expiry_check": 1797066341,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1254,8 +1246,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20518602",
-      "20513805",
       "20518638",
       "20518635",
       "20518626",
@@ -1853,7 +1843,9 @@
       "20520501",
       "20520507",
       "20520519",
-      "20520516"
+      "20520516",
+      "20511444",
+      "20520522"
     ],
     "woot": [
       "forums.woot.com-topic-2737403",
