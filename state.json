@@ -1065,11 +1065,20 @@
     },
     {
       "id": "forums.woot.com-topic-2741538",
+      "offer_url": "https://sellout.woot.com/offers/dc-comics-superheroes-batman-pet-costume-xl-4",
       "sent": 1797088580,
       "seq": "toy-9a9fff5c331bbe80",
       "site": "woot",
       "title": "DC Comics Superheroes: Batman Pet Costume XL",
       "url": "https://forums.woot.com/t/dc-comics-superheroes-batman-pet-costume-xl/2741538"
+    },
+    {
+      "id": "20515935",
+      "sent": 1797089198,
+      "seq": "toy-8e33df161009d673",
+      "site": "slickdeals",
+      "title": "256GB Nintendo Switch 2 - The Duskbloods - Limited Edition Console $520 or less via Nintendo GC Purchase",
+      "url": "https://slickdeals.net/f/20515935-pre-order-nintendo-switch-2-the-duskbloods-limited-edition-console-at-nintendo-store-and-best-buy-519-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1077,7 +1086,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797087984,
+  "last_expiry_check": 1797089198,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1294,10 +1303,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20513985",
-      "20519325",
-      "20519322",
-      "20519334",
       "20519328",
       "20504715",
       "20519343",
@@ -1893,7 +1898,11 @@
       "20516220",
       "20521290",
       "20521287",
-      "20521284"
+      "20521284",
+      "20515935",
+      "20521308",
+      "20521305",
+      "20521293"
     ],
     "woot": [
       "forums.woot.com-topic-2737751",
