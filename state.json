@@ -137,14 +137,6 @@
       "url": "https://slickdeals.net/f/20513022-16-09-prime-marvel-vs-capcom-fighting-collection-arcade-classics-playstation-ps4-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20513031",
-      "sent": 1796956265,
-      "seq": "toy-c838ef3be9a10489",
-      "site": "slickdeals",
-      "title": "$19.99 [Prime] Bluey's Happy Snaps: Deluxe Edition | AMAZON EXCLUSIVE - Nintendo Switch 2/PS5/Nintendo Switch",
-      "url": "https://slickdeals.net/f/20513031-19-99-prime-bluey-s-happy-snaps-deluxe-edition-amazon-exclusive-nintendo-switch-2-ps5-nintendo-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20513040",
       "sent": 1796956389,
       "seq": "toy-51e04abea40a2c71",
@@ -854,6 +846,14 @@
       "site": "slickdeals",
       "title": "4-Count Spider-Man Bend and Flex Action Figures (Standard Packaging) $15.64",
       "url": "https://slickdeals.net/f/20519031-4-count-spider-man-bend-and-flex-action-figures-standard-packaging-15-64?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20517072",
+      "sent": 1797038302,
+      "seq": "toy-84488cbc1c4b22ec",
+      "site": "slickdeals",
+      "title": "LEGO Pok\u00e9mon SMART Play: Training House with Pikachu 72164 $57",
+      "url": "https://slickdeals.net/f/20517072-lego-pok-mon-smart-play-training-house-with-pikachu-72164-57?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -861,7 +861,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797037101,
+  "last_expiry_check": 1797038303,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -1073,11 +1073,6 @@
       "national-tree-company-luxury-waterproof-cooler-emf"
     ],
     "slickdeals": [
-      "20494233",
-      "20513796",
-      "20517198",
-      "20517195",
-      "20517192",
       "20504352",
       "20513304",
       "20517210",
@@ -1672,7 +1667,12 @@
       "20519043",
       "20513274",
       "20519073",
-      "20519070"
+      "20519070",
+      "20517099",
+      "20517075",
+      "20517072",
+      "20502885",
+      "20519106"
     ],
     "woot": [
       "forums.woot.com-topic-2736771",
