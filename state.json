@@ -592,14 +592,6 @@
       "url": "https://slickdeals.net/f/20514558-target-deal-of-the-day-12-16-40-off-star-wars-toys-more?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20516895",
-      "sent": 1797009749,
-      "seq": "toy-12726299dc291b65",
-      "site": "slickdeals",
-      "title": "Play-Doh 14-Day Advent Calendar Playset w/ 17 Cans & 26 Tools $4.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20516895-play-doh-14-day-advent-calendar-playset-w-17-cans-26-tools-4-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20516973",
       "sent": 1797010562,
       "seq": "toy-422664a3806f2098",
@@ -845,7 +837,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797033481,
+  "last_expiry_check": 1797034682,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -1056,7 +1048,6 @@
       "bodhi-athleisure-luxe-essential-backpack-with-trolley-sleeve-jsn"
     ],
     "slickdeals": [
-      "20516937",
       "20516934",
       "20516916",
       "20516952",
@@ -1655,7 +1646,8 @@
       "20518824",
       "20518821",
       "20518818",
-      "20518827"
+      "20518827",
+      "20483010"
     ],
     "woot": [
       "forums.woot.com-topic-2736771",
