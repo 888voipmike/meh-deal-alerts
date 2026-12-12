@@ -878,6 +878,14 @@
       "site": "slickdeals",
       "title": "3.75-Inch STAR WARS Poggle the Lesser Action Figure $10.94 w/ Coupon",
       "url": "https://slickdeals.net/f/20519181-3-75-inch-star-wars-poggle-the-lesser-action-figure-10-94-w-coupon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20519277",
+      "sent": 1797039509,
+      "seq": "toy-07ad173275bc631e",
+      "site": "slickdeals",
+      "title": "Squishmallows Original 12in \u201cStar Wars\u201d Mandalorian Plush (Medium-Sized) $5",
+      "url": "https://slickdeals.net/f/20519277-squishmallows-original-12in-star-wars-mandalorian-plush-medium-sized-5?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -885,7 +893,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797038303,
+  "last_expiry_check": 1797039510,
   "meh": {
     "last_change_utc": "2026-12-11T05:00:21+00:00",
     "last_key": "Bush Home Sterling Squire Solid Wood Trestle Dining Table with Optional 6 Chairs $279 - $549|https://meh.com/deals/bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs?utm_source=deals&utm_medium=rss&utm_campaign=bush-home-sterling-67w-squire-trestle-dining-table-with-optional-6-chairs",
@@ -1099,11 +1107,6 @@
       "20-pack-panther-armor-cat-scratch-protector-double-sided-sticky-tape-cng"
     ],
     "slickdeals": [
-      "20517342",
-      "20517339",
-      "20517336",
-      "20493645",
-      "20511708",
       "20509128",
       "20476602",
       "20505453",
@@ -1698,7 +1701,12 @@
       "20519244",
       "20517321",
       "20519265",
-      "20519256"
+      "20519256",
+      "20516535",
+      "20519277",
+      "20519274",
+      "20519271",
+      "20519268"
     ],
     "woot": [
       "forums.woot.com-topic-2736771",
