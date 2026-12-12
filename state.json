@@ -624,14 +624,6 @@
       "url": "https://slickdeals.net/f/20518137-paladone-super-mario-mushroom-digital-alarm-clock-w-night-light-16-53?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20518254",
-      "sent": 1797027834,
-      "seq": "toy-981b4f6c67e52ef6",
-      "site": "slickdeals",
-      "title": "13-Piece Tile Town Bluey Heeler Camper Magnetic Tile Set $7.78 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20518254-13-piece-tile-town-bluey-heeler-camper-magnetic-tile-set-7-78-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20518308",
       "sent": 1797028332,
       "seq": "toy-34c7d70b3a97f8cb",
@@ -1070,7 +1062,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797091737,
+  "last_expiry_check": 1797093057,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1287,8 +1279,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20519586",
-      "20515290",
       "20514399",
       "20504277",
       "20519595",
@@ -1886,7 +1876,9 @@
       "20521554",
       "20521548",
       "20494512",
-      "20521563"
+      "20521563",
+      "20521575",
+      "20521572"
     ],
     "woot": [
       "forums.woot.com-topic-2737964",
