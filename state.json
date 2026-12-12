@@ -1150,7 +1150,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797109847,
+  "last_expiry_check": 1797111061,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1367,8 +1367,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20518041",
-      "20520273",
       "20518395",
       "20515059",
       "20520279",
@@ -1966,7 +1964,9 @@
       "20522370",
       "20522364",
       "20522361",
-      "20518011"
+      "20518011",
+      "20520216",
+      "20522385"
     ],
     "woot": [
       "forums.woot.com-topic-2738223",
