@@ -1143,6 +1143,30 @@
       "site": "slickdeals",
       "title": "Roblox - Four $25 eGift Cards Digital Download, Includes Exclusive Virtual Item $79.99 Costco",
       "url": "https://slickdeals.net/f/20518011-roblox-four-25-egift-cards-digital-download-includes-exclusive-virtual-item-79-99-costco?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "forums.woot.com-topic-2742225",
+      "sent": 1797112873,
+      "seq": "toy-4db19c4fdceaa647",
+      "site": "woot",
+      "title": "Minecraft Kids Sunglasses w-Case",
+      "url": "https://forums.woot.com/t/minecraft-kids-sunglasses-w-case/2742225"
+    },
+    {
+      "id": "forums.woot.com-topic-2742224",
+      "sent": 1797112874,
+      "seq": "toy-0189130f86124c1f",
+      "site": "woot",
+      "title": "BATMAN Ski Goggles for Boys",
+      "url": "https://forums.woot.com/t/batman-ski-goggles-for-boys/2742224"
+    },
+    {
+      "id": "forums.woot.com-topic-2742221",
+      "sent": 1797112874,
+      "seq": "toy-e82cf60f3facb5e0",
+      "site": "woot",
+      "title": "Star Wars Baby Yoda Glasses w-Pouch",
+      "url": "https://forums.woot.com/t/star-wars-baby-yoda-glasses-w-pouch/2742221"
     }
   ],
   "health": {
@@ -1367,8 +1391,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20520339",
-      "20520342",
       "20503068",
       "20520348",
       "20515443",
@@ -1966,25 +1988,11 @@
       "20522433",
       "20522427",
       "20522442",
-      "20520336"
+      "20520336",
+      "20474934",
+      "20522445"
     ],
     "woot": [
-      "forums.woot.com-topic-2738223",
-      "forums.woot.com-topic-2738222",
-      "forums.woot.com-topic-2738221",
-      "forums.woot.com-topic-2738220",
-      "forums.woot.com-topic-2738219",
-      "forums.woot.com-topic-2738218",
-      "forums.woot.com-topic-2738217",
-      "forums.woot.com-topic-2738216",
-      "forums.woot.com-topic-2738215",
-      "forums.woot.com-topic-2738214",
-      "forums.woot.com-topic-2738213",
-      "forums.woot.com-topic-2738212",
-      "forums.woot.com-topic-2738211",
-      "forums.woot.com-topic-2738481",
-      "forums.woot.com-topic-2738480",
-      "forums.woot.com-topic-2738479",
       "forums.woot.com-topic-2738478",
       "forums.woot.com-topic-2738477",
       "forums.woot.com-topic-2738476",
@@ -2568,7 +2576,23 @@
       "forums.woot.com-topic-2742188",
       "forums.woot.com-topic-2742187",
       "forums.woot.com-topic-2742186",
-      "forums.woot.com-topic-2742185"
+      "forums.woot.com-topic-2742185",
+      "forums.woot.com-topic-2742233",
+      "forums.woot.com-topic-2742232",
+      "forums.woot.com-topic-2742231",
+      "forums.woot.com-topic-2742230",
+      "forums.woot.com-topic-2742229",
+      "forums.woot.com-topic-2742228",
+      "forums.woot.com-topic-2742227",
+      "forums.woot.com-topic-2742226",
+      "forums.woot.com-topic-2742225",
+      "forums.woot.com-topic-2742224",
+      "forums.woot.com-topic-2742223",
+      "forums.woot.com-topic-2742222",
+      "forums.woot.com-topic-2742221",
+      "forums.woot.com-topic-2742220",
+      "forums.woot.com-topic-2742219",
+      "forums.woot.com-topic-2742218"
     ]
   }
 }
