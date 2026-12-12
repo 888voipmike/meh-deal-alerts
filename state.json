@@ -267,14 +267,6 @@
       "url": "https://slickdeals.net/f/20513661-lego-creator-3-in-1-cute-hamster-with-a-flower-166-pcs-31376-7?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20513673",
-      "sent": 1796966264,
-      "seq": "toy-e17eae57b3773724",
-      "site": "slickdeals",
-      "title": "Prime Members: HORI Compact Adjustable Playstand for Nintendo Switch $9.29 + Free Shipping",
-      "url": "https://slickdeals.net/f/20513673-prime-members-hori-compact-adjustable-playstand-for-nintendo-switch-9-29-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "forums.woot.com-topic-2738237",
       "offer_url": "https://home.woot.com/offers/steam-life-walking-robot-dinosaur-2pk-w-minis-1",
       "sent": 1796966265,
@@ -558,14 +550,6 @@
       "site": "slickdeals",
       "title": "LEGO Sunflowers 40524, 191 Pcs $9",
       "url": "https://slickdeals.net/f/20514486-lego-sunflowers-40524-191-pcs-9?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20513673",
-      "sent": 1797008823,
-      "seq": "toy-e17eae57b3773724",
-      "site": "slickdeals",
-      "title": "Prime Members: HORI Compact Adjustable Playstand for Nintendo Switch $9.29 + Free Shipping",
-      "url": "https://slickdeals.net/f/20513673-prime-members-hori-compact-adjustable-playstand-for-nintendo-switch-9-29-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20514558",
@@ -1029,7 +1013,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797067647,
+  "last_expiry_check": 1797068948,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1246,8 +1230,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20518686",
-      "20518683",
       "20518680",
       "20516463",
       "20516769",
@@ -1845,7 +1827,9 @@
       "20520576",
       "20515167",
       "20520585",
-      "20520582"
+      "20520582",
+      "20520594",
+      "20520591"
     ],
     "woot": [
       "forums.woot.com-topic-2737403",
