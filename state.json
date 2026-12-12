@@ -999,6 +999,14 @@
       "site": "woot",
       "title": "LEGO Disney - Peter Pan & Wendy's Flight",
       "url": "https://forums.woot.com/t/lego-disney-peter-pan-wendys-flight/2739446"
+    },
+    {
+      "id": "20500425",
+      "sent": 1797049517,
+      "seq": "toy-bf228d66f56206f6",
+      "site": "slickdeals",
+      "title": "RC Stunt Car with LED Light Eyes, Toys for 6-12 Year Old Boys Girls, 360\u00b0 Rotation Gesture Sensing 4WD RC Car with LED L",
+      "url": "https://slickdeals.net/f/20500425-rc-stunt-car-with-led-light-eyes-toys-for-6-12-year-old-boys-girls-360-rotation-gesture-sensing-4wd-rc-car-with-led-light-tires-amp-music-23-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1221,13 +1229,6 @@
       "iwalk-standme-auto-15w-foldable-3-in-1-wireless-charging-stand-gyn"
     ],
     "slickdeals": [
-      "20514177",
-      "20517891",
-      "20517888",
-      "20515971",
-      "20517897",
-      "20499903",
-      "20517906",
       "20517903",
       "20517900",
       "20517912",
@@ -1820,7 +1821,14 @@
       "20519802",
       "20519799",
       "20519808",
-      "20519805"
+      "20519805",
+      "20517690",
+      "20500425",
+      "20516121",
+      "20519820",
+      "20519817",
+      "20519814",
+      "20519811"
     ],
     "woot": [
       "forums.woot.com-topic-2736776",
