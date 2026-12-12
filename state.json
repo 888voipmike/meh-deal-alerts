@@ -1119,6 +1119,14 @@
       "site": "slickdeals",
       "title": "LEGO ONE PIECE Garp's Marine Battleship 75646 $144",
       "url": "https://slickdeals.net/f/20522163-lego-one-piece-garp-s-marine-battleship-75646-144?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20522265",
+      "sent": 1797108637,
+      "seq": "toy-e2fd3ca42bb6f04b",
+      "site": "slickdeals",
+      "title": "Nintendo amiibo (Super Mario Bros, Metroid) from $7.99 + Free Store Pickup at Best Buy",
+      "url": "https://slickdeals.net/f/20522265-nintendo-amiibo-super-mario-bros-metroid-from-7-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1126,7 +1134,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797107325,
+  "last_expiry_check": 1797108637,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1343,7 +1351,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20520198",
       "20510658",
       "20516223",
       "20520210",
@@ -1942,7 +1949,8 @@
       "20522238",
       "20508006",
       "20491620",
-      "20488440"
+      "20488440",
+      "20522265"
     ],
     "woot": [
       "forums.woot.com-topic-2738223",
