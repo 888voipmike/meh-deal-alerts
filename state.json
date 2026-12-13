@@ -1186,6 +1186,14 @@
       "site": "slickdeals",
       "title": "Pop It! Mini - Star Wars - Darth Vader $1.93",
       "url": "https://slickdeals.net/f/20522802-pop-it-mini-star-wars-darth-vader-1-93?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20522826",
+      "sent": 1797121859,
+      "seq": "toy-3a58c84702c59322",
+      "site": "slickdeals",
+      "title": "$39.94* | Metroid Dread (Nintendo Switch Digital Code) at Amazon",
+      "url": "https://slickdeals.net/f/20522826-39-94-metroid-dread-nintendo-switch-digital-code-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1410,8 +1418,6 @@
       "2-pack-homedics-ozone-clean-3-in-1-chemical-free-disinfectant-spray-gvd"
     ],
     "slickdeals": [
-      "20518503",
-      "20513379",
       "20494941",
       "20520702",
       "20520708",
@@ -2009,7 +2015,9 @@
       "20498238",
       "20497413",
       "20522823",
-      "20522820"
+      "20522820",
+      "20522829",
+      "20522826"
     ],
     "woot": [
       "forums.woot.com-topic-2738477",
