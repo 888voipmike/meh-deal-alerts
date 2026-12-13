@@ -1290,6 +1290,22 @@
       "site": "slickdeals",
       "title": "Super Mario Bros. Wonder (Nintendo Switch) - $39.88 @ Walmart",
       "url": "https://slickdeals.net/f/20523648-super-mario-bros-wonder-nintendo-switch-39-88-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20508690",
+      "sent": 1797139235,
+      "seq": "toy-74f2e40647da3441",
+      "site": "slickdeals",
+      "title": "TARGET: Electronic Arts EA SPORTS FC 27 - Nintendo Switch $29.99",
+      "url": "https://slickdeals.net/f/20508690-target-electronic-arts-ea-sports-fc-27-nintendo-switch-29-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20523666",
+      "sent": 1797139235,
+      "seq": "toy-f72d11a553cb8a47",
+      "site": "slickdeals",
+      "title": "Kirby and The Forgotten Land (Nintendo Switch)  $39.88 @ Walmart",
+      "url": "https://slickdeals.net/f/20523666-kirby-and-the-forgotten-land-nintendo-switch-39-88-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1297,7 +1313,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797137979,
+  "last_expiry_check": 1797139236,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -1517,12 +1533,6 @@
       "horsepower-waterproof-power-scrubber-gold-edition-uvn"
     ],
     "slickdeals": [
-      "20519520",
-      "20521512",
-      "20521509",
-      "20521518",
-      "20521515",
-      "20515056",
       "20521524",
       "20512929",
       "20521542",
@@ -2116,7 +2126,13 @@
       "20523657",
       "20523654",
       "20523651",
-      "20523648"
+      "20523648",
+      "20508690",
+      "20503647",
+      "20523669",
+      "20523666",
+      "20523663",
+      "20523660"
     ],
     "woot": [
       "forums.woot.com-topic-2739211",
