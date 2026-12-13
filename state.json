@@ -1729,6 +1729,14 @@
       "site": "slickdeals",
       "title": "$59.99 | Super Mario Bros. Wonder + Meetup in Bellabel Park (Nintendo Switch 2) at Amazon",
       "url": "https://slickdeals.net/f/20525409-59-99-super-mario-bros-wonder-meetup-in-bellabel-park-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20525418",
+      "sent": 1797178933,
+      "seq": "toy-f82ed6a388a5240b",
+      "site": "slickdeals",
+      "title": "YMMV Clearance $13.49 Walgreens Lego Advent Calendar 2026, 1.0 set",
+      "url": "https://slickdeals.net/f/20525418-ymmv-clearance-13-49-walgreens-lego-advent-calendar-2026-1-0-set?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1959,8 +1967,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20523342",
-      "20509653",
       "20523354",
       "20520564",
       "20523357",
@@ -2558,7 +2564,9 @@
       "20525394",
       "20525415",
       "20525412",
-      "20525409"
+      "20525409",
+      "20518125",
+      "20525418"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
