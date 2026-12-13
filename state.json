@@ -1258,6 +1258,14 @@
       "site": "slickdeals",
       "title": "$29.99: Garfield: Escape from Monday - Nintendo Switch at Amazon",
       "url": "https://slickdeals.net/f/20523330-29-99-garfield-escape-from-monday-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20500494",
+      "sent": 1797132775,
+      "seq": "toy-6604476bd7f9ecd1",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Pretend Play Set (41-Piece) $23.49 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20500494-melissa-doug-top-bake-wooden-pizza-counter-pretend-play-set-41-piece-23-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1483,8 +1491,6 @@
       "samsonite-ascentra-softside-luggage-2-piece-set-with-duffel-19-carry-on-ngs"
     ],
     "slickdeals": [
-      "20521251",
-      "20521248",
       "20521245",
       "20517138",
       "20515782",
@@ -2082,7 +2088,9 @@
       "20509653",
       "20523354",
       "20520564",
-      "20523357"
+      "20523357",
+      "20519898",
+      "20500494"
     ],
     "woot": [
       "forums.woot.com-topic-2739211",
