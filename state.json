@@ -1306,6 +1306,14 @@
       "site": "slickdeals",
       "title": "Kirby and The Forgotten Land (Nintendo Switch)  $39.88 @ Walmart",
       "url": "https://slickdeals.net/f/20523666-kirby-and-the-forgotten-land-nintendo-switch-39-88-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20523675",
+      "sent": 1797139478,
+      "seq": "toy-12bafe73bb8f407a",
+      "site": "slickdeals",
+      "title": "Animal Crossing: New Horizons (Nintendo Switch) - $39.88 @ Walmart",
+      "url": "https://slickdeals.net/f/20523675-animal-crossing-new-horizons-nintendo-switch-39-88-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1533,8 +1541,6 @@
       "horsepower-waterproof-power-scrubber-gold-edition-uvn"
     ],
     "slickdeals": [
-      "20521524",
-      "20512929",
       "20521542",
       "20521539",
       "20521536",
@@ -2132,7 +2138,9 @@
       "20523669",
       "20523666",
       "20523663",
-      "20523660"
+      "20523660",
+      "20523675",
+      "20523672"
     ],
     "woot": [
       "forums.woot.com-topic-2739211",
