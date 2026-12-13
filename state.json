@@ -1721,6 +1721,14 @@
       "site": "slickdeals",
       "title": "$39.99 | Kirby and the Forgotten Land (Nintendo Switch) at Amazon",
       "url": "https://slickdeals.net/f/20525406-39-99-kirby-and-the-forgotten-land-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20525409",
+      "sent": 1797178809,
+      "seq": "toy-2027d0271d8bc293",
+      "site": "slickdeals",
+      "title": "$59.99 | Super Mario Bros. Wonder + Meetup in Bellabel Park (Nintendo Switch 2) at Amazon",
+      "url": "https://slickdeals.net/f/20525409-59-99-super-mario-bros-wonder-meetup-in-bellabel-park-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1951,9 +1959,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20523339",
-      "20523330",
-      "20494167",
       "20523342",
       "20509653",
       "20523354",
@@ -2550,7 +2555,10 @@
       "20523309",
       "20525406",
       "20525400",
-      "20525394"
+      "20525394",
+      "20525415",
+      "20525412",
+      "20525409"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
