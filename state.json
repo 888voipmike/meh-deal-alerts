@@ -1458,6 +1458,22 @@
       "site": "slickdeals",
       "title": "LEGO Shrek: Shrek, Donkey & Puss in Boots $103.95 + Free Shipping",
       "url": "https://slickdeals.net/f/20524383-lego-shrek-shrek-donkey-puss-in-boots-103-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524395",
+      "sent": 1797157613,
+      "seq": "toy-a8fb8c47a23a7a6a",
+      "site": "slickdeals",
+      "title": "LEGO Speed Champions Time Machine from Back to the Future  $22.39 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20524395-lego-speed-champions-time-machine-from-back-to-the-future-22-39-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524392",
+      "sent": 1797157613,
+      "seq": "toy-c44ac30e3fbc798e",
+      "site": "slickdeals",
+      "title": "166-Piece LEGO Creator 3 in 1 Cute Hamster with a Flower $6.99 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20524392-166-piece-lego-creator-3-in-1-cute-hamster-with-a-flower-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1687,8 +1703,6 @@
       "4-pack-spaghetteez-noodle-building-toys-buggy-roadster-flyer-ferris-wheel-wtb"
     ],
     "slickdeals": [
-      "20522334",
-      "20522343",
       "20522352",
       "20522349",
       "20522370",
@@ -2286,7 +2300,9 @@
       "20524374",
       "20524389",
       "20524386",
-      "20524383"
+      "20524383",
+      "20524395",
+      "20524392"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
