@@ -1385,7 +1385,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797145408,
+  "last_expiry_check": 1797146628,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -1607,7 +1607,6 @@
       "4-pack-spaghetteez-noodle-building-toys-buggy-roadster-flyer-ferris-wheel-wtb"
     ],
     "slickdeals": [
-      "20465364",
       "20518842",
       "20521944",
       "20508468",
@@ -2206,7 +2205,8 @@
       "20513919",
       "20521923",
       "20497917",
-      "20524101"
+      "20524101",
+      "20524107"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
