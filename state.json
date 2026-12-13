@@ -304,14 +304,6 @@
       "url": "https://slickdeals.net/f/20513763-lego-nike-air-max-95-sneaker-building-kit-w-exclusive-minifigure-grey-multi-color-70-97-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20513958",
-      "sent": 1796970346,
-      "seq": "toy-01f05ade945ac92a",
-      "site": "slickdeals",
-      "title": "Bluey Studio Collection Frozen Bandit 6\" Collector Figure $5.40 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20513958-bluey-studio-collection-frozen-bandit-6-collector-figure-5-40-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20514108",
       "sent": 1796973024,
       "seq": "toy-8842013badb84211",
@@ -1379,14 +1371,6 @@
       "url": "https://slickdeals.net/f/20524287-hades-ii-nintendo-switch-2-edition?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20524302",
-      "sent": 1797154276,
-      "seq": "toy-0d5c3015c11c4507",
-      "site": "slickdeals",
-      "title": "Super Mario Bros. Wonder (Nintendo Switch) $40 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524302-super-mario-bros-wonder-nintendo-switch-40-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524314",
       "sent": 1797154648,
       "seq": "toy-59f7ace342dd0495",
@@ -1553,14 +1537,6 @@
       "site": "slickdeals",
       "title": "$39.99: Monster Hunter Stories 3: Twisted Reflection - Nintendo Switch 2 at Amazon",
       "url": "https://slickdeals.net/f/20524521-39-99-monster-hunter-stories-3-twisted-reflection-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524524",
-      "sent": 1797161358,
-      "seq": "toy-27042c6c9359b8e6",
-      "site": "slickdeals",
-      "title": "$24.99, FS Prime, Woot, Classic Sonic Collection for Nintendo Switch",
-      "url": "https://slickdeals.net/f/20524524-24-99-fs-prime-woot-classic-sonic-collection-for-nintendo-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20524581",
@@ -1832,7 +1808,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797186809,
+  "last_expiry_check": 1797188087,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2056,7 +2032,6 @@
       "rotai-vibration-plate-exercise-machine-hug"
     ],
     "slickdeals": [
-      "20523894",
       "20523891",
       "20523888",
       "20523885",
@@ -2655,7 +2630,8 @@
       "20523819",
       "20526006",
       "20526009",
-      "20526018"
+      "20526018",
+      "20526021"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
