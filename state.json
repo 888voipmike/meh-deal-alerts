@@ -1610,6 +1610,14 @@
       "site": "slickdeals",
       "title": "$39.99: Digimon Story: Time Stranger - Nintendo Switch 2 at Amazon",
       "url": "https://slickdeals.net/f/20524593-39-99-digimon-story-time-stranger-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524632",
+      "sent": 1797166243,
+      "seq": "toy-9b691a192fcf15d0",
+      "site": "slickdeals",
+      "title": "$19.99: Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants Ninja Edition - Nintendo Switch 2 at Amazon",
+      "url": "https://slickdeals.net/f/20524632-19-99-teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants-ninja-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1840,8 +1848,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20522574",
-      "20522577",
       "20522580",
       "20522601",
       "20522592",
@@ -2439,7 +2445,9 @@
       "20524617",
       "20524623",
       "20524629",
-      "20524626"
+      "20524626",
+      "20524635",
+      "20524632"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
