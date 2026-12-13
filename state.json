@@ -1698,6 +1698,22 @@
       "site": "slickdeals",
       "title": "811-Piece LEGO Disney & Pixar WALL-E & EVE Building Set  $55.95 + Free Shipping",
       "url": "https://slickdeals.net/f/20525088-811-piece-lego-disney-pixar-wall-e-eve-building-set-55-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20525109",
+      "sent": 1797174495,
+      "seq": "toy-f54df86f107ceca7",
+      "site": "slickdeals",
+      "title": "880-Piece LEGO Ideas - Mineral Collection (21362, 2025) $47.99 + Free Shipping",
+      "url": "https://slickdeals.net/f/20525109-880-piece-lego-ideas-mineral-collection-21362-2025-47-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20525103",
+      "sent": 1797174495,
+      "seq": "toy-fc082d2a18817c59",
+      "site": "slickdeals",
+      "title": "2,050-Pc LEGO Pok\u00e9mon Pikachu and Pok\u00e9 Ball (72152) $159.95 + Free Shipping",
+      "url": "https://slickdeals.net/f/20525103-2-050-pc-lego-pok-mon-pikachu-and-pok-ball-72152-159-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1928,10 +1944,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20523030",
-      "20517474",
-      "20523036",
-      "20523033",
       "20510796",
       "20523045",
       "20523042",
@@ -2527,7 +2539,11 @@
       "20512647",
       "20525100",
       "20525097",
-      "20525094"
+      "20525094",
+      "20513271",
+      "20525109",
+      "20525106",
+      "20525103"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
