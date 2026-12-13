@@ -818,15 +818,6 @@
       "url": "https://forums.woot.com/t/lego-75409-star-wars-jango-fetts-starship/2739453"
     },
     {
-      "id": "forums.woot.com-topic-2739452",
-      "offer_url": "https://home.woot.com/offers/lego-icons-stranger-things-the-creel-house-11370z-3",
-      "sent": 1797048083,
-      "seq": "toy-cc818b69c86fa79f",
-      "site": "woot",
-      "title": "LEGO Icons Stranger Things: The Creel House 11370",
-      "url": "https://forums.woot.com/t/lego-icons-stranger-things-the-creel-house-11370/2739452"
-    },
-    {
       "id": "forums.woot.com-topic-2739451",
       "offer_url": "https://home.woot.com/offers/lego-42182-nasa-apollo-lunar-roving-vehicle-8",
       "sent": 1797048083,
@@ -1713,7 +1704,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797176631,
+  "last_expiry_check": 1797177904,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -1936,9 +1927,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20510103",
-      "20513613",
-      "20523243",
       "20523273",
       "20523270",
       "20523261",
@@ -2535,7 +2523,10 @@
       "20522133",
       "20511405",
       "20525313",
-      "20525307"
+      "20525307",
+      "20510397",
+      "20525322",
+      "20525316"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
