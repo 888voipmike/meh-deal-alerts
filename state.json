@@ -1705,6 +1705,22 @@
       "site": "slickdeals",
       "title": "$112.99* | 2842-Pc LEGO Editions FIFA World Cup Official Trophy Building Set at Amazon",
       "url": "https://slickdeals.net/f/20522868-112-99-2842-pc-lego-editions-fifa-world-cup-official-trophy-building-set-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20523309",
+      "sent": 1797178685,
+      "seq": "toy-b36be5c3e10c9592",
+      "site": "slickdeals",
+      "title": "Puyo Puyo Tetris 2S (Nintendo Switch 2, Game-Key Card) $15",
+      "url": "https://slickdeals.net/f/20523309-15-puyo-puyo-tetris-2s-nintendo-switch-2-game-key-card-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20525406",
+      "sent": 1797178685,
+      "seq": "toy-6db86f9f4c7d6d0c",
+      "site": "slickdeals",
+      "title": "$39.99 | Kirby and the Forgotten Land (Nintendo Switch) at Amazon",
+      "url": "https://slickdeals.net/f/20525406-39-99-kirby-and-the-forgotten-land-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1935,10 +1951,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20516346",
-      "20523327",
-      "20523324",
-      "20523321",
       "20523339",
       "20523330",
       "20494167",
@@ -2534,7 +2546,11 @@
       "20511678",
       "20525379",
       "20525376",
-      "20525373"
+      "20525373",
+      "20523309",
+      "20525406",
+      "20525400",
+      "20525394"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
