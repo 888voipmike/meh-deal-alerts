@@ -1434,6 +1434,30 @@
       "site": "slickdeals",
       "title": "Paw Patrol Rewards Box Gift Pack with 11 Toy Figures and Stickers $9.53",
       "url": "https://slickdeals.net/f/20524323-paw-patrol-rewards-box-gift-pack-with-11-toy-figures-and-stickers-9-53?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524389",
+      "sent": 1797157488,
+      "seq": "toy-b8ff535c73e29a09",
+      "site": "slickdeals",
+      "title": "643-Pc LEGO Star Wars Venator-Class Attack Cruiser Building Set $68.87 + Free Shipping",
+      "url": "https://slickdeals.net/f/20524389-643-pc-lego-star-wars-venator-class-attack-cruiser-building-set-68-87-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524386",
+      "sent": 1797157488,
+      "seq": "toy-500e5ecb8c4d7027",
+      "site": "slickdeals",
+      "title": "577-Pc LEGO One Piece: Tony Tony Chopper Building Set $39.97 + Free Shipping",
+      "url": "https://slickdeals.net/f/20524386-577-pc-lego-one-piece-tony-tony-chopper-building-set-39-97-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524383",
+      "sent": 1797157488,
+      "seq": "toy-c44cbf2c8e6b9599",
+      "site": "slickdeals",
+      "title": "LEGO Shrek: Shrek, Donkey & Puss in Boots $103.95 + Free Shipping",
+      "url": "https://slickdeals.net/f/20524383-lego-shrek-shrek-donkey-puss-in-boots-103-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1663,9 +1687,6 @@
       "4-pack-spaghetteez-noodle-building-toys-buggy-roadster-flyer-ferris-wheel-wtb"
     ],
     "slickdeals": [
-      "20522322",
-      "20522331",
-      "20522325",
       "20522334",
       "20522343",
       "20522352",
@@ -2262,7 +2283,10 @@
       "20524368",
       "20524365",
       "20524371",
-      "20524374"
+      "20524374",
+      "20524389",
+      "20524386",
+      "20524383"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
