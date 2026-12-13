@@ -1626,6 +1626,14 @@
       "site": "slickdeals",
       "title": "$44.99: Animal Crossing\u2122: New Horizons Nintendo Switch\u2122 2 Edition at Amazon",
       "url": "https://slickdeals.net/f/20524644-44-99-animal-crossing-new-horizons-nintendo-switch-2-edition-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524671",
+      "sent": 1797167261,
+      "seq": "toy-bcc4574eb46b6821",
+      "site": "slickdeals",
+      "title": "$49.99: Hyrule Warriors: Age of Imprisonment (Nintendo Switch 2) at Amazon",
+      "url": "https://slickdeals.net/f/20524671-49-99-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1856,8 +1864,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20522607",
-      "20511870",
       "20522616",
       "20522610",
       "20507472",
@@ -2455,7 +2461,9 @@
       "20524644",
       "20519184",
       "20524662",
-      "20509767"
+      "20509767",
+      "20501838",
+      "20524671"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
