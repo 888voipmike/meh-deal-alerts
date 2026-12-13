@@ -1745,6 +1745,14 @@
       "site": "slickdeals",
       "title": "1000-Count Just Play LEGO Ideas Vending Machine Jigsaw Puzzle $6.33 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20513658-1000-count-just-play-lego-ideas-vending-machine-jigsaw-puzzle-6-33-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20525433",
+      "sent": 1797179181,
+      "seq": "toy-3a4262270100a5e7",
+      "site": "slickdeals",
+      "title": "Bluey's Happy Snaps Deluxe Edition w/ Activity Book & Sticker Sheets | Target Exclusive (Nintendo Switch, Switch 2) $29.",
+      "url": "https://slickdeals.net/f/20525433-bluey-s-happy-snaps-deluxe-edition-w-activity-book-sticker-sheets-target-exclusive-nintendo-switch-switch-2-29-99-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1752,7 +1760,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797177904,
+  "last_expiry_check": 1797179182,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -1975,10 +1983,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20519898",
-      "20500494",
-      "20523378",
-      "20520168",
       "20523384",
       "20523381",
       "20513553",
@@ -2574,7 +2578,11 @@
       "20525418",
       "20513658",
       "20525427",
-      "20525424"
+      "20525424",
+      "20525439",
+      "20525436",
+      "20525433",
+      "20525430"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
