@@ -392,14 +392,6 @@
       "url": "https://slickdeals.net/f/20514558-target-deal-of-the-day-12-16-40-off-star-wars-toys-more?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20510547",
-      "sent": 1796985767,
-      "seq": "toy-05bb3a564d98a0b0",
-      "site": "slickdeals",
-      "title": "LEGO One Piece Windmill Village Hut Building Set (75636) $16.80 + Free S&H",
-      "url": "https://slickdeals.net/f/20510547-lego-one-piece-windmill-village-hut-75636-16-79?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20514600",
       "sent": 1796985767,
       "seq": "toy-2c965e7f542a1a59",
@@ -1249,7 +1241,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797121985,
+  "last_expiry_check": 1797123208,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1467,9 +1459,6 @@
       "samsonite-ascentra-softside-luggage-2-piece-set-with-duffel-19-carry-on-ngs"
     ],
     "slickdeals": [
-      "20518290",
-      "20512782",
-      "20516271",
       "20520846",
       "20516208",
       "20508117",
@@ -2066,7 +2055,10 @@
       "20522943",
       "20522940",
       "20522937",
-      "20522934"
+      "20522934",
+      "20522952",
+      "20522949",
+      "20522946"
     ],
     "woot": [
       "forums.woot.com-topic-2738477",
