@@ -1578,6 +1578,14 @@
       "site": "slickdeals",
       "title": "166-Pc LEGO Creator 3-in-1 Cute Hamster with a Flower Toy Building Set $7",
       "url": "https://slickdeals.net/f/20513661-lego-creator-3-in-1-cute-hamster-with-a-flower-166-pcs-31376-7?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20524521",
+      "sent": 1797161111,
+      "seq": "toy-3dcaceac99adf117",
+      "site": "slickdeals",
+      "title": "$39.99: Monster Hunter Stories 3: Twisted Reflection - Nintendo Switch 2 at Amazon",
+      "url": "https://slickdeals.net/f/20524521-39-99-monster-hunter-stories-3-twisted-reflection-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1808,7 +1816,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20517858",
       "20522472",
       "20495556",
       "20519637",
@@ -2407,7 +2414,8 @@
       "20524509",
       "20524512",
       "20513661",
-      "20524518"
+      "20524518",
+      "20524521"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
