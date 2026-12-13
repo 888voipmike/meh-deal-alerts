@@ -1811,14 +1811,6 @@
       "url": "https://slickdeals.net/f/20526096-hot-wheels-city-shark-chomp-beach-playset-w-1-64-scale-die-cast-car-12-59-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20526090",
-      "sent": 1797189673,
-      "seq": "toy-72d04d8bb4f102e8",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Animal Rescue Shape-Sorting Wooden Truck w/ 7 Animals & 2 Play Figures $8.99 + Free Shipping w/ Prime or ",
-      "url": "https://slickdeals.net/f/20526090-melissa-doug-animal-rescue-shape-sorting-wooden-truck-w-7-animals-2-play-figures-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20526210",
       "sent": 1797191444,
       "seq": "toy-ed94ef2c1ca5d5f8",
@@ -1936,7 +1928,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797202210,
+  "last_expiry_check": 1797203488,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2161,7 +2153,6 @@
       "oclean-spark-sonic-electric-toothbrush-ftq"
     ],
     "slickdeals": [
-      "20524509",
       "20524512",
       "20513661",
       "20524518",
@@ -2760,7 +2751,8 @@
       "20526828",
       "20505453",
       "20522844",
-      "20526852"
+      "20526852",
+      "20526855"
     ],
     "woot": [
       "forums.woot.com-topic-2739345",
