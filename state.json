@@ -1594,6 +1594,14 @@
       "site": "slickdeals",
       "title": "$24.99, FS Prime, Woot, Classic Sonic Collection for Nintendo Switch",
       "url": "https://slickdeals.net/f/20524524-24-99-fs-prime-woot-classic-sonic-collection-for-nintendo-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524581",
+      "sent": 1797164741,
+      "seq": "toy-1927424191ac7e8c",
+      "site": "slickdeals",
+      "title": "$24.99: Warrior Cats: Clans of the Forest Feral Edition - Nintendo Switch 2 / PS5 / Switch at Amazon",
+      "url": "https://slickdeals.net/f/20524581-24-99-warrior-cats-clans-of-the-forest-feral-edition-nintendo-switch-2-ps5-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1824,9 +1832,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20522502",
-      "20520288",
-      "20522508",
       "20522505",
       "20520309",
       "20522535",
@@ -2423,7 +2428,10 @@
       "20524554",
       "20524557",
       "20511996",
-      "20524563"
+      "20524563",
+      "20524581",
+      "20524578",
+      "20524572"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
