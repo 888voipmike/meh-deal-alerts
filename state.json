@@ -1602,6 +1602,14 @@
       "site": "slickdeals",
       "title": "$24.99: Warrior Cats: Clans of the Forest Feral Edition - Nintendo Switch 2 / PS5 / Switch at Amazon",
       "url": "https://slickdeals.net/f/20524581-24-99-warrior-cats-clans-of-the-forest-feral-edition-nintendo-switch-2-ps5-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524593",
+      "sent": 1797165236,
+      "seq": "toy-40df2cfd0cd25468",
+      "site": "slickdeals",
+      "title": "$39.99: Digimon Story: Time Stranger - Nintendo Switch 2 at Amazon",
+      "url": "https://slickdeals.net/f/20524593-39-99-digimon-story-time-stranger-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1609,7 +1617,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797163988,
+  "last_expiry_check": 1797165236,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -1832,7 +1840,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20522535",
       "20522550",
       "20522544",
       "20522541",
@@ -2431,7 +2438,8 @@
       "20524578",
       "20524572",
       "20524587",
-      "20524590"
+      "20524590",
+      "20524593"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
