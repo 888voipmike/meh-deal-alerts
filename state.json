@@ -1650,6 +1650,14 @@
       "site": "slickdeals",
       "title": "$29.99: METAL GEAR SOLID | MASTER COLLECTION Vol. 2 - Nintendo Switch 2 / Nintendo Switch at Amazon",
       "url": "https://slickdeals.net/f/20524710-29-99-metal-gear-solid-master-collection-vol-2-nintendo-switch-2-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524731",
+      "sent": 1797168279,
+      "seq": "toy-068b2fb41c7d643a",
+      "site": "slickdeals",
+      "title": "$24.99: The Grinch 2: Saving Christmas (Amazon Exclusive w/ Sticker Sheet) - Nintendo Switch at Amazon",
+      "url": "https://slickdeals.net/f/20524731-24-99-the-grinch-2-saving-christmas-amazon-exclusive-w-sticker-sheet-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1880,7 +1888,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20522691",
       "20516949",
       "20522694",
       "20520522",
@@ -2479,7 +2486,8 @@
       "20524710",
       "20524707",
       "20524728",
-      "20524725"
+      "20524725",
+      "20524731"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
