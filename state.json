@@ -1121,14 +1121,6 @@
       "url": "https://slickdeals.net/f/20522265-nintendo-amiibo-super-mario-bros-metroid-from-7-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20522292",
-      "sent": 1797109343,
-      "seq": "toy-79aef34afb955772",
-      "site": "slickdeals",
-      "title": "LEGO Technic Mack LR Electric Garbage Truck (42167) $23.09",
-      "url": "https://slickdeals.net/f/20522292-lego-technic-mack-lr-electric-garbage-truck-42167-23-09?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20518011",
       "sent": 1797110814,
       "seq": "toy-456ae4d4b71039be",
@@ -1258,6 +1250,14 @@
       "site": "slickdeals",
       "title": "$29.99: DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition - Nintendo Switch 2 at Amazon",
       "url": "https://slickdeals.net/f/20523318-29-99-dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20523330",
+      "sent": 1797131787,
+      "seq": "toy-de0e0f39e9a9c1f7",
+      "site": "slickdeals",
+      "title": "$29.99: Garfield: Escape from Monday - Nintendo Switch at Amazon",
+      "url": "https://slickdeals.net/f/20523330-29-99-garfield-escape-from-monday-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1265,7 +1265,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797130553,
+  "last_expiry_check": 1797131788,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1483,8 +1483,6 @@
       "samsonite-ascentra-softside-luggage-2-piece-set-with-duffel-19-carry-on-ngs"
     ],
     "slickdeals": [
-      "20521215",
-      "20521212",
       "20521227",
       "20521236",
       "20521233",
@@ -2082,7 +2080,9 @@
       "20516346",
       "20523327",
       "20523324",
-      "20523321"
+      "20523321",
+      "20523339",
+      "20523330"
     ],
     "woot": [
       "forums.woot.com-topic-2738589",
