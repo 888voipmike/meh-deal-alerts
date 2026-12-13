@@ -1856,7 +1856,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797194511,
+  "last_expiry_check": 1797195798,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2081,9 +2081,6 @@
       "oclean-spark-sonic-electric-toothbrush-ftq"
     ],
     "slickdeals": [
-      "20524191",
-      "20524185",
-      "20520699",
       "20518407",
       "20524206",
       "20524203",
@@ -2680,7 +2677,10 @@
       "20523723",
       "20524089",
       "20526453",
-      "20526444"
+      "20526444",
+      "20526462",
+      "20526459",
+      "20526456"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
