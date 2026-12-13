@@ -1194,6 +1194,30 @@
       "site": "slickdeals",
       "title": "$39.94* | Metroid Dread (Nintendo Switch Digital Code) at Amazon",
       "url": "https://slickdeals.net/f/20522826-39-94-metroid-dread-nintendo-switch-digital-code-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20522871",
+      "sent": 1797122461,
+      "seq": "toy-31be4b4658bcca70",
+      "site": "slickdeals",
+      "title": "$23.99 | 320-Piece LEGO Harry Potter: Characters - Cornish Pixie (76461, 2026) at Amazon",
+      "url": "https://slickdeals.net/f/20522871-23-99-320-piece-lego-harry-potter-characters-cornish-pixie-76461-2026-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20522868",
+      "sent": 1797122462,
+      "seq": "toy-376999abbf2d1652",
+      "site": "slickdeals",
+      "title": "$112.99* | 2842-Pc LEGO Editions FIFA World Cup Official Trophy Building Set at Amazon",
+      "url": "https://slickdeals.net/f/20522868-112-99-2842-pc-lego-editions-fifa-world-cup-official-trophy-building-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20522862",
+      "sent": 1797122462,
+      "seq": "toy-9fd704e2c6ece50d",
+      "site": "slickdeals",
+      "title": "$40* | 799-Piece LEGO Icons: Formula 1 - Williams Racing FW14B & Nigel Mansell (10353, 2025) at Amazon",
+      "url": "https://slickdeals.net/f/20522862-40-799-piece-lego-icons-formula-1-williams-racing-fw14b-nigel-mansell-10353-2025-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1419,11 +1443,6 @@
       "samsonite-ascentra-softside-luggage-2-piece-set-with-duffel-19-carry-on-ngs"
     ],
     "slickdeals": [
-      "20520726",
-      "20520729",
-      "20520732",
-      "20518305",
-      "20508240",
       "20520741",
       "20520747",
       "20520750",
@@ -2018,7 +2037,12 @@
       "20522850",
       "20522847",
       "20511375",
-      "20522859"
+      "20522859",
+      "20506206",
+      "20522880",
+      "20522871",
+      "20522868",
+      "20522862"
     ],
     "woot": [
       "forums.woot.com-topic-2738477",
