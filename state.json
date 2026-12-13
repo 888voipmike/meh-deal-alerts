@@ -1761,6 +1761,14 @@
       "site": "slickdeals",
       "title": "LEGO Star Wars AT-ST Walker 75417 $160",
       "url": "https://slickdeals.net/f/20525541-lego-star-wars-at-st-walker-75417-160?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20525643",
+      "sent": 1797181473,
+      "seq": "toy-10fd86f52c68cc56",
+      "site": "slickdeals",
+      "title": "70-Piece Melissa & Doug Fresh Mart Grocery Store Companion Pretend Play Food Set $13.19 + Free Shipping w/ Prime or on $",
+      "url": "https://slickdeals.net/f/20525643-70-piece-melissa-doug-fresh-mart-grocery-store-companion-pretend-play-food-set-13-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1992,8 +2000,6 @@
       "rotai-vibration-plate-exercise-machine-hug"
     ],
     "slickdeals": [
-      "20523519",
-      "20523516",
       "20523540",
       "20523537",
       "20523534",
@@ -2591,7 +2597,9 @@
       "20525628",
       "20525640",
       "20525637",
-      "20525631"
+      "20525631",
+      "20523528",
+      "20525643"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
