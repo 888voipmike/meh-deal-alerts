@@ -1848,7 +1848,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797191939,
+  "last_expiry_check": 1797193230,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2072,7 +2072,6 @@
       "rotai-vibration-plate-exercise-machine-hug"
     ],
     "slickdeals": [
-      "20524116",
       "20524110",
       "20521632",
       "20519628",
@@ -2671,7 +2670,8 @@
       "20526267",
       "20522454",
       "20526276",
-      "20500530"
+      "20500530",
+      "20526270"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
