@@ -960,14 +960,6 @@
       "url": "https://slickdeals.net/f/20520654-lego-one-piece-tony-tony-chopper-75643-building-kit-577-pieces-41-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20520663",
-      "sent": 1797071334,
-      "seq": "toy-eecb74cc131b14a7",
-      "site": "slickdeals",
-      "title": "Lego Chinese Festivals Prosperity Carp Leaping 80120 736-Piece Building Set $41.99",
-      "url": "https://slickdeals.net/f/20520663-lego-chinese-festivals-prosperity-carp-leaping-80120-736-piece-building-set-41-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20494941",
       "sent": 1797074273,
       "seq": "toy-6350e257fad66d64",
@@ -1289,7 +1281,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797136742,
+  "last_expiry_check": 1797137979,
   "meh": {
     "last_change_utc": "2026-12-12T05:01:06+00:00",
     "last_key": "Moen Smart Voice & Motion High-Arc Pulldown Stainless Kitchen Faucets $149|https://meh.com/deals/moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet?utm_source=deals&utm_medium=rss&utm_campaign=moen-sarai-voice-or-motion-activated-stainless-steel-kitchen-faucet",
@@ -1508,8 +1500,6 @@
       "2-pack-isaac-mizrahi-live-crew-neck-top-with-printed-scarf-plo"
     ],
     "slickdeals": [
-      "20521440",
-      "20521437",
       "20514576",
       "20521455",
       "20512653",
@@ -2107,7 +2097,9 @@
       "20514291",
       "20508261",
       "20523588",
-      "20523585"
+      "20523585",
+      "20523594",
+      "20523591"
     ],
     "woot": [
       "forums.woot.com-topic-2739211",
