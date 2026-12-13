@@ -1330,6 +1330,22 @@
       "site": "slickdeals",
       "title": "$59.88 FS Walmart Super Mario Bros.\u2122 Wonder Nintendo Switch\u2122 2 Edition + Meetup in Bellabel",
       "url": "https://slickdeals.net/f/20523729-59-88-fs-walmart-super-mario-bros-wonder-nintendo-switch-2-edition-meetup-in-bellabel?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20523759",
+      "sent": 1797140717,
+      "seq": "toy-446688c43bd5e409",
+      "site": "slickdeals",
+      "title": "Hades II (Nintendo Switch 2) - $29.83 @ Walmart",
+      "url": "https://slickdeals.net/f/20523759-hades-ii-nintendo-switch-2-29-83-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20523744",
+      "sent": 1797140717,
+      "seq": "toy-ca0dc72b2f610ec0",
+      "site": "slickdeals",
+      "title": "Hyrule Warriors: Age of Imprisonment (Nintendo Switch 2) - $49.94 @ Walmart",
+      "url": "https://slickdeals.net/f/20523744-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-49-94-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1558,11 +1574,6 @@
       "2-pack-morf-2-in-1-500-lumens-headlamp-with-detachable-light"
     ],
     "slickdeals": [
-      "20521578",
-      "20499471",
-      "20521611",
-      "20521608",
-      "20521602",
       "20519622",
       "20404956",
       "20521620",
@@ -2157,7 +2168,12 @@
       "20523729",
       "20523741",
       "20523738",
-      "20523735"
+      "20523735",
+      "20523759",
+      "20523756",
+      "20523753",
+      "20523747",
+      "20523744"
     ],
     "woot": [
       "forums.woot.com-topic-2739211",
