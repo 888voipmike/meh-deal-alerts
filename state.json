@@ -1690,6 +1690,14 @@
       "site": "slickdeals",
       "title": "12/18, Dollar General, 30% off Roblox gift cards",
       "url": "https://slickdeals.net/f/20525067-12-18-dollar-general-30-off-roblox-gift-cards?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20525088",
+      "sent": 1797174089,
+      "seq": "toy-3a2213f0c26d4a30",
+      "site": "slickdeals",
+      "title": "811-Piece LEGO Disney & Pixar WALL-E & EVE Building Set  $55.95 + Free Shipping",
+      "url": "https://slickdeals.net/f/20525088-811-piece-lego-disney-pixar-wall-e-eve-building-set-55-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1697,7 +1705,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797172817,
+  "last_expiry_check": 1797174090,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -1920,11 +1928,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20520330",
-      "20506584",
-      "20502354",
-      "20523021",
-      "20523018",
       "20523015",
       "20498622",
       "20523027",
@@ -2519,7 +2522,12 @@
       "20525055",
       "20525073",
       "20525070",
-      "20525067"
+      "20525067",
+      "20525091",
+      "20525088",
+      "20525085",
+      "20525079",
+      "20525076"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
