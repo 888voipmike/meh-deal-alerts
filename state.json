@@ -1618,6 +1618,14 @@
       "site": "slickdeals",
       "title": "$19.99: Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants Ninja Edition - Nintendo Switch 2 at Amazon",
       "url": "https://slickdeals.net/f/20524632-19-99-teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants-ninja-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524644",
+      "sent": 1797166490,
+      "seq": "toy-105bb916ee9330d6",
+      "site": "slickdeals",
+      "title": "$44.99: Animal Crossing\u2122: New Horizons Nintendo Switch\u2122 2 Edition at Amazon",
+      "url": "https://slickdeals.net/f/20524644-44-99-animal-crossing-new-horizons-nintendo-switch-2-edition-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1625,7 +1633,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797165236,
+  "last_expiry_check": 1797166491,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -1848,7 +1856,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20522592",
       "20518464",
       "20510643",
       "20517768",
@@ -2447,7 +2454,8 @@
       "20524635",
       "20524632",
       "20522085",
-      "20513160"
+      "20513160",
+      "20524644"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
