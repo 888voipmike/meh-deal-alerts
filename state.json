@@ -1355,14 +1355,6 @@
       "url": "https://slickdeals.net/f/20524008-nintendo-switch-2-nintendo-switch-sports-resort-bundle-499-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20524203",
-      "sent": 1797149826,
-      "seq": "toy-f25c93198167c7c2",
-      "site": "slickdeals",
-      "title": "Nintendo Switch 2 & Nintendo Switch Sports Resort Bundle $469.99 + Free store pickup @Game Stop",
-      "url": "https://slickdeals.net/f/20524203-nintendo-switch-2-nintendo-switch-sports-resort-bundle-469-99-free-store-pickup-game-stop?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20513763",
       "sent": 1797151807,
       "seq": "toy-6d469aa558b89f36",
@@ -1776,7 +1768,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797179182,
+  "last_expiry_check": 1797180449,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2000,8 +1992,6 @@
       "rotai-vibration-plate-exercise-machine-hug"
     ],
     "slickdeals": [
-      "20498247",
-      "20497431",
       "20521233",
       "20515917",
       "20523471",
@@ -2599,7 +2589,9 @@
       "20523444",
       "20389590",
       "20512107",
-      "20525568"
+      "20525568",
+      "20523450",
+      "20525583"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
