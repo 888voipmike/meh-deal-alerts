@@ -1634,6 +1634,14 @@
       "site": "slickdeals",
       "title": "$49.99: Hyrule Warriors: Age of Imprisonment (Nintendo Switch 2) at Amazon",
       "url": "https://slickdeals.net/f/20524671-49-99-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524695",
+      "sent": 1797167757,
+      "seq": "toy-62d5d30c9457ef1b",
+      "site": "slickdeals",
+      "title": "$29.99: The Crew Motorfest - Nintendo Switch 2 at Amazon, Free Shipping",
+      "url": "https://slickdeals.net/f/20524695-29-99-the-crew-motorfest-nintendo-switch-2-at-amazon-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1641,7 +1649,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797166491,
+  "last_expiry_check": 1797167757,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -1864,7 +1872,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20522646",
       "20522643",
       "20522640",
       "20522652",
@@ -2463,7 +2470,8 @@
       "20524674",
       "20521548",
       "20524689",
-      "20510751"
+      "20510751",
+      "20524695"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
