@@ -1601,7 +1601,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797160233,
+  "last_expiry_check": 1797161482,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -1824,8 +1824,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20519637",
-      "20522475",
       "20520003",
       "20522493",
       "20522490",
@@ -2423,7 +2421,9 @@
       "20524518",
       "20524521",
       "20498037",
-      "20524524"
+      "20524524",
+      "20480352",
+      "20524527"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
