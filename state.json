@@ -1370,6 +1370,14 @@
       "site": "slickdeals",
       "title": "$413.75 FS PRIME WOOT  Nintendo Switch 2 Console (Grade A Refurbished)",
       "url": "https://slickdeals.net/f/20523945-413-75-fs-prime-woot-nintendo-switch-2-console-grade-a-refurbished?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524008",
+      "sent": 1797143808,
+      "seq": "toy-0363e171229b5fbb",
+      "site": "slickdeals",
+      "title": "Nintendo Switch 2 + Nintendo Switch Sports Resort Bundle - $499.99",
+      "url": "https://slickdeals.net/f/20524008-nintendo-switch-2-nintendo-switch-sports-resort-bundle-499-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1595,12 +1603,10 @@
       "samsonite-ascentra-softside-luggage-2-piece-set-with-duffel-19-carry-on-ngs",
       "2-pack-isaac-mizrahi-live-crew-neck-top-with-printed-scarf-plo",
       "horsepower-waterproof-power-scrubber-gold-edition-uvn",
-      "2-pack-morf-2-in-1-500-lumens-headlamp-with-detachable-light"
+      "2-pack-morf-2-in-1-500-lumens-headlamp-with-detachable-light",
+      "4-pack-spaghetteez-noodle-building-toys-buggy-roadster-flyer-ferris-wheel-wtb"
     ],
     "slickdeals": [
-      "20497548",
-      "20521878",
-      "20521875",
       "20521905",
       "20521899",
       "20521896",
@@ -2197,7 +2203,10 @@
       "20523993",
       "20523990",
       "20523984",
-      "20523999"
+      "20523999",
+      "20524008",
+      "20524005",
+      "20524002"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
