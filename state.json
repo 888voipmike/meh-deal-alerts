@@ -1474,6 +1474,14 @@
       "site": "slickdeals",
       "title": "166-Piece LEGO Creator 3 in 1 Cute Hamster with a Flower $6.99 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20524392-166-piece-lego-creator-3-in-1-cute-hamster-with-a-flower-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524398",
+      "sent": 1797157737,
+      "seq": "toy-a39e8183d1ee8e44",
+      "site": "slickdeals",
+      "title": "284-Pc LEGO Speed Champions Bugatti Vision Gran Turismo Hyper Sports Car $22.35 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20524398-284-pc-lego-speed-champions-bugatti-vision-gran-turismo-hyper-sports-car-22-35-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1481,7 +1489,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797156506,
+  "last_expiry_check": 1797157737,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -1703,7 +1711,6 @@
       "4-pack-spaghetteez-noodle-building-toys-buggy-roadster-flyer-ferris-wheel-wtb"
     ],
     "slickdeals": [
-      "20522352",
       "20522349",
       "20522370",
       "20522364",
@@ -2302,7 +2309,8 @@
       "20524386",
       "20524383",
       "20524395",
-      "20524392"
+      "20524392",
+      "20524398"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
