@@ -1562,6 +1562,14 @@
       "site": "slickdeals",
       "title": "$19.99: Turok Trilogy Bundle - PlayStation 5 / Nintendo Switch at Amazon",
       "url": "https://slickdeals.net/f/20524479-19-99-turok-trilogy-bundle-playstation-5-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524491",
+      "sent": 1797160492,
+      "seq": "toy-3d2dd8fa407182f8",
+      "site": "slickdeals",
+      "title": "Capcom Fighting Collection 2 - Nintendo Switch $24.99 + Free S&H w/ Prime or $35+",
+      "url": "https://slickdeals.net/f/20524491-capcom-fighting-collection-2-nintendo-switch-24-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1792,8 +1800,6 @@
       "4-pack-hbn-smart-plug-15a-wifi-outlet-extender-dual-socket-plugs-3"
     ],
     "slickdeals": [
-      "20520267",
-      "20510760",
       "20522457",
       "20522454",
       "20522448",
@@ -2391,7 +2397,9 @@
       "20524479",
       "20514843",
       "20491548",
-      "20524488"
+      "20524488",
+      "20524494",
+      "20524491"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
