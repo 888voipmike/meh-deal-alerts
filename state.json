@@ -384,14 +384,6 @@
       "url": "https://slickdeals.net/f/20514600-lego-one-piece-showdown-with-captain-smoker-75642-56?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20514609",
-      "sent": 1796985923,
-      "seq": "toy-d1c4e1ebf0ba4c21",
-      "site": "slickdeals",
-      "title": "$29.99: Farming Simulator 26: Nintendo Switch Edition - Nintendo Switch at Amazon",
-      "url": "https://slickdeals.net/f/20514609-29-99-farming-simulator-26-nintendo-switch-edition-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20514762",
       "sent": 1796989874,
       "seq": "toy-87c63d0d539ba67a",
@@ -1856,7 +1848,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797193230,
+  "last_expiry_check": 1797194511,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
