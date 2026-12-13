@@ -1242,6 +1242,14 @@
       "site": "slickdeals",
       "title": "$19.99: Bluey's Happy Snaps: Deluxe Edition | AMAZON EXCLUSIVE - Nintendo Switch 2 / Nintendo Switch at Amazon",
       "url": "https://slickdeals.net/f/20523300-19-99-bluey-s-happy-snaps-deluxe-edition-amazon-exclusive-nintendo-switch-2-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20523309",
+      "sent": 1797131414,
+      "seq": "toy-b36be5c3e10c9592",
+      "site": "slickdeals",
+      "title": "$15: Puyo Puyo Tetris 2S - Nintendo Switch 2, GAME-KEY CARD at Amazon",
+      "url": "https://slickdeals.net/f/20523309-15-puyo-puyo-tetris-2s-nintendo-switch-2-game-key-card-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1467,8 +1475,6 @@
       "samsonite-ascentra-softside-luggage-2-piece-set-with-duffel-19-carry-on-ngs"
     ],
     "slickdeals": [
-      "20521197",
-      "20517198",
       "20521209",
       "20521206",
       "20521224",
@@ -2066,7 +2072,9 @@
       "20508237",
       "20523300",
       "20513133",
-      "20523303"
+      "20523303",
+      "20523312",
+      "20523309"
     ],
     "woot": [
       "forums.woot.com-topic-2738589",
