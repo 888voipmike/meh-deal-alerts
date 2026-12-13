@@ -1377,7 +1377,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797141708,
+  "last_expiry_check": 1797142942,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -1598,7 +1598,6 @@
       "2-pack-morf-2-in-1-500-lumens-headlamp-with-detachable-light"
     ],
     "slickdeals": [
-      "20521851",
       "20521848",
       "20521839",
       "20519646",
@@ -2197,7 +2196,8 @@
       "20523948",
       "20523957",
       "20523954",
-      "20523951"
+      "20523951",
+      "20523960"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
