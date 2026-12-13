@@ -1921,6 +1921,14 @@
       "site": "slickdeals",
       "title": "632-Pc LEGO Technic NASA Artemis Space Launch System Rocket Building Set  $47.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20524401-632-pc-lego-technic-nasa-artemis-space-launch-system-rocket-building-set-47-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20526810",
+      "sent": 1797202209,
+      "seq": "toy-edb4d71a98b915f4",
+      "site": "slickdeals",
+      "title": "30-Piece Melissa & Doug Disney Princess: Cinderella Magnetic Wooden Dress-Up Doll Set $7.19 + Free Shipping w/ Prime or ",
+      "url": "https://slickdeals.net/f/20526810-30-piece-melissa-doug-disney-princess-cinderella-magnetic-wooden-dress-up-doll-set-7-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1928,7 +1936,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797200932,
+  "last_expiry_check": 1797202210,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2153,8 +2161,6 @@
       "oclean-spark-sonic-electric-toothbrush-ftq"
     ],
     "slickdeals": [
-      "20524458",
-      "20524473",
       "20524470",
       "20524476",
       "20506797",
@@ -2752,7 +2758,9 @@
       "20526774",
       "20526792",
       "20524401",
-      "20526801"
+      "20526801",
+      "20526810",
+      "20526807"
     ],
     "woot": [
       "forums.woot.com-topic-2739347",
