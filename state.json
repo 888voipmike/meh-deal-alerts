@@ -2058,6 +2058,22 @@
       "site": "slickdeals",
       "title": "LEGO Disney & Pixar Wall-E & EVE 43279 $56",
       "url": "https://slickdeals.net/f/20529045-lego-disney-pixar-wall-e-eve-43279-56?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20529054",
+      "sent": 1797244450,
+      "seq": "toy-112899953f7cd268",
+      "site": "slickdeals",
+      "title": "[Walmart] LEGO Art Love Building Set 31214 (791 Pieces, Ages 18+) - $44.99 + Free Shipping",
+      "url": "https://slickdeals.net/f/20529054-walmart-lego-art-love-building-set-31214-791-pieces-ages-18-44-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20529051",
+      "sent": 1797244450,
+      "seq": "toy-63fc821915130a3f",
+      "site": "slickdeals",
+      "title": "37-Piece Melissa & Doug Disney Princess Ariel Magnetic Wooden Dress-Up Doll Play Set $7.19 + Free Shipping w/ Prime or o",
+      "url": "https://slickdeals.net/f/20529051-37-piece-melissa-doug-disney-princess-ariel-magnetic-wooden-dress-up-doll-play-set-7-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2293,9 +2309,6 @@
       "empower-sleep-mask-with-built-in-bluetooth-speakers-cep"
     ],
     "slickdeals": [
-      "20524317",
-      "20450166",
-      "20515722",
       "20527041",
       "20527038",
       "20527035",
@@ -2892,7 +2905,10 @@
       "20515053",
       "20529048",
       "20529045",
-      "20529042"
+      "20529042",
+      "20529057",
+      "20529054",
+      "20529051"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
