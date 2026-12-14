@@ -1731,14 +1731,6 @@
       "url": "https://slickdeals.net/f/20525541-lego-star-wars-at-st-walker-75417-160?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20525643",
-      "sent": 1797181473,
-      "seq": "toy-10fd86f52c68cc56",
-      "site": "slickdeals",
-      "title": "70-Piece Melissa & Doug Fresh Mart Grocery Store Companion Pretend Play Food Set $13.19 + Free Shipping w/ Prime or on $",
-      "url": "https://slickdeals.net/f/20525643-70-piece-melissa-doug-fresh-mart-grocery-store-companion-pretend-play-food-set-13-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20523648",
       "sent": 1797184541,
       "seq": "toy-aa4739e05419b5b3",
@@ -1952,7 +1944,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797206061,
+  "last_expiry_check": 1797207354,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2178,7 +2170,6 @@
       "outter-limits-gear-vaultpack-cooler-backpack-oyk"
     ],
     "slickdeals": [
-      "20515653",
       "20524734",
       "20513358",
       "20524749",
@@ -2777,7 +2768,8 @@
       "20527023",
       "20527020",
       "20527017",
-      "20527014"
+      "20527014",
+      "20504490"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
