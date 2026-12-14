@@ -1937,6 +1937,14 @@
       "site": "slickdeals",
       "title": "$39.99: Monster Hunter Stories 3: Twisted Reflection - Nintendo Switch 2 at Amazon",
       "url": "https://slickdeals.net/f/20524521-39-99-monster-hunter-stories-3-twisted-reflection-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20527098",
+      "sent": 1797209081,
+      "seq": "toy-150e46d94228bdfb",
+      "site": "slickdeals",
+      "title": "Pok\u00e9mon Boys' Sherpa Fleece Hoodie (11-12 Years, Grey Mewtwo) $21.49",
+      "url": "https://slickdeals.net/f/20527098-pok-mon-boys-sherpa-fleece-hoodie-11-12-years-grey-mewtwo-21-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2170,8 +2178,6 @@
       "outter-limits-gear-vaultpack-cooler-backpack-oyk"
     ],
     "slickdeals": [
-      "20513712",
-      "20511924",
       "20510073",
       "20503923",
       "20522730",
@@ -2769,7 +2775,9 @@
       "20522325",
       "20527086",
       "20507505",
-      "20527089"
+      "20527089",
+      "20527098",
+      "20527095"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
