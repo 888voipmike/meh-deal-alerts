@@ -1811,22 +1811,6 @@
       "url": "https://slickdeals.net/f/20513481-disney-store-kids-backpacks-star-wars-boba-fett-little-mermaid-stitch-or-toy-story-5-14-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20526423",
-      "sent": 1797195178,
-      "seq": "toy-d929654eac203def",
-      "site": "slickdeals",
-      "title": "Melissa & Doug On the Go Water WOW! Animals Reusable Activity Pad w/ Water Pen $3.59 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20526423-melissa-doug-on-the-go-water-wow-animals-reusable-activity-pad-w-water-pen-3-59-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20526600",
-      "sent": 1797197510,
-      "seq": "toy-2b74060358eec491",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Take-Along Town Play Mat w/ 9 Soft Vehicles $11.15 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20526600-melissa-doug-take-along-town-play-mat-w-9-soft-vehicles-11-15-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20507574",
       "sent": 1797198669,
       "seq": "toy-b544f765b57c4128",
@@ -1968,7 +1952,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797213820,
+  "last_expiry_check": 1797215140,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2195,8 +2179,6 @@
       "tylt-24oz-insulated-bottle-with-5700mah-wireless-power-bank-ulm"
     ],
     "slickdeals": [
-      "20525109",
-      "20525106",
       "20525103",
       "20525115",
       "20525112",
@@ -2794,7 +2776,9 @@
       "20527392",
       "20518632",
       "20527410",
-      "20527407"
+      "20527407",
+      "20527416",
+      "20527413"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
