@@ -2260,14 +2260,6 @@
       "url": "https://slickdeals.net/f/20529972-teenage-mutant-ninja-turtles-shredder-s-revenge-ultimate-edition-pc-steam-3-29?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20530002",
-      "sent": 1797258781,
-      "seq": "toy-b535b28b70a53580",
-      "site": "slickdeals",
-      "title": "onn Durable Glass by Corning Screen Protector for Nintendo Switch/Switch OLED - $0.50",
-      "url": "https://slickdeals.net/f/20530002-onn-durable-glass-by-corning-screen-protector-for-nintendo-switch-switch-oled-0-50?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20527344",
       "sent": 1797259030,
       "seq": "toy-bea859f980153fc0",
@@ -2570,7 +2562,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797283472,
+  "last_expiry_check": 1797284776,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2805,8 +2797,6 @@
       "2-pack-beekman-1802-milk-wash-exfoliating-jelly-cleanser-lwl"
     ],
     "slickdeals": [
-      "20476716",
-      "20505831",
       "20530560",
       "20530557",
       "20530554",
@@ -3404,7 +3394,9 @@
       "20506452",
       "20532582",
       "20532579",
-      "20532576"
+      "20532576",
+      "20532588",
+      "20532585"
     ],
     "woot": [
       "forums.woot.com-topic-2739800",
