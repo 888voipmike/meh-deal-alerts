@@ -1962,6 +1962,14 @@
       "site": "slickdeals",
       "title": "Melissa & Doug On the Go ColorBlast! Sea Life Activity Book w/ No-Mess Pen (24 Pictures) $3.29 + Free Shipping w/ Prime ",
       "url": "https://slickdeals.net/f/20528256-melissa-doug-on-the-go-colorblast-sea-life-activity-book-w-no-mess-pen-24-pictures-3-29-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20528289",
+      "sent": 1797231984,
+      "seq": "toy-c57e5f69f8f35fb7",
+      "site": "slickdeals",
+      "title": "Grand Theft Auto: The Trilogy Definitive Edition (Nintendo Switch) - $19.97",
+      "url": "https://slickdeals.net/f/20528289-grand-theft-auto-the-trilogy-definitive-edition-nintendo-switch-19-97?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1969,7 +1977,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797230672,
+  "last_expiry_check": 1797231984,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2197,7 +2205,6 @@
       "empower-sleep-mask-with-built-in-bluetooth-speakers-cep"
     ],
     "slickdeals": [
-      "20526150",
       "20526147",
       "20504799",
       "20521794",
@@ -2796,7 +2803,8 @@
       "20528280",
       "20528277",
       "20521233",
-      "20513598"
+      "20513598",
+      "20528289"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
