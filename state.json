@@ -2387,6 +2387,14 @@
       "site": "slickdeals",
       "title": "LEGO Minecraft Alex's Campfire Conflict 30732, LEGO Creator Orange Cat 30714 $3.99, Creator Christmas Chimney 30692 $4",
       "url": "https://slickdeals.net/f/20529144-lego-minecraft-alex-s-campfire-conflict-30732-lego-creator-orange-cat-30714-3-99-creator-christmas-chimney-30692-4?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20529309",
+      "sent": 1797270323,
+      "seq": "toy-75f980a918f9ca7c",
+      "site": "slickdeals",
+      "title": "LEGO Star Wars: Revenge of the Sith ARC-170 Starfighter 75402 $56",
+      "url": "https://slickdeals.net/f/20529309-lego-star-wars-revenge-of-the-sith-arc-170-starfighter-75402-56?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2626,14 +2634,6 @@
       "maxcharge-10-000mah-power-bank-and-device-mount-with-usb-c-cbk"
     ],
     "slickdeals": [
-      "20529333",
-      "20529336",
-      "20524803",
-      "20498985",
-      "20508243",
-      "20529345",
-      "20529339",
-      "20529348",
       "20529357",
       "20529354",
       "20529351",
@@ -3225,7 +3225,15 @@
       "20531286",
       "20531283",
       "20531280",
-      "20531277"
+      "20531277",
+      "20491995",
+      "20529309",
+      "20531307",
+      "20531304",
+      "20531301",
+      "20531298",
+      "20531295",
+      "20531292"
     ],
     "woot": [
       "forums.woot.com-topic-2739817",
