@@ -1964,14 +1964,6 @@
       "url": "https://slickdeals.net/f/20528556-virtua-fighter-5-r-e-v-o-world-stage-30th-anniv-ed-nintendo-switch-2-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20528706",
-      "sent": 1797238488,
-      "seq": "toy-54f740a8363704e6",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Wooden Chef's Pretend Play Toy Kitchen Charcoal",
-      "url": "https://slickdeals.net/f/20528706-melissa-doug-wooden-chef-s-pretend-play-toy-kitchen-charcoal?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20528700",
       "sent": 1797238488,
       "seq": "toy-f2deb3c65c308d54",
@@ -2402,7 +2394,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797269543,
+  "last_expiry_check": 1797270822,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2634,8 +2626,6 @@
       "maxcharge-10-000mah-power-bank-and-device-mount-with-usb-c-cbk"
     ],
     "slickdeals": [
-      "20519631",
-      "20501418",
       "20529405",
       "20529411",
       "20519994",
@@ -3233,7 +3223,9 @@
       "20531349",
       "20531346",
       "20531331",
-      "20531328"
+      "20531328",
+      "20531355",
+      "20531352"
     ],
     "woot": [
       "forums.woot.com-topic-2739817",
