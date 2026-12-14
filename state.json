@@ -1982,7 +1982,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
   "last_expiry_check": 1797224192,
   "meh": {
@@ -2212,8 +2212,6 @@
       "empower-sleep-mask-with-built-in-bluetooth-speakers-cep"
     ],
     "slickdeals": [
-      "20525652",
-      "20525649",
       "20506170",
       "20525664",
       "20525661",
@@ -2811,7 +2809,9 @@
       "20527887",
       "20527896",
       "20518800",
-      "20527899"
+      "20527899",
+      "20523531",
+      "20527902"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
