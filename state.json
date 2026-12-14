@@ -2012,14 +2012,6 @@
       "url": "https://slickdeals.net/f/20528886-transformers-one-4k-uhd-blu-ray-digital-copy-15-10-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20528928",
-      "sent": 1797242162,
-      "seq": "toy-5bbd0e06b529194a",
-      "site": "slickdeals",
-      "title": "$8.99: Melissa & Doug Emergency Vehicle Carrier Wooden Toy Truck w/ 4 Rescue Vehicles 5-Piece Set at Amazon",
-      "url": "https://slickdeals.net/f/20528928-8-99-melissa-doug-emergency-vehicle-carrier-wooden-toy-truck-w-4-rescue-vehicles-5-piece-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20528976",
       "sent": 1797243009,
       "seq": "toy-7ce1bc761ca2ad60",
@@ -2402,7 +2394,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797268282,
+  "last_expiry_check": 1797269543,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2634,10 +2626,6 @@
       "maxcharge-10-000mah-power-bank-and-device-mount-with-usb-c-cbk"
     ],
     "slickdeals": [
-      "20529240",
-      "20529237",
-      "20529234",
-      "20520210",
       "20526453",
       "20519895",
       "20529261",
@@ -3233,7 +3221,11 @@
       "20531199",
       "20531196",
       "20531193",
-      "20531190"
+      "20531190",
+      "20498634",
+      "20531217",
+      "20531214",
+      "20531211"
     ],
     "woot": [
       "forums.woot.com-topic-2739650",
