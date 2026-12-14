@@ -1978,6 +1978,22 @@
       "site": "slickdeals",
       "title": "Virtua Fighter 5 R.E.V.O. World Stage: 30th Anniv. Ed. (Nintendo Switch 2) $20 + Free Shipping w/ Prime or on orders ove",
       "url": "https://slickdeals.net/f/20528556-virtua-fighter-5-r-e-v-o-world-stage-30th-anniv-ed-nintendo-switch-2-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20528706",
+      "sent": 1797238488,
+      "seq": "toy-54f740a8363704e6",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Wooden Chef's Pretend Play Toy Kitchen Charcoal",
+      "url": "https://slickdeals.net/f/20528706-melissa-doug-wooden-chef-s-pretend-play-toy-kitchen-charcoal?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20528700",
+      "sent": 1797238488,
+      "seq": "toy-f2deb3c65c308d54",
+      "site": "slickdeals",
+      "title": "DreamWorks Gabby's Dollhouse: Ready to Party (Nintendo Switch) $17.97 + Free Shipping w/ Prime or on orders over $35",
+      "url": "https://slickdeals.net/f/20528700-dreamworks-gabby-s-dollhouse-ready-to-party-nintendo-switch-17-97-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1985,7 +2001,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797237188,
+  "last_expiry_check": 1797238489,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2213,11 +2229,6 @@
       "empower-sleep-mask-with-built-in-bluetooth-speakers-cep"
     ],
     "slickdeals": [
-      "20526687",
-      "20526684",
-      "20515479",
-      "20504262",
-      "20526699",
       "20526696",
       "20524344",
       "20524359",
@@ -2812,7 +2823,12 @@
       "20528673",
       "20528691",
       "20528688",
-      "20528685"
+      "20528685",
+      "20528706",
+      "20528703",
+      "20528700",
+      "20528697",
+      "20528694"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
