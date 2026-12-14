@@ -2250,6 +2250,14 @@
       "site": "slickdeals",
       "title": "$30 AMAZON or Best Buy  OCTOPATH TRAVELER 0  (Nintendo Switch / Switch 2, PS5, or Xbox Series X)",
       "url": "https://slickdeals.net/f/20529678-30-amazon-or-best-buy-octopath-traveler-0-nintendo-switch-switch-2-ps5-or-xbox-series-x?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20529738",
+      "sent": 1797256440,
+      "seq": "toy-4ea7adb9cce55c94",
+      "site": "slickdeals",
+      "title": "Minecraft Dinosaur Magnetic Building Tiles $14.99",
+      "url": "https://slickdeals.net/f/20529738-minecraft-dinosaur-magnetic-building-tiles-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2486,9 +2494,6 @@
       "chasfit-oscillating-sonic-toothbrush-with-4-brush-heads-xjo"
     ],
     "slickdeals": [
-      "20504565",
-      "20527782",
-      "20527794",
       "20527791",
       "20501244",
       "20527800",
@@ -3085,7 +3090,10 @@
       "20529717",
       "20529711",
       "20529732",
-      "20529729"
+      "20529729",
+      "20527761",
+      "20509647",
+      "20529738"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
