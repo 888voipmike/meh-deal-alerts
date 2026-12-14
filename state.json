@@ -1953,6 +1953,14 @@
       "site": "slickdeals",
       "title": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter $21.59",
       "url": "https://slickdeals.net/f/20527551-melissa-doug-wooden-scoop-serve-ice-cream-counter-21-59?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524695",
+      "sent": 1797218784,
+      "seq": "toy-62d5d30c9457ef1b",
+      "site": "slickdeals",
+      "title": "$29.99: The Crew Motorfest - Nintendo Switch 2 at Amazon, Free Shipping",
+      "url": "https://slickdeals.net/f/20524695-29-99-the-crew-motorfest-nintendo-switch-2-at-amazon-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2187,7 +2195,6 @@
       "tylt-24oz-insulated-bottle-with-5700mah-wireless-power-bank-ulm"
     ],
     "slickdeals": [
-      "20525337",
       "20525331",
       "20525325",
       "20523273",
@@ -2786,7 +2793,8 @@
       "20527605",
       "20517825",
       "20521410",
-      "20527611"
+      "20527611",
+      "20524695"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
