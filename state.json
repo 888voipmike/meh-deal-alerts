@@ -600,14 +600,6 @@
       "url": "https://slickdeals.net/f/20518350-melissa-doug-mine-to-love-doll-carrier-pretend-play-set-11-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20518380",
-      "sent": 1797029260,
-      "seq": "toy-2c25c4940935bd4e",
-      "site": "slickdeals",
-      "title": "Select Meijer Stores: LEGO Pok\u00e9mon Pikachu and Pok\u00e9 Ball (72152) for $105.99!",
-      "url": "https://slickdeals.net/f/20518380-select-meijer-stores-lego-pok-mon-pikachu-and-pok-ball-72152-for-105-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20518437",
       "sent": 1797029756,
       "seq": "toy-a3235d6645616794",
@@ -2265,7 +2257,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797255854,
+  "last_expiry_check": 1797257062,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2494,10 +2486,6 @@
       "chasfit-oscillating-sonic-toothbrush-with-4-brush-heads-xjo"
     ],
     "slickdeals": [
-      "20513796",
-      "20527851",
-      "20514414",
-      "20522058",
       "20527872",
       "20527869",
       "20527875",
@@ -3093,7 +3081,11 @@
       "20529783",
       "20529780",
       "20529792",
-      "20529777"
+      "20529777",
+      "20529807",
+      "20529804",
+      "20529801",
+      "20529798"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
