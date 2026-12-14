@@ -1945,6 +1945,14 @@
       "site": "slickdeals",
       "title": "$27.69: King of Tokyo: Limited Edition - Nintendo Switch at Amazon",
       "url": "https://slickdeals.net/f/20527308-27-69-king-of-tokyo-limited-edition-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20527332",
+      "sent": 1797213820,
+      "seq": "toy-d275e2156af03ce9",
+      "site": "slickdeals",
+      "title": "15-Piece Melissa & Doug Tote & Tour Pet Travel Play Set $15.29",
+      "url": "https://slickdeals.net/f/20527332-15-piece-melissa-doug-tote-tour-pet-travel-play-set-15-29?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -1952,7 +1960,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797212534,
+  "last_expiry_check": 1797213820,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2179,11 +2187,6 @@
       "tylt-24oz-insulated-bottle-with-5700mah-wireless-power-bank-ulm"
     ],
     "slickdeals": [
-      "20491233",
-      "20525028",
-      "20520711",
-      "20525031",
-      "20525037",
       "20525046",
       "20525043",
       "20525064",
@@ -2778,7 +2781,12 @@
       "20527308",
       "20517222",
       "20527323",
-      "20527326"
+      "20527326",
+      "20517645",
+      "20513184",
+      "20527338",
+      "20527335",
+      "20527332"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
