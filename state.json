@@ -1952,7 +1952,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797208643,
+  "last_expiry_check": 1797209946,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2178,7 +2178,6 @@
       "outter-limits-gear-vaultpack-cooler-backpack-oyk"
     ],
     "slickdeals": [
-      "20524857",
       "20524854",
       "20524845",
       "20524842",
@@ -2777,7 +2776,8 @@
       "20527134",
       "20527131",
       "20527146",
-      "20527149"
+      "20527149",
+      "20524284"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
