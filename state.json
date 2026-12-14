@@ -2314,6 +2314,14 @@
       "site": "woot",
       "title": "JURASSIC WORLD Rebirth Weighted Comfort Plush T. rex",
       "url": "https://forums.woot.com/t/jurassic-world-rebirth-weighted-comfort-plush-t-rex/2744412"
+    },
+    {
+      "id": "20530668",
+      "sent": 1797264314,
+      "seq": "toy-846d138a6dad76e0",
+      "site": "slickdeals",
+      "title": "NEXT - Elite Glass Screen Protector 2-Pack for Nintendo Switch 2 - $7.99",
+      "url": "https://slickdeals.net/f/20530668-next-elite-glass-screen-protector-2-pack-for-nintendo-switch-2-7-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2550,13 +2558,6 @@
       "chasfit-oscillating-sonic-toothbrush-with-4-brush-heads-xjo"
     ],
     "slickdeals": [
-      "20528706",
-      "20528703",
-      "20528700",
-      "20528697",
-      "20528694",
-      "20510763",
-      "20528727",
       "20528724",
       "20528721",
       "20528718",
@@ -3149,10 +3150,16 @@
       "20530638",
       "20530635",
       "20530632",
-      "20530653"
+      "20530653",
+      "20516502",
+      "20517753",
+      "20530671",
+      "20530668",
+      "20530665",
+      "20530659",
+      "20530656"
     ],
     "woot": [
-      "forums.woot.com-topic-2739655",
       "forums.woot.com-topic-2739654",
       "forums.woot.com-topic-2739653",
       "forums.woot.com-topic-2739652",
@@ -3751,7 +3758,8 @@
       "forums.woot.com-topic-2744402",
       "forums.woot.com-topic-2744401",
       "forums.woot.com-topic-2744400",
-      "forums.woot.com-topic-2744399"
+      "forums.woot.com-topic-2744399",
+      "forums.woot.com-topic-2744429"
     ]
   }
 }
