@@ -1968,7 +1968,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797217731,
+  "last_expiry_check": 1797219031,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2195,8 +2195,6 @@
       "tylt-24oz-insulated-bottle-with-5700mah-wireless-power-bank-ulm"
     ],
     "slickdeals": [
-      "20523273",
-      "20503116",
       "20525361",
       "20525370",
       "20525367",
@@ -2794,7 +2792,9 @@
       "20527611",
       "20524695",
       "20527629",
-      "20527617"
+      "20527617",
+      "20509674",
+      "20527632"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
