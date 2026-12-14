@@ -784,42 +784,6 @@
       "url": "https://slickdeals.net/f/20517003-lego-star-wars-grogu-mandalorian-apprentice-1200-pcs-75446-81?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "forums.woot.com-topic-2739453",
-      "offer_url": "https://home.woot.com/offers/lego-75409-star-wars-jango-fetts-starship-7",
-      "sent": 1797048083,
-      "seq": "toy-649083e048e99835",
-      "site": "woot",
-      "title": "LEGO 75409 Star Wars Jango Fett's Starship",
-      "url": "https://forums.woot.com/t/lego-75409-star-wars-jango-fetts-starship/2739453"
-    },
-    {
-      "id": "forums.woot.com-topic-2739450",
-      "offer_url": "https://home.woot.com/offers/lego-10300-icons-back-to-the-future-time-machine-2",
-      "sent": 1797048083,
-      "seq": "toy-1497e2d912cbff6b",
-      "site": "woot",
-      "title": "LEGO 10300 Icons Back to the Future Time Machine",
-      "url": "https://forums.woot.com/t/lego-10300-icons-back-to-the-future-time-machine/2739450"
-    },
-    {
-      "id": "forums.woot.com-topic-2739449",
-      "offer_url": "https://home.woot.com/offers/lego-pokmon-eevee-3",
-      "sent": 1797048083,
-      "seq": "toy-a669a39dd081487b",
-      "site": "woot",
-      "title": "LEGO Pok\u00e9mon Eevee",
-      "url": "https://forums.woot.com/t/lego-pokemon-eevee/2739449"
-    },
-    {
-      "id": "forums.woot.com-topic-2739446",
-      "offer_url": "https://home.woot.com/offers/lego-disney-peter-pan-wendys-flight",
-      "sent": 1797048084,
-      "seq": "toy-2d3e77e2fcc69eb6",
-      "site": "woot",
-      "title": "LEGO Disney - Peter Pan & Wendy's Flight",
-      "url": "https://forums.woot.com/t/lego-disney-peter-pan-wendys-flight/2739446"
-    },
-    {
       "id": "20500425",
       "sent": 1797049517,
       "seq": "toy-bf228d66f56206f6",
@@ -1872,14 +1836,6 @@
       "url": "https://slickdeals.net/f/20526972-melissa-doug-flip-fry-grill-play-set-w-color-changing-play-food-11-39-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20526990",
-      "sent": 1797206734,
-      "seq": "toy-7d1906b606bb46e9",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Deluxe Letters and Numbers Wooden Stamp Set $8.69",
-      "url": "https://slickdeals.net/f/20526990-melissa-doug-deluxe-letters-and-numbers-wooden-stamp-set-8-69?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524521",
       "sent": 1797208025,
       "seq": "toy-3dcaceac99adf117",
@@ -1981,7 +1937,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797228071,
+  "last_expiry_check": 1797229367,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2209,7 +2165,6 @@
       "empower-sleep-mask-with-built-in-bluetooth-speakers-cep"
     ],
     "slickdeals": [
-      "20525979",
       "20523819",
       "20526006",
       "20526009",
@@ -2808,7 +2763,8 @@
       "20528148",
       "20517294",
       "20528160",
-      "20528157"
+      "20528157",
+      "20528166"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
