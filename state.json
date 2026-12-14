@@ -2347,6 +2347,14 @@
       "site": "slickdeals",
       "title": "28-Piece Melissa & Doug Salad Spinner Pretend Play Food Set $10.61 + Free Store Pickup at Target or Free Shipping on $35",
       "url": "https://slickdeals.net/f/20530899-28-piece-melissa-doug-salad-spinner-pretend-play-food-set-10-61-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20530917",
+      "sent": 1797267032,
+      "seq": "toy-d1d5aa207598a776",
+      "site": "slickdeals",
+      "title": "Nintendo Switch Online 12-Month Individual Membership [Digital Code] - $17.99 @ Newegg",
+      "url": "https://slickdeals.net/f/20530917-nintendo-switch-online-12-month-individual-membership-digital-code-17-99-newegg?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2354,7 +2362,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797265799,
+  "last_expiry_check": 1797267032,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2585,10 +2593,6 @@
       "aerolite-eco-friendly-under-seat-backpack-cabin-holdall-set"
     ],
     "slickdeals": [
-      "20496561",
-      "20529000",
-      "20525745",
-      "20529012",
       "20529006",
       "20529003",
       "20529030",
@@ -3184,7 +3188,11 @@
       "20530914",
       "20530911",
       "20530908",
-      "20530905"
+      "20530905",
+      "20530926",
+      "20530923",
+      "20530920",
+      "20530917"
     ],
     "woot": [
       "forums.woot.com-topic-2739650",
