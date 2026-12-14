@@ -2309,6 +2309,7 @@
     },
     {
       "id": "forums.woot.com-topic-2744412",
+      "offer_url": "https://sellout.woot.com/offers/jurassic-world-rebirth-weighted-comfort-plush-t-rex-3",
       "sent": 1797264065,
       "seq": "toy-f0e0ec2b4689736d",
       "site": "woot",
@@ -2329,7 +2330,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797263290,
+  "last_expiry_check": 1797264563,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2558,8 +2559,6 @@
       "chasfit-oscillating-sonic-toothbrush-with-4-brush-heads-xjo"
     ],
     "slickdeals": [
-      "20528721",
-      "20528718",
       "20528715",
       "20528712",
       "20528709",
@@ -3157,10 +3156,11 @@
       "20530665",
       "20530659",
       "20530656",
-      "20530677"
+      "20530677",
+      "20498379",
+      "20530680"
     ],
     "woot": [
-      "forums.woot.com-topic-2739653",
       "forums.woot.com-topic-2739652",
       "forums.woot.com-topic-2739651",
       "forums.woot.com-topic-2739650",
@@ -3759,7 +3759,8 @@
       "forums.woot.com-topic-2744400",
       "forums.woot.com-topic-2744399",
       "forums.woot.com-topic-2744429",
-      "forums.woot.com-topic-2744430"
+      "forums.woot.com-topic-2744430",
+      "forums.woot.com-topic-2744431"
     ]
   }
 }
