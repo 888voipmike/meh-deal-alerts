@@ -2082,6 +2082,14 @@
       "site": "slickdeals",
       "title": "LEGO Star Wars Brick-Built Star Wars Logo - 75407 $48",
       "url": "https://slickdeals.net/f/20529078-lego-star-wars-brick-built-star-wars-logo-75407-48?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20529084",
+      "sent": 1797244822,
+      "seq": "toy-409e58d39c962102",
+      "site": "slickdeals",
+      "title": "Melissa & Doug 25-Key Kids Learn-to-Play Wooden Upright Piano Toy w/ Color-Coded Songbook $38.39 + Free Shipping",
+      "url": "https://slickdeals.net/f/20529084-melissa-doug-25-key-kids-learn-to-play-wooden-upright-piano-toy-w-color-coded-songbook-38-39-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2089,7 +2097,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797243506,
+  "last_expiry_check": 1797244823,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2317,12 +2325,6 @@
       "empower-sleep-mask-with-built-in-bluetooth-speakers-cep"
     ],
     "slickdeals": [
-      "20524521",
-      "20527068",
-      "20527053",
-      "20516409",
-      "20527077",
-      "20527071",
       "20522325",
       "20527086",
       "20507505",
@@ -2916,7 +2918,13 @@
       "20529063",
       "20529078",
       "20529075",
-      "20529072"
+      "20529072",
+      "20518662",
+      "20527050",
+      "20517351",
+      "20529087",
+      "20529084",
+      "20529081"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
