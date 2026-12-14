@@ -784,15 +784,6 @@
       "url": "https://slickdeals.net/f/20517003-lego-star-wars-grogu-mandalorian-apprentice-1200-pcs-75446-81?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "forums.woot.com-topic-2739454",
-      "offer_url": "https://home.woot.com/offers/lego-71043-hogwarts-castle-12",
-      "sent": 1797048083,
-      "seq": "toy-fae89c5279d4c0dc",
-      "site": "woot",
-      "title": "LEGO 71043 Hogwarts Castle",
-      "url": "https://forums.woot.com/t/lego-71043-hogwarts-castle/2739454"
-    },
-    {
       "id": "forums.woot.com-topic-2739453",
       "offer_url": "https://home.woot.com/offers/lego-75409-star-wars-jango-fetts-starship-7",
       "sent": 1797048083,
@@ -800,15 +791,6 @@
       "site": "woot",
       "title": "LEGO 75409 Star Wars Jango Fett's Starship",
       "url": "https://forums.woot.com/t/lego-75409-star-wars-jango-fetts-starship/2739453"
-    },
-    {
-      "id": "forums.woot.com-topic-2739451",
-      "offer_url": "https://home.woot.com/offers/lego-42182-nasa-apollo-lunar-roving-vehicle-8",
-      "sent": 1797048083,
-      "seq": "toy-3847769be1014215",
-      "site": "woot",
-      "title": "LEGO 42182 NASA Apollo Lunar Roving Vehicle",
-      "url": "https://forums.woot.com/t/lego-42182-nasa-apollo-lunar-roving-vehicle/2739451"
     },
     {
       "id": "forums.woot.com-topic-2739450",
@@ -827,15 +809,6 @@
       "site": "woot",
       "title": "LEGO Pok\u00e9mon Eevee",
       "url": "https://forums.woot.com/t/lego-pokemon-eevee/2739449"
-    },
-    {
-      "id": "forums.woot.com-topic-2739447",
-      "offer_url": "https://home.woot.com/offers/lego-dreamzzz-sandmerchants-tower-castle",
-      "sent": 1797048084,
-      "seq": "toy-c3580c222671e2e2",
-      "site": "woot",
-      "title": "Lego DREAMZzz Sandmerchant's Tower Castle",
-      "url": "https://forums.woot.com/t/lego-dreamzzz-sandmerchants-tower-castle/2739447"
     },
     {
       "id": "forums.woot.com-topic-2739446",
@@ -1982,9 +1955,9 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: The read operation timed out"
   },
-  "last_expiry_check": 1797226768,
+  "last_expiry_check": 1797228071,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2212,10 +2185,6 @@
       "empower-sleep-mask-with-built-in-bluetooth-speakers-cep"
     ],
     "slickdeals": [
-      "20525838",
-      "20525841",
-      "20525856",
-      "20525853",
       "20525850",
       "20469318",
       "20522949",
@@ -2811,7 +2780,11 @@
       "20524920",
       "20528010",
       "20528007",
-      "20528019"
+      "20528019",
+      "20512677",
+      "20528031",
+      "20528028",
+      "20528025"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
