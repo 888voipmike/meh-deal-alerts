@@ -2533,14 +2533,6 @@
       "url": "https://slickdeals.net/f/20532483-16-piece-melissa-doug-love-your-look-pretend-makeup-play-set-13-19-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20532522",
-      "sent": 1797283903,
-      "seq": "toy-1a76b25723361bca",
-      "site": "slickdeals",
-      "title": "Star Wars: Return of the Jedi Blu Ray + Digital $12.06 Amazon.com",
-      "url": "https://slickdeals.net/f/20532522-star-wars-return-of-the-jedi-blu-ray-digital-12-06-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20523318",
       "sent": 1797284277,
       "seq": "toy-7091496c786c89a2",
@@ -2610,7 +2602,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797289941,
+  "last_expiry_check": 1797291246,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2847,8 +2839,6 @@
       "aria-beauty-the-twist-2-in-1-iron-aqq"
     ],
     "slickdeals": [
-      "20528730",
-      "20498958",
       "20531037",
       "20531019",
       "20528556",
@@ -3446,7 +3436,9 @@
       "20533020",
       "20533017",
       "20533029",
-      "20533026"
+      "20533026",
+      "20533041",
+      "20533032"
     ],
     "woot": [
       "forums.woot.com-topic-2739905",
