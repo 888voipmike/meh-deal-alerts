@@ -2290,6 +2290,14 @@
       "site": "slickdeals",
       "title": "151 Pieces LEGO Star Wars Clone Shock Trooper Mech (75448) $9.59 + Free S&H w/ Prime or $25+",
       "url": "https://slickdeals.net/f/20527344-151-pieces-lego-star-wars-clone-shock-trooper-mech-75448-9-59-free-s-h-w-prime-or-25?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20509530",
+      "sent": 1797262029,
+      "seq": "toy-c730fa2a55c2c9a1",
+      "site": "slickdeals",
+      "title": "23.6\" x 38.2\" Toddler Kid's Inflatable Chair (Bluey, Spidey, Disney Princess, Mikey Mouse, Minnie Mouse) $6.88 + Free S&",
+      "url": "https://slickdeals.net/f/20509530-23-6-x-38-2-toddler-kid-s-inflatable-chair-bluey-spidey-disney-princess-mikey-mouse-minnie-mouse-6-88-free-s-h-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2297,7 +2305,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797260783,
+  "last_expiry_check": 1797262030,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2526,12 +2534,6 @@
       "chasfit-oscillating-sonic-toothbrush-with-4-brush-heads-xjo"
     ],
     "slickdeals": [
-      "20528484",
-      "20528481",
-      "20528478",
-      "20528505",
-      "20528502",
-      "20528499",
       "20528496",
       "20528490",
       "20528526",
@@ -3125,7 +3127,13 @@
       "20528442",
       "20530404",
       "20530395",
-      "20530392"
+      "20530392",
+      "20527221",
+      "20509530",
+      "20527896",
+      "20507970",
+      "20530419",
+      "20530407"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
