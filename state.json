@@ -1969,6 +1969,14 @@
       "site": "slickdeals",
       "title": "Melissa & Doug Teddy Wear Stuffed Bear Educational Toy $11.75",
       "url": "https://slickdeals.net/f/20527644-melissa-doug-teddy-wear-stuffed-bear-educational-toy-11-75?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20524491",
+      "sent": 1797222427,
+      "seq": "toy-3d2dd8fa407182f8",
+      "site": "slickdeals",
+      "title": "Capcom Fighting Collection 2 - Nintendo Switch $24.99 + Free S&H w/ Prime or $35+",
+      "url": "https://slickdeals.net/f/20524491-capcom-fighting-collection-2-nintendo-switch-24-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2203,8 +2211,6 @@
       "tylt-24oz-insulated-bottle-with-5700mah-wireless-power-bank-ulm"
     ],
     "slickdeals": [
-      "20503272",
-      "20525535",
       "20525532",
       "20525517",
       "20525538",
@@ -2802,7 +2808,9 @@
       "20501244",
       "20527800",
       "20527797",
-      "20527785"
+      "20527785",
+      "20524620",
+      "20524491"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
