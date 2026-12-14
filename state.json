@@ -1811,14 +1811,6 @@
       "url": "https://slickdeals.net/f/20526210-melissa-doug-deluxe-wooden-magnetic-responsibility-chart-w-90-magnets-8-87-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20526243",
-      "sent": 1797192240,
-      "seq": "toy-ca072b52fd867eb2",
-      "site": "slickdeals",
-      "title": "10-Piece Melissa & Doug Wooden Make-a-Cake Mixer Pretend Play Baking Set $15.51 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20526243-10-piece-melissa-doug-wooden-make-a-cake-mixer-pretend-play-baking-set-15-51-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20513481",
       "sent": 1797194139,
       "seq": "toy-19ee711ae6bc8b60",
@@ -1952,7 +1944,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797207354,
+  "last_expiry_check": 1797208643,
   "meh": {
     "last_change_utc": "2026-12-13T05:04:04+00:00",
     "last_key": "Shark Wandvac Cordless Handheld Vacuum (Certified Renewed) $39.99|https://meh.com/deals/shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh?utm_source=deals&utm_medium=rss&utm_campaign=shark-wandvac-cordless-handheld-vacuum-certified-renewed-xzh",
@@ -2178,7 +2170,6 @@
       "outter-limits-gear-vaultpack-cooler-backpack-oyk"
     ],
     "slickdeals": [
-      "20524794",
       "20524782",
       "20524779",
       "20513712",
@@ -2777,7 +2768,8 @@
       "20516409",
       "20527077",
       "20527071",
-      "20522325"
+      "20522325",
+      "20527086"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
