@@ -1958,12 +1958,20 @@
       "site": "slickdeals",
       "title": "YMMV, LEGO Star Wars Gingerbread AT-AT Walker 40806 $41.49",
       "url": "https://slickdeals.net/f/20525892-ymmv-lego-star-wars-gingerbread-at-at-walker-40806-41-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20528133",
+      "sent": 1797228860,
+      "seq": "toy-05afd8adc5a61e24",
+      "site": "slickdeals",
+      "title": "FINAL FANTASY VII REBIRTH Day One Edition (Nintendo Switch 2) - $24.99",
+      "url": "https://slickdeals.net/f/20528133-final-fantasy-vii-rebirth-day-one-edition-nintendo-switch-2-24-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "last_expiry_check": 1797228071,
   "meh": {
@@ -2193,12 +2201,6 @@
       "empower-sleep-mask-with-built-in-bluetooth-speakers-cep"
     ],
     "slickdeals": [
-      "20525967",
-      "20525964",
-      "20525958",
-      "20513460",
-      "20525976",
-      "20525973",
       "20525970",
       "20523357",
       "20509800",
@@ -2792,7 +2794,13 @@
       "20528100",
       "20528097",
       "20528118",
-      "20528112"
+      "20528112",
+      "20525361",
+      "20521239",
+      "20528139",
+      "20528136",
+      "20528133",
+      "20528130"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
