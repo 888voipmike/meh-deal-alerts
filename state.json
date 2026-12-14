@@ -2202,6 +2202,14 @@
       "site": "slickdeals",
       "title": "Melissa & Doug Animal Rescue Shape-Sorting Wooden Truck w/ 7 Animals & 2 Play Figures $8.99 + Free Shipping w/ Prime or ",
       "url": "https://slickdeals.net/f/20529225-melissa-doug-animal-rescue-shape-sorting-wooden-truck-w-7-animals-2-play-figures-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20529237",
+      "sent": 1797247346,
+      "seq": "toy-d9ae3d99bbb16096",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Classic Wooden Abacus w/ 100 Colorful Beads $8.09 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20529237-melissa-doug-classic-wooden-abacus-w-100-colorful-beads-8-09-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2209,7 +2217,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797246141,
+  "last_expiry_check": 1797247346,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2437,11 +2445,6 @@
       "empower-sleep-mask-with-built-in-bluetooth-speakers-cep"
     ],
     "slickdeals": [
-      "20527230",
-      "20524206",
-      "20527242",
-      "20527239",
-      "20523918",
       "20527245",
       "20527248",
       "20523627",
@@ -3036,7 +3039,12 @@
       "20529213",
       "20529225",
       "20529228",
-      "20529231"
+      "20529231",
+      "20527236",
+      "20512302",
+      "20529240",
+      "20529237",
+      "20529234"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
