@@ -2170,6 +2170,14 @@
       "site": "slickdeals",
       "title": "LEGO Creator 3 in 1 Magical Unicorn - 31140 $10",
       "url": "https://slickdeals.net/f/20529165-lego-creator-3-in-1-magical-unicorn-31140-10?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20529180",
+      "sent": 1797246477,
+      "seq": "toy-3ab53f6b5afe0e4e",
+      "site": "slickdeals",
+      "title": "LEGO City F1 Driver with McLaren 60442 $8.39",
+      "url": "https://slickdeals.net/f/20529180-lego-city-f1-driver-with-mclaren-60442-8-39?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2405,9 +2413,6 @@
       "empower-sleep-mask-with-built-in-bluetooth-speakers-cep"
     ],
     "slickdeals": [
-      "20527179",
-      "20524863",
-      "20527188",
       "20527200",
       "20527194",
       "20512041",
@@ -3004,7 +3009,10 @@
       "20529159",
       "20529156",
       "20499432",
-      "20529174"
+      "20529174",
+      "20529189",
+      "20529180",
+      "20529177"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
