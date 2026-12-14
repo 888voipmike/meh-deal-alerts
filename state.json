@@ -2507,6 +2507,22 @@
       "site": "slickdeals",
       "title": "Melissa & Doug, Fresh Mart Pretend Grocery Store, Kids Cash Register with Scanner, Shelves, & Conveyor Belt, Kids Toys f",
       "url": "https://slickdeals.net/f/20532225-melissa-doug-fresh-mart-pretend-grocery-store-kids-cash-register-with-scanner-shelves-conveyor-belt-kids-toys-for-girls-boys-88-79?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20532231",
+      "sent": 1797280925,
+      "seq": "toy-2f8024893386775e",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Take-Along Show-Horse Stable Wooden Barn Toy Set $25.19",
+      "url": "https://slickdeals.net/f/20532231-melissa-doug-take-along-show-horse-stable-wooden-barn-toy-set-25-19?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20532228",
+      "sent": 1797280925,
+      "seq": "toy-8c915723d6823b09",
+      "site": "slickdeals",
+      "title": "Vecukty 1:18 High Speed All Terrain RC Car Up to 32+MPH w/ 4WD Off-Road Monster Truck and 2 Batteries $39.99",
+      "url": "https://slickdeals.net/f/20532228-vecukty-1-18-high-speed-all-terrain-rc-car-up-to-32-mph-w-4wd-off-road-monster-truck-and-2-batteries-39-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2514,7 +2530,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797279661,
+  "last_expiry_check": 1797280925,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2749,11 +2765,6 @@
       "2-pack-beekman-1802-milk-wash-exfoliating-jelly-cleanser-lwl"
     ],
     "slickdeals": [
-      "20519838",
-      "20511960",
-      "20511642",
-      "20530335",
-      "20530332",
       "20530329",
       "20530326",
       "20530323",
@@ -3348,7 +3359,12 @@
       "20506536",
       "20505420",
       "20532225",
-      "20513613"
+      "20513613",
+      "20530059",
+      "20532237",
+      "20532234",
+      "20532231",
+      "20532228"
     ],
     "woot": [
       "forums.woot.com-topic-2739800",
