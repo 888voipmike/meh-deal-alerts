@@ -1692,14 +1692,6 @@
       "url": "https://slickdeals.net/f/20525892-ymmv-lego-star-wars-gingerbread-at-at-walker-40806-41-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20525946",
-      "sent": 1797186436,
-      "seq": "toy-b98430156afe1b8e",
-      "site": "slickdeals",
-      "title": "Melissa & Doug School Time Classroom Play Set $11.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20525946-melissa-doug-school-time-classroom-play-set-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20525979",
       "sent": 1797187099,
       "seq": "toy-25a857c4ff68c758",
@@ -2265,7 +2257,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797257062,
+  "last_expiry_check": 1797258286,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2494,7 +2486,6 @@
       "chasfit-oscillating-sonic-toothbrush-with-4-brush-heads-xjo"
     ],
     "slickdeals": [
-      "20510889",
       "20501766",
       "20527998",
       "20527995",
@@ -3093,7 +3084,8 @@
       "20529933",
       "20529930",
       "20529921",
-      "20529918"
+      "20529918",
+      "20529942"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
