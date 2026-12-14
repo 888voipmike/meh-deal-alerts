@@ -1974,7 +1974,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
   "last_expiry_check": 1797220333,
   "meh": {
@@ -2203,7 +2203,6 @@
       "tylt-24oz-insulated-bottle-with-5700mah-wireless-power-bank-ulm"
     ],
     "slickdeals": [
-      "20525466",
       "20525463",
       "20525457",
       "20506236",
@@ -2802,7 +2801,8 @@
       "20520030",
       "20527722",
       "20527743",
-      "20524503"
+      "20524503",
+      "20521665"
     ],
     "woot": [
       "forums.woot.com-topic-2739382",
