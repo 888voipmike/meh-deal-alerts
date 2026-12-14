@@ -2050,6 +2050,14 @@
       "site": "slickdeals",
       "title": "LEGO Build, Paint and Play! \u2013 149-Piece Building Set with Astronaut Minifigure, 40889 $35",
       "url": "https://slickdeals.net/f/20529033-lego-build-paint-and-play-149-piece-building-set-with-astronaut-minifigure-40889-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20529045",
+      "sent": 1797244326,
+      "seq": "toy-3ee723b0ef749eee",
+      "site": "slickdeals",
+      "title": "LEGO Disney & Pixar Wall-E & EVE 43279 $56",
+      "url": "https://slickdeals.net/f/20529045-lego-disney-pixar-wall-e-eve-43279-56?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2285,11 +2293,6 @@
       "empower-sleep-mask-with-built-in-bluetooth-speakers-cep"
     ],
     "slickdeals": [
-      "20527023",
-      "20527020",
-      "20527017",
-      "20527014",
-      "20504490",
       "20524317",
       "20450166",
       "20515722",
@@ -2884,7 +2887,12 @@
       "20517213",
       "20529036",
       "20529033",
-      "20529039"
+      "20529039",
+      "20515461",
+      "20515053",
+      "20529048",
+      "20529045",
+      "20529042"
     ],
     "woot": [
       "forums.woot.com-topic-2739410",
