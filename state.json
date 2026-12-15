@@ -3204,6 +3204,14 @@
       "site": "slickdeals",
       "title": "LEGO The Hobbit (PC/Steam) $1.69",
       "url": "https://slickdeals.net/f/20538132-lego-the-hobbit-pc-steam-1-69?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20529201",
+      "sent": 1797366218,
+      "seq": "toy-218c19ff5ac31c6d",
+      "site": "slickdeals",
+      "title": "Super Monkey Ball Banana Rumble: Launch Edition (Nintendo Switch) $20",
+      "url": "https://slickdeals.net/f/20529201-super-monkey-ball-banana-rumble-launch-edition-nintendo-switch-19-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3454,8 +3462,6 @@
       "xming-compact-laser-engraver-xtz"
     ],
     "slickdeals": [
-      "20536194",
-      "20536191",
       "20536188",
       "20536185",
       "20536182",
@@ -4053,7 +4059,9 @@
       "20538141",
       "20538138",
       "20538132",
-      "20538129"
+      "20538129",
+      "20530383",
+      "20529201"
     ],
     "woot": [
       "forums.woot.com-topic-2741536",
