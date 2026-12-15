@@ -105,14 +105,6 @@
       "url": "https://slickdeals.net/f/20513022-16-09-prime-marvel-vs-capcom-fighting-collection-arcade-classics-playstation-ps4-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20513040",
-      "sent": 1796956389,
-      "seq": "toy-51e04abea40a2c71",
-      "site": "slickdeals",
-      "title": "$28.49: [Prime] STORY OF SEASONS: Grand Bazaar - Premium Edition - Nintendo Switch at Amazon",
-      "url": "https://slickdeals.net/f/20513040-28-49-prime-story-of-seasons-grand-bazaar-premium-edition-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20508579",
       "sent": 1796957277,
       "seq": "toy-a5ffc558b8694c4e",
@@ -3002,7 +2994,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797337038,
+  "last_expiry_check": 1797338316,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3244,7 +3236,6 @@
       "wattbricks-portable-100w-power-station-and-solar-panel-bundle-pqj"
     ],
     "slickdeals": [
-      "20530314",
       "20533410",
       "20530842",
       "20531007",
@@ -3843,7 +3834,8 @@
       "20535468",
       "20535462",
       "20535474",
-      "20535471"
+      "20535471",
+      "20516910"
     ],
     "woot": [
       "forums.woot.com-topic-2741173",
