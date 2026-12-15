@@ -2944,7 +2944,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
   "last_expiry_check": 1797325605,
   "meh": {
@@ -3187,7 +3187,6 @@
       "aukey-magfusion-15w-qi2-magsafe-wireless-charging-vent-mount-xfm"
     ],
     "slickdeals": [
-      "20515890",
       "20501469",
       "20530830",
       "20529486",
@@ -3786,7 +3785,8 @@
       "20534961",
       "20534967",
       "20530203",
-      "20523846"
+      "20523846",
+      "20534976"
     ],
     "woot": [
       "forums.woot.com-topic-2741173",
