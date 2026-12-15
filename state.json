@@ -2723,6 +2723,14 @@
       "site": "slickdeals",
       "title": "Monster Jam Toddler Boys Short Sleeve Football Tee and Shorts Set, 2 Piece, Cerulean, Size 12M $5.83",
       "url": "https://slickdeals.net/f/20533881-monster-jam-toddler-boys-short-sleeve-football-tee-and-shorts-set-2-piece-cerulean-size-12m-5-83?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20533938",
+      "sent": 1797302896,
+      "seq": "toy-6103ddc834c059bc",
+      "site": "slickdeals",
+      "title": "24-Piece Melissa & Doug Let's Play House Wash & Dry Dish Set $9.23 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20533938-24-piece-melissa-doug-let-s-play-house-wash-dry-dish-set-9-23-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2730,7 +2738,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797301587,
+  "last_expiry_check": 1797302897,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2970,8 +2978,6 @@
       "4-pack-spaghetteez-noodle-building-toys-raptor-pup-elephant-t-rex-kuh"
     ],
     "slickdeals": [
-      "20531778",
-      "20531775",
       "20531802",
       "20531799",
       "20531790",
@@ -3569,7 +3575,9 @@
       "20531346",
       "20533932",
       "20533929",
-      "20533935"
+      "20533935",
+      "20529573",
+      "20533938"
     ],
     "woot": [
       "forums.woot.com-topic-2740473",
