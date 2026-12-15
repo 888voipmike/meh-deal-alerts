@@ -2851,6 +2851,14 @@
       "site": "slickdeals",
       "title": "The Rogue Prince of Persia Immortal Edition (Nintendo Switch) $24.98 + Free Shipping w/ Prime or on orders over $35",
       "url": "https://slickdeals.net/f/20534787-the-rogue-prince-of-persia-immortal-edition-nintendo-switch-24-98-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20534793",
+      "sent": 1797320608,
+      "seq": "toy-24c24ae18885e96c",
+      "site": "slickdeals",
+      "title": "Yakuza 0: Director\u2019s Cut (Nintendo Switch 2 Game-Key Card) $24.88 + Free Shipping w/ Prime or on orders over $35",
+      "url": "https://slickdeals.net/f/20534793-yakuza-0-director-s-cut-nintendo-switch-2-game-key-card-24-88-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2858,7 +2866,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797319350,
+  "last_expiry_check": 1797320609,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3099,7 +3107,6 @@
       "aukey-magfusion-15w-qi2-magsafe-wireless-charging-vent-mount-xfm"
     ],
     "slickdeals": [
-      "20521848",
       "20528877",
       "20532687",
       "20529705",
@@ -3698,10 +3705,10 @@
       "20534772",
       "20534781",
       "20534784",
-      "20534787"
+      "20534787",
+      "20534793"
     ],
     "woot": [
-      "forums.woot.com-topic-2741006",
       "forums.woot.com-topic-2741005",
       "forums.woot.com-topic-2741004",
       "forums.woot.com-topic-2741003",
@@ -4300,7 +4307,8 @@
       "forums.woot.com-topic-2746283",
       "forums.woot.com-topic-2746282",
       "forums.woot.com-topic-2746319",
-      "forums.woot.com-topic-2746320"
+      "forums.woot.com-topic-2746320",
+      "forums.woot.com-topic-2746321"
     ]
   }
 }
