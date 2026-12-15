@@ -3174,6 +3174,7 @@
     },
     {
       "id": "forums.woot.com-topic-2746610",
+      "offer_url": "https://sellout.woot.com/offers/mountalk-3-wheel-led-kids-scooter",
       "sent": 1797357706,
       "seq": "toy-844d748e5e134511",
       "site": "woot",
@@ -3194,7 +3195,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797356878,
+  "last_expiry_check": 1797358079,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3436,8 +3437,6 @@
       "wattbricks-portable-100w-power-station-and-solar-panel-bundle-pqj"
     ],
     "slickdeals": [
-      "20535441",
-      "20522817",
       "20535459",
       "20535468",
       "20535462",
@@ -4035,7 +4034,9 @@
       "20537493",
       "20537490",
       "20537487",
-      "20537484"
+      "20537484",
+      "20531601",
+      "20537502"
     ],
     "woot": [
       "forums.woot.com-topic-2741361",
