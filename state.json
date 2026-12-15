@@ -1716,14 +1716,6 @@
       "url": "https://slickdeals.net/f/20526096-hot-wheels-city-shark-chomp-beach-playset-w-1-64-scale-die-cast-car-12-59-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20526210",
-      "sent": 1797191444,
-      "seq": "toy-ed94ef2c1ca5d5f8",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Deluxe Wooden Magnetic Responsibility Chart w/ 90 Magnets $8.87 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20526210-melissa-doug-deluxe-wooden-magnetic-responsibility-chart-w-90-magnets-8-87-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20513481",
       "sent": 1797194139,
       "seq": "toy-19ee711ae6bc8b60",
@@ -2493,14 +2485,6 @@
       "url": "https://slickdeals.net/f/20522802-pop-it-mini-star-wars-darth-vader-1-93?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20532225",
-      "sent": 1797280675,
-      "seq": "toy-1e2a03092b7cdea5",
-      "site": "slickdeals",
-      "title": "Melissa & Doug, Fresh Mart Pretend Grocery Store, Kids Cash Register with Scanner, Shelves, & Conveyor Belt, Kids Toys f",
-      "url": "https://slickdeals.net/f/20532225-melissa-doug-fresh-mart-pretend-grocery-store-kids-cash-register-with-scanner-shelves-conveyor-belt-kids-toys-for-girls-boys-88-79?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20532231",
       "sent": 1797280925,
       "seq": "toy-2f8024893386775e",
@@ -2611,6 +2595,14 @@
       "site": "slickdeals",
       "title": "$10.01: Melissa & Doug Shape, Model, and Mold Clay Activity Set, 4 Tubs of Modeling Dough",
       "url": "https://slickdeals.net/f/20533179-10-01-melissa-doug-shape-model-and-mold-clay-activity-set-4-tubs-of-modeling-dough?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20529120",
+      "sent": 1797293824,
+      "seq": "toy-0482b4fb84d2e3f5",
+      "site": "slickdeals",
+      "title": "LEGO Star Wars The Razor Crest Mini-Build 30728 $3.99",
+      "url": "https://slickdeals.net/f/20529120-lego-star-wars-the-razor-crest-mini-build-30728-3-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2618,7 +2610,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797292533,
+  "last_expiry_check": 1797293824,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2856,7 +2848,6 @@
       "garage21-2-in-1-adjustable-cup-holder-2"
     ],
     "slickdeals": [
-      "20531151",
       "20531172",
       "20531169",
       "20531166",
@@ -3455,7 +3446,8 @@
       "20533179",
       "20531133",
       "20533194",
-      "20533197"
+      "20533197",
+      "20529120"
     ],
     "woot": [
       "forums.woot.com-topic-2739904",
