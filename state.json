@@ -1068,14 +1068,6 @@
       "url": "https://slickdeals.net/f/20522886-roblox-50-gift-card-digital-download-includes-exclusive-virtual-item-39-99-costco-com?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20522928",
-      "sent": 1797122959,
-      "seq": "toy-a97fe6973488618d",
-      "site": "slickdeals",
-      "title": "$23.42* | Playmates Toys Teenage Mutant Ninja Turtles Roleplay Locker Set at Amazon",
-      "url": "https://slickdeals.net/f/20522928-23-42-playmates-toys-teenage-mutant-ninja-turtles-roleplay-locker-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20523300",
       "sent": 1797131166,
       "seq": "toy-74cd223c7a83c764",
@@ -3299,7 +3291,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797368299,
+  "last_expiry_check": 1797369609,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3544,8 +3536,6 @@
       "roborock-qx-revo-robot-vacuum-with-mop-with-multifunctional-dock-refurbished"
     ],
     "slickdeals": [
-      "20536587",
-      "20536581",
       "20536578",
       "20536575",
       "20529993",
@@ -4143,7 +4133,9 @@
       "20538504",
       "20538534",
       "20538531",
-      "20538519"
+      "20538519",
+      "20538540",
+      "20538537"
     ],
     "woot": [
       "forums.woot.com-topic-2741536",
