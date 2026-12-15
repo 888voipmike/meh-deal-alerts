@@ -448,14 +448,6 @@
       "url": "https://slickdeals.net/f/20516571-lego-christmas-stocking-hanging-decoration-40958-17-49-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20516568",
-      "sent": 1797007147,
-      "seq": "toy-dd8a18b219205ccc",
-      "site": "slickdeals",
-      "title": "Samsung P9 Express 512GB microSDXC Card for Nintendo Switch 2 $92.49 + Free Shipping",
-      "url": "https://slickdeals.net/f/20516568-samsung-p9-express-512gb-microsdxc-card-for-nintendo-switch-2-92-49-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20493531",
       "sent": 1797007520,
       "seq": "toy-4ac58f300c4492e6",
@@ -2939,6 +2931,14 @@
       "site": "slickdeals",
       "title": "Samsung P9 Express 512GB microSDXC Card for Nintendo Switch 2 $89.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20535090-samsung-p9-express-512gb-microsdxc-card-for-nintendo-switch-2-89-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20535165",
+      "sent": 1797330719,
+      "seq": "toy-2ded8c6f50e62fbb",
+      "site": "slickdeals",
+      "title": "348-pc LEGO Speed Champions Porsche 911 GT3 RS Super Car Model Kit $21.55 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20535165-348-pc-lego-speed-champions-porsche-911-gt3-rs-super-car-model-kit-21-55-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2946,7 +2946,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797329420,
+  "last_expiry_check": 1797330720,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3187,10 +3187,6 @@
       "aukey-magfusion-15w-qi2-magsafe-wireless-charging-vent-mount-xfm"
     ],
     "slickdeals": [
-      "20533032",
-      "20528865",
-      "20517990",
-      "20516025",
       "20533104",
       "20533101",
       "20533098",
@@ -3786,7 +3782,11 @@
       "20535162",
       "20535153",
       "20535150",
-      "20535147"
+      "20535147",
+      "20535174",
+      "20535168",
+      "20535165",
+      "20535156"
     ],
     "woot": [
       "forums.woot.com-topic-2741173",
