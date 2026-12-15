@@ -2906,7 +2906,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797321860,
+  "last_expiry_check": 1797323098,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3147,8 +3147,6 @@
       "aukey-magfusion-15w-qi2-magsafe-wireless-charging-vent-mount-xfm"
     ],
     "slickdeals": [
-      "20532765",
-      "20532762",
       "20348913",
       "20532774",
       "20532789",
@@ -3746,7 +3744,9 @@
       "20528841",
       "20534853",
       "20529135",
-      "20529972"
+      "20529972",
+      "20527239",
+      "20534868"
     ],
     "woot": [
       "forums.woot.com-topic-2741176",
