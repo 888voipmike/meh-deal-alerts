@@ -2931,6 +2931,14 @@
       "site": "slickdeals",
       "title": "McFarlane Toys - DC Multiverse Battle Damaged Catwoman (Batman Returns) 6.9\" Action Figure $19.99",
       "url": "https://slickdeals.net/f/20534913-mcfarlane-toys-dc-multiverse-battle-damaged-catwoman-batman-returns-6-9-action-figure-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20534958",
+      "sent": 1797325997,
+      "seq": "toy-883279d315acea24",
+      "site": "slickdeals",
+      "title": "McFarlane Toys - Marvel Black Panther $17.99",
+      "url": "https://slickdeals.net/f/20534958-mcfarlane-toys-marvel-black-panther-17-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3179,8 +3187,6 @@
       "aukey-magfusion-15w-qi2-magsafe-wireless-charging-vent-mount-xfm"
     ],
     "slickdeals": [
-      "20512335",
-      "20532840",
       "20529042",
       "20521491",
       "20532858",
@@ -3778,7 +3784,9 @@
       "20534913",
       "20534919",
       "20532585",
-      "20531349"
+      "20531349",
+      "20534958",
+      "20534946"
     ],
     "woot": [
       "forums.woot.com-topic-2741173",
