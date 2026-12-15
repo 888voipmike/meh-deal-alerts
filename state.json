@@ -2877,14 +2877,6 @@
       "url": "https://slickdeals.net/f/20535207-24-page-melissa-doug-sticker-wow-activity-pad-and-sticker-stamper-5-09-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20535204",
-      "sent": 1797331886,
-      "seq": "toy-520335a1e23aacd2",
-      "site": "slickdeals",
-      "title": "4-in-1 Melissa & Doug PAW Patrol Wooden Magnetic Wand Maze Board $11.57 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20535204-4-in-1-melissa-doug-paw-patrol-wooden-magnetic-wand-maze-board-11-57-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20525841",
       "sent": 1797335324,
       "seq": "toy-675128fea1a795ad",
@@ -3307,7 +3299,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797369609,
+  "last_expiry_check": 1797370930,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3552,9 +3544,6 @@
       "roborock-qx-revo-robot-vacuum-with-mop-with-multifunctional-dock-refurbished"
     ],
     "slickdeals": [
-      "20536671",
-      "20536662",
-      "20536686",
       "20536680",
       "20536674",
       "20536695",
@@ -4151,7 +4140,10 @@
       "20509725",
       "20538627",
       "20538639",
-      "20538645"
+      "20538645",
+      "20529804",
+      "20529726",
+      "20503269"
     ],
     "woot": [
       "forums.woot.com-topic-2741536",
