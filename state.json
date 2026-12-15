@@ -2819,6 +2819,14 @@
       "site": "slickdeals",
       "title": "124-Pc LEGO Harry Potter Hagrid & Harry\u2019s Privet Drive Escape (76459) $16 + Free Shipping w/ Walmart+ or on $35+",
       "url": "https://slickdeals.net/f/20534739-124-pc-lego-harry-potter-hagrid-harry-s-privet-drive-escape-76459-16-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20534751",
+      "sent": 1797319350,
+      "seq": "toy-6933df3528dc040f",
+      "site": "slickdeals",
+      "title": "DRAGON QUEST XI S: Echoes of an Elusive Age Definitive Edition (Nintendo Switch 2) $30 + Free Shipping w/ Circle Card or",
+      "url": "https://slickdeals.net/f/20534751-dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition-nintendo-switch-2-30-free-shipping-w-circle-card-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2826,7 +2834,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797318098,
+  "last_expiry_check": 1797319350,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3067,9 +3075,6 @@
       "aukey-magfusion-15w-qi2-magsafe-wireless-charging-vent-mount-xfm"
     ],
     "slickdeals": [
-      "20496147",
-      "20532660",
-      "20532657",
       "20528526",
       "20521785",
       "20532672",
@@ -3666,7 +3671,10 @@
       "20534739",
       "20534742",
       "20518917",
-      "20534745"
+      "20534745",
+      "20534757",
+      "20534754",
+      "20534751"
     ],
     "woot": [
       "forums.woot.com-topic-2741006",
