@@ -1212,14 +1212,6 @@
       "url": "https://slickdeals.net/f/20523795-amscan-spider-man-webbed-wonder-11-4-table-decoration-3-78-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20523945",
-      "sent": 1797142569,
-      "seq": "toy-c0065d8eeb13298b",
-      "site": "slickdeals",
-      "title": "$413.75 FS PRIME WOOT  Nintendo Switch 2 Console (Grade A Refurbished)",
-      "url": "https://slickdeals.net/f/20523945-413-75-fs-prime-woot-nintendo-switch-2-console-grade-a-refurbished?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524008",
       "sent": 1797143808,
       "seq": "toy-0363e171229b5fbb",
@@ -1754,14 +1746,6 @@
       "site": "slickdeals",
       "title": "30-Piece Melissa & Doug Disney Princess: Cinderella Magnetic Wooden Dress-Up Doll Set $7.19 + Free Shipping w/ Prime or ",
       "url": "https://slickdeals.net/f/20526810-30-piece-melissa-doug-disney-princess-cinderella-magnetic-wooden-dress-up-doll-set-7-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20526870",
-      "sent": 1797204034,
-      "seq": "toy-a392464909797677",
-      "site": "slickdeals",
-      "title": "LEGO 75409 Star Wars Jango Fett's Starship $260",
-      "url": "https://slickdeals.net/f/20526870-lego-75409-star-wars-jango-fett-s-starship-260?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20526972",
@@ -3204,6 +3188,14 @@
       "site": "slickdeals",
       "title": "24-Piece Melissa & Doug Let's Play House Wash & Dry Dish Set $9.23 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20533938-24-piece-melissa-doug-let-s-play-house-wash-dry-dish-set-9-23-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20534301",
+      "sent": 1797364349,
+      "seq": "toy-c26cfc35a501f314",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Deluxe Wooden Magnetic Responsibility Chart w/ 90 Magnets $8.87 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20534301-melissa-doug-deluxe-wooden-magnetic-responsibility-chart-w-90-magnets-8-87-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3211,7 +3203,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797363130,
+  "last_expiry_check": 1797364350,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3454,13 +3446,6 @@
       "xming-compact-laser-engraver-xtz"
     ],
     "slickdeals": [
-      "20531901",
-      "20533545",
-      "20536131",
-      "20536125",
-      "20536122",
-      "20536119",
-      "20536116",
       "20536113",
       "20536110",
       "20536107",
@@ -4053,7 +4038,14 @@
       "20538009",
       "20538024",
       "20538021",
-      "20538018"
+      "20538018",
+      "20528985",
+      "20511078",
+      "20535939",
+      "20534301",
+      "20515530",
+      "20538039",
+      "20538036"
     ],
     "woot": [
       "forums.woot.com-topic-2741536",
