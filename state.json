@@ -1060,14 +1060,6 @@
       "url": "https://slickdeals.net/f/20522868-112-99-2842-pc-lego-editions-fifa-world-cup-official-trophy-building-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20522862",
-      "sent": 1797122462,
-      "seq": "toy-9fd704e2c6ece50d",
-      "site": "slickdeals",
-      "title": "$40* | 799-Piece LEGO Icons: Formula 1 - Williams Racing FW14B & Nigel Mansell (10353, 2025) at Amazon",
-      "url": "https://slickdeals.net/f/20522862-40-799-piece-lego-icons-formula-1-williams-racing-fw14b-nigel-mansell-10353-2025-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20522892",
       "sent": 1797122586,
       "seq": "toy-7a6c175b90a14c10",
@@ -3146,7 +3138,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797349622,
+  "last_expiry_check": 1797350846,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3388,14 +3380,6 @@
       "wattbricks-portable-100w-power-station-and-solar-panel-bundle-pqj"
     ],
     "slickdeals": [
-      "20497698",
-      "20534655",
-      "20534652",
-      "20534661",
-      "20534664",
-      "20534670",
-      "20534667",
-      "20534679",
       "20534682",
       "20530482",
       "20534691",
@@ -3987,7 +3971,15 @@
       "20536710",
       "20536707",
       "20536704",
-      "20536701"
+      "20536701",
+      "20531184",
+      "20508648",
+      "20499333",
+      "20536731",
+      "20536728",
+      "20536725",
+      "20536722",
+      "20536698"
     ],
     "woot": [
       "forums.woot.com-topic-2741169",
