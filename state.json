@@ -3069,14 +3069,6 @@
       "url": "https://slickdeals.net/f/20536206-dinosaur-truck-toy-with-10-sounds-for-kids-w-promo-code-23-99-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20536275",
-      "sent": 1797346693,
-      "seq": "toy-ef35fa0818e91e0b",
-      "site": "slickdeals",
-      "title": "Nintendo Switch 2 + Nintendo Switch Sports Resort\u2122 Bundle - $479.99 @ Amazon",
-      "url": "https://slickdeals.net/f/20536275-nintendo-switch-2-nintendo-switch-sports-resort-bundle-479-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20536305",
       "sent": 1797346942,
       "seq": "toy-3050dd616d40b917",
@@ -3170,7 +3162,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797350846,
+  "last_expiry_check": 1797352054,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3412,9 +3404,6 @@
       "wattbricks-portable-100w-power-station-and-solar-panel-bundle-pqj"
     ],
     "slickdeals": [
-      "20528841",
-      "20534853",
-      "20529135",
       "20529972",
       "20527239",
       "20534868",
@@ -4011,7 +4000,10 @@
       "20511294",
       "20536917",
       "20536914",
-      "20536911"
+      "20536911",
+      "20534838",
+      "20536926",
+      "20536920"
     ],
     "woot": [
       "forums.woot.com-topic-2741167",
