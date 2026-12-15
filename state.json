@@ -568,14 +568,6 @@
       "url": "https://slickdeals.net/f/20518137-paladone-super-mario-mushroom-digital-alarm-clock-w-night-light-16-53?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20518308",
-      "sent": 1797028332,
-      "seq": "toy-34c7d70b3a97f8cb",
-      "site": "slickdeals",
-      "title": "12-Inch Mattel Minecraft Steve Action Figure $11.14",
-      "url": "https://slickdeals.net/f/20518308-12-inch-mattel-minecraft-steve-action-figure-11-14?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20518350",
       "sent": 1797028763,
       "seq": "toy-912d659c73c4f35b",
@@ -728,14 +720,6 @@
       "url": "https://slickdeals.net/f/20519181-3-75-inch-star-wars-poggle-the-lesser-action-figure-10-94-w-coupon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20519481",
-      "sent": 1797042988,
-      "seq": "toy-8cce280431049e2c",
-      "site": "slickdeals",
-      "title": "4-Piece Melissa & Doug Dress-Up Tiaras Play Set $5.54",
-      "url": "https://slickdeals.net/f/20519481-4-piece-melissa-doug-dress-up-tiaras-play-set-5-54?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20519496",
       "sent": 1797043113,
       "seq": "toy-8b5049d968a2cdba",
@@ -774,14 +758,6 @@
       "site": "slickdeals",
       "title": "8-Can Igloo Minecraft Creeper Insulated Backpack Cooler Bag $12 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20519844-8-can-igloo-minecraft-creeper-insulated-backpack-cooler-bag-12-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20518308",
-      "sent": 1797056186,
-      "seq": "toy-34c7d70b3a97f8cb",
-      "site": "slickdeals",
-      "title": "12-Inch Mattel Minecraft Steve Action Figure $11.14",
-      "url": "https://slickdeals.net/f/20518308-12-inch-mattel-minecraft-steve-action-figure-11-14?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20520255",
@@ -919,14 +895,6 @@
       "site": "slickdeals",
       "title": "PowerA Enhanced Switch/Switch 2 Wireless Controller (Pok\u00e9mon Blossom) $30.30",
       "url": "https://slickdeals.net/f/20508990-30-29-powera-enhanced-wireless-controller-for-nintendo-switch-switch-2-switch-lite-oled-model-pok-mon-blossom-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20519481",
-      "sent": 1797097840,
-      "seq": "toy-8cce280431049e2c",
-      "site": "slickdeals",
-      "title": "4-Piece Melissa & Doug Dress-Up Tiaras Play Set $5.54",
-      "url": "https://slickdeals.net/f/20519481-4-piece-melissa-doug-dress-up-tiaras-play-set-5-54?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20521968",
@@ -3315,7 +3283,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797370930,
+  "last_expiry_check": 1797372143,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3560,7 +3528,6 @@
       "roborock-qx-revo-robot-vacuum-with-mop-with-multifunctional-dock-refurbished"
     ],
     "slickdeals": [
-      "20532966",
       "20533215",
       "20533653",
       "20513724",
@@ -4159,7 +4126,8 @@
       "20538693",
       "20538690",
       "20526471",
-      "20538699"
+      "20538699",
+      "20534826"
     ],
     "woot": [
       "forums.woot.com-topic-2741536",
