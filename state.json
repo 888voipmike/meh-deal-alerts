@@ -3268,6 +3268,30 @@
       "site": "slickdeals",
       "title": "$79.95* | 916-Pc LEGO Creator 3-in-1 Iconic Ferris Wheel Building Set at Amazon",
       "url": "https://slickdeals.net/f/20538369-79-95-916-pc-lego-creator-3-in-1-iconic-ferris-wheel-building-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20538387",
+      "sent": 1797368162,
+      "seq": "toy-d7877941e2c94c7b",
+      "site": "slickdeals",
+      "title": "$41.99 | 440-Piece LEGO Star Wars: SMART Play - Yoda's Hut and Jedi Training (75422, 2026) at Amazon",
+      "url": "https://slickdeals.net/f/20538387-41-99-440-piece-lego-star-wars-smart-play-yoda-s-hut-and-jedi-training-75422-2026-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20538384",
+      "sent": 1797368162,
+      "seq": "toy-48cbfbe31e8f8e88",
+      "site": "slickdeals",
+      "title": "$10.49 | 438-Piece LEGO Botanicals: Botanical Collection - Cherry Blossoms (40725, 2024) at Amazon",
+      "url": "https://slickdeals.net/f/20538384-10-49-438-piece-lego-botanicals-botanical-collection-cherry-blossoms-40725-2024-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20538372",
+      "sent": 1797368162,
+      "seq": "toy-bbe49dbd5651d049",
+      "site": "slickdeals",
+      "title": "$20.99 | 433-Pc LEGO Christmas Table Decoration Building Toy at Amazon",
+      "url": "https://slickdeals.net/f/20538372-20-99-433-pc-lego-christmas-table-decoration-building-toy-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3520,16 +3544,6 @@
       "roborock-qx-revo-robot-vacuum-with-mop-with-multifunctional-dock-refurbished"
     ],
     "slickdeals": [
-      "20536431",
-      "20536428",
-      "20536425",
-      "20536422",
-      "20536419",
-      "20356989",
-      "20534376",
-      "20530899",
-      "20536461",
-      "20536458",
       "20536443",
       "20536440",
       "20536437",
@@ -4119,7 +4133,17 @@
       "20538363",
       "20538360",
       "20538357",
-      "20538354"
+      "20538354",
+      "20535840",
+      "20536329",
+      "20531679",
+      "20538393",
+      "20538387",
+      "20538384",
+      "20538381",
+      "20538378",
+      "20538375",
+      "20538372"
     ],
     "woot": [
       "forums.woot.com-topic-2741536",
