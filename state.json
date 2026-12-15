@@ -2611,6 +2611,14 @@
       "site": "slickdeals",
       "title": "LEGO Shrek: Shrek, Donkey & Puss in Boots - 72423 $104",
       "url": "https://slickdeals.net/f/20529294-lego-shrek-shrek-donkey-puss-in-boots-72423-104?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20529114",
+      "sent": 1797296399,
+      "seq": "toy-2a9f63ae2a7b0e9d",
+      "site": "slickdeals",
+      "title": "42-Pc LEGO Harry Potter Dumbledore's Office Building Set (30724) $4 + Free Store Pickup",
+      "url": "https://slickdeals.net/f/20529114-lego-harry-potter-dumbledore-s-office-with-harry-potter-30724-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2618,7 +2626,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797295112,
+  "last_expiry_check": 1797296399,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2857,10 +2865,6 @@
       "national-tree-company-36-christmas-be-merry-decorated-gold-tabletop-kmv"
     ],
     "slickdeals": [
-      "20531289",
-      "20531286",
-      "20531283",
-      "20531280",
       "20531277",
       "20491995",
       "20529309",
@@ -3456,7 +3460,11 @@
       "20531241",
       "20531238",
       "20533311",
-      "20530659"
+      "20530659",
+      "20529114",
+      "20533332",
+      "20533329",
+      "20533326"
     ],
     "woot": [
       "forums.woot.com-topic-2739904",
