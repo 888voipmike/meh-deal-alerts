@@ -2747,6 +2747,14 @@
       "site": "slickdeals",
       "title": "Melissa & Doug Deluxe Wooden Magnetic Responsibility Chart w/ 90 Magnets $8.87 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20534301-melissa-doug-deluxe-wooden-magnetic-responsibility-chart-w-90-magnets-8-87-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20534346",
+      "sent": 1797310570,
+      "seq": "toy-b8fb6fc0d21a28e4",
+      "site": "slickdeals",
+      "title": "PowerA Nintendo Switch Enhanced Wired Controller (Sonic Boost or Mario) - $14.99 or Less @ Best Buy",
+      "url": "https://slickdeals.net/f/20534346-powera-nintendo-switch-enhanced-wired-controller-sonic-boost-or-mario-14-99-or-less-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2754,7 +2762,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797309329,
+  "last_expiry_check": 1797310570,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2994,9 +3002,6 @@
       "4-pack-spaghetteez-noodle-building-toys-raptor-pup-elephant-t-rex-kuh"
     ],
     "slickdeals": [
-      "20532183",
-      "20528787",
-      "20530056",
       "20532195",
       "20522802",
       "20532210",
@@ -3593,7 +3598,10 @@
       "20534325",
       "20534331",
       "20534340",
-      "20530569"
+      "20530569",
+      "20528958",
+      "20520636",
+      "20534346"
     ],
     "woot": [
       "forums.woot.com-topic-2740471",
