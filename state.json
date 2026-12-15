@@ -2781,14 +2781,6 @@
       "url": "https://slickdeals.net/f/20534670-mcfarlane-toys-dc-multiverse-7-1-batman-and-6-9-robin-batman-classic-tv-series-action-figure-2-pack-29-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20534697",
-      "sent": 1797317357,
-      "seq": "toy-d449b485ff9c1c35",
-      "site": "slickdeals",
-      "title": "43-Piece Melissa & Doug Fill & Fold Taco & Tortilla Wooden Play Food Set $13.19 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20534697-43-piece-melissa-doug-fill-fold-taco-tortilla-wooden-play-food-set-13-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20534736",
       "sent": 1797318856,
       "seq": "toy-339f1da6a5400a01",
@@ -3115,6 +3107,14 @@
       "site": "slickdeals",
       "title": "52-Piece Melissa & Doug Slice and Toss Salad Wooden & Felt Play Food Set $13.49 + Free Store Pickup at Target or Free Sh",
       "url": "https://slickdeals.net/f/20530950-52-piece-melissa-doug-slice-and-toss-salad-wooden-felt-play-food-set-13-49-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20530899",
+      "sent": 1797348411,
+      "seq": "toy-38c760cb18485896",
+      "site": "slickdeals",
+      "title": "28-Piece Melissa & Doug Salad Spinner Pretend Play Food Set $10.61 + Free Store Pickup at Target or Free Shipping on $35",
+      "url": "https://slickdeals.net/f/20530899-28-piece-melissa-doug-salad-spinner-pretend-play-food-set-10-61-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3122,7 +3122,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797347191,
+  "last_expiry_check": 1797348412,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3364,14 +3364,6 @@
       "wattbricks-portable-100w-power-station-and-solar-panel-bundle-pqj"
     ],
     "slickdeals": [
-      "20534391",
-      "20534388",
-      "20534385",
-      "20529756",
-      "20500038",
-      "20534397",
-      "20528367",
-      "20534415",
       "20534400",
       "20506536",
       "20534436",
@@ -3963,7 +3955,15 @@
       "20536428",
       "20536425",
       "20536422",
-      "20536419"
+      "20536419",
+      "20356989",
+      "20534376",
+      "20530899",
+      "20536461",
+      "20536458",
+      "20536443",
+      "20536440",
+      "20536437"
     ],
     "woot": [
       "forums.woot.com-topic-2741173",
