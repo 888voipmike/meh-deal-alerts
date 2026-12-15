@@ -2987,6 +2987,22 @@
       "site": "slickdeals",
       "title": "Melissa & Doug Let's Explore Indoor/Outdoor Scavenger Hunt Play Set w/ 80 Double-Sided Cards $7.9 1+ Free S/H w/ Prime o",
       "url": "https://slickdeals.net/f/20535429-melissa-doug-let-s-explore-indoor-outdoor-scavenger-hunt-play-set-w-80-double-sided-cards-7-9-1-free-s-h-w-prime-or-on-35-7-91?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20533410",
+      "sent": 1797338856,
+      "seq": "toy-68b850bbf6dd35a2",
+      "site": "slickdeals",
+      "title": "1313-Pc. LEGO Technic Porsche 911 GT3 R Rexy AO Racing Car Building Set $120 + Free S/H",
+      "url": "https://slickdeals.net/f/20533410-lego-technic-porsche-911-gt3-r-rexy-ao-racing-car-42224-119-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20535513",
+      "sent": 1797338856,
+      "seq": "toy-9f0b888372501e2b",
+      "site": "slickdeals",
+      "title": "$23.99: Razer Cobra Wired Gaming Mouse Minecraft Edition w/ 8500 DPI RGB Lighting at Woot!",
+      "url": "https://slickdeals.net/f/20535513-23-99-razer-cobra-wired-gaming-mouse-minecraft-edition-w-8500-dpi-rgb-lighting-at-woot?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3236,8 +3252,6 @@
       "wattbricks-portable-100w-power-station-and-solar-panel-bundle-pqj"
     ],
     "slickdeals": [
-      "20533485",
-      "20533482",
       "20533461",
       "20533458",
       "20533455",
@@ -3835,7 +3849,9 @@
       "20530314",
       "20535495",
       "20535492",
-      "20535480"
+      "20535480",
+      "20533410",
+      "20535513"
     ],
     "woot": [
       "forums.woot.com-topic-2741173",
