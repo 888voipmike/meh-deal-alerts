@@ -2603,6 +2603,14 @@
       "site": "slickdeals",
       "title": "LEGO Star Wars The Razor Crest Mini-Build 30728 $3.99",
       "url": "https://slickdeals.net/f/20529120-lego-star-wars-the-razor-crest-mini-build-30728-3-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20529294",
+      "sent": 1797295529,
+      "seq": "toy-f615d864d4c590be",
+      "site": "slickdeals",
+      "title": "LEGO Shrek: Shrek, Donkey & Puss in Boots - 72423 $104",
+      "url": "https://slickdeals.net/f/20529294-lego-shrek-shrek-donkey-puss-in-boots-72423-104?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2848,8 +2856,6 @@
       "garage21-2-in-1-adjustable-cup-holder-2"
     ],
     "slickdeals": [
-      "20531211",
-      "20511867",
       "20521044",
       "20515392",
       "20528211",
@@ -3447,7 +3453,9 @@
       "20533251",
       "20505537",
       "20497275",
-      "20526819"
+      "20526819",
+      "20529294",
+      "20533263"
     ],
     "woot": [
       "forums.woot.com-topic-2739904",
