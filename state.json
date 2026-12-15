@@ -1148,14 +1148,6 @@
       "url": "https://slickdeals.net/f/20500494-melissa-doug-top-bake-wooden-pizza-counter-pretend-play-set-41-piece-23-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20523417",
-      "sent": 1797133890,
-      "seq": "toy-981b106daa326fc7",
-      "site": "slickdeals",
-      "title": "Hitman: World of Assassination Signature Edition (Nintendo Switch 2) $26.68 + Free S/H @ eBay",
-      "url": "https://slickdeals.net/f/20523417-hitman-world-of-assassination-signature-edition-nintendo-switch-2-26-68-free-s-h-ebay?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20513538",
       "sent": 1797134261,
       "seq": "toy-626a118d010b610b",
@@ -2746,7 +2738,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797304209,
+  "last_expiry_check": 1797305527,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2986,9 +2978,6 @@
       "4-pack-spaghetteez-noodle-building-toys-raptor-pup-elephant-t-rex-kuh"
     ],
     "slickdeals": [
-      "20531988",
-      "20531985",
-      "20531976",
       "20531994",
       "20531991",
       "20521746",
@@ -3585,7 +3574,10 @@
       "20527467",
       "20534103",
       "20534097",
-      "20515206"
+      "20515206",
+      "20503830",
+      "20534115",
+      "20534109"
     ],
     "woot": [
       "forums.woot.com-topic-2740472",
