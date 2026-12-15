@@ -2667,6 +2667,22 @@
       "site": "slickdeals",
       "title": "LEGO Disney & Pixar Wall-E & EVE 43279 $56",
       "url": "https://slickdeals.net/f/20529045-lego-disney-pixar-wall-e-eve-43279-56?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20533671",
+      "sent": 1797299543,
+      "seq": "toy-6170c714e9fe7b76",
+      "site": "slickdeals",
+      "title": "Star Wars Men's and Big Men's The Mandalorian Mando Landscape Graphic Button-Up Shirt $5.30+",
+      "url": "https://slickdeals.net/f/20533671-star-wars-men-s-and-big-men-s-the-mandalorian-mando-landscape-graphic-button-up-shirt-5-30?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20533662",
+      "sent": 1797299543,
+      "seq": "toy-ae123482c5d3e0a2",
+      "site": "slickdeals",
+      "title": "Star Wars Men's Short-Sleeve Button-Up Shirt, The Mandalorian, Black $5.91",
+      "url": "https://slickdeals.net/f/20533662-star-wars-men-s-short-sleeve-button-up-shirt-the-mandalorian-black-5-91?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2914,11 +2930,6 @@
       "4-pack-spaghetteez-noodle-building-toys-raptor-pup-elephant-t-rex-kuh"
     ],
     "slickdeals": [
-      "20531613",
-      "20531610",
-      "20531607",
-      "20529654",
-      "20506533",
       "20531634",
       "20531628",
       "20531625",
@@ -3513,7 +3524,12 @@
       "20533656",
       "20533653",
       "20533650",
-      "20533635"
+      "20533635",
+      "20531565",
+      "20533671",
+      "20533668",
+      "20533665",
+      "20533662"
     ],
     "woot": [
       "forums.woot.com-topic-2739904",
