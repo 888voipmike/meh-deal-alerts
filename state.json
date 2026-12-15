@@ -2637,14 +2637,6 @@
       "url": "https://slickdeals.net/f/20533662-star-wars-men-s-short-sleeve-button-up-shirt-the-mandalorian-black-5-91?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20533764",
-      "sent": 1797300715,
-      "seq": "toy-ae1418862e2a80c5",
-      "site": "slickdeals",
-      "title": "Bluey Toddler Short-Sleeve Graphic Tee, Crewneck, Bluey Gray Blue, 2T $1.53",
-      "url": "https://slickdeals.net/f/20533764-bluey-toddler-short-sleeve-graphic-tee-crewneck-bluey-gray-blue-2t-1-53?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20533746",
       "sent": 1797300715,
       "seq": "toy-449fbe97f3287b6d",
@@ -3186,7 +3178,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797355662,
+  "last_expiry_check": 1797356878,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3428,7 +3420,6 @@
       "wattbricks-portable-100w-power-station-and-solar-panel-bundle-pqj"
     ],
     "slickdeals": [
-      "20535285",
       "20535282",
       "20535279",
       "20533263",
@@ -4027,7 +4018,8 @@
       "20537358",
       "20537355",
       "20537352",
-      "20537349"
+      "20537349",
+      "20537379"
     ],
     "woot": [
       "forums.woot.com-topic-2741219",
