@@ -129,14 +129,6 @@
       "url": "https://slickdeals.net/f/20513367-18-35-walmart-fs-marvel-cpsc-certified-spider-man-spidey-eyes-bell-bike-helmet-red-toddler-3-48-52cm?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20513481",
-      "sent": 1796962695,
-      "seq": "toy-19ee711ae6bc8b60",
-      "site": "slickdeals",
-      "title": "Disney Store Kids' Backpacks (Star Wars - Boba Fett, Little Mermaid, Stitch or Toy Story 5) $14.99 + Free Shipping w/ Pr",
-      "url": "https://slickdeals.net/f/20513481-disney-store-kids-backpacks-star-wars-boba-fett-little-mermaid-stitch-or-toy-story-5-14-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20513493",
       "sent": 1796962820,
       "seq": "toy-a41d29be109a9999",
@@ -1618,14 +1610,6 @@
       "site": "slickdeals",
       "title": "Hot Wheels City Shark Chomp Beach Playset w/ 1:64 Scale Die-Cast Car $12.59 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20526096-hot-wheels-city-shark-chomp-beach-playset-w-1-64-scale-die-cast-car-12-59-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20513481",
-      "sent": 1797194139,
-      "seq": "toy-19ee711ae6bc8b60",
-      "site": "slickdeals",
-      "title": "Disney Store Kids' Backpacks (Star Wars - Boba Fett, Little Mermaid, Stitch or Toy Story 5) $14.99 + Free Shipping w/ Pr",
-      "url": "https://slickdeals.net/f/20513481-disney-store-kids-backpacks-star-wars-boba-fett-little-mermaid-stitch-or-toy-story-5-14-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20507574",
@@ -3299,7 +3283,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797374735,
+  "last_expiry_check": 1797376001,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3544,8 +3528,6 @@
       "roborock-qx-revo-robot-vacuum-with-mop-with-multifunctional-dock-refurbished"
     ],
     "slickdeals": [
-      "20537031",
-      "20537025",
       "20537061",
       "20537058",
       "20537043",
@@ -4143,7 +4125,9 @@
       "20537001",
       "20536485",
       "20536104",
-      "20536089"
+      "20536089",
+      "20531526",
+      "20539011"
     ],
     "woot": [
       "forums.woot.com-topic-2741535",
