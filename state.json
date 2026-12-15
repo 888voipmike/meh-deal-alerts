@@ -2707,6 +2707,14 @@
       "site": "slickdeals",
       "title": "Marvel Comics Men's Regular Fit Graphic Tee, Punisher Punishing Them Back, Taupe SMALL $5.06",
       "url": "https://slickdeals.net/f/20533815-marvel-comics-men-s-regular-fit-graphic-tee-punisher-punishing-them-back-taupe-small-5-06?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20533854",
+      "sent": 1797301587,
+      "seq": "toy-21b9bb7833ba382a",
+      "site": "slickdeals",
+      "title": "Toddler Halloween Crewneck Graphic T-Shirt: Disney, Marvel, Bluey, Hello Kitty + more $2.07+",
+      "url": "https://slickdeals.net/f/20533854-toddler-halloween-crewneck-graphic-t-shirt-disney-marvel-bluey-hello-kitty-more-2-07?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2714,7 +2722,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797300288,
+  "last_expiry_check": 1797301587,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2954,8 +2962,6 @@
       "4-pack-spaghetteez-noodle-building-toys-raptor-pup-elephant-t-rex-kuh"
     ],
     "slickdeals": [
-      "20493258",
-      "20529573",
       "20531757",
       "20531754",
       "20531751",
@@ -3553,7 +3559,9 @@
       "20529750",
       "20513925",
       "20533848",
-      "20533842"
+      "20533842",
+      "20533857",
+      "20533854"
     ],
     "woot": [
       "forums.woot.com-topic-2740474",
