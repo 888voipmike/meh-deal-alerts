@@ -2875,6 +2875,14 @@
       "site": "slickdeals",
       "title": "Marvel Cosmic Invasion (Nintendo Switch) $25 + Free Shipping w/ Prime or on orders over $35 $24.88",
       "url": "https://slickdeals.net/f/20534808-marvel-cosmic-invasion-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35-24-88?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20528217",
+      "sent": 1797321860,
+      "seq": "toy-cdb6224872287d4c",
+      "site": "slickdeals",
+      "title": "Elden Ring: Tarnished Edition (Nintendo Switch 2) $60 + Free S&H",
+      "url": "https://slickdeals.net/f/20528217-elden-ring-tarnished-edition-nintendo-switch-2-59-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2882,7 +2890,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797320609,
+  "last_expiry_check": 1797321860,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3123,11 +3131,6 @@
       "aukey-magfusion-15w-qi2-magsafe-wireless-charging-vent-mount-xfm"
     ],
     "slickdeals": [
-      "20532708",
-      "20532705",
-      "20532690",
-      "20526066",
-      "20532747",
       "20532729",
       "20532726",
       "20532723",
@@ -3722,7 +3725,12 @@
       "20534811",
       "20529075",
       "20531826",
-      "20511483"
+      "20511483",
+      "20529951",
+      "20528217",
+      "20508150",
+      "20534826",
+      "20534823"
     ],
     "woot": [
       "forums.woot.com-topic-2741176",
