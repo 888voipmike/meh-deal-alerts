@@ -2635,6 +2635,14 @@
       "site": "slickdeals",
       "title": "LEGO Technic Porsche 911 GT3 R REXY AO Racing Car 42224 $119.99",
       "url": "https://slickdeals.net/f/20533410-lego-technic-porsche-911-gt3-r-rexy-ao-racing-car-42224-119-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20533458",
+      "sent": 1797297685,
+      "seq": "toy-2a76932b4c269ab4",
+      "site": "slickdeals",
+      "title": "Target/Amazon: LEGO Art LOVE Collectible Building Set, Home Decor Gift Idea 31214 $44.99",
+      "url": "https://slickdeals.net/f/20533458-target-amazon-lego-art-love-collectible-building-set-home-decor-gift-idea-31214-44-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2642,7 +2650,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797296399,
+  "last_expiry_check": 1797297685,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2881,12 +2889,6 @@
       "national-tree-company-36-christmas-be-merry-decorated-gold-tabletop-kmv"
     ],
     "slickdeals": [
-      "20528124",
-      "20531406",
-      "20531400",
-      "20531397",
-      "20531394",
-      "20531391",
       "20531388",
       "20531382",
       "20531376",
@@ -3480,7 +3482,13 @@
       "20531007",
       "20523696",
       "20533452",
-      "20533446"
+      "20533446",
+      "20530665",
+      "20533485",
+      "20533482",
+      "20533461",
+      "20533458",
+      "20533455"
     ],
     "woot": [
       "forums.woot.com-topic-2739904",
