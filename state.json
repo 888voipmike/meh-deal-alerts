@@ -3131,6 +3131,22 @@
       "site": "slickdeals",
       "title": "$10 Off $20+ @ Ubisoft Store: Star Wars Outlaws - Gold Edition $12;  Assassin's Creed Black Flag Resynced $35 & More",
       "url": "https://slickdeals.net/f/20536710-10-off-20-ubisoft-store-star-wars-outlaws-gold-edition-12-assassin-s-creed-black-flag-resynced-35-more?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20536770",
+      "sent": 1797351304,
+      "seq": "toy-c7d27c99a2e80e7b",
+      "site": "slickdeals",
+      "title": "BLDR Monster Jam Grave Digger Smash & Launch 166-Piece Building Set $9.99 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20536770-bldr-monster-jam-grave-digger-smash-launch-166-piece-building-set-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20536749",
+      "sent": 1797351304,
+      "seq": "toy-5247446b338eb118",
+      "site": "slickdeals",
+      "title": "357-Piece LEGO Speed Champions Back to the Future Time Machine Building Set (77256) $22.39 + Free Shipping w/ Walmart+ o",
+      "url": "https://slickdeals.net/f/20536749-357-piece-lego-speed-champions-back-to-the-future-time-machine-building-set-77256-22-39-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3380,29 +3396,6 @@
       "wattbricks-portable-100w-power-station-and-solar-panel-bundle-pqj"
     ],
     "slickdeals": [
-      "20534682",
-      "20530482",
-      "20534691",
-      "20534697",
-      "20534694",
-      "20534703",
-      "20534709",
-      "20534706",
-      "20534712",
-      "20534718",
-      "20534715",
-      "20534721",
-      "20531829",
-      "20530833",
-      "20532582",
-      "20534727",
-      "20534724",
-      "20534736",
-      "20534739",
-      "20534742",
-      "20518917",
-      "20534745",
-      "20534757",
       "20534754",
       "20534751",
       "20528100",
@@ -3979,10 +3972,32 @@
       "20536728",
       "20536725",
       "20536722",
-      "20536698"
+      "20536698",
+      "20532966",
+      "20533215",
+      "20533653",
+      "20513724",
+      "20509563",
+      "20519193",
+      "20518113",
+      "20536800",
+      "20536788",
+      "20536785",
+      "20536782",
+      "20536776",
+      "20536773",
+      "20536770",
+      "20536767",
+      "20536758",
+      "20536755",
+      "20536752",
+      "20536749",
+      "20536743",
+      "20536740",
+      "20536737",
+      "20536734"
     ],
     "woot": [
-      "forums.woot.com-topic-2741169",
       "forums.woot.com-topic-2741167",
       "forums.woot.com-topic-2741222",
       "forums.woot.com-topic-2741219",
@@ -4581,7 +4596,8 @@
       "forums.woot.com-topic-2746447",
       "forums.woot.com-topic-2746452",
       "forums.woot.com-topic-2746455",
-      "forums.woot.com-topic-2746454"
+      "forums.woot.com-topic-2746454",
+      "forums.woot.com-topic-2746456"
     ]
   }
 }
