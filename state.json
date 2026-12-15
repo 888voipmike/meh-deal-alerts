@@ -2012,14 +2012,6 @@
       "url": "https://slickdeals.net/f/20529054-walmart-lego-art-love-building-set-31214-791-pieces-ages-18-44-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20529051",
-      "sent": 1797244450,
-      "seq": "toy-63fc821915130a3f",
-      "site": "slickdeals",
-      "title": "37-Piece Melissa & Doug Disney Princess Ariel Magnetic Wooden Dress-Up Doll Play Set $7.19 + Free Shipping w/ Prime or o",
-      "url": "https://slickdeals.net/f/20529051-37-piece-melissa-doug-disney-princess-ariel-magnetic-wooden-dress-up-doll-play-set-7-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529078",
       "sent": 1797244698,
       "seq": "toy-69ffeb3ebedcfb27",
@@ -2746,7 +2738,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797305527,
+  "last_expiry_check": 1797306733,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2986,7 +2978,6 @@
       "4-pack-spaghetteez-noodle-building-toys-raptor-pup-elephant-t-rex-kuh"
     ],
     "slickdeals": [
-      "20532051",
       "20522904",
       "20499531",
       "20532063",
@@ -3585,7 +3576,8 @@
       "20534172",
       "20530407",
       "20528862",
-      "20534178"
+      "20534178",
+      "20513370"
     ],
     "woot": [
       "forums.woot.com-topic-2740471",
