@@ -2690,7 +2690,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797298992,
+  "last_expiry_check": 1797300288,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2930,7 +2930,6 @@
       "4-pack-spaghetteez-noodle-building-toys-raptor-pup-elephant-t-rex-kuh"
     ],
     "slickdeals": [
-      "20522307",
       "20529621",
       "20525568",
       "20515317",
@@ -3529,16 +3528,10 @@
       "20530911",
       "20533710",
       "20528097",
-      "20533722"
+      "20533722",
+      "20533725"
     ],
     "woot": [
-      "forums.woot.com-topic-2740037",
-      "forums.woot.com-topic-2740036",
-      "forums.woot.com-topic-2740035",
-      "forums.woot.com-topic-2740034",
-      "forums.woot.com-topic-2740033",
-      "forums.woot.com-topic-2740032",
-      "forums.woot.com-topic-2740031",
       "forums.woot.com-topic-2740030",
       "forums.woot.com-topic-2740029",
       "forums.woot.com-topic-2740028",
@@ -4131,7 +4124,14 @@
       "forums.woot.com-topic-2744550",
       "forums.woot.com-topic-2744549",
       "forums.woot.com-topic-2744548",
-      "forums.woot.com-topic-2744547"
+      "forums.woot.com-topic-2744547",
+      "forums.woot.com-topic-2744575",
+      "forums.woot.com-topic-2744574",
+      "forums.woot.com-topic-2744573",
+      "forums.woot.com-topic-2744572",
+      "forums.woot.com-topic-2744571",
+      "forums.woot.com-topic-2744570",
+      "forums.woot.com-topic-2744569"
     ]
   }
 }
