@@ -832,14 +832,6 @@
       "url": "https://slickdeals.net/f/20520612-tonies-toniebox-lite-my-story-or-sleepy-set-interactive-audio-player-47-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20520615",
-      "sent": 1797069524,
-      "seq": "toy-dbae6bc5171a338c",
-      "site": "slickdeals",
-      "title": "2593-Piece LEGO Icons Stranger Things: The Creel House (11370) $259.99 + Free Shipping w/ Prime or $6 Fee per Order",
-      "url": "https://slickdeals.net/f/20520615-2593-piece-lego-icons-stranger-things-the-creel-house-11370-259-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20520630",
       "sent": 1797069771,
       "seq": "toy-18840881d63e28db",
@@ -2754,7 +2746,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797302897,
+  "last_expiry_check": 1797304209,
   "meh": {
     "last_change_utc": "2026-12-14T05:13:59+00:00",
     "last_key": "Aerolite Under Seat Backpack & Cabin Holdall Bag Set $29.99|https://meh.com/deals/aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set?utm_source=deals&utm_medium=rss&utm_campaign=aerolite-eco-friendly-under-seat-backpack-cabin-holdall-bag-set",
@@ -2994,8 +2986,6 @@
       "4-pack-spaghetteez-noodle-building-toys-raptor-pup-elephant-t-rex-kuh"
     ],
     "slickdeals": [
-      "20531874",
-      "20531871",
       "20531868",
       "20531865",
       "20531862",
@@ -3593,7 +3583,9 @@
       "20534019",
       "20498988",
       "20530323",
-      "20405853"
+      "20405853",
+      "20534046",
+      "20534040"
     ],
     "woot": [
       "forums.woot.com-topic-2740473",
