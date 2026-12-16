@@ -2397,14 +2397,6 @@
       "url": "https://slickdeals.net/f/20532819-lego-mayor-manor-11383?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20533014",
-      "sent": 1797290852,
-      "seq": "toy-73c8d7dbbdb0d6d4",
-      "site": "slickdeals",
-      "title": "Star Wars: Return of the Jedi Blu Ray + Digital Code $12.06 Amazon.com Still available",
-      "url": "https://slickdeals.net/f/20533014-star-wars-return-of-the-jedi-blu-ray-digital-code-12-06-amazon-com-still-available?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20533161",
       "sent": 1797292952,
       "seq": "toy-791d47a759eac5c1",
@@ -4051,7 +4043,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797433599,
+  "last_expiry_check": 1797434872,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4300,11 +4292,6 @@
       "2-pack-locknlock-everyday-10-piece-square-food-storage-set-fdw"
     ],
     "slickdeals": [
-      "20540895",
-      "20540892",
-      "20530755",
-      "20540904",
-      "20540901",
       "20530881",
       "20540913",
       "20512530",
@@ -4899,10 +4886,14 @@
       "20542860",
       "20539728",
       "20542887",
-      "20542884"
+      "20542884",
+      "20533329",
+      "20531397",
+      "20542914",
+      "20542911",
+      "20542905"
     ],
     "woot": [
-      "forums.woot.com-topic-2742027",
       "forums.woot.com-topic-2742026",
       "forums.woot.com-topic-2742025",
       "forums.woot.com-topic-2742023",
@@ -5501,7 +5492,8 @@
       "forums.woot.com-topic-2747738",
       "forums.woot.com-topic-2747737",
       "forums.woot.com-topic-2747736",
-      "forums.woot.com-topic-2747735"
+      "forums.woot.com-topic-2747735",
+      "forums.woot.com-topic-2747745"
     ]
   }
 }
