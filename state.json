@@ -3262,14 +3262,6 @@
       "url": "https://slickdeals.net/f/20539302-lunar-remastered-collection-nintendo-switch-37-40-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20536782",
-      "sent": 1797381761,
-      "seq": "toy-e217551cbf1907a7",
-      "site": "slickdeals",
-      "title": "Moomintroll: Winter's Warmth (Nintendo Switch) $20",
-      "url": "https://slickdeals.net/f/20536782-moomintroll-winter-s-warmth-switch-19-99-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20533854",
       "sent": 1797382009,
       "seq": "toy-21b9bb7833ba382a",
@@ -4052,14 +4044,22 @@
       "site": "slickdeals",
       "title": "Star Wars The Black Series Ewok (Valentine\u2019s Day Edition) Action Figure $10.19",
       "url": "https://slickdeals.net/f/20541153-star-wars-the-black-series-ewok-valentine-s-day-edition-action-figure-10-19?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20543193",
+      "sent": 1797437428,
+      "seq": "toy-9727bc87b891396e",
+      "site": "slickdeals",
+      "title": "107-Piece LEGO Ninjago Jay's Dragon Mech Fight (71853) $15.95 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20543193-107-piece-lego-ninjago-jay-s-dragon-mech-fight-71853-15-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
-  "last_expiry_check": 1797436167,
+  "last_expiry_check": 1797437429,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4310,8 +4310,6 @@
       "ciana-military-tactical-backpack-xcn"
     ],
     "slickdeals": [
-      "20541237",
-      "20541234",
       "20541231",
       "20541228",
       "20541225",
@@ -4909,7 +4907,9 @@
       "20543187",
       "20543169",
       "20285388",
-      "20543190"
+      "20543190",
+      "20505741",
+      "20543193"
     ],
     "woot": [
       "forums.woot.com-topic-2742026",
