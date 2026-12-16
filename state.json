@@ -3710,14 +3710,6 @@
       "url": "https://slickdeals.net/f/20541204-star-wars-darth-vader-voice-changer-mask-23-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541207",
-      "sent": 1797409887,
-      "seq": "toy-ba138ef7a4e542f0",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Electronic Thermal Detonator $25.79",
-      "url": "https://slickdeals.net/f/20541207-star-wars-the-black-series-electronic-thermal-detonator-25-79?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541216",
       "sent": 1797410369,
       "seq": "toy-8be7c3469bca9a2f",
@@ -4027,7 +4019,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797431100,
+  "last_expiry_check": 1797432351,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4276,12 +4268,6 @@
       "2-pack-locknlock-everyday-10-piece-square-food-storage-set-fdw"
     ],
     "slickdeals": [
-      "20540478",
-      "20540490",
-      "20540505",
-      "20540502",
-      "20540499",
-      "20540496",
       "20540514",
       "20528757",
       "20540517",
@@ -4875,7 +4861,13 @@
       "20542578",
       "20542596",
       "20542593",
-      "20542590"
+      "20542590",
+      "20467608",
+      "20539740",
+      "20520225",
+      "20542605",
+      "20542602",
+      "20542599"
     ],
     "woot": [
       "forums.woot.com-topic-2742032",
