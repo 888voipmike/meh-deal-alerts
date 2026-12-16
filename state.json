@@ -4084,12 +4084,52 @@
       "site": "slickdeals",
       "title": "$4.25 WM CASH+ LEGO Speed Champions Visa Cash App RB VCARB 01 F1 Race Car - 77246 $21.57",
       "url": "https://slickdeals.net/f/20543796-4-25-wm-cash-lego-speed-champions-visa-cash-app-rb-vcarb-01-f1-race-car-77246-21-57?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20541279",
+      "sent": 1797444124,
+      "seq": "toy-6c7a32b498678518",
+      "site": "slickdeals",
+      "title": "National Geographic Light-Up Dinosaur Terrarium Kit $21 + Free Shipping w/ Prime or on orders over $35",
+      "url": "https://slickdeals.net/f/20541279-national-geographic-light-up-dinosaur-terrarium-kit-21-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20541324",
+      "sent": 1797444124,
+      "seq": "toy-7b133d2b4e97842d",
+      "site": "slickdeals",
+      "title": "Harvest Moon: The Winds of Anthos (Nintendo Switch) $17.97 + Free Shipping w/ Walmart+ or on $35+",
+      "url": "https://slickdeals.net/f/20541324-harvest-moon-the-winds-of-anthos-nintendo-switch-17-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20543871",
+      "sent": 1797444125,
+      "seq": "toy-a70c90ba2c9d4b2e",
+      "site": "slickdeals",
+      "title": "$5.50 WM Cash + LEGO Pok\u00e9mon SMART Play: Sprigatito, Fuecoco and Quaxly Battle 72158 $27.97",
+      "url": "https://slickdeals.net/f/20543871-5-50-wm-cash-lego-pok-mon-smart-play-sprigatito-fuecoco-and-quaxly-battle-72158-27-97?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20543862",
+      "sent": 1797444125,
+      "seq": "toy-e1d209db70c0c9eb",
+      "site": "slickdeals",
+      "title": "$6 WM Cash + LEGO Harry Potter Cornish Pixie Building Toy, 1:1 Scale Model 76461, $23.99",
+      "url": "https://slickdeals.net/f/20543862-6-wm-cash-lego-harry-potter-cornish-pixie-building-toy-1-1-scale-model-76461-23-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20543844",
+      "sent": 1797444125,
+      "seq": "toy-163e97d107564f70",
+      "site": "slickdeals",
+      "title": "Nintendo Switch Digital Games: Risk of Rain 2 $6.24; 1000xRESIST $10; Red Dead Redemption $20 & More",
+      "url": "https://slickdeals.net/f/20543844-nintendo-switch-digital-games-risk-of-rain-2-6-24-1000xresist-10-red-dead-redemption-20-more?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
   "last_expiry_check": 1797443624,
   "meh": {
@@ -4346,33 +4386,6 @@
       "thule-paramount-26l-hybrid-pannier-backpack-zlx"
     ],
     "slickdeals": [
-      "20541825",
-      "20541837",
-      "20541834",
-      "20536284",
-      "20528991",
-      "20541876",
-      "20541873",
-      "20541870",
-      "20541867",
-      "20541858",
-      "20541855",
-      "20541852",
-      "20541849",
-      "20541846",
-      "20541843",
-      "20539710",
-      "20541882",
-      "20537664",
-      "20541885",
-      "20535531",
-      "20518128",
-      "20541894",
-      "20534643",
-      "20541900",
-      "20517855",
-      "20505330",
-      "20541915",
       "20533137",
       "20541924",
       "20541921",
@@ -4945,7 +4958,34 @@
       "20543796",
       "20543793",
       "20543790",
-      "20543787"
+      "20543787",
+      "20538462",
+      "20536737",
+      "20528472",
+      "20541279",
+      "20541465",
+      "20541423",
+      "20541411",
+      "20540700",
+      "20511075",
+      "20541807",
+      "20541636",
+      "20540730",
+      "20533134",
+      "20541606",
+      "20541324",
+      "20541816",
+      "20541804",
+      "20543871",
+      "20543865",
+      "20543862",
+      "20543859",
+      "20543856",
+      "20543853",
+      "20543850",
+      "20543844",
+      "20543805",
+      "20543802"
     ],
     "woot": [
       "forums.woot.com-topic-2742194",
