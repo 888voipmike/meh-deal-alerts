@@ -1556,14 +1556,6 @@
       "url": "https://slickdeals.net/f/20525979-costco-members-via-nintendo-nintendo-switch-2-console-nintendo-switch-sports-resort-bundle-399-97?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20526057",
-      "sent": 1797188869,
-      "seq": "toy-018a77fca823ff93",
-      "site": "slickdeals",
-      "title": "41-Pc Melissa & Doug Star Diner Restaurant Play Set  $13.19 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20526057-41-pc-melissa-doug-star-diner-restaurant-play-set-13-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20526096",
       "sent": 1797189673,
       "seq": "toy-4bb7439821c02804",
@@ -3846,14 +3838,6 @@
       "url": "https://slickdeals.net/f/20542260-18-32-star-wars-unlimited-secrets-of-power-prerelease-box-w-6-booster-packs-2-promo-cards-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20542302",
-      "sent": 1797429262,
-      "seq": "toy-c3a813430bb1235c",
-      "site": "slickdeals",
-      "title": "$53.99: Lego Editions Ayrton Senna Helmet 43024 931-Piece Building Set, Ages 14+ at Macy's",
-      "url": "https://slickdeals.net/f/20542302-53-99-lego-editions-ayrton-senna-helmet-43024-931-piece-building-set-ages-14-at-macy-s?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542314",
       "sent": 1797429386,
       "seq": "toy-055c3023f2f86946",
@@ -3868,14 +3852,6 @@
       "site": "slickdeals",
       "title": "$7.49: The Super Mario Galaxy Movie Mario 5\" Action Figure Set at Macy's",
       "url": "https://slickdeals.net/f/20542335-7-49-the-super-mario-galaxy-movie-mario-5-action-figure-set-at-macy-s?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20542404",
-      "sent": 1797430357,
-      "seq": "toy-468e77ef2acd8626",
-      "site": "slickdeals",
-      "title": "$11.99: Lego City Fire Ladder Truck Toddler Building Toy 60463, 82 Pieces - Multi Color at Macy's",
-      "url": "https://slickdeals.net/f/20542404-11-99-lego-city-fire-ladder-truck-toddler-building-toy-60463-82-pieces-multi-color-at-macy-s?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20542377",
@@ -4060,6 +4036,14 @@
       "site": "slickdeals",
       "title": "Pokemon Squishmallows Wave 8B 10\" Plush Toy - $5.99",
       "url": "https://slickdeals.net/f/20543628-pokemon-squishmallows-wave-8b-10-plush-toy-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20543673",
+      "sent": 1797442395,
+      "seq": "toy-c384a8b841cfd3a5",
+      "site": "slickdeals",
+      "title": "Pokemon Pikachu Puppertronic 20\" Animatronic Figure - $49.99 + FS",
+      "url": "https://slickdeals.net/f/20543673-pokemon-pikachu-puppertronic-20-animatronic-figure-49-99-fs?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4067,7 +4051,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797441172,
+  "last_expiry_check": 1797442395,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4320,8 +4304,6 @@
       "latoua-mille-multi-layer-superpower-led-skin-care-device-collagen-serum-zdg"
     ],
     "slickdeals": [
-      "20541729",
-      "20511390",
       "20541738",
       "20536494",
       "20539632",
@@ -4919,7 +4901,9 @@
       "20543649",
       "20540394",
       "20538006",
-      "20543661"
+      "20543661",
+      "20540502",
+      "20543673"
     ],
     "woot": [
       "forums.woot.com-topic-2742056",
