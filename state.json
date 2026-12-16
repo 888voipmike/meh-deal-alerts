@@ -4020,6 +4020,14 @@
       "site": "slickdeals",
       "title": "810-Piece LEGO Technic Fast and Furious Toyota Supra MK4 Building Set (42204) $35.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20542668-810-piece-lego-technic-fast-and-furious-toyota-supra-mk4-building-set-42204-35-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20542710",
+      "sent": 1797433599,
+      "seq": "toy-3f50a0f2e336bdfe",
+      "site": "slickdeals",
+      "title": "24 Dinosaur Eggs Excavation Dig Kit for Kids w/ Promo Code $17.99 w/ Prime",
+      "url": "https://slickdeals.net/f/20542710-24-dinosaur-eggs-excavation-dig-kit-for-kids-w-promo-code-17-99-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4027,7 +4035,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797432351,
+  "last_expiry_check": 1797433599,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4276,9 +4284,6 @@
       "2-pack-locknlock-everyday-10-piece-square-food-storage-set-fdw"
     ],
     "slickdeals": [
-      "20540694",
-      "20540691",
-      "20540688",
       "20540685",
       "20540682",
       "20540679",
@@ -4875,7 +4880,10 @@
       "20510535",
       "20538036",
       "20542686",
-      "20542683"
+      "20542683",
+      "20542710",
+      "20542692",
+      "20542689"
     ],
     "woot": [
       "forums.woot.com-topic-2742027",
