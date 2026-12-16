@@ -3676,6 +3676,22 @@
       "site": "slickdeals",
       "title": "Star Wars The Black Series Credit Collection Ahsoka Tano Action Figure (Target Exclusive) $11.51",
       "url": "https://slickdeals.net/f/20541159-star-wars-the-black-series-credit-collection-ahsoka-tano-action-figure-target-exclusive-11-51?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20541189",
+      "sent": 1797409516,
+      "seq": "toy-8153ef0d796c15fb",
+      "site": "slickdeals",
+      "title": "Star Wars The Black Series Antoc Merrick (Target Exclusive) or Vintage Collection The Mandalorian & Grogu $14.69",
+      "url": "https://slickdeals.net/f/20541189-star-wars-the-black-series-antoc-merrick-target-exclusive-or-vintage-collection-the-mandalorian-grogu-14-69?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20541186",
+      "sent": 1797409516,
+      "seq": "toy-a1a5af527da8125f",
+      "site": "slickdeals",
+      "title": "Star Wars The Black Series Mon Calamari Halloween Edition 6\" Action Figure or Star Wars The Mandalorian Electronic Mask ",
+      "url": "https://slickdeals.net/f/20541186-star-wars-the-black-series-mon-calamari-halloween-edition-6-action-figure-or-star-wars-the-mandalorian-electronic-mask-12-59?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3932,9 +3948,6 @@
       "2-pack-locknlock-everyday-10-piece-square-food-storage-set-fdw"
     ],
     "slickdeals": [
-      "20539059",
-      "20539056",
-      "20539053",
       "20539050",
       "20539047",
       "20539044",
@@ -4531,7 +4544,10 @@
       "20541162",
       "20541159",
       "20541180",
-      "20541171"
+      "20541171",
+      "20541189",
+      "20541186",
+      "20541183"
     ],
     "woot": [
       "forums.woot.com-topic-2742033",
