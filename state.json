@@ -4057,7 +4057,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "last_expiry_check": 1797436167,
   "meh": {
@@ -4310,8 +4310,6 @@
       "ciana-military-tactical-backpack-xcn"
     ],
     "slickdeals": [
-      "20541201",
-      "20541207",
       "20541237",
       "20541234",
       "20541231",
@@ -4909,7 +4907,9 @@
       "20529354",
       "20506059",
       "20543187",
-      "20543169"
+      "20543169",
+      "20285388",
+      "20543190"
     ],
     "woot": [
       "forums.woot.com-topic-2742026",
