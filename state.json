@@ -3756,6 +3756,14 @@
       "site": "slickdeals",
       "title": "Final Fantasy VII Remake Intergrade (Nintendo Switch 2) $19.93 + Free Shipping w/ Walmart+ or on $35+",
       "url": "https://slickdeals.net/f/20541327-final-fantasy-vii-remake-intergrade-nintendo-switch-2-19-93-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20541339",
+      "sent": 1797413620,
+      "seq": "toy-f48851c89da9a953",
+      "site": "slickdeals",
+      "title": "233-Pc LEGO Minecraft Chicken Farm (21585) $15.95 + Free Shipping w/ Prime or on orders over $35",
+      "url": "https://slickdeals.net/f/20541339-233-pc-lego-minecraft-chicken-farm-21585-15-95-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3763,7 +3771,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797412415,
+  "last_expiry_check": 1797413620,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4012,9 +4020,6 @@
       "2-pack-locknlock-everyday-10-piece-square-food-storage-set-fdw"
     ],
     "slickdeals": [
-      "20539203",
-      "20535786",
-      "20539209",
       "20539215",
       "20526810",
       "20523411",
@@ -4611,7 +4616,10 @@
       "20541327",
       "20511759",
       "20541333",
-      "20541330"
+      "20541330",
+      "20507397",
+      "20541339",
+      "20541336"
     ],
     "woot": [
       "forums.woot.com-topic-2742033",
