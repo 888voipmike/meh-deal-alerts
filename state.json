@@ -4194,7 +4194,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797448620,
+  "last_expiry_check": 1797449895,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4449,11 +4449,6 @@
       "thule-paramount-26l-hybrid-pannier-backpack-zlx"
     ],
     "slickdeals": [
-      "20542584",
-      "20542581",
-      "20542578",
-      "20542596",
-      "20542593",
       "20542590",
       "20467608",
       "20539740",
@@ -5048,10 +5043,14 @@
       "20544438",
       "20538585",
       "20544456",
-      "20544459"
+      "20544459",
+      "20542587",
+      "20544477",
+      "20544474",
+      "20544468",
+      "20544465"
     ],
     "woot": [
-      "forums.woot.com-topic-2742189",
       "forums.woot.com-topic-2742188",
       "forums.woot.com-topic-2742187",
       "forums.woot.com-topic-2742186",
@@ -5650,7 +5649,8 @@
       "forums.woot.com-topic-2747787",
       "forums.woot.com-topic-2747786",
       "forums.woot.com-topic-2747791",
-      "forums.woot.com-topic-2747792"
+      "forums.woot.com-topic-2747792",
+      "forums.woot.com-topic-2747793"
     ]
   }
 }
