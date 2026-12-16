@@ -344,14 +344,6 @@
       "url": "https://slickdeals.net/f/20514513-lego-creator-3-in-1-fierce-dinosaur-kids-toy-283-pcs-31379-16?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20514537",
-      "sent": 1796984772,
-      "seq": "toy-e4169687794b7ff0",
-      "site": "slickdeals",
-      "title": "LEGO - Baby Elephant in the Sky, 402 Pcs, 40814 $21",
-      "url": "https://slickdeals.net/f/20514537-lego-baby-elephant-in-the-sky-402-pcs-40814-21?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20514558",
       "sent": 1796985270,
       "seq": "toy-9f3f5d53709a73d8",
@@ -3374,14 +3366,6 @@
       "url": "https://slickdeals.net/f/20513733-lego-creator-3-in-1-floral-decor-perfume-bottle-31383-24?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20514537",
-      "sent": 1797385384,
-      "seq": "toy-e4169687794b7ff0",
-      "site": "slickdeals",
-      "title": "LEGO - Baby Elephant in the Sky, 402 Pcs, 40814 $21",
-      "url": "https://slickdeals.net/f/20514537-lego-baby-elephant-in-the-sky-402-pcs-40814-21?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20534799",
       "sent": 1797386731,
       "seq": "toy-d4767f5ea6d23cef",
@@ -3452,6 +3436,14 @@
       "site": "slickdeals",
       "title": "$47.95: $9.50 Walmart Cash + LEGO Botanicals Artificial Wildflower Bouquet - 10313",
       "url": "https://slickdeals.net/f/20539911-47-95-9-50-walmart-cash-lego-botanicals-artificial-wildflower-bouquet-10313?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20539968",
+      "sent": 1797388790,
+      "seq": "toy-7baaedde58f8f4c5",
+      "site": "slickdeals",
+      "title": "$21.59 get $4.25 Walmart Cash LEGO Speed Champions Bugatti Centodieci Hyper Sports Car Toy - Model Kit & Pretend Play To",
+      "url": "https://slickdeals.net/f/20539968-21-59-get-4-25-walmart-cash-lego-speed-champions-bugatti-centodieci-hyper-sports-car-toy-model-kit-pretend-play-toy-for-boys-girls-ages-9?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3459,7 +3451,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797387473,
+  "last_expiry_check": 1797388791,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3706,9 +3698,6 @@
       "lifeware-ultra-slim-1080p-dash-cam-w-2-4-screen-47"
     ],
     "slickdeals": [
-      "20533911",
-      "20537991",
-      "20537985",
       "20513022",
       "20535984",
       "20538003",
@@ -4305,7 +4294,10 @@
       "20539947",
       "20533779",
       "20539965",
-      "20539959"
+      "20539959",
+      "20539971",
+      "20539968",
+      "20539962"
     ],
     "woot": [
       "forums.woot.com-topic-2741532",
