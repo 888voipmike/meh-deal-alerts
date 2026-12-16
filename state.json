@@ -3324,6 +3324,22 @@
       "site": "slickdeals",
       "title": "PAW Patrol: The Dino Movie Megasaurus 18\" Dino Vehicle w/ 2.5-Ft Inflatable Dinosaur & Rocky Figure: $37.49 + Free Shipp",
       "url": "https://slickdeals.net/f/20524980-paw-patrol-the-dino-movie-megasaurus-18-dino-vehicle-w-2-5-ft-inflatable-dinosaur-rocky-figure-37-49-free-shipping-42-off?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20539596",
+      "sent": 1797383673,
+      "seq": "toy-9ea9d771a797ddb3",
+      "site": "slickdeals",
+      "title": "Just Dance 2027: Decades of Hits - Limited Edition - Nintendo Switch Code In Box $14.99 @Amazon",
+      "url": "https://slickdeals.net/f/20539596-just-dance-2027-decades-of-hits-limited-edition-nintendo-switch-code-in-box-14-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20539587",
+      "sent": 1797383673,
+      "seq": "toy-15389791c26d61bb",
+      "site": "slickdeals",
+      "title": "Melissa & Doug 2-Pack Magnetic Wooden Puzzle Game Set (Fishing & Bug Catching) $15.29 + Free Shipping w/ Prime or on $35",
+      "url": "https://slickdeals.net/f/20539587-melissa-doug-2-pack-magnetic-wooden-puzzle-game-set-fishing-bug-catching-15-29-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3331,7 +3347,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797382379,
+  "last_expiry_check": 1797383673,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3577,11 +3593,6 @@
       "smithsonian-by-odyssey-toys-triceratops-dino-robot-interactive-stem-building-kit-max"
     ],
     "slickdeals": [
-      "20537640",
-      "20537637",
-      "20537622",
-      "20537619",
-      "20537613",
       "20537610",
       "20537607",
       "20533287",
@@ -4176,7 +4187,12 @@
       "20539575",
       "20539572",
       "20539569",
-      "20539566"
+      "20539566",
+      "20537211",
+      "20539596",
+      "20539593",
+      "20539590",
+      "20539587"
     ],
     "woot": [
       "forums.woot.com-topic-2741532",
