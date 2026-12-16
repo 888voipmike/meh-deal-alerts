@@ -4276,6 +4276,14 @@
       "site": "slickdeals",
       "title": "Spyro Reignited Trilogy, Activision, Nintendo Switch [Physical] - $17.97",
       "url": "https://slickdeals.net/f/20544840-spyro-reignited-trilogy-activision-nintendo-switch-physical-17-97?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20544873",
+      "sent": 1797456114,
+      "seq": "toy-5b99b3953efae9df",
+      "site": "slickdeals",
+      "title": "Bluey's Happy Snaps - Nintendo Switch/Switch 2, PS5, Xbox Series X - $19.99 + Free Shipping",
+      "url": "https://slickdeals.net/f/20544873-bluey-s-happy-snaps-nintendo-switch-switch-2-ps5-xbox-series-x-19-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4538,8 +4546,6 @@
       "thule-paramount-26l-hybrid-pannier-backpack-zlx"
     ],
     "slickdeals": [
-      "20543031",
-      "20543049",
       "20543046",
       "20516001",
       "20536464",
@@ -5137,7 +5143,9 @@
       "20544864",
       "20544855",
       "20544852",
-      "20544870"
+      "20544870",
+      "20544876",
+      "20544873"
     ],
     "woot": [
       "forums.woot.com-topic-2742972",
