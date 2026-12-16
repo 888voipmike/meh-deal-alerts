@@ -3348,6 +3348,22 @@
       "site": "slickdeals",
       "title": "Amazon Prime: Nintendo Switch 2 + Nintendo Switch Sports Resort Bundle $479 @Amazon",
       "url": "https://slickdeals.net/f/20539632-amazon-prime-nintendo-switch-2-nintendo-switch-sports-resort-bundle-479-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20522892",
+      "sent": 1797384950,
+      "seq": "toy-7a6c175b90a14c10",
+      "site": "slickdeals",
+      "title": "$24.99* | Final Fantasy Tactics: The Ivalice Chronicles (Nintendo Switch) at Amazon",
+      "url": "https://slickdeals.net/f/20522892-24-99-final-fantasy-tactics-the-ivalice-chronicles-nintendo-switch-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20539719",
+      "sent": 1797384950,
+      "seq": "toy-6b32a072c5bbd2ca",
+      "site": "slickdeals",
+      "title": "Spider-Man: Brand New Day - 4K + Digital $28.99 Amazon.com",
+      "url": "https://slickdeals.net/f/20539719-spider-man-brand-new-day-4k-digital-28-99-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3355,7 +3371,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797383673,
+  "last_expiry_check": 1797384951,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3601,11 +3617,6 @@
       "smithsonian-by-odyssey-toys-triceratops-dino-robot-interactive-stem-building-kit-max"
     ],
     "slickdeals": [
-      "20537805",
-      "20537796",
-      "20537793",
-      "20537790",
-      "20537787",
       "20537784",
       "20537781",
       "20537778",
@@ -4200,7 +4211,12 @@
       "20539713",
       "20539710",
       "20539698",
-      "20539695"
+      "20539695",
+      "20537040",
+      "20519646",
+      "20522892",
+      "20539722",
+      "20539719"
     ],
     "woot": [
       "forums.woot.com-topic-2741532",
