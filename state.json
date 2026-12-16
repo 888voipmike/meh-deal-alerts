@@ -2949,15 +2949,6 @@
       "url": "https://slickdeals.net/f/20537355-star-wars-men-s-the-mandalorian-mando-landscape-button-up-shirt-small-2xl-5-30-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "forums.woot.com-topic-2746610",
-      "offer_url": "https://sellout.woot.com/offers/mountalk-3-wheel-led-kids-scooter",
-      "sent": 1797357706,
-      "seq": "toy-844d748e5e134511",
-      "site": "woot",
-      "title": "MOUNTALK 3-Wheel LED Kids Scooter",
-      "url": "https://forums.woot.com/t/mountalk-3-wheel-led-kids-scooter/2746610"
-    },
-    {
       "id": "20537493",
       "sent": 1797357954,
       "seq": "toy-982f0b36f09b5cdd",
@@ -4155,7 +4146,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797444868,
+  "last_expiry_check": 1797446094,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4410,10 +4401,6 @@
       "thule-paramount-26l-hybrid-pannier-backpack-zlx"
     ],
     "slickdeals": [
-      "20533590",
-      "20523033",
-      "20504193",
-      "20542224",
       "20542221",
       "20542218",
       "20537589",
@@ -5009,7 +4996,11 @@
       "20540820",
       "20544129",
       "20541882",
-      "20535378"
+      "20535378",
+      "20527875",
+      "20544147",
+      "20544144",
+      "20544141"
     ],
     "woot": [
       "forums.woot.com-topic-2742191",
