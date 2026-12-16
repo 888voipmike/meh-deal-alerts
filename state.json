@@ -3996,6 +3996,14 @@
       "site": "slickdeals",
       "title": "$6.27: LEGO\u00ae Icons El Dorado Puzzle, 1000 Pieces | 26.75 x 19.75-inch at Amazon",
       "url": "https://slickdeals.net/f/20542485-6-27-lego-icons-el-dorado-puzzle-1000-pieces-26-75-x-19-75-inch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20542503",
+      "sent": 1797431100,
+      "seq": "toy-5d4bdcb7324aa1e7",
+      "site": "slickdeals",
+      "title": "$6.36: LEGO\u00ae Ideas Italian Riviera Puzzle, 1000 Pieces | 1000 Pieces, 26.75 x 19.75-inch at Amazon",
+      "url": "https://slickdeals.net/f/20542503-6-36-lego-ideas-italian-riviera-puzzle-1000-pieces-1000-pieces-26-75-x-19-75-inch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4003,7 +4011,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797429881,
+  "last_expiry_check": 1797431100,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4252,9 +4260,6 @@
       "2-pack-locknlock-everyday-10-piece-square-food-storage-set-fdw"
     ],
     "slickdeals": [
-      "20538198",
-      "20524953",
-      "20518752",
       "20540394",
       "20540391",
       "20540388",
@@ -4851,7 +4856,10 @@
       "20542494",
       "20542491",
       "20542488",
-      "20542485"
+      "20542485",
+      "20542503",
+      "20542500",
+      "20542497"
     ],
     "woot": [
       "forums.woot.com-topic-2742032",
