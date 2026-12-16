@@ -3660,6 +3660,22 @@
       "site": "slickdeals",
       "title": "Star Wars The Vintage Collection Shaak Ti $8.69",
       "url": "https://slickdeals.net/f/20541150-star-wars-the-vintage-collection-shaak-ti-8-69?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20531370",
+      "sent": 1797409268,
+      "seq": "toy-4a4206deb546c15f",
+      "site": "slickdeals",
+      "title": "Nintendo Switch/Switch 2 Digital Games: Keep Driving $12.60, Kingdom Two Crowns $2 & Many More",
+      "url": "https://slickdeals.net/f/20531370-nintendo-eshop-kingdom-two-crowns-2-keep-driving-12-59-sword-of-the-sea-20-more?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20541159",
+      "sent": 1797409268,
+      "seq": "toy-59339aa382f3199e",
+      "site": "slickdeals",
+      "title": "Star Wars The Black Series Credit Collection Ahsoka Tano Action Figure (Target Exclusive) $11.51",
+      "url": "https://slickdeals.net/f/20541159-star-wars-the-black-series-credit-collection-ahsoka-tano-action-figure-target-exclusive-11-51?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3916,11 +3932,6 @@
       "2-pack-locknlock-everyday-10-piece-square-food-storage-set-fdw"
     ],
     "slickdeals": [
-      "20535444",
-      "20535744",
-      "20535915",
-      "20535807",
-      "20535777",
       "20539068",
       "20539065",
       "20539059",
@@ -4515,7 +4526,12 @@
       "20537451",
       "20541156",
       "20541153",
-      "20541150"
+      "20541150",
+      "20531370",
+      "20541168",
+      "20541165",
+      "20541162",
+      "20541159"
     ],
     "woot": [
       "forums.woot.com-topic-2742033",
