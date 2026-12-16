@@ -3859,7 +3859,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797421191,
+  "last_expiry_check": 1797422510,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4108,8 +4108,6 @@
       "2-pack-locknlock-everyday-10-piece-square-food-storage-set-fdw"
     ],
     "slickdeals": [
-      "20539722",
-      "20539719",
       "20535732",
       "20535930",
       "20536617",
@@ -4707,7 +4705,9 @@
       "20532093",
       "20504427",
       "20541831",
-      "20541825"
+      "20541825",
+      "20541837",
+      "20541834"
     ],
     "woot": [
       "forums.woot.com-topic-2742032",
