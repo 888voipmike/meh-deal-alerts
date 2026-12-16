@@ -3262,14 +3262,6 @@
       "url": "https://slickdeals.net/f/20537166-lego-star-wars-at-st-attack-on-endor-building-set-75424-29-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20539230",
-      "sent": 1797378491,
-      "seq": "toy-4c702fac24bccefc",
-      "site": "slickdeals",
-      "title": "Star Fox (Nintendo Switch 2 Digital Code) - $42.99 @ Amazon",
-      "url": "https://slickdeals.net/f/20539230-star-fox-nintendo-switch-2-digital-code-42-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20539248",
       "sent": 1797378919,
       "seq": "toy-aace677b3c15ad78",
@@ -3475,7 +3467,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797394872,
+  "last_expiry_check": 1797396079,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3722,8 +3714,6 @@
       "lifeware-ultra-slim-1080p-dash-cam-w-2-4-screen-47"
     ],
     "slickdeals": [
-      "20538327",
-      "20538324",
       "20538321",
       "20513745",
       "20538351",
@@ -4321,7 +4311,9 @@
       "20540343",
       "20540367",
       "20540364",
-      "20540358"
+      "20540358",
+      "20540376",
+      "20540373"
     ],
     "woot": [
       "forums.woot.com-topic-2741532",
