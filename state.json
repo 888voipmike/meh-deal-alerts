@@ -3686,14 +3686,6 @@
       "url": "https://slickdeals.net/f/20541192-208-piece-lego-super-mario-adventures-with-interactive-lego-peach-starter-course-35-98-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541204",
-      "sent": 1797409763,
-      "seq": "toy-42bacb2775c5774f",
-      "site": "slickdeals",
-      "title": "Star Wars Darth Vader Voice Changer Mask $23.99",
-      "url": "https://slickdeals.net/f/20541204-star-wars-darth-vader-voice-changer-mask-23-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541216",
       "sent": 1797410369,
       "seq": "toy-8be7c3469bca9a2f",
@@ -3732,14 +3724,6 @@
       "site": "slickdeals",
       "title": "233-Pc LEGO Minecraft Chicken Farm (21585) $15.95 + Free Shipping w/ Prime or on orders over $35",
       "url": "https://slickdeals.net/f/20541339-233-pc-lego-minecraft-chicken-farm-21585-15-95-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20541357",
-      "sent": 1797414065,
-      "seq": "toy-ab2b38efa146b5f0",
-      "site": "slickdeals",
-      "title": "24-Page Melissa & Doug Paint With Water Coloring Book $4.19",
-      "url": "https://slickdeals.net/f/20541357-24-page-melissa-doug-paint-with-water-coloring-book-4-19?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20537166",
@@ -3852,14 +3836,6 @@
       "site": "slickdeals",
       "title": "Melissa & Doug Wooden Vending Machine Play Set",
       "url": "https://slickdeals.net/f/20542038-melissa-doug-wooden-vending-machine-play-set?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20542044",
-      "sent": 1797426731,
-      "seq": "toy-6c590fead4b2d742",
-      "site": "slickdeals",
-      "title": "Lego One Piece Garp's Marine Battleship 75646 1,705-Piece Building Set $107.99",
-      "url": "https://slickdeals.net/f/20542044-lego-one-piece-garp-s-marine-battleship-75646-1-705-piece-building-set-107-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20542092",
@@ -4078,12 +4054,12 @@
       "url": "https://slickdeals.net/f/20543322-eshop-astroneer-nintendo-switch-digital-2-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541204",
-      "sent": 1797439184,
-      "seq": "toy-42bacb2775c5774f",
+      "id": "20543496",
+      "sent": 1797439925,
+      "seq": "toy-9a69079ecc020e71",
       "site": "slickdeals",
-      "title": "Star Wars Darth Vader Voice Changer Mask $23.99",
-      "url": "https://slickdeals.net/f/20541204-star-wars-darth-vader-voice-changer-mask-23-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+      "title": "[Today Only] Macy's: Up to 70% Off Toys: Hot Wheels, Lego & More: Hot Wheels Formula 1 Grid Start Track Set $8.09 + Free",
+      "url": "https://slickdeals.net/f/20543496-today-only-macy-s-up-to-70-off-toys-hot-wheels-lego-more-hot-wheels-formula-1-grid-start-track-set-8-09-free-shipping-39?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4091,7 +4067,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797438679,
+  "last_expiry_check": 1797439928,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4344,8 +4320,6 @@
       "latoua-mille-multi-layer-superpower-led-skin-care-device-collagen-serum-zdg"
     ],
     "slickdeals": [
-      "20531739",
-      "20539314",
       "20539317",
       "20541528",
       "20541522",
@@ -4943,7 +4917,9 @@
       "20543484",
       "20543478",
       "20543475",
-      "20543472"
+      "20543472",
+      "20543499",
+      "20543496"
     ],
     "woot": [
       "forums.woot.com-topic-2742026",
