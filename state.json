@@ -4060,6 +4060,14 @@
       "site": "slickdeals",
       "title": "Pokemon 18\" Sleeping Espeon Plush Toy - $19.99",
       "url": "https://slickdeals.net/f/20543676-pokemon-18-sleeping-espeon-plush-toy-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20543724",
+      "sent": 1797443129,
+      "seq": "toy-d504eac7cbeb98bc",
+      "site": "slickdeals",
+      "title": "Hello Kitty Party Land Day 1 Edition - Nintendo Switch 2 - $29.99",
+      "url": "https://slickdeals.net/f/20543724-hello-kitty-party-land-day-1-edition-nintendo-switch-2-29-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4322,8 +4330,6 @@
       "thule-paramount-26l-hybrid-pannier-backpack-zlx"
     ],
     "slickdeals": [
-      "20521479",
-      "20541795",
       "20541792",
       "20541789",
       "20504577",
@@ -4921,7 +4927,9 @@
       "20543688",
       "20543679",
       "20543676",
-      "20543721"
+      "20543721",
+      "20543727",
+      "20543724"
     ],
     "woot": [
       "forums.woot.com-topic-2742056",
