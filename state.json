@@ -3483,13 +3483,13 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797396079,
+  "last_expiry_check": 1797397281,
   "meh": {
-    "last_change_utc": "2026-12-15T05:02:20+00:00",
-    "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
-    "last_price": "$20",
-    "last_title": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20",
-    "seq": "meh-97752c79c5617e00",
+    "last_change_utc": "2026-12-16T05:01:19+00:00",
+    "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
+    "last_price": "$39.99",
+    "last_title": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99",
+    "seq": "meh-24b8219c4a09c9c6",
     "source": "rss"
   },
   "seen": {
@@ -3727,13 +3727,11 @@
       "24-pack-bubs-banana-toffee-swedish-candy-nai",
       "roborock-qx-revo-robot-vacuum-with-mop-with-multifunctional-dock-refurbished",
       "smithsonian-by-odyssey-toys-triceratops-dino-robot-interactive-stem-building-kit-max",
-      "lifeware-ultra-slim-1080p-dash-cam-w-2-4-screen-47"
+      "lifeware-ultra-slim-1080p-dash-cam-w-2-4-screen-47",
+      "6-pack-kosmos-bbq-sauce-wing-dust-dry-rub-cah",
+      "2-pack-locknlock-everyday-10-piece-square-food-storage-set-fdw"
     ],
     "slickdeals": [
-      "20538411",
-      "20538408",
-      "20538402",
-      "20523519",
       "20536419",
       "20538468",
       "20538465",
@@ -4329,7 +4327,11 @@
       "20540430",
       "20540439",
       "20540436",
-      "20540433"
+      "20540433",
+      "20536860",
+      "20514822",
+      "20540445",
+      "20540442"
     ],
     "woot": [
       "forums.woot.com-topic-2741532",
