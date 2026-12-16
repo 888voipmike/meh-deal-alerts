@@ -4041,7 +4041,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
   "last_expiry_check": 1797433599,
   "meh": {
@@ -4292,11 +4292,6 @@
       "2-pack-locknlock-everyday-10-piece-square-food-storage-set-fdw"
     ],
     "slickdeals": [
-      "20540790",
-      "20540787",
-      "20533671",
-      "20540799",
-      "20506947",
       "20537886",
       "20538324",
       "20540832",
@@ -4891,7 +4886,12 @@
       "20542809",
       "20542803",
       "20542806",
-      "20542788"
+      "20542788",
+      "20542830",
+      "20542824",
+      "20542821",
+      "20542818",
+      "20542815"
     ],
     "woot": [
       "forums.woot.com-topic-2742027",
