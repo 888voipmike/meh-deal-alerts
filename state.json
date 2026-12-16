@@ -4211,6 +4211,14 @@
       "site": "slickdeals",
       "title": "LEGO Pok\u00e9mon SMART Play: Mewtwo\u2019s Lab Break - 72163 $56",
       "url": "https://slickdeals.net/f/20544558-lego-pok-mon-smart-play-mewtwo-s-lab-break-72163-56?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20544564",
+      "sent": 1797451197,
+      "seq": "toy-cff35901c9cbf223",
+      "site": "slickdeals",
+      "title": "STAR WARS: Galactic Racer (PCDD/Steam) Deluxe $45.79 | Standard $31.39",
+      "url": "https://slickdeals.net/f/20544564-star-wars-galactic-racer-pcdd-steam-deluxe-45-79-standard-31-39?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4218,7 +4226,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797449895,
+  "last_expiry_check": 1797451197,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4473,9 +4481,6 @@
       "thule-paramount-26l-hybrid-pannier-backpack-zlx"
     ],
     "slickdeals": [
-      "20542662",
-      "20540664",
-      "20537805",
       "20522040",
       "20517357",
       "20542677",
@@ -5072,7 +5077,10 @@
       "20544558",
       "20544555",
       "20544552",
-      "20544549"
+      "20544549",
+      "20542665",
+      "20544564",
+      "20544561"
     ],
     "woot": [
       "forums.woot.com-topic-2742188",
