@@ -2733,14 +2733,6 @@
       "url": "https://slickdeals.net/f/20535186-best-buy-golden-tee-arcade-classics-nintendo-switch-or-ps5-9-99-free-store-pickup?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20535207",
-      "sent": 1797331886,
-      "seq": "toy-f81a5c57435fe1ff",
-      "site": "slickdeals",
-      "title": "24-Page Melissa & Doug Sticker Wow! Activity Pad and Sticker Stamper $5.09 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20535207-24-page-melissa-doug-sticker-wow-activity-pad-and-sticker-stamper-5-09-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20525841",
       "sent": 1797335324,
       "seq": "toy-675128fea1a795ad",
@@ -4076,14 +4068,30 @@
       "site": "slickdeals",
       "title": "513-Piece LEGO Animal Crossing Timmy & Tommy's Fun Day Out $47.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20543772-513-piece-lego-animal-crossing-timmy-tommy-s-fun-day-out-47-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20541702",
+      "sent": 1797443623,
+      "seq": "toy-528b9fc0ebea9bae",
+      "site": "slickdeals",
+      "title": "Citizen Men's Eco-Drive Marvel X-Men 42.3mm Stainless Steel Watch (AW5007-17W) $261.83 + Free Shipping",
+      "url": "https://slickdeals.net/f/20541702-citizen-men-s-eco-drive-marvel-x-men-42-3mm-stainless-steel-watch-aw5007-17w-261-83-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20543796",
+      "sent": 1797443623,
+      "seq": "toy-262b107eb28d23e2",
+      "site": "slickdeals",
+      "title": "$4.25 WM CASH+ LEGO Speed Champions Visa Cash App RB VCARB 01 F1 Race Car - 77246 $21.57",
+      "url": "https://slickdeals.net/f/20543796-4-25-wm-cash-lego-speed-champions-visa-cash-app-rb-vcarb-01-f1-race-car-77246-21-57?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
-  "last_expiry_check": 1797442395,
+  "last_expiry_check": 1797443624,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4338,15 +4346,6 @@
       "thule-paramount-26l-hybrid-pannier-backpack-zlx"
     ],
     "slickdeals": [
-      "20541804",
-      "20541801",
-      "20537928",
-      "20541822",
-      "20541819",
-      "20541816",
-      "20532093",
-      "20504427",
-      "20541831",
       "20541825",
       "20541837",
       "20541834",
@@ -4937,7 +4936,16 @@
       "20543763",
       "20543730",
       "20543772",
-      "20543766"
+      "20543766",
+      "20541732",
+      "20541702",
+      "20515611",
+      "20541759",
+      "20543799",
+      "20543796",
+      "20543793",
+      "20543790",
+      "20543787"
     ],
     "woot": [
       "forums.woot.com-topic-2742194",
