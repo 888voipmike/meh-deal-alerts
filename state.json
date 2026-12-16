@@ -3572,6 +3572,14 @@
       "site": "slickdeals",
       "title": "Star Wars The Black Series Rotta the Hutt Action Figure or Star Wars Anakin Evolution 5'' Vehicle and 4 Figure $35.99",
       "url": "https://slickdeals.net/f/20541063-star-wars-the-black-series-rotta-the-hutt-action-figure-or-star-wars-anakin-evolution-5-vehicle-and-4-figure-35-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20541108",
+      "sent": 1797408593,
+      "seq": "toy-37ab30bcede56bb6",
+      "site": "slickdeals",
+      "title": "Star Wars 2.5\" Metalfigs Mini Figure or Star Wars Grogu Snack Attack 1.5\" Mystery Figure $2.69+",
+      "url": "https://slickdeals.net/f/20541108-star-wars-2-5-metalfigs-mini-figure-or-star-wars-grogu-snack-attack-1-5-mystery-figure-2-69?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3579,7 +3587,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797407336,
+  "last_expiry_check": 1797408594,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -3828,8 +3836,6 @@
       "2-pack-locknlock-everyday-10-piece-square-food-storage-set-fdw"
     ],
     "slickdeals": [
-      "20536686",
-      "20539005",
       "20539002",
       "20538999",
       "20536488",
@@ -4427,7 +4433,9 @@
       "20541060",
       "20541054",
       "20541051",
-      "20541048"
+      "20541048",
+      "20541108",
+      "20541102"
     ],
     "woot": [
       "forums.woot.com-topic-2742033",
