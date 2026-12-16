@@ -3412,6 +3412,22 @@
       "site": "slickdeals",
       "title": "$47.95 - $13 Walmart Cash + LEGO Disney Pixar Kevin & Dug - Up Movie Building Toy - 43290",
       "url": "https://slickdeals.net/f/20539872-47-95-13-walmart-cash-lego-disney-pixar-kevin-dug-up-movie-building-toy-43290?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20539887",
+      "sent": 1797387348,
+      "seq": "toy-4cd41c9ca2c346b7",
+      "site": "slickdeals",
+      "title": "$23.99: $6.50 Walmart Cash + LEGO ONE PIECE Dr. Hiriluk's Hideout Building Toy Set 75641",
+      "url": "https://slickdeals.net/f/20539887-23-99-6-50-walmart-cash-lego-one-piece-dr-hiriluk-s-hideout-building-toy-set-75641?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20539878",
+      "sent": 1797387348,
+      "seq": "toy-8d489dedb6938aef",
+      "site": "slickdeals",
+      "title": "$27.99: $8 Walmart Cash + LEGO Disney Moana Kakamora Building Toy Set with Kotu, 43293",
+      "url": "https://slickdeals.net/f/20539878-27-99-8-walmart-cash-lego-disney-moana-kakamora-building-toy-set-with-kotu-43293?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3666,11 +3682,6 @@
       "lifeware-ultra-slim-1080p-dash-cam-w-2-4-screen-47"
     ],
     "slickdeals": [
-      "20537934",
-      "20537931",
-      "20537928",
-      "20537925",
-      "20537922",
       "20537919",
       "20537916",
       "20537943",
@@ -4265,7 +4276,12 @@
       "20539854",
       "20539860",
       "20539872",
-      "20539863"
+      "20539863",
+      "20507919",
+      "20539887",
+      "20539884",
+      "20539881",
+      "20539878"
     ],
     "woot": [
       "forums.woot.com-topic-2741532",
