@@ -4117,14 +4117,6 @@
       "url": "https://slickdeals.net/f/20543949-11-wm-cash-lego-harry-potter-hogwarts-house-crest-76462-39-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20544087",
-      "sent": 1797445352,
-      "seq": "toy-082721d57e4314cb",
-      "site": "slickdeals",
-      "title": "LEGO Up-Scaled Santa Minifigure (40820) 761-Pieces: $30 @ Walmart",
-      "url": "https://slickdeals.net/f/20544087-lego-up-scaled-santa-minifigure-40820-761-pieces-30-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20544081",
       "sent": 1797445353,
       "seq": "toy-8b94722a3a3deaf4",
@@ -4284,6 +4276,22 @@
       "site": "slickdeals",
       "title": "Bluey's Happy Snaps - Nintendo Switch/Switch 2, PS5, Xbox Series X - $19.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20544873-bluey-s-happy-snaps-nintendo-switch-switch-2-ps5-xbox-series-x-19-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20540697",
+      "sent": 1797456363,
+      "seq": "toy-5da97d31d94db7dc",
+      "site": "slickdeals",
+      "title": "Sonic Frontiers Definitive Edition (Nintendo Switch 2, Game-Key Card) $20 + Free S&H",
+      "url": "https://slickdeals.net/f/20540697-sonic-frontiers-definitive-edition-nintendo-switch-2-19-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20544885",
+      "sent": 1797456363,
+      "seq": "toy-30efa7e4323ca759",
+      "site": "slickdeals",
+      "title": "eShop: LEGO CITY Undercover (Nintendo Switch Digital Download) $4.49",
+      "url": "https://slickdeals.net/f/20544885-eshop-lego-city-undercover-nintendo-switch-digital-download-4-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4291,7 +4299,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797455078,
+  "last_expiry_check": 1797456364,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4546,9 +4554,6 @@
       "thule-paramount-26l-hybrid-pannier-backpack-zlx"
     ],
     "slickdeals": [
-      "20536464",
-      "20538432",
-      "20522850",
       "20537238",
       "20543112",
       "20543109",
@@ -5145,7 +5150,10 @@
       "20544876",
       "20544873",
       "20544882",
-      "20544879"
+      "20544879",
+      "20540697",
+      "20540133",
+      "20544885"
     ],
     "woot": [
       "forums.woot.com-topic-2742972",
