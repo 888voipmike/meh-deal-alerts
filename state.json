@@ -4153,7 +4153,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "last_expiry_check": 1797444868,
   "meh": {
@@ -4410,8 +4410,6 @@
       "thule-paramount-26l-hybrid-pannier-backpack-zlx"
     ],
     "slickdeals": [
-      "20542140",
-      "20542137",
       "20542203",
       "20542200",
       "20542197",
@@ -5009,7 +5007,9 @@
       "20544024",
       "20512875",
       "20544021",
-      "20544018"
+      "20544018",
+      "20544105",
+      "20544099"
     ],
     "woot": [
       "forums.woot.com-topic-2742194",
