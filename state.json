@@ -4364,6 +4364,14 @@
       "site": "slickdeals",
       "title": "Sam's Club: 65-Piece LEGO DUPLO Brick Box Building Set $13.91 + Free S/H on $50+ for Plus Members",
       "url": "https://slickdeals.net/f/20545134-sam-s-club-65-piece-lego-duplo-brick-box-building-set-13-91-free-s-h-on-50-for-plus-members?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20545155",
+      "sent": 1797460165,
+      "seq": "toy-4c1830b9505e71e8",
+      "site": "slickdeals",
+      "title": "Mattel Brick Shop Hot Wheels Elite Series '15 Audi R8 LMS 820-Piece 1:16 Scale Building Set $35.99 + Free Shipping",
+      "url": "https://slickdeals.net/f/20545155-mattel-brick-shop-hot-wheels-elite-series-15-audi-r8-lms-820-piece-1-16-scale-building-set-35-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4371,7 +4379,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797458871,
+  "last_expiry_check": 1797460165,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4628,9 +4636,6 @@
       "kenneth-cole-faux-fur-trim-hooded-down-puffer-maxi-coat-24"
     ],
     "slickdeals": [
-      "20543307",
-      "20543301",
-      "20543298",
       "20543331",
       "20543328",
       "20543322",
@@ -5227,13 +5232,12 @@
       "20537709",
       "20534103",
       "20545149",
-      "20545137"
+      "20545137",
+      "20545158",
+      "20545155",
+      "20545152"
     ],
     "woot": [
-      "forums.woot.com-topic-2743009",
-      "forums.woot.com-topic-2743008",
-      "forums.woot.com-topic-2743007",
-      "forums.woot.com-topic-2743006",
       "forums.woot.com-topic-2743005",
       "forums.woot.com-topic-2743004",
       "forums.woot.com-topic-2743003",
@@ -5829,7 +5833,11 @@
       "forums.woot.com-topic-2748282",
       "forums.woot.com-topic-2748281",
       "forums.woot.com-topic-2748280",
-      "forums.woot.com-topic-2748310"
+      "forums.woot.com-topic-2748310",
+      "forums.woot.com-topic-2748314",
+      "forums.woot.com-topic-2748313",
+      "forums.woot.com-topic-2748312",
+      "forums.woot.com-topic-2748311"
     ]
   }
 }
