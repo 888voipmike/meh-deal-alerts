@@ -3404,6 +3404,14 @@
       "site": "slickdeals",
       "title": "$39.97 - $10 Walmart Cash + LEGO ONE PIECE Tony Tony Chopper - 75643",
       "url": "https://slickdeals.net/f/20539854-39-97-10-walmart-cash-lego-one-piece-tony-tony-chopper-75643?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20539872",
+      "sent": 1797387224,
+      "seq": "toy-328e48e93ee01a9a",
+      "site": "slickdeals",
+      "title": "$47.95 - $13 Walmart Cash + LEGO Disney Pixar Kevin & Dug - Up Movie Building Toy - 43290",
+      "url": "https://slickdeals.net/f/20539872-47-95-13-walmart-cash-lego-disney-pixar-kevin-dug-up-movie-building-toy-43290?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3658,8 +3666,6 @@
       "lifeware-ultra-slim-1080p-dash-cam-w-2-4-screen-47"
     ],
     "slickdeals": [
-      "20537913",
-      "20514312",
       "20537934",
       "20537931",
       "20537928",
@@ -4257,7 +4263,9 @@
       "20539836",
       "20539857",
       "20539854",
-      "20539860"
+      "20539860",
+      "20539872",
+      "20539863"
     ],
     "woot": [
       "forums.woot.com-topic-2741532",
