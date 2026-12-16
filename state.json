@@ -3878,14 +3878,6 @@
       "url": "https://slickdeals.net/f/20542092-8-99-lego-cherry-blossoms-building-toys-430-pieces-40725-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20542104",
-      "sent": 1797427226,
-      "seq": "toy-8ba3e6a2e3a6612b",
-      "site": "slickdeals",
-      "title": "Hot Wheels Sprint Race Circuit Track Set with 3 Toy Cars $13.49 w/ Prime s/h",
-      "url": "https://slickdeals.net/f/20542104-hot-wheels-sprint-race-circuit-track-set-with-3-toy-cars-13-49-w-prime-s-h?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542149",
       "sent": 1797427833,
       "seq": "toy-7fb3d76ac9041d10",
@@ -4059,7 +4051,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797434872,
+  "last_expiry_check": 1797436167,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4310,8 +4302,6 @@
       "ciana-military-tactical-backpack-xcn"
     ],
     "slickdeals": [
-      "20541096",
-      "20541084",
       "20541081",
       "20541075",
       "20541072",
@@ -4909,7 +4899,9 @@
       "20543043",
       "20543040",
       "20543037",
-      "20543031"
+      "20543031",
+      "20543049",
+      "20543046"
     ],
     "woot": [
       "forums.woot.com-topic-2742026",
