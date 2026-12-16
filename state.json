@@ -4323,7 +4323,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797456364,
+  "last_expiry_check": 1797457567,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4580,9 +4580,6 @@
       "kenneth-cole-faux-fur-trim-hooded-down-puffer-maxi-coat-24"
     ],
     "slickdeals": [
-      "20543121",
-      "20543118",
-      "20543115",
       "20512878",
       "20541153",
       "20543151",
@@ -5179,25 +5176,12 @@
       "20527545",
       "20544951",
       "20541060",
-      "20544966"
+      "20544966",
+      "20544975",
+      "20544972",
+      "20544963"
     ],
     "woot": [
-      "forums.woot.com-topic-2742972",
-      "forums.woot.com-topic-2742971",
-      "forums.woot.com-topic-2742970",
-      "forums.woot.com-topic-2742969",
-      "forums.woot.com-topic-2742968",
-      "forums.woot.com-topic-2742967",
-      "forums.woot.com-topic-2742966",
-      "forums.woot.com-topic-2742965",
-      "forums.woot.com-topic-2742964",
-      "forums.woot.com-topic-2742963",
-      "forums.woot.com-topic-2742962",
-      "forums.woot.com-topic-2742961",
-      "forums.woot.com-topic-2742960",
-      "forums.woot.com-topic-2742959",
-      "forums.woot.com-topic-2742958",
-      "forums.woot.com-topic-2742957",
       "forums.woot.com-topic-2742956",
       "forums.woot.com-topic-2742955",
       "forums.woot.com-topic-2742954",
@@ -5781,7 +5765,23 @@
       "forums.woot.com-topic-2748218",
       "forums.woot.com-topic-2748217",
       "forums.woot.com-topic-2748216",
-      "forums.woot.com-topic-2748213"
+      "forums.woot.com-topic-2748213",
+      "forums.woot.com-topic-2748257",
+      "forums.woot.com-topic-2748256",
+      "forums.woot.com-topic-2748255",
+      "forums.woot.com-topic-2748254",
+      "forums.woot.com-topic-2748253",
+      "forums.woot.com-topic-2748252",
+      "forums.woot.com-topic-2748251",
+      "forums.woot.com-topic-2748250",
+      "forums.woot.com-topic-2748249",
+      "forums.woot.com-topic-2748248",
+      "forums.woot.com-topic-2748247",
+      "forums.woot.com-topic-2748246",
+      "forums.woot.com-topic-2748245",
+      "forums.woot.com-topic-2748244",
+      "forums.woot.com-topic-2748243",
+      "forums.woot.com-topic-2748242"
     ]
   }
 }
