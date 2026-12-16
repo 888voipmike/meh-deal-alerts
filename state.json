@@ -448,14 +448,6 @@
       "url": "https://slickdeals.net/f/20497485-vecukty-remote-control-car-rc-drift-stunt-car-with-gesture-watch-dual-mist-spray-led-wheel-lights-360-spins-usb-c-rechargeable-gift-for-kids?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20516637",
-      "sent": 1797007826,
-      "seq": "toy-5967604d9c3bd6ad",
-      "site": "slickdeals",
-      "title": "LEGO Technic Batmobile Tumbler - 42239 $145",
-      "url": "https://slickdeals.net/f/20516637-lego-technic-batmobile-tumbler-42239-145?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20514486",
       "sent": 1797008075,
       "seq": "toy-0e9df06eb18dd679",
@@ -590,14 +582,6 @@
       "site": "slickdeals",
       "title": "342-pc LEGO Christmas Stocking Hanging Decoration (40958) $17.50 + Store Pick Up",
       "url": "https://slickdeals.net/f/20516571-342-piece-lego-christmas-stocking-17-49-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20516637",
-      "sent": 1797031908,
-      "seq": "toy-5967604d9c3bd6ad",
-      "site": "slickdeals",
-      "title": "719-Pc LEGO Technic Batmobile Tumbler Building Set (42239) $145 + Free S&H",
-      "url": "https://slickdeals.net/f/20516637-lego-technic-batman-batmobile-tumbler-42239-145?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "20518638",
@@ -911,14 +895,6 @@
       "site": "slickdeals",
       "title": "Nerf Super Soaker Hop & Chomp Shark Water Sprinkler Toy $2.51 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20522076-nerf-super-soaker-hop-chomp-shark-water-sprinkler-toy-2-51-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20510250",
-      "sent": 1797103121,
-      "seq": "toy-451eb181c74045c4",
-      "site": "slickdeals",
-      "title": "DX DA XIN Kids' T-Rex Dinosaur LED Headlamp w/ 4 Lighting Modes (Camouflage Blue) $9.99 + Free Shipping w/ Prime or on $",
-      "url": "https://slickdeals.net/f/20510250-dx-da-xin-kids-t-rex-dinosaur-led-headlamp-w-4-lighting-modes-camouflage-blue-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20522163",
@@ -3331,7 +3307,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797378491,
+  "last_expiry_check": 1797379785,
   "meh": {
     "last_change_utc": "2026-12-15T05:02:20+00:00",
     "last_key": "2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for $20|https://meh.com/deals/2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-aukey-magfusion-qi2-2-in-1-foldable-charger-fgr",
@@ -3576,7 +3552,6 @@
       "roborock-qx-revo-robot-vacuum-with-mop-with-multifunctional-dock-refurbished"
     ],
     "slickdeals": [
-      "20537352",
       "20537349",
       "20537379",
       "20529807",
@@ -4175,7 +4150,8 @@
       "20539296",
       "20516718",
       "20539308",
-      "20539305"
+      "20539305",
+      "20539311"
     ],
     "woot": [
       "forums.woot.com-topic-2741534",
