@@ -3428,6 +3428,22 @@
       "site": "slickdeals",
       "title": "$27.99: $8 Walmart Cash + LEGO Disney Moana Kakamora Building Toy Set with Kotu, 43293",
       "url": "https://slickdeals.net/f/20539878-27-99-8-walmart-cash-lego-disney-moana-kakamora-building-toy-set-with-kotu-43293?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20539902",
+      "sent": 1797387911,
+      "seq": "toy-cf073ae28b86b760",
+      "site": "slickdeals",
+      "title": "$39.96: $15 Walmart Cash + LEGO Pok\u00e9mon SMART Play: Drone Search for Mythical Mew - 72161",
+      "url": "https://slickdeals.net/f/20539902-39-96-15-walmart-cash-lego-pok-mon-smart-play-drone-search-for-mythical-mew-72161?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20539890",
+      "sent": 1797387911,
+      "seq": "toy-8f83818c81a47681",
+      "site": "slickdeals",
+      "title": "$71.96: $27 Walmart Cash + LEGO Pok\u00e9mon SMART Play: Cubone and Gengar\u2019s Spooky Showdown - 72166",
+      "url": "https://slickdeals.net/f/20539890-71-96-27-walmart-cash-lego-pok-mon-smart-play-cubone-and-gengar-s-spooky-showdown-72166?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3682,11 +3698,6 @@
       "lifeware-ultra-slim-1080p-dash-cam-w-2-4-screen-47"
     ],
     "slickdeals": [
-      "20537919",
-      "20537916",
-      "20537943",
-      "20537940",
-      "20523027",
       "20537949",
       "20537946",
       "20509344",
@@ -4281,7 +4292,12 @@
       "20539887",
       "20539884",
       "20539881",
-      "20539878"
+      "20539878",
+      "20532561",
+      "20539902",
+      "20539899",
+      "20539893",
+      "20539890"
     ],
     "woot": [
       "forums.woot.com-topic-2741532",
