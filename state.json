@@ -4222,6 +4222,7 @@
     },
     {
       "id": "forums.woot.com-topic-2748028",
+      "offer_url": "https://home.woot.com/offers/avengers-endgame-woven-tapestry-blanket-5",
       "sent": 1797451759,
       "seq": "toy-edc9bd2a1c5dfaa8",
       "site": "woot",
@@ -4250,7 +4251,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797451197,
+  "last_expiry_check": 1797452504,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4505,10 +4506,6 @@
       "thule-paramount-26l-hybrid-pannier-backpack-zlx"
     ],
     "slickdeals": [
-      "20542746",
-      "20542734",
-      "20542731",
-      "20542728",
       "20542725",
       "20542722",
       "20542719",
@@ -5104,7 +5101,11 @@
       "20544636",
       "20544633",
       "20544630",
-      "20544627"
+      "20544627",
+      "20544648",
+      "20544645",
+      "20544642",
+      "20544639"
     ],
     "woot": [
       "forums.woot.com-topic-2742269",
