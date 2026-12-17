@@ -4676,6 +4676,30 @@
       "site": "slickdeals",
       "title": "LEGO: City Undercover (Nintendo Switch Digital Download) $4.50",
       "url": "https://slickdeals.net/f/20544885-eshop-lego-city-undercover-nintendo-switch-digital-download-4-49?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20538132",
+      "sent": 1797496458,
+      "seq": "toy-60b4cec0bee0eede",
+      "site": "slickdeals",
+      "title": "LEGO: The Hobbit (PCDD/Steam Key) $1.70",
+      "url": "https://slickdeals.net/f/20538132-lego-the-hobbit-pc-steam-1-69?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20544840",
+      "sent": 1797496458,
+      "seq": "toy-22f0b052680bd2f5",
+      "site": "slickdeals",
+      "title": "Spyro Reignited Trilogy, Activision, Nintendo Switch [Physical] - $17.97",
+      "url": "https://slickdeals.net/f/20544840-spyro-reignited-trilogy-activision-nintendo-switch-physical-17-97?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20547084",
+      "sent": 1797496458,
+      "seq": "toy-2ba541b444f44251",
+      "site": "slickdeals",
+      "title": "Marvel Oversized Supersoft Plush Throw Blanket by The Big One - $13.49",
+      "url": "https://slickdeals.net/f/20547084-marvel-oversized-supersoft-plush-throw-blanket-by-the-big-one-13-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4952,15 +4976,6 @@
       "kodak-3000-piece-puzzle-qpu"
     ],
     "slickdeals": [
-      "20545026",
-      "20545023",
-      "20545014",
-      "20545011",
-      "20542152",
-      "20534757",
-      "20523201",
-      "20542944",
-      "20522568",
       "20545041",
       "20545038",
       "20545035",
@@ -5551,7 +5566,16 @@
       "20543121",
       "20547033",
       "20538771",
-      "20541531"
+      "20541531",
+      "20538132",
+      "20544840",
+      "20547084",
+      "20547078",
+      "20547069",
+      "20547066",
+      "20547063",
+      "20547060",
+      "20547045"
     ],
     "woot": [
       "forums.woot.com-topic-2744414",
