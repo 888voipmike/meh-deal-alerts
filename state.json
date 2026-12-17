@@ -5076,6 +5076,22 @@
       "site": "slickdeals",
       "title": "$1.99: LEGO The Incredibles @ Steam",
       "url": "https://slickdeals.net/f/20550621-1-99-lego-the-incredibles-steam?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20539302",
+      "sent": 1797545282,
+      "seq": "toy-d2758390902cfcd4",
+      "site": "slickdeals",
+      "title": "LUNAR Remastered Collection (Nintendo Switch) $37.40",
+      "url": "https://slickdeals.net/f/20539302-lunar-remastered-collection-nintendo-switch-37-40-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20550759",
+      "sent": 1797545282,
+      "seq": "toy-280f7f7c6eef9df0",
+      "site": "slickdeals",
+      "title": "STAR WARS Battlefront II: Celebration Edition (PC Game) $3.99",
+      "url": "https://slickdeals.net/f/20550759-star-wars-battlefront-ii-celebration-edition-pc-game-3-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5360,8 +5376,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20548557",
-      "20505159",
       "20527896",
       "20546058",
       "20548608",
@@ -5959,11 +5973,11 @@
       "20550726",
       "20550723",
       "20550720",
-      "20550714"
+      "20550714",
+      "20539302",
+      "20550759"
     ],
     "woot": [
-      "forums.woot.com-topic-2746435",
-      "forums.woot.com-topic-2746447",
       "forums.woot.com-topic-2746452",
       "forums.woot.com-topic-2746455",
       "forums.woot.com-topic-2746454",
@@ -6561,7 +6575,9 @@
       "forums.woot.com-topic-2750740",
       "forums.woot.com-topic-2750739",
       "forums.woot.com-topic-2750738",
-      "forums.woot.com-topic-2750737"
+      "forums.woot.com-topic-2750737",
+      "forums.woot.com-topic-2750768",
+      "forums.woot.com-topic-2750767"
     ]
   }
 }
