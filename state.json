@@ -4860,6 +4860,14 @@
       "site": "slickdeals",
       "title": "$27.99: $8 Walmart Cash + LEGO Disney Moana Kakamora Building Toy Set with Kotu, 43293",
       "url": "https://slickdeals.net/f/20539878-27-99-8-walmart-cash-lego-disney-moana-kakamora-building-toy-set-with-kotu-43293?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20548467",
+      "sent": 1797520920,
+      "seq": "toy-e6bbfb97b9975e27",
+      "site": "slickdeals",
+      "title": "[+$4.50 WM Cash] LEGO Fortnite Tomatohead - 77079 $8.97",
+      "url": "https://slickdeals.net/f/20548467-4-50-wm-cash-lego-fortnite-tomatohead-77079-8-97?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5137,8 +5145,6 @@
       "malibu-skye-cecilia-diamond-quilted-crossbody-arw"
     ],
     "slickdeals": [
-      "20546520",
-      "20546517",
       "20546514",
       "20546511",
       "20546508",
@@ -5736,7 +5742,9 @@
       "20548392",
       "20548464",
       "20548461",
-      "20548458"
+      "20548458",
+      "20548479",
+      "20548467"
     ],
     "woot": [
       "forums.woot.com-topic-2744436",
