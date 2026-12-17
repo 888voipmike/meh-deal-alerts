@@ -4859,7 +4859,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797517590,
+  "last_expiry_check": 1797518869,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5129,7 +5129,6 @@
       "malibu-skye-cecilia-diamond-quilted-crossbody-arw"
     ],
     "slickdeals": [
-      "20502171",
       "20546319",
       "20546316",
       "20541225",
@@ -5728,10 +5727,10 @@
       "20545980",
       "20548272",
       "20548266",
-      "20548263"
+      "20548263",
+      "20543106"
     ],
     "woot": [
-      "forums.woot.com-topic-2744403",
       "forums.woot.com-topic-2744402",
       "forums.woot.com-topic-2744401",
       "forums.woot.com-topic-2744400",
@@ -6330,7 +6329,8 @@
       "forums.woot.com-topic-2749733",
       "forums.woot.com-topic-2749734",
       "forums.woot.com-topic-2749735",
-      "forums.woot.com-topic-2749737"
+      "forums.woot.com-topic-2749737",
+      "forums.woot.com-topic-2749739"
     ]
   }
 }
