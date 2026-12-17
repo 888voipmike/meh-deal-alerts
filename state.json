@@ -4668,6 +4668,14 @@
       "site": "slickdeals",
       "title": "The Super Mario Galaxy Movie: Gateway Galaxy Diorama Playset $6.49 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20546997-the-super-mario-galaxy-movie-gateway-galaxy-diorama-playset-6-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20544885",
+      "sent": 1797495285,
+      "seq": "toy-30efa7e4323ca759",
+      "site": "slickdeals",
+      "title": "LEGO: City Undercover (Nintendo Switch Digital Download) $4.50",
+      "url": "https://slickdeals.net/f/20544885-eshop-lego-city-undercover-nintendo-switch-digital-download-4-49?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4944,8 +4952,6 @@
       "kodak-3000-piece-puzzle-qpu"
     ],
     "slickdeals": [
-      "20542164",
-      "20506800",
       "20545005",
       "20544999",
       "20544996",
@@ -5543,7 +5549,9 @@
       "20547003",
       "20547000",
       "20546997",
-      "20546991"
+      "20546991",
+      "20544885",
+      "20544972"
     ],
     "woot": [
       "forums.woot.com-topic-2744414",
