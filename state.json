@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20511978",
-      "sent": 1796937130,
-      "seq": "toy-f0aa7f86d0420a52",
-      "site": "slickdeals",
-      "title": "Sonic The Hedgehog 2 [Blu-ray] $5 Amazon.com",
-      "url": "https://slickdeals.net/f/20511978-sonic-the-hedgehog-2-blu-ray-5-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20503410",
-      "sent": 1796938119,
-      "seq": "toy-fcdf6c90f0296a60",
-      "site": "slickdeals",
-      "title": "761-pc LEGO Up-Scaled Santa Minifigure (40820) $36 + Free S&H",
-      "url": "https://slickdeals.net/f/20503410-761-pcs-lego-up-scaled-santa-minifigure-40820-35-99-free-s-h-at-target?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20497860",
       "sent": 1796938734,
       "seq": "toy-2dd57875d64bc1ce",
@@ -3701,14 +3685,6 @@
       "url": "https://slickdeals.net/f/20505330-juoifip-66-kids-dinosaur-inflatable-punching-bag-w-2-in-1-music-boxing-mat-gloves-35-15-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20542038",
-      "sent": 1797426607,
-      "seq": "toy-0af198ccf540449f",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Wooden Vending Machine Play Set",
-      "url": "https://slickdeals.net/f/20542038-melissa-doug-wooden-vending-machine-play-set?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542092",
       "sent": 1797427102,
       "seq": "toy-1bc786e18ac2eb2f",
@@ -5115,7 +5091,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797541887,
+  "last_expiry_check": 1797543201,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5392,10 +5368,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20545914",
-      "20532459",
-      "20521395",
-      "20539878",
       "20530041",
       "20548455",
       "20548452",
@@ -5991,10 +5963,13 @@
       "20545539",
       "20521899",
       "20550582",
-      "20550585"
+      "20550585",
+      "20544375",
+      "20545668",
+      "20550606",
+      "20550591"
     ],
     "woot": [
-      "forums.woot.com-topic-2746326",
       "forums.woot.com-topic-2746324",
       "forums.woot.com-topic-2746323",
       "forums.woot.com-topic-2746322",
@@ -6593,7 +6568,8 @@
       "forums.woot.com-topic-2750431",
       "forums.woot.com-topic-2750430",
       "forums.woot.com-topic-2750429",
-      "forums.woot.com-topic-2750428"
+      "forums.woot.com-topic-2750428",
+      "forums.woot.com-topic-2750458"
     ]
   }
 }
