@@ -5084,6 +5084,14 @@
       "site": "slickdeals",
       "title": "$14.99 | Blue Prince (Nintendo Switch 2 Digital Download)",
       "url": "https://slickdeals.net/f/20549838-14-99-blue-prince-nintendo-switch-2-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20549886",
+      "sent": 1797536218,
+      "seq": "toy-4441fa25dd9ed369",
+      "site": "slickdeals",
+      "title": "$11.99 | The Tomb Raider & Soul Reaver Remastered Bundle (Nintendo Switch Digital Download)",
+      "url": "https://slickdeals.net/f/20549886-11-99-the-tomb-raider-soul-reaver-remastered-bundle-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5364,8 +5372,6 @@
       "2-pack-headlightz-kids-led-beanie-glove-set-gir"
     ],
     "slickdeals": [
-      "20547840",
-      "20547852",
       "20547849",
       "20545563",
       "20547855",
@@ -5963,7 +5969,9 @@
       "20549847",
       "20549844",
       "20549838",
-      "20549835"
+      "20549835",
+      "20549889",
+      "20549886"
     ],
     "woot": [
       "forums.woot.com-topic-2744566",
