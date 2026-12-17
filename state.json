@@ -4963,7 +4963,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797523981,
+  "last_expiry_check": 1797525236,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5234,7 +5234,6 @@
       "3-pack-aukey-cb-dcc68-100w-1-8m-usb-c-to-usb-c-cable-cay"
     ],
     "slickdeals": [
-      "20449074",
       "20531715",
       "20546958",
       "20546955",
@@ -5833,10 +5832,10 @@
       "20548920",
       "20548917",
       "20548914",
-      "20548911"
+      "20548911",
+      "20548935"
     ],
     "woot": [
-      "forums.woot.com-topic-2744477",
       "forums.woot.com-topic-2744476",
       "forums.woot.com-topic-2744475",
       "forums.woot.com-topic-2744474",
@@ -6435,7 +6434,8 @@
       "forums.woot.com-topic-2749765",
       "forums.woot.com-topic-2749769",
       "forums.woot.com-topic-2749768",
-      "forums.woot.com-topic-2749770"
+      "forums.woot.com-topic-2749770",
+      "forums.woot.com-topic-2749771"
     ]
   }
 }
