@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20497860",
-      "sent": 1796938734,
-      "seq": "toy-2dd57875d64bc1ce",
-      "site": "slickdeals",
-      "title": "LEGO - Pok\u00e9mon Pikachu and Pok\u00e9 Ball 72152 $160",
-      "url": "https://slickdeals.net/f/20497860-lego-pok-mon-pikachu-and-pok-ball-72152-160?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20512089",
-      "sent": 1796938981,
-      "seq": "toy-daab015b3a43167c",
-      "site": "slickdeals",
-      "title": "$7.49 | BioShock: Legacy Collection (Nintendo Switch Digital Download)",
-      "url": "https://slickdeals.net/f/20512089-7-49-bioshock-legacy-collection-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20508684",
       "sent": 1796940220,
       "seq": "toy-dfec81ed4cebf828",
@@ -4750,14 +4734,6 @@
       "url": "https://slickdeals.net/f/20548218-73-piece-melissa-doug-blockables-town-play-set-connectable-wooden-building-blocks-13-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20548353",
-      "sent": 1797520018,
-      "seq": "toy-bdb4f36b479c22ae",
-      "site": "slickdeals",
-      "title": "tonies Toniebox 2 Screen-Free Audio Player Bundle w/ Ms. Rachel Tonie $65 + Free Shipping",
-      "url": "https://slickdeals.net/f/20548353-tonies-toniebox-2-screen-free-audio-player-bundle-w-ms-rachel-tonie-65-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20539878",
       "sent": 1797520673,
       "seq": "toy-8d489dedb6938aef",
@@ -5107,7 +5083,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797543201,
+  "last_expiry_check": 1797544483,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5384,11 +5360,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20548482",
-      "20515995",
-      "20548497",
-      "20548491",
-      "20510475",
       "20544243",
       "20548533",
       "20548530",
@@ -5983,10 +5954,14 @@
       "20550675",
       "20550678",
       "20539962",
-      "20550681"
+      "20550681",
+      "20542041",
+      "20550708",
+      "20550705",
+      "20550702",
+      "20550699"
     ],
     "woot": [
-      "forums.woot.com-topic-2746432",
       "forums.woot.com-topic-2746431",
       "forums.woot.com-topic-2746430",
       "forums.woot.com-topic-2746429",
@@ -6585,7 +6560,8 @@
       "forums.woot.com-topic-2750461",
       "forums.woot.com-topic-2750460",
       "forums.woot.com-topic-2750459",
-      "forums.woot.com-topic-2750462"
+      "forums.woot.com-topic-2750462",
+      "forums.woot.com-topic-2750464"
     ]
   }
 }
