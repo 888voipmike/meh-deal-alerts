@@ -5043,7 +5043,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797530312,
+  "last_expiry_check": 1797531604,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5315,10 +5315,6 @@
       "talbots-quilted-snap-front-vest-esx"
     ],
     "slickdeals": [
-      "20547402",
-      "20540640",
-      "20547426",
-      "20547423",
       "20547429",
       "20547432",
       "20544693",
@@ -5914,7 +5910,11 @@
       "20549466",
       "20549463",
       "20549460",
-      "20549445"
+      "20549445",
+      "20547189",
+      "20549475",
+      "20549472",
+      "20549469"
     ],
     "woot": [
       "forums.woot.com-topic-2744525",
