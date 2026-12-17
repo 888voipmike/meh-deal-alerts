@@ -5092,6 +5092,14 @@
       "site": "slickdeals",
       "title": "$11.99 | The Tomb Raider & Soul Reaver Remastered Bundle (Nintendo Switch Digital Download)",
       "url": "https://slickdeals.net/f/20549886-11-99-the-tomb-raider-soul-reaver-remastered-bundle-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20549928",
+      "sent": 1797536715,
+      "seq": "toy-70eac49beb475d55",
+      "site": "slickdeals",
+      "title": "$3.99 | Rift of the NecroDancer (Nintendo Switch Digital Download)",
+      "url": "https://slickdeals.net/f/20549928-3-99-rift-of-the-necrodancer-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5099,7 +5107,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797535442,
+  "last_expiry_check": 1797536716,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5375,10 +5383,6 @@
       "usa-toyz-illuminated-constellation-globe-hzz"
     ],
     "slickdeals": [
-      "20547885",
-      "20547879",
-      "20547870",
-      "20547867",
       "20547861",
       "20547858",
       "20547945",
@@ -5974,7 +5978,11 @@
       "20549904",
       "20549901",
       "20549898",
-      "20549919"
+      "20549919",
+      "20537469",
+      "20549928",
+      "20549925",
+      "20549922"
     ],
     "woot": [
       "forums.woot.com-topic-2744565",
