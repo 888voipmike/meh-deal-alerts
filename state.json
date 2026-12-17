@@ -3837,14 +3837,6 @@
       "url": "https://slickdeals.net/f/20540439-pre-owned-nintendo-switch-consoles-150-gamestop?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20542668",
-      "sent": 1797433228,
-      "seq": "toy-9985d36f10277365",
-      "site": "slickdeals",
-      "title": "810-Piece LEGO Technic Fast and Furious Toyota Supra MK4 Building Set (42204) $35.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20542668-810-piece-lego-technic-fast-and-furious-toyota-supra-mk4-building-set-42204-35-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542710",
       "sent": 1797433599,
       "seq": "toy-3f50a0f2e336bdfe",
@@ -4534,14 +4526,6 @@
       "url": "https://slickdeals.net/f/20546613-marvel-t-kon-fighting-souls-standard-edition-playstation-5-29-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20542668",
-      "sent": 1797488866,
-      "seq": "toy-9985d36f10277365",
-      "site": "slickdeals",
-      "title": "810-Piece LEGO Technic Fast and Furious Toyota Supra MK4 Building Set (42204) $35.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20542668-810-piece-lego-technic-fast-and-furious-toyota-supra-mk4-building-set-42204-35-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20546772",
       "sent": 1797489236,
       "seq": "toy-9a9c261d5eabe387",
@@ -4955,7 +4939,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797522687,
+  "last_expiry_check": 1797523981,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5225,10 +5209,6 @@
       "malibu-skye-cecilia-diamond-quilted-crossbody-arw"
     ],
     "slickdeals": [
-      "20546793",
-      "20546790",
-      "20546787",
-      "20544387",
       "20546811",
       "20546823",
       "20546817",
@@ -5824,7 +5804,11 @@
       "20548803",
       "20546724",
       "20548812",
-      "20548809"
+      "20548809",
+      "20545284",
+      "20527188",
+      "20548824",
+      "20548815"
     ],
     "woot": [
       "forums.woot.com-topic-2744438",
