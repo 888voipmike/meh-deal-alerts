@@ -4539,7 +4539,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797485716,
+  "last_expiry_check": 1797486978,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -4799,11 +4799,6 @@
       "3-pack-wiz-13-wifi-led-light-strip-starter-kit-gjs"
     ],
     "slickdeals": [
-      "20544585",
-      "20544582",
-      "20544579",
-      "20544576",
-      "20544570",
       "20544567",
       "20539509",
       "20542533",
@@ -5398,7 +5393,12 @@
       "20540388",
       "20537907",
       "20546565",
-      "20546562"
+      "20546562",
+      "20543349",
+      "20546577",
+      "20546574",
+      "20546571",
+      "20546568"
     ],
     "woot": [
       "forums.woot.com-topic-2744135",
