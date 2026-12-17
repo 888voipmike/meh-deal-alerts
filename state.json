@@ -3461,14 +3461,6 @@
       "url": "https://slickdeals.net/f/20541144-arcade-classics-atari-star-wars-ultra-series-free-standing-electric-game-439-98?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541141",
-      "sent": 1797409019,
-      "seq": "toy-d744837cedec345e",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Galen Erso (Target Exclusive) $10.13",
-      "url": "https://slickdeals.net/f/20541141-star-wars-the-black-series-galen-erso-target-exclusive-10-13?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541138",
       "sent": 1797409020,
       "seq": "toy-13a6cf74ffd39808",
@@ -3507,14 +3499,6 @@
       "site": "slickdeals",
       "title": "201-Pc LEGO Speed Champions F1 Academy Race Car Building Set (77258) $18.49 + Free Shipping w/ Prime or on orders over $",
       "url": "https://slickdeals.net/f/20541114-201-pc-lego-speed-champions-f1-academy-race-car-building-set-77258-18-49-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20541111",
-      "sent": 1797409021,
-      "seq": "toy-3dec8e61955e4de2",
-      "site": "slickdeals",
-      "title": "Star Wars ActionVerse Action Figure & Accessories: Vader, Mandalorian, Grogu, Stormtrooper, Zeb $4.31+",
-      "url": "https://slickdeals.net/f/20541111-star-wars-actionverse-action-figure-accessories-vader-mandalorian-grogu-stormtrooper-zeb-4-31?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20541153",
@@ -4334,14 +4318,6 @@
       "url": "https://slickdeals.net/f/20541129-star-wars-the-book-of-boba-fett-luke-skywalker-and-grogu-vintage-collection-action-figures-target-exclusive-2pk-16-79?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20541111",
-      "sent": 1797466638,
-      "seq": "toy-3dec8e61955e4de2",
-      "site": "slickdeals",
-      "title": "Star Wars ActionVerse Action Figure & Accessories: Vader, Mandalorian, Grogu, Stormtrooper, Zeb $4.31+",
-      "url": "https://slickdeals.net/f/20541111-star-wars-actionverse-action-figure-accessories-vader-mandalorian-grogu-stormtrooper-zeb-4-31?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20545536",
       "sent": 1797468463,
       "seq": "toy-31ae1f3f0655b5e4",
@@ -4444,14 +4420,6 @@
       "site": "slickdeals",
       "title": "Save 20% on select Minecraft LEGO building sets Bestbuy.com",
       "url": "https://slickdeals.net/f/20540754-save-20-on-select-minecraft-lego-building-sets-bestbuy-com?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20541141",
-      "sent": 1797481155,
-      "seq": "toy-d744837cedec345e",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Galen Erso (Target Exclusive) $10.13",
-      "url": "https://slickdeals.net/f/20541141-star-wars-the-black-series-galen-erso-target-exclusive-10-13?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20534913",
@@ -5115,7 +5083,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797538003,
+  "last_expiry_check": 1797539271,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5391,9 +5359,6 @@
       "usa-toyz-illuminated-constellation-globe-hzz"
     ],
     "slickdeals": [
-      "20548146",
-      "20548176",
-      "20548170",
       "20548167",
       "20548161",
       "20537529",
@@ -5990,7 +5955,10 @@
       "20534061",
       "20550216",
       "20550207",
-      "20550204"
+      "20550204",
+      "20550237",
+      "20550231",
+      "20550222"
     ],
     "woot": [
       "forums.woot.com-topic-2744556",
