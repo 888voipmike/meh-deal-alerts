@@ -4588,6 +4588,14 @@
       "site": "slickdeals",
       "title": "Melissa & Doug PAW Patrol Water WOW! Reusable Activity Pads 3-Pack - $10.91",
       "url": "https://slickdeals.net/f/20546772-melissa-doug-paw-patrol-water-wow-reusable-activity-pads-3-pack-10-91?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20546841",
+      "sent": 1797490766,
+      "seq": "toy-ab411228bba2c5b1",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Take-Along Town Wooden Tabletop Play Set | 18 Pieces, Portable Wooden Playset - $19.79",
+      "url": "https://slickdeals.net/f/20546841-melissa-doug-take-along-town-wooden-tabletop-play-set-18-pieces-portable-wooden-playset-19-79?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4595,7 +4603,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797489486,
+  "last_expiry_check": 1797490766,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -4864,9 +4872,6 @@
       "kodak-3000-piece-puzzle-qpu"
     ],
     "slickdeals": [
-      "20538705",
-      "20533029",
-      "20544807",
       "20544804",
       "20544792",
       "20544810",
@@ -5463,7 +5468,10 @@
       "20546817",
       "20546829",
       "20546826",
-      "20546820"
+      "20546820",
+      "20546844",
+      "20546841",
+      "20546838"
     ],
     "woot": [
       "forums.woot.com-topic-2744414",
