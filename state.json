@@ -4774,14 +4774,6 @@
       "url": "https://slickdeals.net/f/20534346-powera-nintendo-switch-enhanced-wired-controller-sonic-boost-or-mario-14-99-or-less-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20547750",
-      "sent": 1797513143,
-      "seq": "toy-71aa11d590efebe7",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Animal Rescue Shape-Sorting Wooden Truck w/ 7 Animals & 2 Play Figures $8.99 + Free Shipping w/ Prime or ",
-      "url": "https://slickdeals.net/f/20547750-melissa-doug-animal-rescue-shape-sorting-wooden-truck-w-7-animals-2-play-figures-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547765",
       "sent": 1797513267,
       "seq": "toy-c9111517b64a02c6",
@@ -4867,7 +4859,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797518869,
+  "last_expiry_check": 1797520142,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5137,11 +5129,6 @@
       "malibu-skye-cecilia-diamond-quilted-crossbody-arw"
     ],
     "slickdeals": [
-      "20546418",
-      "20546415",
-      "20546412",
-      "20546409",
-      "20546406",
       "20546397",
       "20546394",
       "20546433",
@@ -5736,10 +5723,14 @@
       "20545833",
       "20517276",
       "20544636",
-      "20548353"
+      "20548353",
+      "20545344",
+      "20540880",
+      "20548371",
+      "20548368",
+      "20548365"
     ],
     "woot": [
-      "forums.woot.com-topic-2744430",
       "forums.woot.com-topic-2744431",
       "forums.woot.com-topic-2744436",
       "forums.woot.com-topic-2744433",
@@ -6338,7 +6329,8 @@
       "forums.woot.com-topic-2749742",
       "forums.woot.com-topic-2749745",
       "forums.woot.com-topic-2749744",
-      "forums.woot.com-topic-2749746"
+      "forums.woot.com-topic-2749746",
+      "forums.woot.com-topic-2749747"
     ]
   }
 }
