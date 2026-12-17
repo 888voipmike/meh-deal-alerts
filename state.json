@@ -4467,7 +4467,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797471734,
+  "last_expiry_check": 1797472998,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4724,9 +4724,6 @@
       "kenneth-cole-faux-fur-trim-hooded-down-puffer-maxi-coat-24"
     ],
     "slickdeals": [
-      "20540064",
-      "20507454",
-      "20540316",
       "20540289",
       "20540217",
       "20508615",
@@ -5323,7 +5320,10 @@
       "20545845",
       "20545842",
       "20545836",
-      "20545833"
+      "20545833",
+      "20543940",
+      "20513586",
+      "20545851"
     ],
     "woot": [
       "forums.woot.com-topic-2744135",
