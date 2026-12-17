@@ -876,14 +876,6 @@
       "url": "https://forums.woot.com/t/star-wars-baby-yoda-glasses-w-pouch/2742221"
     },
     {
-      "id": "20522745",
-      "sent": 1797119905,
-      "seq": "toy-d7932e55732b9dc3",
-      "site": "slickdeals",
-      "title": "Amazon Limited Time Deal: DC Comics, Batman Ninja Strike 6\" 3-Pack Battle Set Action Figures $8.01",
-      "url": "https://slickdeals.net/f/20522745-amazon-limited-time-deal-dc-comics-batman-ninja-strike-6-3-pack-battle-set-action-figures-8-01?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20522802",
       "sent": 1797121117,
       "seq": "toy-420935f81e1de605",
@@ -2019,14 +2011,6 @@
       "site": "slickdeals",
       "title": "NEXT - Elite Glass Screen Protector 2-Pack for Nintendo Switch 2 - $7.99",
       "url": "https://slickdeals.net/f/20530668-next-elite-glass-screen-protector-2-pack-for-nintendo-switch-2-7-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20530749",
-      "sent": 1797265424,
-      "seq": "toy-6098afaecb5cd85e",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Farm Wooden Cube Puzzle With Storage Tray $5.15 w/ Prime s/h",
-      "url": "https://slickdeals.net/f/20530749-melissa-doug-farm-wooden-cube-puzzle-with-storage-tray-5-15-w-prime-s-h?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20528886",
@@ -4294,14 +4278,6 @@
       "url": "https://slickdeals.net/f/20545575-books-a-million-lego-minecraft-mini-biomes-21589-45-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20530749",
-      "sent": 1797471610,
-      "seq": "toy-6098afaecb5cd85e",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Farm Wooden Cube Puzzle With Storage Tray $5.15 w/ Prime s/h",
-      "url": "https://slickdeals.net/f/20530749-melissa-doug-farm-wooden-cube-puzzle-with-storage-tray-5-15-w-prime-s-h?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20545824",
       "sent": 1797472628,
       "seq": "toy-f4aa2f239e33c267",
@@ -5091,7 +5067,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797548356,
+  "last_expiry_check": 1797549664,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5368,9 +5344,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20527188",
-      "20548824",
-      "20548815",
       "20527395",
       "20546358",
       "20512728",
@@ -5967,10 +5940,12 @@
       "20522982",
       "20550990",
       "20550987",
-      "20550984"
+      "20550984",
+      "20550999",
+      "20550996",
+      "20550993"
     ],
     "woot": [
-      "forums.woot.com-topic-2746718",
       "forums.woot.com-topic-2746732",
       "forums.woot.com-topic-2747442",
       "forums.woot.com-topic-2747441",
@@ -6569,7 +6544,8 @@
       "forums.woot.com-topic-2751419",
       "forums.woot.com-topic-2751418",
       "forums.woot.com-topic-2751417",
-      "forums.woot.com-topic-2751448"
+      "forums.woot.com-topic-2751448",
+      "forums.woot.com-topic-2751449"
     ]
   }
 }
