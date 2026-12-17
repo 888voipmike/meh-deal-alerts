@@ -4742,14 +4742,6 @@
       "url": "https://slickdeals.net/f/20547324-temirana-the-lucky-princess-and-the-tragic-knights-nintendo-switch-40-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20547363",
-      "sent": 1797505918,
-      "seq": "toy-4cf029b29e4b79df",
-      "site": "slickdeals",
-      "title": "Hasbro Game Night: Monopoly, Risk, Trivial Pursuit (Nintendo Switch) $8 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20547363-hasbro-game-night-monopoly-risk-trivial-pursuit-nintendo-switch-8-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547372",
       "sent": 1797506166,
       "seq": "toy-72c71ab7a3bfe8a1",
@@ -4843,7 +4835,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797515047,
+  "last_expiry_check": 1797516324,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5113,10 +5105,6 @@
       "malibu-skye-cecilia-diamond-quilted-crossbody-arw"
     ],
     "slickdeals": [
-      "20545959",
-      "20545944",
-      "20544051",
-      "20545974",
       "20545971",
       "20507751",
       "20545980",
@@ -5712,10 +5700,13 @@
       "20547990",
       "20548014",
       "20548008",
-      "20548005"
+      "20548005",
+      "20536863",
+      "20548026",
+      "20548023",
+      "20548020"
     ],
     "woot": [
-      "forums.woot.com-topic-2744412",
       "forums.woot.com-topic-2744411",
       "forums.woot.com-topic-2744410",
       "forums.woot.com-topic-2744409",
@@ -6314,7 +6305,8 @@
       "forums.woot.com-topic-2749678",
       "forums.woot.com-topic-2749677",
       "forums.woot.com-topic-2749727",
-      "forums.woot.com-topic-2749726"
+      "forums.woot.com-topic-2749726",
+      "forums.woot.com-topic-2749728"
     ]
   }
 }
