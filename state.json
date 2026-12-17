@@ -4780,6 +4780,14 @@
       "site": "slickdeals",
       "title": "Transformers: The Last Knight [UHD] 4K + Blu Ray + Digital $12.97 amazon.com",
       "url": "https://slickdeals.net/f/20547492-transformers-the-last-knight-uhd-4k-blu-ray-digital-12-97-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20547624",
+      "sent": 1797511284,
+      "seq": "toy-de33082f40930dfe",
+      "site": "slickdeals",
+      "title": "Kids Dinosaur Wrist Walkie Talkies 2-Pack, 1000FT Range $10.99",
+      "url": "https://slickdeals.net/f/20547624-kids-dinosaur-wrist-walkie-talkies-2-pack-1000ft-range-10-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4787,7 +4795,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797510049,
+  "last_expiry_check": 1797511284,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5057,7 +5065,6 @@
       "malibu-skye-cecilia-diamond-quilted-crossbody-arw"
     ],
     "slickdeals": [
-      "20545554",
       "20543388",
       "20543523",
       "20545575",
@@ -5656,7 +5663,8 @@
       "20547600",
       "20547621",
       "20547618",
-      "20547615"
+      "20547615",
+      "20547624"
     ],
     "woot": [
       "forums.woot.com-topic-2744414",
