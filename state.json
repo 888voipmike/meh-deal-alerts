@@ -3789,14 +3789,6 @@
       "url": "https://slickdeals.net/f/20542314-9-89-star-wars-actionverse-at-rt-and-imperial-remnant-at-rt-driver-at-macy-s?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20542335",
-      "sent": 1797429509,
-      "seq": "toy-31c730426d66021d",
-      "site": "slickdeals",
-      "title": "$7.49: The Super Mario Galaxy Movie Mario 5\" Action Figure Set at Macy's",
-      "url": "https://slickdeals.net/f/20542335-7-49-the-super-mario-galaxy-movie-mario-5-action-figure-set-at-macy-s?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542377",
       "sent": 1797430358,
       "seq": "toy-37e6029120859e0f",
@@ -4526,14 +4518,6 @@
       "url": "https://slickdeals.net/f/20546526-costco-members-via-nintendo-nintendo-switch-2-console-system?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20542335",
-      "sent": 1797486485,
-      "seq": "toy-31c730426d66021d",
-      "site": "slickdeals",
-      "title": "$7.49: The Super Mario Galaxy Movie Mario 5\" Action Figure Set at Macy's",
-      "url": "https://slickdeals.net/f/20542335-7-49-the-super-mario-galaxy-movie-mario-5-action-figure-set-at-macy-s?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20546658",
       "sent": 1797487536,
       "seq": "toy-150ee4a47e607411",
@@ -4652,6 +4636,14 @@
       "site": "slickdeals",
       "title": "Melissa & Doug Let's Explore Scavenger Hunt, Indoor & Outdoor Game Set | 80 Double-Sided Cards - $7.91",
       "url": "https://slickdeals.net/f/20546883-melissa-doug-let-s-explore-scavenger-hunt-indoor-outdoor-game-set-80-double-sided-cards-7-91?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20546982",
+      "sent": 1797494611,
+      "seq": "toy-8af0b064e3f1e7bb",
+      "site": "slickdeals",
+      "title": "LEGO Pok\u00e9mon SMART Play: Charizard vs. Jolteon Ultimate",
+      "url": "https://slickdeals.net/f/20546982-lego-pok-mon-smart-play-charizard-vs-jolteon-ultimate?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4659,7 +4651,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797493333,
+  "last_expiry_check": 1797494612,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -4928,11 +4920,6 @@
       "kodak-3000-piece-puzzle-qpu"
     ],
     "slickdeals": [
-      "20544918",
-      "20544906",
-      "20544903",
-      "20544900",
-      "20544897",
       "20544894",
       "20544942",
       "20544948",
@@ -5527,7 +5514,12 @@
       "20546964",
       "20546967",
       "20546973",
-      "20546970"
+      "20546970",
+      "20541240",
+      "20546988",
+      "20546985",
+      "20546982",
+      "20546976"
     ],
     "woot": [
       "forums.woot.com-topic-2744414",
