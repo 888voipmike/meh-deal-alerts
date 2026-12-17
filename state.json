@@ -5052,6 +5052,38 @@
       "site": "slickdeals",
       "title": "$4.99 | Middle-earth\u2122: Shadow of Mordor\u2122 Game of the Year Edition (Nintendo Switch 2 Digital Download)",
       "url": "https://slickdeals.net/f/20549814-4-99-middle-earth-shadow-of-mordor-game-of-the-year-edition-nintendo-switch-2-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20546625",
+      "sent": 1797536094,
+      "seq": "toy-de7900c935902936",
+      "site": "slickdeals",
+      "title": "$6.99: LEGO Fortnite Tomatohead Building Toy (210 Pcs, 77079) at Best Buy",
+      "url": "https://slickdeals.net/f/20546625-6-99-lego-fortnite-tomatohead-building-toy-210-pcs-77079-at-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20549880",
+      "sent": 1797536094,
+      "seq": "toy-093368ecd6e7b775",
+      "site": "slickdeals",
+      "title": "$2.49 | Blasphemous (Nintendo Switch Digital Download)",
+      "url": "https://slickdeals.net/f/20549880-2-49-blasphemous-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20549853",
+      "sent": 1797536094,
+      "seq": "toy-57376e3aaf4b7f20",
+      "site": "slickdeals",
+      "title": "$2.99 | Tomb Raider I-III Remastered Starring Lara Croft (Nintendo Switch 2 Digital Download)",
+      "url": "https://slickdeals.net/f/20549853-2-99-tomb-raider-i-iii-remastered-starring-lara-croft-nintendo-switch-2-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20549838",
+      "sent": 1797536094,
+      "seq": "toy-285855b2efff393b",
+      "site": "slickdeals",
+      "title": "$14.99 | Blue Prince (Nintendo Switch 2 Digital Download)",
+      "url": "https://slickdeals.net/f/20549838-14-99-blue-prince-nintendo-switch-2-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5328,26 +5360,10 @@
       "kodak-3000-piece-puzzle-qpu",
       "malibu-skye-cecilia-diamond-quilted-crossbody-arw",
       "3-pack-aukey-cb-dcc68-100w-1-8m-usb-c-to-usb-c-cable-cay",
-      "talbots-quilted-snap-front-vest-esx"
+      "talbots-quilted-snap-front-vest-esx",
+      "2-pack-headlightz-kids-led-beanie-glove-set-gir"
     ],
     "slickdeals": [
-      "20543943",
-      "20541384",
-      "20512299",
-      "20531811",
-      "20521293",
-      "20539599",
-      "20547825",
-      "20547819",
-      "20547816",
-      "20547813",
-      "20547810",
-      "20547798",
-      "20547828",
-      "20547834",
-      "20547831",
-      "20518047",
-      "20547843",
       "20547840",
       "20547852",
       "20547849",
@@ -5930,11 +5946,26 @@
       "20549805",
       "20549814",
       "20549829",
-      "20549820"
+      "20549820",
+      "20527488",
+      "20546904",
+      "20546601",
+      "20507586",
+      "20526543",
+      "20546625",
+      "20530119",
+      "20545023",
+      "20547408",
+      "20549883",
+      "20549880",
+      "20549877",
+      "20549853",
+      "20549847",
+      "20549844",
+      "20549838",
+      "20549835"
     ],
     "woot": [
-      "forums.woot.com-topic-2744568",
-      "forums.woot.com-topic-2744567",
       "forums.woot.com-topic-2744566",
       "forums.woot.com-topic-2744565",
       "forums.woot.com-topic-2744564",
@@ -6532,7 +6563,9 @@
       "forums.woot.com-topic-2749821",
       "forums.woot.com-topic-2749823",
       "forums.woot.com-topic-2749824",
-      "forums.woot.com-topic-2749825"
+      "forums.woot.com-topic-2749825",
+      "forums.woot.com-topic-2749827",
+      "forums.woot.com-topic-2749826"
     ]
   }
 }
