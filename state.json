@@ -4686,14 +4686,6 @@
       "url": "https://slickdeals.net/f/20544783-hot-wheels-monster-trucks-oversized-dinos-vs-sharks-team-tiger-shark-7-99-w-prime-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20547174",
-      "sent": 1797500482,
-      "seq": "toy-c9f46f03a7696394",
-      "site": "slickdeals",
-      "title": "665-Pc LEGO Minecraft The Creeper (21276) $31.95 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20547174-665-pc-lego-minecraft-the-creeper-21276-31-95-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547264",
       "sent": 1797503308,
       "seq": "toy-5ee3c77e344974c8",
@@ -4811,7 +4803,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797513758,
+  "last_expiry_check": 1797515047,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5081,8 +5073,6 @@
       "malibu-skye-cecilia-diamond-quilted-crossbody-arw"
     ],
     "slickdeals": [
-      "20545818",
-      "20543619",
       "20543907",
       "20545830",
       "20545827",
@@ -5680,7 +5670,9 @@
       "20547843",
       "20547840",
       "20547852",
-      "20547849"
+      "20547849",
+      "20545563",
+      "20547855"
     ],
     "woot": [
       "forums.woot.com-topic-2744414",
