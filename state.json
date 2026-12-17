@@ -4524,6 +4524,14 @@
       "site": "slickdeals",
       "title": "Costco Members via Nintendo: Nintendo Switch 2 Console System",
       "url": "https://slickdeals.net/f/20546526-costco-members-via-nintendo-nintendo-switch-2-console-system?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20542335",
+      "sent": 1797486485,
+      "seq": "toy-31c730426d66021d",
+      "site": "slickdeals",
+      "title": "$7.49: The Super Mario Galaxy Movie Mario 5\" Action Figure Set at Macy's",
+      "url": "https://slickdeals.net/f/20542335-7-49-the-super-mario-galaxy-movie-mario-5-action-figure-set-at-macy-s?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4791,9 +4799,6 @@
       "3-pack-wiz-13-wifi-led-light-strip-starter-kit-gjs"
     ],
     "slickdeals": [
-      "20542644",
-      "20544537",
-      "20544534",
       "20539305",
       "20544558",
       "20544555",
@@ -5390,7 +5395,10 @@
       "20546493",
       "20546481",
       "20546535",
-      "20546532"
+      "20546532",
+      "20542335",
+      "20546544",
+      "20546541"
     ],
     "woot": [
       "forums.woot.com-topic-2744135",
