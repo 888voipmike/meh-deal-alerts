@@ -4523,7 +4523,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797479354,
+  "last_expiry_check": 1797480636,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4781,9 +4781,6 @@
       "9-or-18-pack-hangfold-travel-hangers-3"
     ],
     "slickdeals": [
-      "20544243",
-      "20544240",
-      "20527830",
       "20538753",
       "20544261",
       "20544258",
@@ -5380,7 +5377,10 @@
       "20542290",
       "20546178",
       "20543550",
-      "20542215"
+      "20542215",
+      "20535372",
+      "20546214",
+      "20546202"
     ],
     "woot": [
       "forums.woot.com-topic-2744135",
