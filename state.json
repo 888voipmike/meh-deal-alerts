@@ -4734,14 +4734,6 @@
       "url": "https://slickdeals.net/f/20547372-283-pc-lego-creator-3-in-1-fierce-dinosaur-building-toy-31379-15-95-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20547492",
-      "sent": 1797508402,
-      "seq": "toy-6c1a4fcfd5840ad9",
-      "site": "slickdeals",
-      "title": "Transformers: The Last Knight [UHD] 4K + Blu Ray + Digital $12.97 amazon.com",
-      "url": "https://slickdeals.net/f/20547492-transformers-the-last-knight-uhd-4k-blu-ray-digital-12-97-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547624",
       "sent": 1797511284,
       "seq": "toy-de33082f40930dfe",
@@ -5046,14 +5038,6 @@
       "url": "https://slickdeals.net/f/20549541-270-pc-lego-speed-champions-lightning-mcqueen-77255-22-39-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20547492",
-      "sent": 1797534819,
-      "seq": "toy-6c1a4fcfd5840ad9",
-      "site": "slickdeals",
-      "title": "Transformers: The Last Knight [UHD] 4K + Blu Ray + Digital $12.97 amazon.com",
-      "url": "https://slickdeals.net/f/20547492-transformers-the-last-knight-uhd-4k-blu-ray-digital-12-97-amazon-com?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20547297",
       "sent": 1797534820,
       "seq": "toy-dd2263814e9e49a4",
@@ -5075,7 +5059,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797534203,
+  "last_expiry_check": 1797535442,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5347,8 +5331,6 @@
       "talbots-quilted-snap-front-vest-esx"
     ],
     "slickdeals": [
-      "20547777",
-      "20547774",
       "20543943",
       "20541384",
       "20512299",
@@ -5946,10 +5928,11 @@
       "20535735",
       "20549808",
       "20549805",
-      "20549814"
+      "20549814",
+      "20549829",
+      "20549820"
     ],
     "woot": [
-      "forums.woot.com-topic-2744540",
       "forums.woot.com-topic-2744568",
       "forums.woot.com-topic-2744567",
       "forums.woot.com-topic-2744566",
@@ -6548,7 +6531,8 @@
       "forums.woot.com-topic-2749820",
       "forums.woot.com-topic-2749821",
       "forums.woot.com-topic-2749823",
-      "forums.woot.com-topic-2749824"
+      "forums.woot.com-topic-2749824",
+      "forums.woot.com-topic-2749825"
     ]
   }
 }
