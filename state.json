@@ -4460,6 +4460,22 @@
       "site": "slickdeals",
       "title": "LEGO Disney Moana Kakamora 43293 | Building Toys $25",
       "url": "https://slickdeals.net/f/20545824-lego-disney-moana-kakamora-43293-building-toys-25?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20545866",
+      "sent": 1797473520,
+      "seq": "toy-f636152e22d3e3a2",
+      "site": "slickdeals",
+      "title": "5\" The Super Mario Galaxy Movie Yoshi Action Figure w/ Hat, Sunglasses & Satchel $4.99 + Free Shipping w/ Prime or on $3",
+      "url": "https://slickdeals.net/f/20545866-5-the-super-mario-galaxy-movie-yoshi-action-figure-w-hat-sunglasses-satchel-4-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20545857",
+      "sent": 1797473520,
+      "seq": "toy-cad27282fa84b554",
+      "site": "slickdeals",
+      "title": "Mattel Minecraft Minecart Mayhem RC Vehicle w/ Steve $21.99 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20545857-mattel-minecraft-minecart-mayhem-rc-vehicle-w-steve-21-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4724,11 +4740,6 @@
       "kenneth-cole-faux-fur-trim-hooded-down-puffer-maxi-coat-24"
     ],
     "slickdeals": [
-      "20540289",
-      "20540217",
-      "20508615",
-      "20543958",
-      "20543955",
       "20543952",
       "20543949",
       "20543946",
@@ -5323,7 +5334,12 @@
       "20545833",
       "20543940",
       "20513586",
-      "20545851"
+      "20545851",
+      "20545869",
+      "20545866",
+      "20545863",
+      "20545857",
+      "20545854"
     ],
     "woot": [
       "forums.woot.com-topic-2744135",
