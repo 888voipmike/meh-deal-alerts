@@ -4478,22 +4478,6 @@
       "url": "https://slickdeals.net/f/20545920-301-piece-lego-minecraft-first-night-adventure-building-set-27-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20545938",
-      "sent": 1797474261,
-      "seq": "toy-b40b3301d7ec45ce",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Vroom & Zoom, Interactive Wooden Dashboard, Racing Car Steering Wheel Toy - $23.09",
-      "url": "https://slickdeals.net/f/20545938-melissa-doug-vroom-zoom-interactive-wooden-dashboard-racing-car-steering-wheel-toy-23-09?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20545974",
-      "sent": 1797474923,
-      "seq": "toy-9659920951b996cb",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Vroom & Zoom Interactive Wooden Dashboard Racing Car Steering Wheel Toy w/ Lights & Sounds $23.09 + Free ",
-      "url": "https://slickdeals.net/f/20545974-melissa-doug-vroom-zoom-interactive-wooden-dashboard-racing-car-steering-wheel-toy-w-lights-sounds-23-09-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20545983",
       "sent": 1797475169,
       "seq": "toy-0a2df15b234ef45c",
@@ -4539,7 +4523,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797484445,
+  "last_expiry_check": 1797485716,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -4799,10 +4783,6 @@
       "3-pack-wiz-13-wifi-led-light-strip-starter-kit-gjs"
     ],
     "slickdeals": [
-      "20544468",
-      "20544465",
-      "20532636",
-      "20540469",
       "20540790",
       "20527206",
       "20544504",
@@ -5398,7 +5378,11 @@
       "20543283",
       "20546454",
       "20546451",
-      "20543460"
+      "20543460",
+      "20528232",
+      "20546478",
+      "20546475",
+      "20546472"
     ],
     "woot": [
       "forums.woot.com-topic-2744135",
