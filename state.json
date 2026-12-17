@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20508684",
-      "sent": 1796940220,
-      "seq": "toy-dfec81ed4cebf828",
-      "site": "slickdeals",
-      "title": "The LEGO Movie 2 Videogame (Nintendo Switch) $13",
-      "url": "https://slickdeals.net/f/20508684-the-lego-movie-2-videogame-nintendo-switch-13-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20510469",
       "sent": 1796945671,
       "seq": "toy-abe685a221eccd9f",
@@ -2141,14 +2133,6 @@
       "url": "https://slickdeals.net/f/20514762-hasbro-gaming-guess-who-bluey-edition-board-game-11-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20531832",
-      "sent": 1797275781,
-      "seq": "toy-c72ed3a855c4fc2b",
-      "site": "slickdeals",
-      "title": "2-Pack Star Wars The Black Series Phase I Clone Trooper & Super Battle Droid 6\" Action Figures $31.99 + Free Shipping w/",
-      "url": "https://slickdeals.net/f/20531832-2-pack-star-wars-the-black-series-phase-i-clone-trooper-super-battle-droid-6-action-figures-31-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20531898",
       "sent": 1797276292,
       "seq": "toy-b3f7117201af5db9",
@@ -3661,14 +3645,6 @@
       "url": "https://slickdeals.net/f/20541849-40-off-pre-order-star-wars-5-long-time-ago-multipack-tie-bomber-a-wing-toy-vehicle-17-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20505330",
-      "sent": 1797424427,
-      "seq": "toy-0ce078d9a02f3c2b",
-      "site": "slickdeals",
-      "title": "JUOIFIP 66\" Kids Dinosaur Inflatable Punching Bag w/ 2-in-1 Music Boxing Mat & Gloves $35.15 + Free Shipping",
-      "url": "https://slickdeals.net/f/20505330-juoifip-66-kids-dinosaur-inflatable-punching-bag-w-2-in-1-music-boxing-mat-gloves-35-15-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20542092",
       "sent": 1797427102,
       "seq": "toy-1bc786e18ac2eb2f",
@@ -5099,7 +5075,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797544483,
+  "last_expiry_check": 1797545777,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5376,8 +5352,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20527896",
-      "20546058",
       "20548608",
       "20548602",
       "20548599",
@@ -5975,7 +5949,9 @@
       "20550720",
       "20550714",
       "20539302",
-      "20550759"
+      "20550759",
+      "20547498",
+      "20546583"
     ],
     "woot": [
       "forums.woot.com-topic-2746455",
