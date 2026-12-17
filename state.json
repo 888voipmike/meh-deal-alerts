@@ -3869,14 +3869,6 @@
       "url": "https://slickdeals.net/f/20542863-86-piece-lego-city-f1-driver-with-mclaren-model-race-car-building-toy-kit-60442-7-79-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20542971",
-      "sent": 1797435424,
-      "seq": "toy-ec9bbd1ef38ca10d",
-      "site": "slickdeals",
-      "title": "Hot Wheels Racing Formula 1 Grid Start Track Set w/ 2 Die-Cast Cars $8.09 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20542971-hot-wheels-racing-formula-1-grid-start-track-set-w-2-die-cast-cars-8-09-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20516973",
       "sent": 1797435672,
       "seq": "toy-422664a3806f2098",
@@ -4366,14 +4358,6 @@
       "url": "https://slickdeals.net/f/20541111-star-wars-actionverse-action-figure-accessories-vader-mandalorian-grogu-stormtrooper-zeb-4-31?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20542971",
-      "sent": 1797468463,
-      "seq": "toy-ec9bbd1ef38ca10d",
-      "site": "slickdeals",
-      "title": "Hot Wheels Racing Formula 1 Grid Start Track Set w/ 2 Die-Cast Cars $8.10",
-      "url": "https://slickdeals.net/f/20542971-hot-wheels-racing-formula-1-grid-start-track-set-w-2-die-cast-cars-8-10?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20545536",
       "sent": 1797468463,
       "seq": "toy-31ae1f3f0655b5e4",
@@ -4723,7 +4707,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797499791,
+  "last_expiry_check": 1797501101,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -4992,7 +4976,6 @@
       "kodak-3000-piece-puzzle-qpu"
     ],
     "slickdeals": [
-      "20545113",
       "20545134",
       "20537709",
       "20534103",
@@ -5591,7 +5574,8 @@
       "20543118",
       "20547180",
       "20525394",
-      "20547183"
+      "20547183",
+      "20543553"
     ],
     "woot": [
       "forums.woot.com-topic-2744414",
