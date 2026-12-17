@@ -4436,6 +4436,14 @@
       "site": "slickdeals",
       "title": "Books A Million: LEGO Art Japanese Cherry Blossom Landscape #31218 $115.49",
       "url": "https://slickdeals.net/f/20545554-books-a-million-lego-art-japanese-cherry-blossom-landscape-31218-115-49?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20545575",
+      "sent": 1797468957,
+      "seq": "toy-0e18fd7b486a9b09",
+      "site": "slickdeals",
+      "title": "Books a Million: LEGO Minecraft Mini Biomes #21589 $45.49",
+      "url": "https://slickdeals.net/f/20545575-books-a-million-lego-minecraft-mini-biomes-21589-45-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4700,10 +4708,6 @@
       "kenneth-cole-faux-fur-trim-hooded-down-puffer-maxi-coat-24"
     ],
     "slickdeals": [
-      "20543676",
-      "20543721",
-      "20543727",
-      "20543724",
       "20541774",
       "20530350",
       "20543763",
@@ -5299,7 +5303,11 @@
       "20545566",
       "20545563",
       "20545560",
-      "20545554"
+      "20545554",
+      "20543388",
+      "20543523",
+      "20545575",
+      "20545572"
     ],
     "woot": [
       "forums.woot.com-topic-2744144",
