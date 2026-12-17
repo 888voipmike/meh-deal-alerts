@@ -5075,7 +5075,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797545777,
+  "last_expiry_check": 1797547070,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5352,7 +5352,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20492241",
       "20546061",
       "20545929",
       "20546535",
@@ -5951,10 +5950,10 @@
       "20550816",
       "20550834",
       "20544786",
-      "20550840"
+      "20550840",
+      "20550846"
     ],
     "woot": [
-      "forums.woot.com-topic-2746696",
       "forums.woot.com-topic-2746695",
       "forums.woot.com-topic-2746694",
       "forums.woot.com-topic-2746693",
@@ -6553,7 +6552,8 @@
       "forums.woot.com-topic-2751105",
       "forums.woot.com-topic-2751136",
       "forums.woot.com-topic-2751135",
-      "forums.woot.com-topic-2751137"
+      "forums.woot.com-topic-2751137",
+      "forums.woot.com-topic-2751138"
     ]
   }
 }
