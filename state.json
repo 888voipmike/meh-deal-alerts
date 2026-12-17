@@ -5099,7 +5099,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797540583,
+  "last_expiry_check": 1797541887,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5375,11 +5375,6 @@
       "usa-toyz-illuminated-constellation-globe-hzz"
     ],
     "slickdeals": [
-      "20542977",
-      "20524494",
-      "20516883",
-      "20548308",
-      "20548305",
       "20548302",
       "20548299",
       "20548284",
@@ -5974,10 +5969,14 @@
       "20543595",
       "20547411",
       "20550444",
-      "20550438"
+      "20550438",
+      "20531970",
+      "20548266",
+      "20550468",
+      "20550450",
+      "20550447"
     ],
     "woot": [
-      "forums.woot.com-topic-2746310",
       "forums.woot.com-topic-2746309",
       "forums.woot.com-topic-2746308",
       "forums.woot.com-topic-2746307",
@@ -6576,7 +6575,8 @@
       "forums.woot.com-topic-2750118",
       "forums.woot.com-topic-2750148",
       "forums.woot.com-topic-2750150",
-      "forums.woot.com-topic-2750149"
+      "forums.woot.com-topic-2750149",
+      "forums.woot.com-topic-2750152"
     ]
   }
 }
