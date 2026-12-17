@@ -5084,6 +5084,22 @@
       "site": "slickdeals",
       "title": "STAR WARS: Galactic Racer (Steam PCDD) - $28.49 @ Loaded",
       "url": "https://slickdeals.net/f/20550477-star-wars-galactic-racer-steam-pcdd-28-49-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20550636",
+      "sent": 1797543862,
+      "seq": "toy-a496c9756cb89950",
+      "site": "slickdeals",
+      "title": "$10 | 13-Item Beatdown Brigade Bundle: Teenage Mutant Ninja Turtles: Splintered Fate, Astral Ascent, Double Dragon Gaide",
+      "url": "https://slickdeals.net/f/20550636-10-13-item-beatdown-brigade-bundle-teenage-mutant-ninja-turtles-splintered-fate-astral-ascent-double-dragon-gaiden-more-pc-games?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20550621",
+      "sent": 1797543862,
+      "seq": "toy-f0ea3a66616da979",
+      "site": "slickdeals",
+      "title": "$1.99: LEGO The Incredibles @ Steam",
+      "url": "https://slickdeals.net/f/20550621-1-99-lego-the-incredibles-steam?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5368,19 +5384,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20530041",
-      "20548455",
-      "20548452",
-      "20548449",
-      "20548446",
-      "20548431",
-      "20548422",
-      "20548419",
-      "20548416",
-      "20548413",
-      "20548401",
-      "20548395",
-      "20548392",
       "20548464",
       "20548461",
       "20548458",
@@ -5967,12 +5970,22 @@
       "20544375",
       "20545668",
       "20550606",
-      "20550591"
+      "20550591",
+      "20540736",
+      "20546571",
+      "20538930",
+      "20537382",
+      "20550660",
+      "20550645",
+      "20550642",
+      "20550639",
+      "20550636",
+      "20550630",
+      "20550627",
+      "20550624",
+      "20550621"
     ],
     "woot": [
-      "forums.woot.com-topic-2746324",
-      "forums.woot.com-topic-2746323",
-      "forums.woot.com-topic-2746322",
       "forums.woot.com-topic-2746433",
       "forums.woot.com-topic-2746432",
       "forums.woot.com-topic-2746431",
@@ -6569,7 +6582,10 @@
       "forums.woot.com-topic-2750430",
       "forums.woot.com-topic-2750429",
       "forums.woot.com-topic-2750428",
-      "forums.woot.com-topic-2750458"
+      "forums.woot.com-topic-2750458",
+      "forums.woot.com-topic-2750461",
+      "forums.woot.com-topic-2750460",
+      "forums.woot.com-topic-2750459"
     ]
   }
 }
