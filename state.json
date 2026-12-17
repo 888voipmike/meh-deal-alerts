@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20510469",
-      "sent": 1796945671,
-      "seq": "toy-abe685a221eccd9f",
-      "site": "slickdeals",
-      "title": "Melissa & Doug 8-Piece Stainless Steel Kids Play Kitchen Pots & Pans Set $15.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20510469-melissa-doug-8-piece-stainless-steel-kids-play-kitchen-pots-pans-set-15-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20512449",
-      "sent": 1796946042,
-      "seq": "toy-b2915a65449a6803",
-      "site": "slickdeals",
-      "title": "Pok\u00e9mon Celebration Journey 40,320-piece Puzzle $349.97",
-      "url": "https://slickdeals.net/f/20512449-pok-mon-celebration-journey-40-320-piece-puzzle-349-97?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20506518",
       "sent": 1796951010,
       "seq": "toy-f47fcea6188228c3",
@@ -5067,7 +5051,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797549664,
+  "last_expiry_check": 1797550910,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5344,7 +5328,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20548881",
       "20548878",
       "20548875",
       "20538213",
@@ -5943,10 +5926,10 @@
       "20546985",
       "20538777",
       "20551065",
-      "20551062"
+      "20551062",
+      "20551077"
     ],
     "woot": [
-      "forums.woot.com-topic-2747664",
       "forums.woot.com-topic-2747663",
       "forums.woot.com-topic-2747662",
       "forums.woot.com-topic-2747661",
@@ -6545,7 +6528,8 @@
       "forums.woot.com-topic-2751753",
       "forums.woot.com-topic-2751783",
       "forums.woot.com-topic-2751785",
-      "forums.woot.com-topic-2751784"
+      "forums.woot.com-topic-2751784",
+      "forums.woot.com-topic-2751786"
     ]
   }
 }
