@@ -4388,6 +4388,22 @@
       "site": "slickdeals",
       "title": "Hitman World of Assasination Signature Edition Nintendo Switch 2 Ebay",
       "url": "https://slickdeals.net/f/20545347-hitman-world-of-assasination-signature-edition-nintendo-switch-2-ebay?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20541150",
+      "sent": 1797465336,
+      "seq": "toy-e36c17f5b6d1f3d8",
+      "site": "slickdeals",
+      "title": "Star Wars The Vintage Collection Shaak Ti $8.69",
+      "url": "https://slickdeals.net/f/20541150-star-wars-the-vintage-collection-shaak-ti-8-69?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20545356",
+      "sent": 1797465336,
+      "seq": "toy-af9efc5348f85e7f",
+      "site": "slickdeals",
+      "title": "$0.89: The LEGO Movie 2 Videogame @ Loaded",
+      "url": "https://slickdeals.net/f/20545356-0-89-the-lego-movie-2-videogame-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4395,7 +4411,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797464039,
+  "last_expiry_check": 1797465337,
   "meh": {
     "last_change_utc": "2026-12-16T05:01:19+00:00",
     "last_key": "96-Pack: Chomps Original Chicken Sticks (1.15oz) 96 for $39.99|https://meh.com/deals/96-pack-chomps-original-chicken-sticks-1-15oz?utm_source=deals&utm_medium=rss&utm_campaign=96-pack-chomps-original-chicken-sticks-1-15oz",
@@ -4652,10 +4668,6 @@
       "kenneth-cole-faux-fur-trim-hooded-down-puffer-maxi-coat-24"
     ],
     "slickdeals": [
-      "20543526",
-      "20543523",
-      "20543520",
-      "20543517",
       "20543514",
       "20537061",
       "20541501",
@@ -5251,7 +5263,11 @@
       "20545335",
       "20545350",
       "20545347",
-      "20545344"
+      "20545344",
+      "20541150",
+      "20545359",
+      "20545356",
+      "20545353"
     ],
     "woot": [
       "forums.woot.com-topic-2743002",
