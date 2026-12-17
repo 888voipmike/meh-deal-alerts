@@ -4948,6 +4948,14 @@
       "site": "slickdeals",
       "title": "Minecraft: Java & Bedrock Edition (Windows Store PC Game) $13",
       "url": "https://slickdeals.net/f/20548884-minecraft-java-bedrock-edition-windows-store-pc-game-13?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20548902",
+      "sent": 1797524865,
+      "seq": "toy-b854b2547c0b4b05",
+      "site": "slickdeals",
+      "title": "[+$5.50 WM Cash] LEGO DUPLO Disney Mickey & Minnie Mouse Birthday Train Toy 10941 $24",
+      "url": "https://slickdeals.net/f/20548902-5-50-wm-cash-lego-duplo-disney-mickey-minnie-mouse-birthday-train-toy-10941-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5222,14 +5230,10 @@
       "makeup-brush-studio-12-piece-set-with-travel-case-xpd",
       "enesco-disney-facets-sorcerer-mickey-zku",
       "kodak-3000-piece-puzzle-qpu",
-      "malibu-skye-cecilia-diamond-quilted-crossbody-arw"
+      "malibu-skye-cecilia-diamond-quilted-crossbody-arw",
+      "3-pack-aukey-cb-dcc68-100w-1-8m-usb-c-to-usb-c-cable-cay"
     ],
     "slickdeals": [
-      "20546904",
-      "20374518",
-      "20529501",
-      "20546907",
-      "20544729",
       "20537829",
       "20546919",
       "20466867",
@@ -5824,11 +5828,14 @@
       "20548875",
       "20538213",
       "20548887",
-      "20548884"
+      "20548884",
+      "20546901",
+      "20546478",
+      "20536602",
+      "20528772",
+      "20548902"
     ],
     "woot": [
-      "forums.woot.com-topic-2744480",
-      "forums.woot.com-topic-2744479",
       "forums.woot.com-topic-2744478",
       "forums.woot.com-topic-2744477",
       "forums.woot.com-topic-2744476",
@@ -6426,7 +6433,9 @@
       "forums.woot.com-topic-2749764",
       "forums.woot.com-topic-2749767",
       "forums.woot.com-topic-2749766",
-      "forums.woot.com-topic-2749765"
+      "forums.woot.com-topic-2749765",
+      "forums.woot.com-topic-2749769",
+      "forums.woot.com-topic-2749768"
     ]
   }
 }
