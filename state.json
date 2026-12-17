@@ -2693,14 +2693,6 @@
       "url": "https://slickdeals.net/f/20535165-348-pc-lego-speed-champions-porsche-911-gt3-rs-super-car-model-kit-21-55-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20535186",
-      "sent": 1797331268,
-      "seq": "toy-ff7c35d0f2cf097b",
-      "site": "slickdeals",
-      "title": "[Best Buy] Golden Tee Arcade Classics (Nintendo Switch or PS5) - $9.99 + Free Store Pickup",
-      "url": "https://slickdeals.net/f/20535186-best-buy-golden-tee-arcade-classics-nintendo-switch-or-ps5-9-99-free-store-pickup?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20525841",
       "sent": 1797335324,
       "seq": "toy-675128fea1a795ad",
@@ -4406,14 +4398,6 @@
       "url": "https://slickdeals.net/f/20545824-lego-disney-moana-kakamora-43293-building-toys-25?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20545866",
-      "sent": 1797473520,
-      "seq": "toy-f636152e22d3e3a2",
-      "site": "slickdeals",
-      "title": "5\" The Super Mario Galaxy Movie Yoshi Action Figure w/ Hat, Sunglasses & Satchel $4.99 + Free Shipping w/ Prime or on $3",
-      "url": "https://slickdeals.net/f/20545866-5-the-super-mario-galaxy-movie-yoshi-action-figure-w-hat-sunglasses-satchel-4-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20545857",
       "sent": 1797473520,
       "seq": "toy-cad27282fa84b554",
@@ -5115,7 +5099,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797536716,
+  "last_expiry_check": 1797538003,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5391,7 +5375,6 @@
       "usa-toyz-illuminated-constellation-globe-hzz"
     ],
     "slickdeals": [
-      "20548023",
       "20548020",
       "20544864",
       "20539572",
@@ -5990,11 +5973,10 @@
       "20550024",
       "20550021",
       "20550018",
-      "20550006"
+      "20550006",
+      "20550027"
     ],
     "woot": [
-      "forums.woot.com-topic-2744561",
-      "forums.woot.com-topic-2744560",
       "forums.woot.com-topic-2744559",
       "forums.woot.com-topic-2744558",
       "forums.woot.com-topic-2744557",
@@ -6592,7 +6574,9 @@
       "forums.woot.com-topic-2749832",
       "forums.woot.com-topic-2749831",
       "forums.woot.com-topic-2749830",
-      "forums.woot.com-topic-2749833"
+      "forums.woot.com-topic-2749833",
+      "forums.woot.com-topic-2749835",
+      "forums.woot.com-topic-2749834"
     ]
   }
 }
