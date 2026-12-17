@@ -4940,6 +4940,14 @@
       "site": "slickdeals",
       "title": "[+$9 WM Cash] LEGO Pok\u00e9mon Eevee - 72151 $48",
       "url": "https://slickdeals.net/f/20548671-9-wm-cash-lego-pok-mon-eevee-72151-48?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20545920",
+      "sent": 1797523734,
+      "seq": "toy-081d80f3771234e4",
+      "site": "slickdeals",
+      "title": "301-Piece LEGO Minecraft First Night Adventure Building Set $27.95 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20545920-301-piece-lego-minecraft-first-night-adventure-building-set-27-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5217,9 +5225,6 @@
       "malibu-skye-cecilia-diamond-quilted-crossbody-arw"
     ],
     "slickdeals": [
-      "20546760",
-      "20546772",
-      "20546769",
       "20528469",
       "20546799",
       "20546796",
@@ -5816,7 +5821,10 @@
       "20545494",
       "20548788",
       "20548785",
-      "20548782"
+      "20548782",
+      "20493768",
+      "20545920",
+      "20548803"
     ],
     "woot": [
       "forums.woot.com-topic-2744439",
