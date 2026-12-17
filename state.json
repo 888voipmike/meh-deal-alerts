@@ -4990,20 +4990,20 @@
       "url": "https://slickdeals.net/f/20548977-get-3-walmart-cash-with-lego-city-fries-food-truck-60488-building-toy-15-99-3-00-walmart-cash?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20549049",
-      "sent": 1797527043,
-      "seq": "toy-5fc57ad3f3650749",
-      "site": "slickdeals",
-      "title": "259-Piece Mattel Brick Shop Hot Wheels Maserati MC12 1:32 Scale Building Set $21.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20549049-259-piece-mattel-brick-shop-hot-wheels-maserati-mc12-1-32-scale-building-set-21-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20549106",
       "sent": 1797527430,
       "seq": "toy-5b9da918cc9aeadc",
       "site": "slickdeals",
       "title": "Minecraft: Java & Bedrock for PC (Digital Download): Standard $22.49, Ultimate w/ 1,000 Minecoins $37.49 & More",
       "url": "https://slickdeals.net/f/20549106-minecraft-java-bedrock-for-pc-digital-download-standard-22-49-ultimate-w-1-000-minecoins-37-49-more?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20549238",
+      "sent": 1797529036,
+      "seq": "toy-32edb063ae0866cb",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Happy Hens Push to Pop Wooden Puzzle w/ Magnetic Pieces $6.71 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20549238-melissa-doug-happy-hens-push-to-pop-wooden-puzzle-w-magnetic-pieces-6-71-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5011,7 +5011,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797527804,
+  "last_expiry_check": 1797529037,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5283,8 +5283,6 @@
       "talbots-quilted-snap-front-vest-esx"
     ],
     "slickdeals": [
-      "20547204",
-      "20547201",
       "20547198",
       "20547189",
       "20547219",
@@ -5882,10 +5880,11 @@
       "20549217",
       "20549214",
       "20544162",
-      "20549223"
+      "20549223",
+      "20549238",
+      "20549229"
     ],
     "woot": [
-      "forums.woot.com-topic-2744534",
       "forums.woot.com-topic-2744533",
       "forums.woot.com-topic-2744532",
       "forums.woot.com-topic-2744531",
@@ -6484,7 +6483,8 @@
       "forums.woot.com-topic-2749792",
       "forums.woot.com-topic-2749790",
       "forums.woot.com-topic-2749789",
-      "forums.woot.com-topic-2749794"
+      "forums.woot.com-topic-2749794",
+      "forums.woot.com-topic-2749795"
     ]
   }
 }
