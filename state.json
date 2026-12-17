@@ -4868,6 +4868,14 @@
       "site": "slickdeals",
       "title": "[+$4.50 WM Cash] LEGO Fortnite Tomatohead - 77079 $8.97",
       "url": "https://slickdeals.net/f/20548467-4-50-wm-cash-lego-fortnite-tomatohead-77079-8-97?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20548491",
+      "sent": 1797521410,
+      "seq": "toy-0ff9cc41e0bff6c7",
+      "site": "slickdeals",
+      "title": "[+$7.50 WM Cash] LEGO Fortnite Supply Drop, 77080, 314 Pieces $36",
+      "url": "https://slickdeals.net/f/20548491-7-50-wm-cash-lego-fortnite-supply-drop-77080-314-pieces-36?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4875,7 +4883,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797520142,
+  "last_expiry_check": 1797521411,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5145,9 +5153,6 @@
       "malibu-skye-cecilia-diamond-quilted-crossbody-arw"
     ],
     "slickdeals": [
-      "20546505",
-      "20546502",
-      "20546499",
       "20546496",
       "20546493",
       "20546481",
@@ -5744,10 +5749,12 @@
       "20548467",
       "20536866",
       "20548485",
-      "20548482"
+      "20548482",
+      "20515995",
+      "20548497",
+      "20548491"
     ],
     "woot": [
-      "forums.woot.com-topic-2744433",
       "forums.woot.com-topic-2744449",
       "forums.woot.com-topic-2744448",
       "forums.woot.com-topic-2744447",
@@ -6346,7 +6353,8 @@
       "forums.woot.com-topic-2749746",
       "forums.woot.com-topic-2749747",
       "forums.woot.com-topic-2749748",
-      "forums.woot.com-topic-2749749"
+      "forums.woot.com-topic-2749749",
+      "forums.woot.com-topic-2749752"
     ]
   }
 }
