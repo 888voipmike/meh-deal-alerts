@@ -4857,7 +4857,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "last_expiry_check": 1797518869,
   "meh": {
@@ -5129,10 +5129,6 @@
       "malibu-skye-cecilia-diamond-quilted-crossbody-arw"
     ],
     "slickdeals": [
-      "20508978",
-      "20539143",
-      "20546376",
-      "20546373",
       "20544354",
       "20537568",
       "20544363",
@@ -5728,7 +5724,11 @@
       "20548305",
       "20548302",
       "20548299",
-      "20548284"
+      "20548284",
+      "20508045",
+      "20545971",
+      "20546328",
+      "20548317"
     ],
     "woot": [
       "forums.woot.com-topic-2744400",
