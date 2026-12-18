@@ -4713,14 +4713,6 @@
       "url": "https://slickdeals.net/f/20552535-107-piece-lego-star-wars-grogu-s-homestead-building-toy-10-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20552514",
-      "sent": 1797576356,
-      "seq": "toy-4f4b380189358044",
-      "site": "slickdeals",
-      "title": "$24.99: METAL GEAR SOLID | MASTER COLLECTION Vol. 2 - Nintendo Switch at Amazon",
-      "url": "https://slickdeals.net/f/20552514-24-99-metal-gear-solid-master-collection-vol-2-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20552625",
       "sent": 1797577618,
       "seq": "toy-5c27b4ab80491e1d",
@@ -5057,14 +5049,6 @@
       "url": "https://slickdeals.net/f/20553954-6-29-bell-spider-man-child-bike-accessories-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20553951",
-      "sent": 1797598936,
-      "seq": "toy-6d3a79bc779e0b1f",
-      "site": "slickdeals",
-      "title": "$5 | 65-Piece LEGO City: Police - Police Motorcycle (60455, 2025) at Amazon",
-      "url": "https://slickdeals.net/f/20553951-5-65-piece-lego-city-police-police-motorcycle-60455-2025-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541795",
       "sent": 1797600189,
       "seq": "toy-5ee20139915e9978",
@@ -5223,6 +5207,14 @@
       "site": "slickdeals",
       "title": "HNH 1:16 Rc Truck Remote Control Car, Big Monster Truck with Lights and Spray, All Terrain Off Road RC Car for Kids, 240",
       "url": "https://slickdeals.net/f/20556588-hnh-1-16-rc-truck-remote-control-car-big-monster-truck-with-lights-and-spray-all-terrain-off-road-rc-car-for-kids-2400mah-battery-24-97?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20554272",
+      "sent": 1797628167,
+      "seq": "toy-1b959b8165700c5a",
+      "site": "slickdeals",
+      "title": "$17.49* | Hot Wheels Racing: Sprint Circuit Course Track Set w/ 3x 1:64 Scale Formula 1 at Amazon",
+      "url": "https://slickdeals.net/f/20554272-17-49-hot-wheels-racing-sprint-circuit-course-track-set-w-3x-1-64-scale-formula-1-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5230,7 +5222,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797626903,
+  "last_expiry_check": 1797628168,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5521,8 +5513,6 @@
       "cuisinart-pure-indulgence-frozen-yogurt-sorbet-and-ice-cream-maker-kku"
     ],
     "slickdeals": [
-      "20554704",
-      "20548200",
       "20552538",
       "20548947",
       "20547936",
@@ -6120,7 +6110,9 @@
       "20556624",
       "20556642",
       "20556639",
-      "20556630"
+      "20556630",
+      "20554272",
+      "20556645"
     ],
     "woot": [
       "forums.woot.com-topic-2751124",
