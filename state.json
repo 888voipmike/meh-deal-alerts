@@ -81,14 +81,6 @@
       "url": "https://slickdeals.net/f/20514486-lego-sunflowers-40524-191-pcs-9?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20514558",
-      "sent": 1797009377,
-      "seq": "toy-9f3f5d53709a73d8",
-      "site": "slickdeals",
-      "title": "Target Deal of the Day 12/16: 40% off Star Wars Toys + more",
-      "url": "https://slickdeals.net/f/20514558-target-deal-of-the-day-12-16-40-off-star-wars-toys-more?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20516973",
       "sent": 1797010562,
       "seq": "toy-422664a3806f2098",
@@ -3270,36 +3262,12 @@
       "url": "https://slickdeals.net/f/20542200-4-49-star-wars-actionverse-the-mandalorian-4-5-inch-action-figure-accessories-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20542275",
-      "sent": 1797429138,
-      "seq": "toy-75c93b97b62aab64",
-      "site": "slickdeals",
-      "title": "$23.99: Play-Doh Sizzlin' Grill Playset at Macy's",
-      "url": "https://slickdeals.net/f/20542275-23-99-play-doh-sizzlin-grill-playset-at-macy-s?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542260",
       "sent": 1797429138,
       "seq": "toy-cc57b056bf8d130f",
       "site": "slickdeals",
       "title": "$18.32: Star Wars Unlimited Secrets of Power Prerelease Box w/ 6 Booster Packs & 2 Promo Cards at Amazon",
       "url": "https://slickdeals.net/f/20542260-18-32-star-wars-unlimited-secrets-of-power-prerelease-box-w-6-booster-packs-2-promo-cards-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20542314",
-      "sent": 1797429386,
-      "seq": "toy-055c3023f2f86946",
-      "site": "slickdeals",
-      "title": "$9.89: Star Wars ActionVerse At-rt and Imperial Remnant At-rt Driver at Macy's",
-      "url": "https://slickdeals.net/f/20542314-9-89-star-wars-actionverse-at-rt-and-imperial-remnant-at-rt-driver-at-macy-s?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20542377",
-      "sent": 1797430358,
-      "seq": "toy-37e6029120859e0f",
-      "site": "slickdeals",
-      "title": "$51.99: Lego Star Wars At-at Walker Building Set 75440, 525 Pieces at Macy's",
-      "url": "https://slickdeals.net/f/20542377-51-99-lego-star-wars-at-at-walker-building-set-75440-525-pieces-at-macy-s?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20542446",
@@ -3717,14 +3685,6 @@
       "site": "slickdeals",
       "title": "86-Piece LEGO City F1 Driver with McLaren Race Car Toy - 60442 - $7.79",
       "url": "https://slickdeals.net/f/20544897-86-piece-lego-city-f1-driver-with-mclaren-race-car-toy-60442-7-79?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20542314",
-      "sent": 1797458622,
-      "seq": "toy-055c3023f2f86946",
-      "site": "slickdeals",
-      "title": "$9.89: Star Wars ActionVerse At-rt and Imperial Remnant At-rt Driver at Macy's",
-      "url": "https://slickdeals.net/f/20542314-9-89-star-wars-actionverse-at-rt-and-imperial-remnant-at-rt-driver-at-macy-s?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20528700",
@@ -5278,7 +5238,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797600807,
+  "last_expiry_check": 1797602040,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5566,10 +5526,6 @@
       "hammacher-schlemmer-12v-mini-3-cordless-circular-saw-vte"
     ],
     "slickdeals": [
-      "20538678",
-      "20552325",
-      "20552319",
-      "20552316",
       "20552340",
       "20552337",
       "20552334",
@@ -6165,7 +6121,11 @@
       "20554245",
       "20554242",
       "20554236",
-      "20554233"
+      "20554233",
+      "20536008",
+      "20554266",
+      "20554263",
+      "20554260"
     ],
     "woot": [
       "forums.woot.com-topic-2749792",
