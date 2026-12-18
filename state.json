@@ -5318,7 +5318,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797621527,
+  "last_expiry_check": 1797623097,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5609,8 +5609,6 @@
       "cuisinart-pure-indulgence-frozen-yogurt-sorbet-and-ice-cream-maker-kku"
     ],
     "slickdeals": [
-      "20554467",
-      "20554464",
       "20554461",
       "20554458",
       "20554455",
@@ -6208,7 +6206,9 @@
       "20553567",
       "20542725",
       "20556342",
-      "20556339"
+      "20556339",
+      "20556351",
+      "20556348"
     ],
     "woot": [
       "forums.woot.com-topic-2751128",
