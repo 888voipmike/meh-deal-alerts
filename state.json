@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20517912",
-      "sent": 1797023560,
-      "seq": "toy-c8f791443f0482ab",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Imperial Remnant Warlord & Polar Mouse Droid $14.28 + Free Shipping",
-      "url": "https://slickdeals.net/f/20517912-star-wars-the-black-series-imperial-remnant-warlord-polar-mouse-droid-14-28-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20518011",
       "sent": 1797024988,
       "seq": "toy-456ae4d4b71039be",
@@ -5238,7 +5230,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797628168,
+  "last_expiry_check": 1797629442,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5529,8 +5521,6 @@
       "cuisinart-pure-indulgence-frozen-yogurt-sorbet-and-ice-cream-maker-kku"
     ],
     "slickdeals": [
-      "20554800",
-      "20404956",
       "20552244",
       "20548560",
       "20554806",
@@ -6128,7 +6118,9 @@
       "20556699",
       "20556693",
       "20530122",
-      "20556702"
+      "20556702",
+      "20544894",
+      "20556705"
     ],
     "woot": [
       "forums.woot.com-topic-2751124",
