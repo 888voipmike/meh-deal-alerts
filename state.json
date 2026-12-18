@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20512782",
-      "sent": 1796952890,
-      "seq": "toy-de554b4c0d1668c4",
-      "site": "slickdeals",
-      "title": "Google Fitbit Air Special Edition Pok\u00e9mon Sleep Band $99.99",
-      "url": "https://slickdeals.net/f/20512782-google-fitbit-air-special-edition-pok-mon-sleep-band-99-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20512857",
       "sent": 1796954009,
       "seq": "toy-b5841baf11794d30",
@@ -5083,7 +5075,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797557065,
+  "last_expiry_check": 1797558305,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5360,7 +5352,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20549286",
       "20525436",
       "20549298",
       "20479005",
@@ -5959,7 +5950,8 @@
       "20551464",
       "20551461",
       "20551458",
-      "20551470"
+      "20551470",
+      "20551476"
     ],
     "woot": [
       "forums.woot.com-topic-2748216",
