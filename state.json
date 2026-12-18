@@ -2998,14 +2998,6 @@
       "url": "https://slickdeals.net/f/20541096-star-wars-retro-collection-leia-obi-wan-vader-luke-han-chewbacca-40-off-7-79?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541084",
-      "sent": 1797408469,
-      "seq": "toy-80c07a55f736e1ce",
-      "site": "slickdeals",
-      "title": "Star Wars: The Mandalorian - Feature Vehicle (9\" Vehicle & Figure) - Imperial Remnant AT-AT $36.59",
-      "url": "https://slickdeals.net/f/20541084-star-wars-the-mandalorian-feature-vehicle-9-vehicle-figure-imperial-remnant-at-at-36-59?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541063",
       "sent": 1797408470,
       "seq": "toy-000b81de5cffe544",
@@ -5247,6 +5239,14 @@
       "site": "slickdeals",
       "title": "18\" Pokemon Sleeping Kids' Pillow Plush Buddy: Charmander, Umbreon, Espeon $21 & More + Free Pickup",
       "url": "https://slickdeals.net/f/20541795-18-pokemon-plushies-sleeping-kids-pillow-buddy-umbreon-pikachu-mew-more-20-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20554101",
+      "sent": 1797600806,
+      "seq": "toy-2bb781ca7c00f3a4",
+      "site": "slickdeals",
+      "title": "$37.19 | Melissa & Doug First Play Children\u2019s Jungle Wooden Activity Table for Toddlers at Amazon",
+      "url": "https://slickdeals.net/f/20554101-37-19-melissa-doug-first-play-children-s-jungle-wooden-activity-table-for-toddlers-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5254,7 +5254,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797599555,
+  "last_expiry_check": 1797600807,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5542,12 +5542,6 @@
       "hammacher-schlemmer-12v-mini-3-cordless-circular-saw-vte"
     ],
     "slickdeals": [
-      "20548035",
-      "20549487",
-      "20552124",
-      "20552118",
-      "20552115",
-      "20552112",
       "20552109",
       "20549982",
       "20552151",
@@ -6141,7 +6135,13 @@
       "20532318",
       "20554077",
       "20554074",
-      "20554071"
+      "20554071",
+      "20554101",
+      "20554098",
+      "20554095",
+      "20554092",
+      "20554089",
+      "20554083"
     ],
     "woot": [
       "forums.woot.com-topic-2749792",
