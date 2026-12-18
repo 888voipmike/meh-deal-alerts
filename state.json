@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20506518",
-      "sent": 1796951010,
-      "seq": "toy-f47fcea6188228c3",
-      "site": "slickdeals",
-      "title": "Belkin Nintendo Switch 2 Case w/ AirTag Holder & 12-Game Storage Sleeve from $23.98 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20506518-belkin-nintendo-switch-2-case-w-airtag-holder-12-game-storage-sleeve-from-23-98-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20512782",
       "sent": 1796952890,
       "seq": "toy-de554b4c0d1668c4",
@@ -3349,14 +3341,6 @@
       "url": "https://slickdeals.net/f/20541084-star-wars-the-mandalorian-feature-vehicle-9-vehicle-figure-imperial-remnant-at-at-36-59?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541072",
-      "sent": 1797408470,
-      "seq": "toy-e464da62f7e151a2",
-      "site": "slickdeals",
-      "title": "Star Wars A Long Long Time Ago 9\" Vehicle and Figure (Target Exclusive) $38.99",
-      "url": "https://slickdeals.net/f/20541072-star-wars-a-long-long-time-ago-9-vehicle-and-figure-target-exclusive-38-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541063",
       "sent": 1797408470,
       "seq": "toy-000b81de5cffe544",
@@ -5092,6 +5076,14 @@
       "site": "slickdeals",
       "title": "LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 $6.94",
       "url": "https://slickdeals.net/f/20513643-lego-creator-3-in-1-turtle-with-a-water-lily-flower-31377-6-94?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20551350",
+      "sent": 1797555860,
+      "seq": "toy-de120a78265258d5",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Water Wow! 4-Pen Pack w/ Sprayer & Tether Cap $6.59 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20551350-melissa-doug-water-wow-4-pen-pack-w-sprayer-tether-cap-6-59-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5099,7 +5091,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797554651,
+  "last_expiry_check": 1797555861,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5376,9 +5368,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20549145",
-      "20549136",
-      "20549133",
       "20549127",
       "20549211",
       "20549208",
@@ -5975,7 +5964,10 @@
       "20501709",
       "20534400",
       "20517210",
-      "20551332"
+      "20551332",
+      "20551353",
+      "20551350",
+      "20551344"
     ],
     "woot": [
       "forums.woot.com-topic-2748203",
