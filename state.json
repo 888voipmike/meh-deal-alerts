@@ -5084,6 +5084,14 @@
       "site": "slickdeals",
       "title": "Star Wars Zero Company (Steam) 30% off. $34.99",
       "url": "https://slickdeals.net/f/20551290-star-wars-zero-company-steam-30-off-34-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20513643",
+      "sent": 1797554402,
+      "seq": "toy-a0c05d9e1bb70796",
+      "site": "slickdeals",
+      "title": "LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 $6.94",
+      "url": "https://slickdeals.net/f/20513643-lego-creator-3-in-1-turtle-with-a-water-lily-flower-31377-6-94?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5368,9 +5376,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20546574",
-      "20546844",
-      "20541876",
       "20545476",
       "20536917",
       "20536395",
@@ -5967,7 +5972,10 @@
       "20534904",
       "20551293",
       "20551290",
-      "20551302"
+      "20551302",
+      "20540673",
+      "20513643",
+      "20551308"
     ],
     "woot": [
       "forums.woot.com-topic-2748026",
