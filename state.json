@@ -5052,6 +5052,22 @@
       "site": "slickdeals",
       "title": "Minecraft: Java & Bedrock Edition (Windows Store PC Game) $13",
       "url": "https://slickdeals.net/f/20548884-minecraft-java-bedrock-edition-windows-store-pc-game-13?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20551461",
+      "sent": 1797557931,
+      "seq": "toy-c1007bac69290783",
+      "site": "slickdeals",
+      "title": "Pok\u00e9mon 6\" Super-Articulated Figure - Blastoise $13.99",
+      "url": "https://slickdeals.net/f/20551461-pok-mon-6-super-articulated-figure-blastoise-13-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20551458",
+      "sent": 1797557932,
+      "seq": "toy-5b5fc1babbb50854",
+      "site": "slickdeals",
+      "title": "Pok\u00e9mon TCG: Mega Evolution Delta Reign Elite Trainer Box",
+      "url": "https://slickdeals.net/f/20551458-pok-mon-tcg-mega-evolution-delta-reign-elite-trainer-box?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5336,9 +5352,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20511513",
-      "20549295",
-      "20549292",
       "20549289",
       "20549286",
       "20525436",
@@ -5935,10 +5948,12 @@
       "20551449",
       "20551443",
       "20551440",
-      "20551428"
+      "20551428",
+      "20551464",
+      "20551461",
+      "20551458"
     ],
     "woot": [
-      "forums.woot.com-topic-2748218",
       "forums.woot.com-topic-2748217",
       "forums.woot.com-topic-2748216",
       "forums.woot.com-topic-2748213",
@@ -6537,7 +6552,8 @@
       "forums.woot.com-topic-2752996",
       "forums.woot.com-topic-2752995",
       "forums.woot.com-topic-2752994",
-      "forums.woot.com-topic-2753024"
+      "forums.woot.com-topic-2753024",
+      "forums.woot.com-topic-2753026"
     ]
   }
 }
