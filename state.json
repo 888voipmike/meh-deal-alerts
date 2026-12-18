@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20514201",
-      "sent": 1796975323,
-      "seq": "toy-b48964b698d90f7a",
-      "site": "slickdeals",
-      "title": "Mattel Jurassic World Minis Mosasaurus Mayhem Playset w/ 2 Mini Dinosaur Figures $9.99",
-      "url": "https://slickdeals.net/f/20514201-mattel-jurassic-world-minis-mosasaurus-mayhem-playset-w-2-mini-dinosaur-figures-9-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20514429",
       "sent": 1796980661,
       "seq": "toy-976f3487c9cd5ca2",
@@ -5031,14 +5023,6 @@
       "site": "slickdeals",
       "title": "Dragon Quest VII Reimagined (PS5, Xbox, Nintendo Switch 2) $34.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20552670-dragon-quest-vii-reimagined-ps5-xbox-nintendo-switch-2-34-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20536158",
-      "sent": 1797579361,
-      "seq": "toy-397e9011b58e07c9",
-      "site": "slickdeals",
-      "title": "1523-Pc Mattel Brick Shop Hot Wheels Lamborghini Miura P400 SV Building Toy Kit  $64.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20536158-1523-pc-mattel-brick-shop-hot-wheels-lamborghini-miura-p400-sv-building-toy-kit-64-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5046,7 +5030,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797579485,
+  "last_expiry_check": 1797580728,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
