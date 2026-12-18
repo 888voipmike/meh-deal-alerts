@@ -2454,14 +2454,6 @@
       "url": "https://slickdeals.net/f/20536134-yakuza-0-director-s-cut-nintendo-switch-2-21-16-free-s-h-ebay-26-68?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20536158",
-      "sent": 1797345707,
-      "seq": "toy-397e9011b58e07c9",
-      "site": "slickdeals",
-      "title": "1523-Pc Mattel Brick Shop Hot Wheels Lamborghini Miura P400 SV Building Toy Kit  $64.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20536158-1523-pc-mattel-brick-shop-hot-wheels-lamborghini-miura-p400-sv-building-toy-kit-64-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20536191",
       "sent": 1797345832,
       "seq": "toy-7d103f1b377878cf",
@@ -5062,7 +5054,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797580728,
+  "last_expiry_check": 1797582002,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5347,8 +5339,6 @@
       "airmoto-cordless-air-pump-and-tire-inflator-umz"
     ],
     "slickdeals": [
-      "20550885",
-      "20550882",
       "20550879",
       "20550864",
       "20550858",
@@ -5946,7 +5936,9 @@
       "20552820",
       "20552817",
       "20534055",
-      "20552835"
+      "20552835",
+      "20552850",
+      "20552847"
     ],
     "woot": [
       "forums.woot.com-topic-2749792",
