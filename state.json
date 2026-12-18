@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20513022",
-      "sent": 1796956016,
-      "seq": "toy-fc8c582bbae2c5ca",
-      "site": "slickdeals",
-      "title": "$16.09: [Prime] Marvel vs. Capcom Fighting Collection: Arcade Classics - PlayStation PS4 at Amazon",
-      "url": "https://slickdeals.net/f/20513022-16-09-prime-marvel-vs-capcom-fighting-collection-arcade-classics-playstation-ps4-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20508579",
       "sent": 1796957277,
       "seq": "toy-a5ffc558b8694c4e",
@@ -5093,7 +5085,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797560746,
+  "last_expiry_check": 1797561990,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5371,7 +5363,6 @@
       "xming-mini-projector-q1se-with-stand-ece"
     ],
     "slickdeals": [
-      "20549568",
       "20549562",
       "20549559",
       "20549556",
@@ -5970,7 +5961,8 @@
       "20551632",
       "20531532",
       "20551650",
-      "20551647"
+      "20551647",
+      "20551653"
     ],
     "woot": [
       "forums.woot.com-topic-2749754",
