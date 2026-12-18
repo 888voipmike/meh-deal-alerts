@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20513733",
-      "sent": 1796967295,
-      "seq": "toy-97b9d36aee86fcbd",
-      "site": "slickdeals",
-      "title": "LEGO Creator 3 in 1 Floral Decor Perfume Bottle 31383 $24",
-      "url": "https://slickdeals.net/f/20513733-lego-creator-3-in-1-floral-decor-perfume-bottle-31383-24?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20513763",
-      "sent": 1796968324,
-      "seq": "toy-6d469aa558b89f36",
-      "site": "slickdeals",
-      "title": "LEGO Nike Air Max 95 Sneaker Building Kit w/ Exclusive Minifigure (Grey/Multi-Color) $70.97 + Free Shipping",
-      "url": "https://slickdeals.net/f/20513763-lego-nike-air-max-95-sneaker-building-kit-w-exclusive-minifigure-grey-multi-color-70-97-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20514108",
       "sent": 1796973024,
       "seq": "toy-8842013badb84211",
@@ -4974,7 +4958,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797571898,
+  "last_expiry_check": 1797573184,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5256,9 +5240,6 @@
       "new-era-men-s-blank-hoodie-mnf"
     ],
     "slickdeals": [
-      "20550003",
-      "20541738",
-      "20550024",
       "20550021",
       "20550018",
       "20550006",
@@ -5855,7 +5836,10 @@
       "20552157",
       "20549748",
       "20519292",
-      "20552166"
+      "20552166",
+      "20538018",
+      "20537346",
+      "20552175"
     ],
     "woot": [
       "forums.woot.com-topic-2749756",
