@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20508357",
-      "sent": 1796958790,
-      "seq": "toy-7d6e5ba342620c83",
-      "site": "slickdeals",
-      "title": "$27.99: Sonic Racing: CrossWorlds Launch Edition - Nintendo Switch / PS5 at BestBuy",
-      "url": "https://slickdeals.net/f/20508357-27-99-sonic-racing-crossworlds-launch-edition-nintendo-switch-ps5-at-bestbuy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20513367",
       "sent": 1796960935,
       "seq": "toy-23009f9e74fcba3e",
@@ -5062,6 +5054,14 @@
       "site": "slickdeals",
       "title": "Melissa & Doug Cheery Lane Wooden Vehicle & Figures Pretend Play Set | 3 Wooden Toy Vehicles, 3 Posable Toy Figures, Spi",
       "url": "https://slickdeals.net/f/20551713-melissa-doug-cheery-lane-wooden-vehicle-figures-pretend-play-set-3-wooden-toy-vehicles-3-posable-toy-figures-spinning-wheels-ages-2-and-up-11-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20551749",
+      "sent": 1797564448,
+      "seq": "toy-f618b73811fdf405",
+      "site": "slickdeals",
+      "title": "$19.99: Hasbro Games Junior Collection (Amazon Exclusive) - Nintendo Switch 2 at Amazon",
+      "url": "https://slickdeals.net/f/20551749-19-99-hasbro-games-junior-collection-amazon-exclusive-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5069,7 +5069,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797563230,
+  "last_expiry_check": 1797564449,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5347,9 +5347,6 @@
       "xming-mini-projector-q1se-with-stand-ece"
     ],
     "slickdeals": [
-      "20549583",
-      "20549604",
-      "20549601",
       "20549595",
       "20549592",
       "20535279",
@@ -5946,7 +5943,10 @@
       "20551698",
       "20549493",
       "20551728",
-      "20517855"
+      "20517855",
+      "20551749",
+      "20551740",
+      "20551737"
     ],
     "woot": [
       "forums.woot.com-topic-2749756",
