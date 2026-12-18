@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20513685",
-      "sent": 1797002083,
-      "seq": "toy-c97a529042783ded",
-      "site": "slickdeals",
-      "title": "LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 77262 $24",
-      "url": "https://slickdeals.net/f/20513685-lego-speed-champions-ken-block-s-65-ford-mustang-hoonicorn-v1-77262-24?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20515935",
-      "sent": 1797002208,
-      "seq": "toy-8e33df161009d673",
-      "site": "slickdeals",
-      "title": "Pre-order Nintendo Switch 2 The Duskbloods Limited Edition Console - $519.99",
-      "url": "https://slickdeals.net/f/20515935-pre-order-nintendo-switch-2-the-duskbloods-limited-edition-console-519-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20516157",
       "sent": 1797003503,
       "seq": "toy-f5d10b25d8584475",
@@ -5334,7 +5318,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797605795,
+  "last_expiry_check": 1797607057,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5624,10 +5608,6 @@
       "dermalactives-7-in-1-led-dermashield-for-glowing-complexion-fad"
     ],
     "slickdeals": [
-      "20552898",
-      "20543889",
-      "20552922",
-      "20552919",
       "20552916",
       "20552913",
       "20552931",
@@ -6223,7 +6203,11 @@
       "20554824",
       "20554812",
       "20554809",
-      "20516406"
+      "20516406",
+      "20554842",
+      "20554836",
+      "20554833",
+      "20554830"
     ],
     "woot": [
       "forums.woot.com-topic-2749792",
