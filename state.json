@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20514762",
-      "sent": 1796989874,
-      "seq": "toy-87c63d0d539ba67a",
-      "site": "slickdeals",
-      "title": "Hasbro Gaming Guess Who? Bluey Edition Board Game $11.49 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20514762-hasbro-gaming-guess-who-bluey-edition-board-game-11-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20513685",
       "sent": 1797002083,
       "seq": "toy-c97a529042783ded",
@@ -5222,7 +5214,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797594609,
+  "last_expiry_check": 1797595855,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5509,9 +5501,6 @@
       "wattbricks-portable-100w-power-station-and-solar-panel-bundle-oxr"
     ],
     "slickdeals": [
-      "20546703",
-      "20517336",
-      "20551791",
       "20551782",
       "20548977",
       "20546739",
@@ -6108,7 +6097,10 @@
       "20553717",
       "20553705",
       "20553702",
-      "20553723"
+      "20553723",
+      "20553732",
+      "20553729",
+      "20553726"
     ],
     "woot": [
       "forums.woot.com-topic-2749792",
