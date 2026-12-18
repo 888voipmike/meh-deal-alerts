@@ -3277,14 +3277,6 @@
       "url": "https://slickdeals.net/f/20540697-sonic-frontiers-definitive-edition-nintendo-switch-2-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20540691",
-      "sent": 1797400981,
-      "seq": "toy-d7d9d6f2386ced89",
-      "site": "slickdeals",
-      "title": "PowerA - Enhanced Wired Controller for Nintendo Switch - Sonic Boost $11.99",
-      "url": "https://slickdeals.net/f/20540691-powera-enhanced-wired-controller-for-nintendo-switch-sonic-boost-11-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20540754",
       "sent": 1797401533,
       "seq": "toy-8aac6f36bfa277f4",
@@ -3709,14 +3701,6 @@
       "url": "https://slickdeals.net/f/20542710-24-dinosaur-eggs-excavation-dig-kit-for-kids-w-promo-code-17-99-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20540691",
-      "sent": 1797434129,
-      "seq": "toy-d7d9d6f2386ced89",
-      "site": "slickdeals",
-      "title": "$11.99: PowerA - Enhanced Wired Controller for Nintendo Switch - Sonic Boost at BestBuy",
-      "url": "https://slickdeals.net/f/20540691-11-99-powera-enhanced-wired-controller-for-nintendo-switch-sonic-boost-at-bestbuy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20542863",
       "sent": 1797434624,
       "seq": "toy-a4c962b03a8aac31",
@@ -4052,14 +4036,6 @@
       "site": "slickdeals",
       "title": "Big-Figs 30\" Star Wars Boba Fett or Imperial Stormtrooper Action Figure (Target Exclusive) or Darth Maul Black Series Ho",
       "url": "https://slickdeals.net/f/20541216-big-figs-30-star-wars-boba-fett-or-imperial-stormtrooper-action-figure-target-exclusive-or-darth-maul-black-series-holocomm-20-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20544783",
-      "sent": 1797454456,
-      "seq": "toy-4074284aa8237d3b",
-      "site": "slickdeals",
-      "title": "Hot Wheels Monster Trucks Oversized Dinos vs. Sharks Team Tiger Shark $7.99 w/ Prime s/h",
-      "url": "https://slickdeals.net/f/20544783-hot-wheels-monster-trucks-oversized-dinos-vs-sharks-team-tiger-shark-7-99-w-prime-s-h?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20544840",
@@ -4494,28 +4470,12 @@
       "url": "https://slickdeals.net/f/20547084-marvel-oversized-supersoft-plush-throw-blanket-by-the-big-one-13-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20544783",
-      "sent": 1797499421,
-      "seq": "toy-4074284aa8237d3b",
-      "site": "slickdeals",
-      "title": "Hot Wheels Monster Trucks Oversized 1:24 Scale Die-Cast Toy Truck (Great Bite) $8",
-      "url": "https://slickdeals.net/f/20544783-hot-wheels-monster-trucks-oversized-dinos-vs-sharks-team-tiger-shark-7-99-w-prime-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20547264",
       "sent": 1797503308,
       "seq": "toy-5ee3c77e344974c8",
       "site": "slickdeals",
       "title": "Play-Doh 3-Oz Summer Ice Pop Modeling Compound $1.54 + Free Shipping w/ Walmart+ or on $35+",
       "url": "https://slickdeals.net/f/20547264-play-doh-3-oz-summer-ice-pop-modeling-compound-1-54-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20547267",
-      "sent": 1797503555,
-      "seq": "toy-9add3f1421ccf991",
-      "site": "slickdeals",
-      "title": "Bluey's Quest for The Gold Pen (Nintendo Switch) $19.93 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20547267-bluey-s-quest-for-the-gold-pen-nintendo-switch-19-93-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20547285",
@@ -5091,7 +5051,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797555861,
+  "last_expiry_check": 1797557065,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5368,9 +5328,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20549277",
-      "20549274",
-      "20549271",
       "20549268",
       "20549265",
       "20549262",
@@ -5967,7 +5924,10 @@
       "20551407",
       "20551404",
       "20547855",
-      "20551419"
+      "20551419",
+      "20547354",
+      "20548497",
+      "20551425"
     ],
     "woot": [
       "forums.woot.com-topic-2748190",
