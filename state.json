@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20498958",
-      "sent": 1797026041,
-      "seq": "toy-d022bf54a0c4c0c1",
-      "site": "slickdeals",
-      "title": "LEGO Editions Vini Jr. 43027 $21",
-      "url": "https://slickdeals.net/f/20498958-lego-editions-vini-jr-43027-21?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20518137",
-      "sent": 1797026662,
-      "seq": "toy-b9b0c4daba1c523f",
-      "site": "slickdeals",
-      "title": "Paladone Super Mario Mushroom Digital Alarm Clock w/ Night Light $16.53",
-      "url": "https://slickdeals.net/f/20518137-paladone-super-mario-mushroom-digital-alarm-clock-w-night-light-16-53?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20518350",
       "sent": 1797028763,
       "seq": "toy-912d659c73c4f35b",
@@ -5238,7 +5222,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797630700,
+  "last_expiry_check": 1797631959,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5529,8 +5513,6 @@
       "cuisinart-pure-indulgence-frozen-yogurt-sorbet-and-ice-cream-maker-kku"
     ],
     "slickdeals": [
-      "20517510",
-      "20554920",
       "20537298",
       "20552343",
       "20552418",
@@ -6128,7 +6110,9 @@
       "20556834",
       "20547480",
       "20556846",
-      "20556840"
+      "20556840",
+      "20554572",
+      "20556855"
     ],
     "woot": [
       "forums.woot.com-topic-2751443",
