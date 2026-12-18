@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20518011",
-      "sent": 1797024988,
-      "seq": "toy-456ae4d4b71039be",
-      "site": "slickdeals",
-      "title": "Roblox - Four $25 eGift Cards Digital Download, Includes Exclusive Virtual Item $79.99 Costco",
-      "url": "https://slickdeals.net/f/20518011-roblox-four-25-egift-cards-digital-download-includes-exclusive-virtual-item-79-99-costco?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20498958",
       "sent": 1797026041,
       "seq": "toy-d022bf54a0c4c0c1",
@@ -5230,7 +5222,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797629442,
+  "last_expiry_check": 1797630700,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5521,7 +5513,6 @@
       "cuisinart-pure-indulgence-frozen-yogurt-sorbet-and-ice-cream-maker-kku"
     ],
     "slickdeals": [
-      "20554869",
       "20554866",
       "20554863",
       "20554857",
@@ -6120,7 +6111,8 @@
       "20551983",
       "20556759",
       "20556762",
-      "20556765"
+      "20556765",
+      "20552619"
     ],
     "woot": [
       "forums.woot.com-topic-2751443",
