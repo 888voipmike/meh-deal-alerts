@@ -1,118 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20516157",
-      "sent": 1797003503,
-      "seq": "toy-f5d10b25d8584475",
-      "site": "slickdeals",
-      "title": "$22.98: LEGO Speed Champions Ferrari SF90 XX Stradale Sports Car (339 Pcs, 77254) + $4.25 Walmart Cash",
-      "url": "https://slickdeals.net/f/20516157-22-98-lego-speed-champions-ferrari-sf90-xx-stradale-sports-car-339-pcs-77254-4-25-walmart-cash?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20512857",
-      "sent": 1797004420,
-      "seq": "toy-b5841baf11794d30",
-      "site": "slickdeals",
-      "title": "LEGO Batman: Legacy of the Dark Knight (PS5, XSX) - $47.49 @ Amazon",
-      "url": "https://slickdeals.net/f/20512857-lego-batman-legacy-of-the-dark-knight-ps5-xsx-47-49-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20505672",
-      "sent": 1797004669,
-      "seq": "toy-410d112abab1ea51",
-      "site": "slickdeals",
-      "title": "[Clearance]LEGO Creator Orange Cat 30714 $2.50",
-      "url": "https://slickdeals.net/f/20505672-clearance-lego-creator-orange-cat-30714-2-50?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20516385",
-      "sent": 1797005225,
-      "seq": "toy-6b52822b8c6c0d76",
-      "site": "slickdeals",
-      "title": "RDS Game Traveler Deluxe Licensed Travel Case for Nintendo Switch 2 - 18.99 $18.99",
-      "url": "https://slickdeals.net/f/20516385-rds-game-traveler-deluxe-licensed-travel-case-for-nintendo-switch-2-18-99-18-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20516571",
-      "sent": 1797007147,
-      "seq": "toy-ba3e8fd385d2e8e9",
-      "site": "slickdeals",
-      "title": "LEGO Christmas Stocking Hanging Decoration (40958) $17.49 + Free Store Pickup at Target or Free Shipping on $35+",
-      "url": "https://slickdeals.net/f/20516571-lego-christmas-stocking-hanging-decoration-40958-17-49-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20493531",
-      "sent": 1797007520,
-      "seq": "toy-4ac58f300c4492e6",
-      "site": "slickdeals",
-      "title": "Lego Pokemon Arcanine 72160, 1190 Pieces $88",
-      "url": "https://slickdeals.net/f/20493531-lego-pokemon-arcanine-72160-1190-pieces-88?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20497485",
-      "sent": 1797007826,
-      "seq": "toy-04d5cde8434c215b",
-      "site": "slickdeals",
-      "title": "Vecukty Remote Control Car, RC Drift Stunt Car with Gesture Watch, Dual Mist Spray, LED Wheel Lights, 360 Spins, USB-C R",
-      "url": "https://slickdeals.net/f/20497485-vecukty-remote-control-car-rc-drift-stunt-car-with-gesture-watch-dual-mist-spray-led-wheel-lights-360-spins-usb-c-rechargeable-gift-for-kids?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20514486",
-      "sent": 1797008075,
-      "seq": "toy-0e9df06eb18dd679",
-      "site": "slickdeals",
-      "title": "LEGO Sunflowers 40524, 191 Pcs $9",
-      "url": "https://slickdeals.net/f/20514486-lego-sunflowers-40524-191-pcs-9?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20516973",
-      "sent": 1797010562,
-      "seq": "toy-422664a3806f2098",
-      "site": "slickdeals",
-      "title": "Magic: The Gathering Teenage Mutant Ninja Turtles 30-Pack Play Booster Box $118.75 + Free Shipping",
-      "url": "https://slickdeals.net/f/20516973-magic-the-gathering-teenage-mutant-ninja-turtles-30-pack-play-booster-box-118-75-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20517003",
-      "sent": 1797010810,
-      "seq": "toy-d91b2a8d17f4457d",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars Grogu (Mandalorian Apprentice), 1200 Pcs - 75446 $81",
-      "url": "https://slickdeals.net/f/20517003-lego-star-wars-grogu-mandalorian-apprentice-1200-pcs-75446-81?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20517072",
-      "sent": 1797011431,
-      "seq": "toy-84488cbc1c4b22ec",
-      "site": "slickdeals",
-      "title": "LEGO Pok\u00e9mon SMART Play: Training House with Pikachu 72164 $57",
-      "url": "https://slickdeals.net/f/20517072-lego-pok-mon-smart-play-training-house-with-pikachu-72164-57?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20513538",
-      "sent": 1797011556,
-      "seq": "toy-626a118d010b610b",
-      "site": "slickdeals",
-      "title": "[Prime] Hori Piranha Plant USB Camera for Nintendo Switch 2 $19.89 + Free Shipping",
-      "url": "https://slickdeals.net/f/20513538-prime-hori-piranha-plant-usb-camera-for-nintendo-switch-2-19-89-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20517288",
-      "sent": 1797014339,
-      "seq": "toy-83c6ccbcbe75404a",
-      "site": "slickdeals",
-      "title": "[+$11.70 WM Cash] LEGO Technic Fast and Furious Mitsubishi Eclipse, 42229 $52",
-      "url": "https://slickdeals.net/f/20517288-11-70-wm-cash-lego-technic-fast-and-furious-mitsubishi-eclipse-42229-52?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20517654",
-      "sent": 1797018984,
-      "seq": "toy-ccd95239fee0a51b",
-      "site": "slickdeals",
-      "title": "Bluey Ice Cream Adventure Playset Interactive Pretend Play Track Set with SmartPoint Sounds & Ice Cream Truck, Ages 1.5+",
-      "url": "https://slickdeals.net/f/20517654-bluey-ice-cream-adventure-playset-interactive-pretend-play-track-set-with-smartpoint-sounds-ice-cream-truck-ages-1-5-26-24?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20517912",
       "sent": 1797023560,
       "seq": "toy-c8f791443f0482ab",
@@ -5318,7 +5206,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797623097,
+  "last_expiry_check": 1797624359,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5609,7 +5497,6 @@
       "cuisinart-pure-indulgence-frozen-yogurt-sorbet-and-ice-cream-maker-kku"
     ],
     "slickdeals": [
-      "20554413",
       "20554410",
       "20554404",
       "20554500",
@@ -6208,7 +6095,8 @@
       "20556384",
       "20556387",
       "20545482",
-      "20556393"
+      "20556393",
+      "20556396"
     ],
     "woot": [
       "forums.woot.com-topic-2751128",
