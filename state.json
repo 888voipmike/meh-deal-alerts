@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20514486",
-      "sent": 1796982345,
-      "seq": "toy-0e9df06eb18dd679",
-      "site": "slickdeals",
-      "title": "LEGO Sunflowers 40524, 191 Pcs $9",
-      "url": "https://slickdeals.net/f/20514486-lego-sunflowers-40524-191-pcs-9?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20511045",
-      "sent": 1796983213,
-      "seq": "toy-7804421c612d55b7",
-      "site": "slickdeals",
-      "title": "$13.49 | STAR WARS\u2122: Dark Forces Remaster (Nintendo Switch Digital Download)",
-      "url": "https://slickdeals.net/f/20511045-13-49-star-wars-dark-forces-remaster-nintendo-switch-digital-download?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20514513",
       "sent": 1796983865,
       "seq": "toy-0447bd6d73438be7",
@@ -4407,14 +4391,6 @@
       "url": "https://slickdeals.net/f/20548902-5-50-wm-cash-lego-duplo-disney-mickey-minnie-mouse-birthday-train-toy-10941-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20548965",
-      "sent": 1797525750,
-      "seq": "toy-cd3366ed6d1fbac6",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Star Diner Restaurant 41-Piece Pretend Play Set $13.19 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20548965-melissa-doug-star-diner-restaurant-41-piece-pretend-play-set-13-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20548950",
       "sent": 1797525750,
       "seq": "toy-b211e3149006c935",
@@ -5094,7 +5070,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797587102,
+  "last_expiry_check": 1797588387,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5381,9 +5357,6 @@
       "wattbricks-portable-100w-power-station-and-solar-panel-bundle-oxr"
     ],
     "slickdeals": [
-      "20551227",
-      "20551224",
-      "20541126",
       "20551248",
       "20551239",
       "20530656",
@@ -5980,7 +5953,10 @@
       "20548464",
       "20553165",
       "20538378",
-      "20553168"
+      "20553168",
+      "20553183",
+      "20553177",
+      "20553174"
     ],
     "woot": [
       "forums.woot.com-topic-2749792",
