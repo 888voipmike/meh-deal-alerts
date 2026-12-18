@@ -5068,6 +5068,14 @@
       "site": "slickdeals",
       "title": "Pok\u00e9mon TCG: Mega Evolution Delta Reign Elite Trainer Box",
       "url": "https://slickdeals.net/f/20551458-pok-mon-tcg-mega-evolution-delta-reign-elite-trainer-box?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20551470",
+      "sent": 1797558055,
+      "seq": "toy-bfce28a69c275c6c",
+      "site": "slickdeals",
+      "title": "Delta Reign Mega Evolution Pokemon Booster Box",
+      "url": "https://slickdeals.net/f/20551470-delta-reign-mega-evolution-pokemon-booster-box?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5352,7 +5360,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20549289",
       "20549286",
       "20525436",
       "20549298",
@@ -5951,7 +5958,8 @@
       "20551428",
       "20551464",
       "20551461",
-      "20551458"
+      "20551458",
+      "20551470"
     ],
     "woot": [
       "forums.woot.com-topic-2748217",
