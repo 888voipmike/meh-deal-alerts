@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20518470",
-      "sent": 1797029950,
-      "seq": "toy-e8e4831a0e7a842e",
-      "site": "slickdeals",
-      "title": "Rubies Dinosaur Costume for Kids (Medium) $14.46",
-      "url": "https://slickdeals.net/f/20518470-rubies-dinosaur-costume-for-kids-medium-14-46?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20516571",
-      "sent": 1797030710,
-      "seq": "toy-ba3e8fd385d2e8e9",
-      "site": "slickdeals",
-      "title": "342-pc LEGO Christmas Stocking Hanging Decoration (40958) $17.50 + Store Pick Up",
-      "url": "https://slickdeals.net/f/20516571-342-piece-lego-christmas-stocking-17-49-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20518638",
       "sent": 1797032359,
       "seq": "toy-1550849236a7533a",
@@ -5254,7 +5238,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797634443,
+  "last_expiry_check": 1797635723,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5546,8 +5530,6 @@
       "wellbody-3-percussion-massager-with-3-speeds-heatball-mio"
     ],
     "slickdeals": [
-      "20541228",
-      "20534640",
       "20555202",
       "20555199",
       "20526753",
@@ -6145,7 +6127,9 @@
       "20535561",
       "20557128",
       "20557125",
-      "20557134"
+      "20557134",
+      "20545377",
+      "20557137"
     ],
     "woot": [
       "forums.woot.com-topic-2751442",
