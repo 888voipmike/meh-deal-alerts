@@ -5079,6 +5079,14 @@
       "site": "slickdeals",
       "title": "281-Piece LEGO Birthday Numbers Party Decor Building Set $9.49 + Free Shipping",
       "url": "https://slickdeals.net/f/20552934-281-piece-lego-birthday-numbers-party-decor-building-set-9-49-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20552949",
+      "sent": 1797583262,
+      "seq": "toy-19cac38d3c2012ca",
+      "site": "slickdeals",
+      "title": "LEGO DUPLO Town Discovery Forest with Wild Animals 10480 $47.99",
+      "url": "https://slickdeals.net/f/20552949-lego-duplo-town-discovery-forest-with-wild-animals-10480-47-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5086,7 +5094,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797582002,
+  "last_expiry_check": 1797583263,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5371,9 +5379,6 @@
       "airmoto-cordless-air-pump-and-tire-inflator-umz"
     ],
     "slickdeals": [
-      "20550930",
-      "20550927",
-      "20550972",
       "20539557",
       "20550981",
       "20550978",
@@ -5970,7 +5975,10 @@
       "20552928",
       "20552925",
       "20552937",
-      "20552934"
+      "20552934",
+      "20552949",
+      "20552946",
+      "20552940"
     ],
     "woot": [
       "forums.woot.com-topic-2749792",
