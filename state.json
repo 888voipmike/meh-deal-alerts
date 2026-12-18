@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20514108",
-      "sent": 1796973024,
-      "seq": "toy-8842013badb84211",
-      "site": "slickdeals",
-      "title": "Batman Beyond: Return of the Joker - The Original, Uncut Version (Blu-ray) $8.99 Amazon.com",
-      "url": "https://slickdeals.net/f/20514108-batman-beyond-return-of-the-joker-the-original-uncut-version-blu-ray-8-99-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20514201",
       "sent": 1796975323,
       "seq": "toy-b48964b698d90f7a",
@@ -5046,7 +5038,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797576977,
+  "last_expiry_check": 1797578238,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5331,8 +5323,6 @@
       "airmoto-cordless-air-pump-and-tire-inflator-umz"
     ],
     "slickdeals": [
-      "20550663",
-      "20518662",
       "20550675",
       "20550678",
       "20539962",
@@ -5930,7 +5920,9 @@
       "20552673",
       "20552670",
       "20552667",
-      "20544393"
+      "20544393",
+      "20552682",
+      "20552679"
     ],
     "woot": [
       "forums.woot.com-topic-2749792",
