@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20508579",
-      "sent": 1796957277,
-      "seq": "toy-a5ffc558b8694c4e",
-      "site": "slickdeals",
-      "title": "StarWars Galactic racer, steam code $32.69",
-      "url": "https://slickdeals.net/f/20508579-starwars-galactic-racer-steam-code-32-69?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20508357",
       "sent": 1796958790,
       "seq": "toy-7d6e5ba342620c83",
@@ -3413,14 +3405,6 @@
       "url": "https://slickdeals.net/f/20541192-208-piece-lego-super-mario-adventures-with-interactive-lego-peach-starter-course-35-98-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541216",
-      "sent": 1797410369,
-      "seq": "toy-8be7c3469bca9a2f",
-      "site": "slickdeals",
-      "title": "Big-Figs 30\" Star Wars Boba Fett or Imperial Stormtrooper Action Figure (Target Exclusive) or Darth Maul Black Series Ho",
-      "url": "https://slickdeals.net/f/20541216-big-figs-30-star-wars-boba-fett-or-imperial-stormtrooper-action-figure-target-exclusive-or-darth-maul-black-series-holocomm-20-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541279",
       "sent": 1797411556,
       "seq": "toy-6c7a32b498678518",
@@ -3980,14 +3964,6 @@
       "site": "slickdeals",
       "title": "Star Wars The Black Series Shoretrooper Action Figure (Target Exclusive) $16.19",
       "url": "https://slickdeals.net/f/20541138-star-wars-the-black-series-shoretrooper-action-figure-target-exclusive-16-19?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20541216",
-      "sent": 1797453173,
-      "seq": "toy-8be7c3469bca9a2f",
-      "site": "slickdeals",
-      "title": "Big-Figs 30\" Star Wars Boba Fett or Imperial Stormtrooper Action Figure (Target Exclusive) or Darth Maul Black Series Ho",
-      "url": "https://slickdeals.net/f/20541216-big-figs-30-star-wars-boba-fett-or-imperial-stormtrooper-action-figure-target-exclusive-or-darth-maul-black-series-holocomm-20-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20544840",
@@ -5085,7 +5061,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797561990,
+  "last_expiry_check": 1797563230,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5363,7 +5339,6 @@
       "xming-mini-projector-q1se-with-stand-ece"
     ],
     "slickdeals": [
-      "20549499",
       "20549496",
       "20549493",
       "20549490",
@@ -5962,7 +5937,8 @@
       "20551680",
       "20551683",
       "20529732",
-      "20513358"
+      "20513358",
+      "20549502"
     ],
     "woot": [
       "forums.woot.com-topic-2749754",
