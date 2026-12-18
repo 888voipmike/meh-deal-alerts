@@ -2590,14 +2590,6 @@
       "url": "https://slickdeals.net/f/20537355-star-wars-men-s-the-mandalorian-mando-landscape-button-up-shirt-small-2xl-5-30-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20537493",
-      "sent": 1797357954,
-      "seq": "toy-982f0b36f09b5cdd",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Metal Frame Toy Shopping Cart $27.59",
-      "url": "https://slickdeals.net/f/20537493-melissa-doug-metal-frame-toy-shopping-cart-27-59?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20537685",
       "sent": 1797360097,
       "seq": "toy-f8c839a922882a58",
@@ -5118,7 +5110,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797583263,
+  "last_expiry_check": 1797584525,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
