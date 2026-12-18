@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20518350",
-      "sent": 1797028763,
-      "seq": "toy-912d659c73c4f35b",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Mine to Love Doll Carrier Pretend Play Set $11.35",
-      "url": "https://slickdeals.net/f/20518350-melissa-doug-mine-to-love-doll-carrier-pretend-play-set-11-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20518470",
       "sent": 1797029950,
       "seq": "toy-e8e4831a0e7a842e",
@@ -5254,7 +5246,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797633198,
+  "last_expiry_check": 1797634443,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5546,8 +5538,6 @@
       "wellbody-3-percussion-massager-with-3-speeds-heatball-mio"
     ],
     "slickdeals": [
-      "20555088",
-      "20555085",
       "20535567",
       "20555127",
       "20555124",
@@ -6145,7 +6135,9 @@
       "20557029",
       "20557026",
       "20557032",
-      "20557044"
+      "20557044",
+      "20546574",
+      "20550990"
     ],
     "woot": [
       "forums.woot.com-topic-2751443",
