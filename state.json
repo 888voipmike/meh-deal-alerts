@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20514429",
-      "sent": 1796980661,
-      "seq": "toy-976f3487c9cd5ca2",
-      "site": "slickdeals",
-      "title": "4-Inch Transformers EarthSpark Bumblebee Action Figure $6.49",
-      "url": "https://slickdeals.net/f/20514429-4-inch-transformers-earthspark-bumblebee-action-figure-6-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20483856",
       "sent": 1796982221,
       "seq": "toy-578dcb607e1b754c",
@@ -2516,14 +2508,6 @@
       "site": "slickdeals",
       "title": "28-Piece Melissa & Doug Salad Spinner Pretend Play Food Set $10.61 + Free Store Pickup at Target or Free Shipping on $35",
       "url": "https://slickdeals.net/f/20530899-28-piece-melissa-doug-salad-spinner-pretend-play-food-set-10-61-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20536500",
-      "sent": 1797348874,
-      "seq": "toy-9a6993d50f2c7031",
-      "site": "slickdeals",
-      "title": "Marvel Legends Professor Hulk Collectible 6-Inch Scale Action Figure Set with coupon $26.59",
-      "url": "https://slickdeals.net/f/20536500-marvel-legends-professor-hulk-collectible-6-inch-scale-action-figure-set-with-coupon-26-59?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20533746",
@@ -5110,7 +5094,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797584525,
+  "last_expiry_check": 1797585812,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5396,8 +5380,6 @@
       "kenzzi-led-light-therapy-face-mask-edv"
     ],
     "slickdeals": [
-      "20551101",
-      "20551095",
       "20551092",
       "20551089",
       "20551083",
@@ -5995,7 +5977,9 @@
       "20553039",
       "20553036",
       "20553060",
-      "20553069"
+      "20553069",
+      "20553075",
+      "20553072"
     ],
     "woot": [
       "forums.woot.com-topic-2749792",
