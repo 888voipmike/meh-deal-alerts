@@ -5084,6 +5084,14 @@
       "site": "slickdeals",
       "title": "STAR WARS: Knights of the Old Republic (Nintendo Switch) - $5.99 @ Nintendo",
       "url": "https://slickdeals.net/f/20551224-star-wars-knights-of-the-old-republic-nintendo-switch-5-99-nintendo?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20541126",
+      "sent": 1797553286,
+      "seq": "toy-7b74b9fd4af6c843",
+      "site": "slickdeals",
+      "title": "Star Wars The Black Series  6\" Action Figure: Tusken Raider Halloween Edition, Imperial Remnant Stormtrooper, Pagodon,  ",
+      "url": "https://slickdeals.net/f/20541126-star-wars-the-black-series-6-action-figure-tusken-raider-halloween-edition-imperial-remnant-stormtrooper-pagodon-b1-battle-droid-may-the-4th-be-with-you-16-79?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5368,9 +5376,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20545587",
-      "20532429",
-      "20549049",
       "20549040",
       "20549034",
       "20549013",
@@ -5967,7 +5972,10 @@
       "20551215",
       "20551230",
       "20551227",
-      "20551224"
+      "20551224",
+      "20541126",
+      "20551248",
+      "20551239"
     ],
     "woot": [
       "forums.woot.com-topic-2747778",
