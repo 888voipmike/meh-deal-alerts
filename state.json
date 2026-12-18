@@ -5318,7 +5318,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797614966,
+  "last_expiry_check": 1797616211,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5609,11 +5609,6 @@
       "cuisinart-pure-indulgence-frozen-yogurt-sorbet-and-ice-cream-maker-kku"
     ],
     "slickdeals": [
-      "20553870",
-      "20553867",
-      "20553864",
-      "20551275",
-      "20548416",
       "20538840",
       "20551227",
       "20553879",
@@ -6208,11 +6203,14 @@
       "20555778",
       "20555808",
       "20555805",
-      "20555802"
+      "20555802",
+      "20555823",
+      "20555820",
+      "20555817",
+      "20555814",
+      "20555811"
     ],
     "woot": [
-      "forums.woot.com-topic-2750757",
-      "forums.woot.com-topic-2750756",
       "forums.woot.com-topic-2750755",
       "forums.woot.com-topic-2750754",
       "forums.woot.com-topic-2750753",
@@ -6810,7 +6808,9 @@
       "forums.woot.com-topic-2755447",
       "forums.woot.com-topic-2755446",
       "forums.woot.com-topic-2755445",
-      "forums.woot.com-topic-2755444"
+      "forums.woot.com-topic-2755444",
+      "forums.woot.com-topic-2755476",
+      "forums.woot.com-topic-2755475"
     ]
   }
 }
