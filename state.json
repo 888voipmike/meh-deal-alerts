@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20514558",
-      "sent": 1796985270,
-      "seq": "toy-9f3f5d53709a73d8",
-      "site": "slickdeals",
-      "title": "Target Deal of the Day 12/16: 40% off Star Wars Toys + more",
-      "url": "https://slickdeals.net/f/20514558-target-deal-of-the-day-12-16-40-off-star-wars-toys-more?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20514600",
-      "sent": 1796985767,
-      "seq": "toy-2c965e7f542a1a59",
-      "site": "slickdeals",
-      "title": "LEGO - ONE PIECE Showdown with Captain Smoker 75642 $56",
-      "url": "https://slickdeals.net/f/20514600-lego-one-piece-showdown-with-captain-smoker-75642-56?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20514762",
       "sent": 1796989874,
       "seq": "toy-87c63d0d539ba67a",
@@ -5126,7 +5110,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797589708,
+  "last_expiry_check": 1797590928,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5413,8 +5397,6 @@
       "wattbricks-portable-100w-power-station-and-solar-panel-bundle-oxr"
     ],
     "slickdeals": [
-      "20551314",
-      "20508231",
       "20501709",
       "20534400",
       "20517210",
@@ -6012,7 +5994,9 @@
       "20553267",
       "20535648",
       "20553288",
-      "20553285"
+      "20553285",
+      "20549688",
+      "20553294"
     ],
     "woot": [
       "forums.woot.com-topic-2749792",
