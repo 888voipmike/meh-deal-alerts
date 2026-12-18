@@ -4801,14 +4801,6 @@
       "url": "https://slickdeals.net/f/20551938-nintendo-switch-2-pro-controller-sam-s-club-membership-required?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20552025",
-      "sent": 1797570042,
-      "seq": "toy-5b034cd166f5f313",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Girls' Created by Me! Bead Bouquet Deluxe Jewelry Making Kit w/ 220 Wooden Beads $8.99 + Free Shipping w/",
-      "url": "https://slickdeals.net/f/20552025-melissa-doug-girls-created-by-me-bead-bouquet-deluxe-jewelry-making-kit-w-220-wooden-beads-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20552094",
       "sent": 1797571774,
       "seq": "toy-c52edefcb9d287a0",
@@ -5222,7 +5214,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797597087,
+  "last_expiry_check": 1797598332,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5510,8 +5502,6 @@
       "hammacher-schlemmer-12v-mini-3-cordless-circular-saw-vte"
     ],
     "slickdeals": [
-      "20538708",
-      "20533815",
       "20532525",
       "20539215",
       "20551962",
@@ -6109,7 +6099,9 @@
       "20553864",
       "20551275",
       "20548416",
-      "20538840"
+      "20538840",
+      "20551227",
+      "20553879"
     ],
     "woot": [
       "forums.woot.com-topic-2749792",
