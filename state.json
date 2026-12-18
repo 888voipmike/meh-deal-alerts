@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20513493",
-      "sent": 1796962820,
-      "seq": "toy-a41d29be109a9999",
-      "site": "slickdeals",
-      "title": "$41.99* | LEGO Batman: Legacy of the Dark Knight (Nintendo Switch 2 Game-Key Card) at Amazon",
-      "url": "https://slickdeals.net/f/20513493-41-99-lego-batman-legacy-of-the-dark-knight-nintendo-switch-2-game-key-card-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20509728",
       "sent": 1796963462,
       "seq": "toy-f288ba269cea5bbe",
@@ -5069,7 +5061,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797566921,
+  "last_expiry_check": 1797568173,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5344,11 +5336,10 @@
       "kringle-express-branch-with-two-birds-figure-20-x-13-5-x-7-szx",
       "usa-toyz-illuminated-constellation-globe-hzz",
       "xming-compact-laser-engraver-zxq",
-      "xming-mini-projector-q1se-with-stand-ece"
+      "xming-mini-projector-q1se-with-stand-ece",
+      "bareminerals-skin-rescue-pure-moisture-face-serum-gxw"
     ],
     "slickdeals": [
-      "20535960",
-      "20549787",
       "20549781",
       "20545692",
       "20515779",
@@ -5946,7 +5937,9 @@
       "20517759",
       "20551917",
       "20546406",
-      "20551920"
+      "20551920",
+      "20551926",
+      "20551923"
     ],
     "woot": [
       "forums.woot.com-topic-2749756",
