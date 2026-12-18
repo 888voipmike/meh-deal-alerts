@@ -4622,14 +4622,6 @@
       "url": "https://slickdeals.net/f/20547879-lego-fortnite-tomatohead-building-toy-77079-6-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20547858",
-      "sent": 1797515583,
-      "seq": "toy-4c8822f81729c2e8",
-      "site": "slickdeals",
-      "title": "LEGO - Technic Skid-Steer Loader Building Kit 30710 - $2.49 w/Store Pick-Up",
-      "url": "https://slickdeals.net/f/20547858-lego-technic-skid-steer-loader-building-kit-30710-2-49-w-store-pick-up?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547939",
       "sent": 1797515707,
       "seq": "toy-e267580f729ebeda",
@@ -5062,14 +5054,6 @@
       "url": "https://slickdeals.net/f/20547765-29-99-marvel-t-kon-fighting-souls-playstation-5-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20547858",
-      "sent": 1797552790,
-      "seq": "toy-4c8822f81729c2e8",
-      "site": "slickdeals",
-      "title": "LEGO - Technic Skid-Steer Loader Building Kit 30710 - $2.49 w/Store Pick-Up",
-      "url": "https://slickdeals.net/f/20547858-lego-technic-skid-steer-loader-building-kit-30710-2-49-w-store-pick-up?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20551212",
       "sent": 1797552914,
       "seq": "toy-62ce2bcb94e1afae",
@@ -5099,7 +5083,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797552162,
+  "last_expiry_check": 1797553411,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5376,10 +5360,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20549040",
-      "20549034",
-      "20549013",
-      "20547000",
       "20546229",
       "20549076",
       "20549070",
@@ -5975,10 +5955,13 @@
       "20551224",
       "20541126",
       "20551248",
-      "20551239"
+      "20551239",
+      "20530656",
+      "20551254",
+      "20551251",
+      "20551245"
     ],
     "woot": [
-      "forums.woot.com-topic-2747778",
       "forums.woot.com-topic-2747777",
       "forums.woot.com-topic-2747776",
       "forums.woot.com-topic-2747775",
@@ -6577,7 +6560,8 @@
       "forums.woot.com-topic-2752094",
       "forums.woot.com-topic-2752093",
       "forums.woot.com-topic-2752097",
-      "forums.woot.com-topic-2752098"
+      "forums.woot.com-topic-2752098",
+      "forums.woot.com-topic-2752099"
     ]
   }
 }
