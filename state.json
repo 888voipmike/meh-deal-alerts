@@ -5062,6 +5062,14 @@
       "site": "woot",
       "title": "Nerf Super Soaker Hop & Chomp Water Toy",
       "url": "https://forums.woot.com/t/nerf-super-soaker-hop-chomp-water-toy/2753227"
+    },
+    {
+      "id": "20539890",
+      "sent": 1797560621,
+      "seq": "toy-8f83818c81a47681",
+      "site": "slickdeals",
+      "title": "$71.96: $27 Walmart Cash + LEGO Pok\u00e9mon SMART Play: Cubone and Gengar\u2019s Spooky Showdown - 72166",
+      "url": "https://slickdeals.net/f/20539890-71-96-27-walmart-cash-lego-pok-mon-smart-play-cubone-and-gengar-s-spooky-showdown-72166?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5346,7 +5354,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20549424",
       "20549421",
       "20546643",
       "20549442",
@@ -5945,7 +5952,8 @@
       "20551557",
       "20551587",
       "20531745",
-      "20551590"
+      "20551590",
+      "20539890"
     ],
     "woot": [
       "forums.woot.com-topic-2749684",
