@@ -1,75 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20513658",
-      "sent": 1796966001,
-      "seq": "toy-046d4842c1b2cc72",
-      "site": "slickdeals",
-      "title": "1000-Count Just Play LEGO Ideas Vending Machine Jigsaw Puzzle $6.33 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20513658-1000-count-just-play-lego-ideas-vending-machine-jigsaw-puzzle-6-33-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20513661",
-      "sent": 1796966126,
-      "seq": "toy-f3edfbf089a37179",
-      "site": "slickdeals",
-      "title": "LEGO Creator 3 in 1 Cute Hamster with a Flower, 166 Pcs, 31376 $7",
-      "url": "https://slickdeals.net/f/20513661-lego-creator-3-in-1-cute-hamster-with-a-flower-166-pcs-31376-7?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "forums.woot.com-topic-2738237",
-      "offer_url": "https://home.woot.com/offers/steam-life-walking-robot-dinosaur-2pk-w-minis-1",
-      "sent": 1796966265,
-      "seq": "toy-8e5c4ff5c8c9495b",
-      "site": "woot",
-      "title": "STEAM Life Walking Robot Dinosaur 2pk w/ Minis",
-      "url": "https://forums.woot.com/t/steam-life-walking-robot-dinosaur-2pk-w-minis/2738237"
-    },
-    {
-      "id": "forums.woot.com-topic-2738236",
-      "offer_url": "https://home.woot.com/offers/bluey-big-heeler-4wd-toy-car-staff-only-1",
-      "sent": 1796966265,
-      "seq": "toy-636cf42baee0b6d3",
-      "site": "woot",
-      "title": "Bluey Big Heeler 4WD Toy Car (staff-only)",
-      "url": "https://forums.woot.com/t/bluey-big-heeler-4wd-toy-car-staff-only/2738236"
-    },
-    {
-      "id": "forums.woot.com-topic-2738215",
-      "offer_url": "https://home.woot.com/offers/funko-funko-pop-comic-cover-marvel-age-of-apocalypse-sab-3",
-      "sent": 1796966265,
-      "seq": "toy-5d99e4da22db6876",
-      "site": "woot",
-      "title": "Funko Funko Pop Comic Cover: Marvel - Age of Apocalypse Sab",
-      "url": "https://forums.woot.com/t/funko-funko-pop-comic-cover-marvel-age-of-apocalypse-sab/2738215"
-    },
-    {
-      "id": "20513685",
-      "sent": 1796966513,
-      "seq": "toy-c97a529042783ded",
-      "site": "slickdeals",
-      "title": "LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 77262 $24",
-      "url": "https://slickdeals.net/f/20513685-lego-speed-champions-ken-block-s-65-ford-mustang-hoonicorn-v1-77262-24?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "forums.woot.com-topic-2738458",
-      "offer_url": "https://home.woot.com/offers/marvel-spider-man-youth-costume-dress-m-4",
-      "sent": 1796967046,
-      "seq": "toy-5ecb6b9f9efa4afd",
-      "site": "woot",
-      "title": "MARVEL Spider-Man Youth Costume Dress M",
-      "url": "https://forums.woot.com/t/marvel-spider-man-youth-costume-dress-m/2738458"
-    },
-    {
-      "id": "forums.woot.com-topic-2738455",
-      "offer_url": "https://home.woot.com/offers/marvel-spider-man-official-youth-halloween-dress-xs-2",
-      "sent": 1796967047,
-      "seq": "toy-648d9701d9eeb403",
-      "site": "woot",
-      "title": "MARVEL Spider-Man Official Youth Halloween Dress (XS)",
-      "url": "https://forums.woot.com/t/marvel-spider-man-official-youth-halloween-dress-xs/2738455"
-    },
-    {
       "id": "20513733",
       "sent": 1796967295,
       "seq": "toy-97b9d36aee86fcbd",
@@ -5020,6 +4951,14 @@
       "site": "slickdeals",
       "title": "Monster Jam 1:64 Scale Die-Cast Toys (various) (Styles May Vary) $3.88",
       "url": "https://slickdeals.net/f/20552094-monster-jam-1-64-scale-die-cast-toys-various-styles-may-vary-3-88?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20552100",
+      "sent": 1797571898,
+      "seq": "toy-b99386ece7ac91bc",
+      "site": "slickdeals",
+      "title": "GUND Official PAW Patrol Marshall in Signature Firefighter Uniform Plush Toy,  6\" (Styles May Vary) $6.32",
+      "url": "https://slickdeals.net/f/20552100-gund-official-paw-patrol-marshall-in-signature-firefighter-uniform-plush-toy-6-styles-may-vary-6-32?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5027,7 +4966,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797570660,
+  "last_expiry_check": 1797571898,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5309,8 +5248,6 @@
       "new-era-men-s-blank-hoodie-mnf"
     ],
     "slickdeals": [
-      "20549952",
-      "20549949",
       "20549946",
       "20549943",
       "20549940",
@@ -5908,7 +5845,9 @@
       "20552079",
       "20552088",
       "20552085",
-      "20552094"
+      "20552094",
+      "20552100",
+      "20552097"
     ],
     "woot": [
       "forums.woot.com-topic-2749756",
