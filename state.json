@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20512947",
-      "sent": 1796955394,
-      "seq": "toy-ed38409d41e49267",
-      "site": "slickdeals",
-      "title": "Onimusha: Way of the Sword (Nintendo Switch) - $49.99 @ Amazon",
-      "url": "https://slickdeals.net/f/20512947-onimusha-way-of-the-sword-nintendo-switch-49-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20513022",
       "sent": 1796956016,
       "seq": "toy-fc8c582bbae2c5ca",
@@ -5070,6 +5062,14 @@
       "site": "slickdeals",
       "title": "$71.96: $27 Walmart Cash + LEGO Pok\u00e9mon SMART Play: Cubone and Gengar\u2019s Spooky Showdown - 72166",
       "url": "https://slickdeals.net/f/20539890-71-96-27-walmart-cash-lego-pok-mon-smart-play-cubone-and-gengar-s-spooky-showdown-72166?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20549424",
+      "sent": 1797560746,
+      "seq": "toy-27c28836a4020e08",
+      "site": "slickdeals",
+      "title": "Minecraft Legends (PC Digital Download): Standard Edition $15.99, Deluxe Edition w/ Deluxe Skin Pack DLC $19.99",
+      "url": "https://slickdeals.net/f/20549424-minecraft-legends-pc-digital-download-standard-edition-15-99-deluxe-edition-w-deluxe-skin-pack-dlc-19-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5077,7 +5077,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797559526,
+  "last_expiry_check": 1797560746,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5354,9 +5354,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20549421",
-      "20546643",
-      "20549442",
       "20549439",
       "20549436",
       "20549433",
@@ -5953,7 +5950,10 @@
       "20551587",
       "20531745",
       "20551590",
-      "20539890"
+      "20539890",
+      "20537622",
+      "20549424",
+      "20551599"
     ],
     "woot": [
       "forums.woot.com-topic-2749684",
