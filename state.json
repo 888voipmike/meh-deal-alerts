@@ -5068,6 +5068,14 @@
       "site": "slickdeals",
       "title": "LEGO - Technic Skid-Steer Loader Building Kit 30710 - $2.49 w/Store Pick-Up",
       "url": "https://slickdeals.net/f/20547858-lego-technic-skid-steer-loader-building-kit-30710-2-49-w-store-pick-up?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20551212",
+      "sent": 1797552914,
+      "seq": "toy-62ce2bcb94e1afae",
+      "site": "slickdeals",
+      "title": "18\" Pokemon Rowlet Sleeping Plush - $12.50 @ Walmart",
+      "url": "https://slickdeals.net/f/20551212-18-pokemon-rowlet-sleeping-plush-12-50-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5352,8 +5360,6 @@
       "xming-compact-laser-engraver-zxq"
     ],
     "slickdeals": [
-      "20548986",
-      "20549001",
       "20548998",
       "20549007",
       "20540979",
@@ -5951,7 +5957,9 @@
       "20551197",
       "20551194",
       "20551182",
-      "20551179"
+      "20551179",
+      "20547150",
+      "20551212"
     ],
     "woot": [
       "forums.woot.com-topic-2747780",
