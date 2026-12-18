@@ -5099,7 +5099,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797553411,
+  "last_expiry_check": 1797554651,
   "meh": {
     "last_change_utc": "2026-12-17T05:01:42+00:00",
     "last_key": "Apricoat Adventure 2.0 Mens Jacket $39.99|https://meh.com/deals/apricoat-adventure-2-0-mens-jacket-gxb?utm_source=deals&utm_medium=rss&utm_campaign=apricoat-adventure-2-0-mens-jacket-gxb",
@@ -5978,8 +5978,6 @@
       "20551311"
     ],
     "woot": [
-      "forums.woot.com-topic-2748026",
-      "forums.woot.com-topic-2748025",
       "forums.woot.com-topic-2748024",
       "forums.woot.com-topic-2748023",
       "forums.woot.com-topic-2748022",
@@ -6577,7 +6575,9 @@
       "forums.woot.com-topic-2752372",
       "forums.woot.com-topic-2752402",
       "forums.woot.com-topic-2752404",
-      "forums.woot.com-topic-2752403"
+      "forums.woot.com-topic-2752403",
+      "forums.woot.com-topic-2752406",
+      "forums.woot.com-topic-2752405"
     ]
   }
 }
