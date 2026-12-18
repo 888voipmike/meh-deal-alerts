@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20483856",
-      "sent": 1796982221,
-      "seq": "toy-578dcb607e1b754c",
-      "site": "slickdeals",
-      "title": "Transformers: Age Of Extinction [Blu-ray] $8.48 Walmart.com",
-      "url": "https://slickdeals.net/f/20483856-transformers-age-of-extinction-blu-ray-8-48-walmart-com?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20514486",
       "sent": 1796982345,
       "seq": "toy-0e9df06eb18dd679",
@@ -3967,14 +3959,6 @@
       "url": "https://slickdeals.net/f/20545920-301-piece-lego-minecraft-first-night-adventure-building-set-27-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20545983",
-      "sent": 1797475169,
-      "seq": "toy-0a2df15b234ef45c",
-      "site": "slickdeals",
-      "title": "$1.99: Batman: Arkham Origins @ Loaded",
-      "url": "https://slickdeals.net/f/20545983-1-99-batman-arkham-origins-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20540754",
       "sent": 1797476070,
       "seq": "toy-8aac6f36bfa277f4",
@@ -5102,7 +5086,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797585812,
+  "last_expiry_check": 1797587102,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
