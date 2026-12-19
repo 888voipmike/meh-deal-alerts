@@ -4119,14 +4119,6 @@
       "url": "https://slickdeals.net/f/20550060-melissa-doug-frozen-treats-wooden-ice-cream-play-food-set-24-piece-10-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20550279",
-      "sent": 1797539963,
-      "seq": "toy-5c4c320cdc7138a6",
-      "site": "slickdeals",
-      "title": "Marvel T\u014dkon: Fighting Souls- PlayStation 5 [Physical] $29.99",
-      "url": "https://slickdeals.net/f/20550279-marvel-t-kon-fighting-souls-playstation-5-physical-29-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547333",
       "sent": 1797542578,
       "seq": "toy-e2ed68efe27822ab",
@@ -4294,15 +4286,6 @@
       "site": "woot",
       "title": "Bluey Digital Kids Watch (Accutime)",
       "url": "https://forums.woot.com/t/bluey-digital-kids-watch-accutime/2753229"
-    },
-    {
-      "id": "forums.woot.com-topic-2753227",
-      "offer_url": "https://sellout.woot.com/offers/nerf-super-soaker-hop-chomp-water-toy-1",
-      "sent": 1797559278,
-      "seq": "toy-3bd137dad3dd8a93",
-      "site": "woot",
-      "title": "Nerf Super Soaker Hop & Chomp Water Toy",
-      "url": "https://forums.woot.com/t/nerf-super-soaker-hop-chomp-water-toy/2753227"
     },
     {
       "id": "20539890",
@@ -4985,14 +4968,6 @@
       "url": "https://slickdeals.net/f/20532033-super-mario-galaxy-5-yoshi-poseable-action-figure-9-99-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20557005",
-      "sent": 1797633824,
-      "seq": "toy-9f6250dac9c3ed46",
-      "site": "slickdeals",
-      "title": "$39.99* | 791-pc LEGO Art LOVE (31214) at Amazon",
-      "url": "https://slickdeals.net/f/20557005-39-99-791-pc-lego-art-love-31214-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20557002",
       "sent": 1797633824,
       "seq": "toy-0fcec2daf2c81b2d",
@@ -5279,7 +5254,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797658498,
+  "last_expiry_check": 1797659787,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5574,10 +5549,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20556573",
-      "20556570",
-      "20556567",
-      "20556561",
       "20556555",
       "20556552",
       "20553324",
@@ -6173,7 +6144,11 @@
       "20558640",
       "20550357",
       "20558646",
-      "20558652"
+      "20558652",
+      "20555871",
+      "20555742",
+      "20558661",
+      "20558655"
     ],
     "woot": [
       "forums.woot.com-topic-2751760",
