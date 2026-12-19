@@ -5390,6 +5390,14 @@
       "site": "slickdeals",
       "title": "[+$21 WM Cash] LEGO Botanicals Hibiscus Flower 10372 $56",
       "url": "https://slickdeals.net/f/20559645-21-wm-cash-lego-botanicals-hibiscus-flower-10372-56?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559651",
+      "sent": 1797686552,
+      "seq": "toy-73f68e2ba7281955",
+      "site": "slickdeals",
+      "title": "[+$15 WM Cash] LEGO Harry Potter Norbert: Hagrid's Baby Dragon - 76477 $50",
+      "url": "https://slickdeals.net/f/20559651-15-wm-cash-lego-harry-potter-norbert-hagrid-s-baby-dragon-76477-50?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5692,8 +5700,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557734",
-      "20557731",
       "20557722",
       "20557743",
       "20553417",
@@ -6291,7 +6297,9 @@
       "20559645",
       "20542458",
       "20559648",
-      "20559642"
+      "20559642",
+      "20531919",
+      "20559651"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
