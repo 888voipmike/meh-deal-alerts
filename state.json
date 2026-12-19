@@ -4279,15 +4279,6 @@
       "url": "https://slickdeals.net/f/20551485-513-pieces-lego-animal-crossing-timmy-tommy-s-fun-day-out-77059-44-99-free-s-h-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "forums.woot.com-topic-2753229",
-      "offer_url": "https://sellout.woot.com/offers/bluey-digital-kids-watch-accutime-2",
-      "sent": 1797559278,
-      "seq": "toy-ba1dee008379aae1",
-      "site": "woot",
-      "title": "Bluey Digital Kids Watch (Accutime)",
-      "url": "https://forums.woot.com/t/bluey-digital-kids-watch-accutime/2753229"
-    },
-    {
       "id": "20539890",
       "sent": 1797560621,
       "seq": "toy-8f83818c81a47681",
@@ -5254,7 +5245,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797659787,
+  "last_expiry_check": 1797661016,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5549,8 +5540,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20556702",
-      "20544894",
       "20556705",
       "20492052",
       "20365131",
@@ -6148,7 +6137,9 @@
       "20558772",
       "20556687",
       "20558784",
-      "20558781"
+      "20558781",
+      "20558790",
+      "20558787"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
