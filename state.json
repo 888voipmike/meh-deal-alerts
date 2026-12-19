@@ -3839,14 +3839,6 @@
       "url": "https://slickdeals.net/f/20534346-powera-nintendo-switch-enhanced-wired-controller-sonic-boost-or-mario-14-99-or-less-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20547765",
-      "sent": 1797513267,
-      "seq": "toy-c9111517b64a02c6",
-      "site": "slickdeals",
-      "title": "$29.99: Marvel T\u014dkon: Fighting Souls- PlayStation 5 at Amazon",
-      "url": "https://slickdeals.net/f/20547765-29-99-marvel-t-kon-fighting-souls-playstation-5-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547903",
       "sent": 1797515583,
       "seq": "toy-561325cb3276ad0c",
@@ -4261,14 +4253,6 @@
       "site": "slickdeals",
       "title": "PRIME: MONGERY Hard Shel Carrying Case for Nintendo Switch 2 (2025) with Soft Interior and 10 Game Card Slots $8.99 AC",
       "url": "https://slickdeals.net/f/20551101-prime-mongery-hard-shel-carrying-case-for-nintendo-switch-2-2025-with-soft-interior-and-10-game-card-slots-8-99-ac?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20547765",
-      "sent": 1797552789,
-      "seq": "toy-c9111517b64a02c6",
-      "site": "slickdeals",
-      "title": "Marvel T\u014dkon: Fighting Souls (PS5) $30",
-      "url": "https://slickdeals.net/f/20547765-29-99-marvel-t-kon-fighting-souls-playstation-5-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "20551212",
@@ -5266,6 +5250,7 @@
     },
     {
       "id": "forums.woot.com-topic-2755787",
+      "offer_url": "https://sellout.woot.com/offers/marvel-mystery-air-tool-oil-6",
       "sent": 1797645731,
       "seq": "toy-81473ff8c5b6afb4",
       "site": "woot",
@@ -5278,7 +5263,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797644675,
+  "last_expiry_check": 1797645979,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5571,10 +5556,6 @@
       "circulon-a1-series-8-piece-scratchdefense-nonstick-cookware-set-sty"
     ],
     "slickdeals": [
-      "20555838",
-      "20555835",
-      "20555829",
-      "20555826",
       "20553513",
       "20530380",
       "20555910",
@@ -6170,7 +6151,11 @@
       "20557953",
       "20554977",
       "20554941",
-      "20557962"
+      "20557962",
+      "20555844",
+      "20553705",
+      "20553312",
+      "20557965"
     ],
     "woot": [
       "forums.woot.com-topic-2751761",
