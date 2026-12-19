@@ -5256,6 +5256,14 @@
       "site": "woot",
       "title": "Marvel Mystery Air Tool Oil",
       "url": "https://forums.woot.com/t/marvel-mystery-air-tool-oil/2755787"
+    },
+    {
+      "id": "20550636",
+      "sent": 1797646921,
+      "seq": "toy-a496c9756cb89950",
+      "site": "slickdeals",
+      "title": "$10 | 13-Item Beatdown Brigade Bundle: Teenage Mutant Ninja Turtles: Splintered Fate, Astral Ascent, Double Dragon Gaide",
+      "url": "https://slickdeals.net/f/20550636-10-13-item-beatdown-brigade-bundle-teenage-mutant-ninja-turtles-splintered-fate-astral-ascent-double-dragon-gaiden-more-pc-games?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5556,8 +5564,6 @@
       "circulon-a1-series-8-piece-scratchdefense-nonstick-cookware-set-sty"
     ],
     "slickdeals": [
-      "20555952",
-      "20555949",
       "20555946",
       "20553852",
       "20555973",
@@ -6155,7 +6161,9 @@
       "20557983",
       "20558022",
       "20558019",
-      "20558016"
+      "20558016",
+      "20552283",
+      "20550636"
     ],
     "woot": [
       "forums.woot.com-topic-2751761",
