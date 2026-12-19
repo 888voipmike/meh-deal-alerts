@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20512947",
-      "sent": 1797063933,
-      "seq": "toy-ed38409d41e49267",
-      "site": "slickdeals",
-      "title": "Onimusha: Way of the Sword (Nintendo Switch 2) - $49.99 @ Amazon",
-      "url": "https://slickdeals.net/f/20512947-onimusha-way-of-the-sword-nintendo-switch-2-49-99-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20520612",
       "sent": 1797069401,
       "seq": "toy-65aa0d713924b300",
@@ -2734,14 +2726,6 @@
       "url": "https://slickdeals.net/f/20541159-star-wars-the-black-series-credit-collection-ahsoka-tano-action-figure-target-exclusive-11-51?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541189",
-      "sent": 1797409516,
-      "seq": "toy-8153ef0d796c15fb",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Antoc Merrick (Target Exclusive) or Vintage Collection The Mandalorian & Grogu $14.69",
-      "url": "https://slickdeals.net/f/20541189-star-wars-the-black-series-antoc-merrick-target-exclusive-or-vintage-collection-the-mandalorian-grogu-14-69?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541186",
       "sent": 1797409516,
       "seq": "toy-a1a5af527da8125f",
@@ -5269,7 +5253,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797668668,
+  "last_expiry_check": 1797669973,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5564,8 +5548,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557092",
-      "20557089",
       "20557086",
       "20557083",
       "20557071",
@@ -6163,7 +6145,9 @@
       "20532507",
       "20559150",
       "20548236",
-      "20559153"
+      "20559153",
+      "20559159",
+      "20559156"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
