@@ -5366,6 +5366,38 @@
       "site": "slickdeals",
       "title": "[+$15 WM Cash] LEGO Harry Potter Norbert: Hagrid's Baby Dragon - 76477 $50",
       "url": "https://slickdeals.net/f/20559651-15-wm-cash-lego-harry-potter-norbert-hagrid-s-baby-dragon-76477-50?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559678",
+      "sent": 1797687259,
+      "seq": "toy-93f67980b99aae67",
+      "site": "slickdeals",
+      "title": "[+$19.50 WM Cash] LEGO Minecraft Wither Battle Building & Pretend Play Toy 21590 $52",
+      "url": "https://slickdeals.net/f/20559678-19-50-wm-cash-lego-minecraft-wither-battle-building-pretend-play-toy-21590-52?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559666",
+      "sent": 1797687259,
+      "seq": "toy-951c6cefbe9d09b5",
+      "site": "slickdeals",
+      "title": "[+$19.50 WM Cash] LEGO Disney Lilo & Stitch Angel, 43257, 784 Pieces $52",
+      "url": "https://slickdeals.net/f/20559666-19-50-wm-cash-lego-disney-lilo-stitch-angel-43257-784-pieces-52?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559663",
+      "sent": 1797687260,
+      "seq": "toy-4ed84cfe06e484d9",
+      "site": "slickdeals",
+      "title": "Tara Toys Minecraft Design A Vinyl\u2122 Toy Figure with Washable Markers, 5-Pieces Creeper $4.53",
+      "url": "https://slickdeals.net/f/20559663-tara-toys-minecraft-design-a-vinyl-toy-figure-with-washable-markers-5-pieces-creeper-4-53?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559657",
+      "sent": 1797687260,
+      "seq": "toy-2478ffa969afd056",
+      "site": "slickdeals",
+      "title": "[+$15 WM Cash] LEGO Creator 3 in 1 Sea Animals, 31385 $40",
+      "url": "https://slickdeals.net/f/20559657-15-wm-cash-lego-creator-3-in-1-sea-animals-31385-40?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5668,11 +5700,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557743",
-      "20553417",
-      "20542911",
-      "20539575",
-      "20537448",
       "20536833",
       "20557779",
       "20557776",
@@ -6267,7 +6294,12 @@
       "20559642",
       "20531919",
       "20559651",
-      "20559654"
+      "20559654",
+      "20543790",
+      "20559678",
+      "20559666",
+      "20559663",
+      "20559657"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
