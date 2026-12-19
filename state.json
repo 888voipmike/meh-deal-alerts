@@ -2501,14 +2501,6 @@
       "url": "https://slickdeals.net/f/20541138-star-wars-the-black-series-shoretrooper-action-figure-target-exclusive-16-19?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541135",
-      "sent": 1797409020,
-      "seq": "toy-61780fd3ba3fc486",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Carbonized Collection Scout Trooper (Target Exclusive)$16.79",
-      "url": "https://slickdeals.net/f/20541135-star-wars-the-black-series-carbonized-collection-scout-trooper-target-exclusive-16-79?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541129",
       "sent": 1797409020,
       "seq": "toy-4be6c0e8ffe53ce4",
@@ -2693,14 +2685,6 @@
       "url": "https://slickdeals.net/f/20542092-8-99-lego-cherry-blossoms-building-toys-430-pieces-40725-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20542137",
-      "sent": 1797427833,
-      "seq": "toy-fddda6e90e862384",
-      "site": "slickdeals",
-      "title": "Lego Pokemon Arcanine Building Set 72160, 1190 Pieces $65.99",
-      "url": "https://slickdeals.net/f/20542137-lego-pokemon-arcanine-building-set-72160-1190-pieces-65-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542200",
       "sent": 1797427989,
       "seq": "toy-3df0bc7101d23ea8",
@@ -2821,14 +2805,6 @@
       "url": "https://slickdeals.net/f/20543322-eshop-astroneer-nintendo-switch-digital-2-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20543496",
-      "sent": 1797439925,
-      "seq": "toy-9a69079ecc020e71",
-      "site": "slickdeals",
-      "title": "[Today Only] Macy's: Up to 70% Off Toys: Hot Wheels, Lego & More: Hot Wheels Formula 1 Grid Start Track Set $8.09 + Free",
-      "url": "https://slickdeals.net/f/20543496-today-only-macy-s-up-to-70-off-toys-hot-wheels-lego-more-hot-wheels-formula-1-grid-start-track-set-8-09-free-shipping-39?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20543592",
       "sent": 1797440923,
       "seq": "toy-3dfc9c083aacb716",
@@ -2843,14 +2819,6 @@
       "site": "slickdeals",
       "title": "ARCADE CLASSICS Atari Star Wars Ultra Series Free Standing Electric Game $439.98",
       "url": "https://slickdeals.net/f/20541144-arcade-classics-atari-star-wars-ultra-series-free-standing-electric-game-439-98?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20543628",
-      "sent": 1797441777,
-      "seq": "toy-71c97b973ed66a33",
-      "site": "slickdeals",
-      "title": "Pokemon Squishmallows Wave 8B 10\" Plush Toy - $5.99",
-      "url": "https://slickdeals.net/f/20543628-pokemon-squishmallows-wave-8b-10-plush-toy-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20543673",
@@ -5380,7 +5348,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797705431,
+  "last_expiry_check": 1797706639,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5677,10 +5645,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-ukl"
     ],
     "slickdeals": [
-      "20558715",
-      "20558712",
-      "20558709",
-      "20558706",
       "20558703",
       "20558700",
       "20558697",
@@ -6276,7 +6240,11 @@
       "20558610",
       "20560755",
       "20560752",
-      "20560749"
+      "20560749",
+      "20557296",
+      "20550549",
+      "20560770",
+      "20560758"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
