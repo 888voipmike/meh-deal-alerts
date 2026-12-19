@@ -2918,14 +2918,6 @@
       "url": "https://slickdeals.net/f/20541795-18-pokemon-plushies-sleeping-kids-pillow-buddy-umbreon-pikachu-mew-more-20-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541831",
-      "sent": 1797422386,
-      "seq": "toy-080f12f9f504e3d1",
-      "site": "slickdeals",
-      "title": "Star Wars SWJ - Vehicle Multipack(9\" Vehicle & Figure) - Inquisitor Pack (TGT) Action Figure $17.99",
-      "url": "https://slickdeals.net/f/20541831-star-wars-swj-vehicle-multipack-9-vehicle-figure-inquisitor-pack-tgt-action-figure-17-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541849",
       "sent": 1797422975,
       "seq": "toy-b9a2a3a2188e65c9",
@@ -3461,14 +3453,6 @@
       "site": "slickdeals",
       "title": "$0.89: The LEGO Movie 2 Videogame @ Loaded",
       "url": "https://slickdeals.net/f/20545356-0-89-the-lego-movie-2-videogame-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20541831",
-      "sent": 1797466638,
-      "seq": "toy-080f12f9f504e3d1",
-      "site": "slickdeals",
-      "title": "Star Wars SWJ - Vehicle Multipack(9\" Vehicle & Figure) - Inquisitor Pack (TGT) Action Figure $17.99",
-      "url": "https://slickdeals.net/f/20541831-star-wars-swj-vehicle-multipack-9-vehicle-figure-inquisitor-pack-tgt-action-figure-17-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20541129",
@@ -5271,7 +5255,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797648497,
+  "last_expiry_check": 1797649702,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5564,8 +5548,6 @@
       "circulon-a1-series-8-piece-scratchdefense-nonstick-cookware-set-sty"
     ],
     "slickdeals": [
-      "20556066",
-      "20552223",
       "20547972",
       "20552865",
       "20551998",
@@ -6163,7 +6145,9 @@
       "20558157",
       "20558154",
       "20558166",
-      "20555754"
+      "20555754",
+      "20525130",
+      "20558175"
     ],
     "woot": [
       "forums.woot.com-topic-2751760",
