@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20519190",
-      "sent": 1797038761,
-      "seq": "toy-f9174fd445858702",
-      "site": "slickdeals",
-      "title": "STAR WARS Imperial Remnant Snowtrooper Youth Costume (Various Styles) $9.00",
-      "url": "https://slickdeals.net/f/20519190-star-wars-imperial-remnant-snowtrooper-youth-costume-various-styles-9-00?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20519181",
-      "sent": 1797038761,
-      "seq": "toy-7366c017fdeafb9e",
-      "site": "slickdeals",
-      "title": "3.75-Inch STAR WARS Poggle the Lesser Action Figure $10.94 w/ Coupon",
-      "url": "https://slickdeals.net/f/20519181-3-75-inch-star-wars-poggle-the-lesser-action-figure-10-94-w-coupon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20519496",
       "sent": 1797043113,
       "seq": "toy-8b5049d968a2cdba",
@@ -5145,14 +5129,6 @@
       "url": "https://slickdeals.net/f/20557278-12-wm-cash-lego-botanicals-tulip-bouquet-11501-57?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20557371",
-      "sent": 1797637703,
-      "seq": "toy-d3dfc280868b180b",
-      "site": "slickdeals",
-      "title": "[+$14 WM Cash] LEGO Icons The Lord of the Rings: Sauron's Helmet, 11373 $70",
-      "url": "https://slickdeals.net/f/20557371-14-wm-cash-lego-icons-the-lord-of-the-rings-sauron-s-helmet-11373-70?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20557386",
       "sent": 1797637951,
       "seq": "toy-678ea3acdfa3b390",
@@ -5255,6 +5231,14 @@
       "site": "slickdeals",
       "title": "LEGO - DUPLO Hopsy\u2019s Castle Game 10450 $22.5",
       "url": "https://slickdeals.net/f/20557881-lego-duplo-hopsy-s-castle-game-10450-22-5?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20557902",
+      "sent": 1797644675,
+      "seq": "toy-101829a5256f9820",
+      "site": "slickdeals",
+      "title": "LEGO - Friends Heartlake City Bunny Hotel 42679 $9.49",
+      "url": "https://slickdeals.net/f/20557902-lego-friends-heartlake-city-bunny-hotel-42679-9-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5262,7 +5246,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797643417,
+  "last_expiry_check": 1797644675,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5551,12 +5535,10 @@
       "hampton-forge-13-piece-knight-copper-cutlery-block-set-eib",
       "dermalactives-7-in-1-led-dermashield-for-glowing-complexion-fad",
       "cuisinart-pure-indulgence-frozen-yogurt-sorbet-and-ice-cream-maker-kku",
-      "wellbody-3-percussion-massager-with-3-speeds-heatball-mio"
+      "wellbody-3-percussion-massager-with-3-speeds-heatball-mio",
+      "circulon-a1-series-8-piece-scratchdefense-nonstick-cookware-set-sty"
     ],
     "slickdeals": [
-      "20555820",
-      "20555817",
-      "20555814",
       "20555811",
       "20553669",
       "20553543",
@@ -6153,7 +6135,10 @@
       "20557881",
       "20557890",
       "20557896",
-      "20557893"
+      "20557893",
+      "20557905",
+      "20557902",
+      "20557899"
     ],
     "woot": [
       "forums.woot.com-topic-2751775",
