@@ -4633,14 +4633,6 @@
       "url": "https://slickdeals.net/f/20553222-643-pc-lego-star-wars-venator-class-attack-cruiser-building-set-75441-64-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20553243",
-      "sent": 1797590310,
-      "seq": "toy-c81e98dc5f7da77c",
-      "site": "slickdeals",
-      "title": "707-Piece LEGO Technic Aston Martin Valkyrie Toy Car $45.49 + Free Shipping",
-      "url": "https://slickdeals.net/f/20553243-707-piece-lego-technic-aston-martin-valkyrie-toy-car-45-49-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20553240",
       "sent": 1797590311,
       "seq": "toy-954395f1689cd736",
@@ -5272,6 +5264,14 @@
       "site": "slickdeals",
       "title": "$17.97 WALMART DreamWorks Dragons: Legends of the Nine Realms - Nintendo Switch",
       "url": "https://slickdeals.net/f/20558241-17-97-walmart-dreamworks-dragons-legends-of-the-nine-realms-nintendo-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20558247",
+      "sent": 1797650914,
+      "seq": "toy-959db2684ff05fda",
+      "site": "slickdeals",
+      "title": "BJ's Club Members: Splatoon Raiders (Nintendo Switch 2) $40 + Free Pickup on $50+",
+      "url": "https://slickdeals.net/f/20558247-bj-s-club-members-splatoon-raiders-nintendo-switch-2-40-free-pickup-on-50?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5279,7 +5279,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797649702,
+  "last_expiry_check": 1797650915,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5572,9 +5572,6 @@
       "circulon-a1-series-8-piece-scratchdefense-nonstick-cookware-set-sty"
     ],
     "slickdeals": [
-      "20556144",
-      "20556141",
-      "20556138",
       "20556135",
       "20551647",
       "20545917",
@@ -6171,7 +6168,10 @@
       "20558235",
       "20558232",
       "20558241",
-      "20558238"
+      "20558238",
+      "20558253",
+      "20558250",
+      "20558247"
     ],
     "woot": [
       "forums.woot.com-topic-2751760",
