@@ -5350,6 +5350,30 @@
       "site": "slickdeals",
       "title": "[+$9 WM Cash] LEGO ONE PIECE Dr. Hiriluk's Hideout 75641 $24",
       "url": "https://slickdeals.net/f/20559582-9-wm-cash-lego-one-piece-dr-hiriluk-s-hideout-75641-24?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559621",
+      "sent": 1797685936,
+      "seq": "toy-bf373b46c1453c62",
+      "site": "slickdeals",
+      "title": "[+$9 Walmart Cash] LEGO Harry Potter Cornish Pixie 76461 $24",
+      "url": "https://slickdeals.net/f/20559621-9-walmart-cash-lego-harry-potter-cornish-pixie-76461-24?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559612",
+      "sent": 1797685936,
+      "seq": "toy-978b8b857699ce04",
+      "site": "slickdeals",
+      "title": "[+$33 WM Cash] LEGO Icons Tranquil Garden 10315 $90",
+      "url": "https://slickdeals.net/f/20559612-33-wm-cash-lego-icons-tranquil-garden-10315-90?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559600",
+      "sent": 1797685936,
+      "seq": "toy-c9984cc5f0bd8edc",
+      "site": "slickdeals",
+      "title": "[+$60 WM Cash] LEGO Icons Back to the Future Time Machine 10300 $170",
+      "url": "https://slickdeals.net/f/20559600-60-wm-cash-lego-icons-back-to-the-future-time-machine-10300-170?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5652,15 +5676,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20555157",
-      "20551362",
-      "20537919",
-      "20557713",
-      "20557710",
-      "20557707",
-      "20557704",
-      "20557695",
-      "20557692",
       "20557689",
       "20557680",
       "20527470",
@@ -6251,7 +6266,16 @@
       "20559585",
       "20559582",
       "20559579",
-      "20544381"
+      "20544381",
+      "20552628",
+      "20559621",
+      "20559618",
+      "20559615",
+      "20559612",
+      "20559606",
+      "20559603",
+      "20559600",
+      "20559597"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
