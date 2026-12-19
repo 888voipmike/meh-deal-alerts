@@ -1690,28 +1690,12 @@
       "url": "https://slickdeals.net/f/20529972-teenage-mutant-ninja-turtles-shredder-s-revenge-ultimate-edition-pc-steam-3-29?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20534871",
-      "sent": 1797323494,
-      "seq": "toy-26519f2ff03a5593",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Flip-to-Win Portable Wooden Travel Memory Game $5.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20534871-melissa-doug-flip-to-win-portable-wooden-travel-memory-game-5-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20534913",
       "sent": 1797324868,
       "seq": "toy-9d2f53e7b25a2099",
       "site": "slickdeals",
       "title": "McFarlane Toys - DC Multiverse Battle Damaged Catwoman (Batman Returns) 6.9\" Action Figure $19.99",
       "url": "https://slickdeals.net/f/20534913-mcfarlane-toys-dc-multiverse-battle-damaged-catwoman-batman-returns-6-9-action-figure-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20534958",
-      "sent": 1797325997,
-      "seq": "toy-883279d315acea24",
-      "site": "slickdeals",
-      "title": "McFarlane Toys - Marvel Black Panther $17.99",
-      "url": "https://slickdeals.net/f/20534958-mcfarlane-toys-marvel-black-panther-17-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20535090",
@@ -2104,14 +2088,6 @@
       "site": "slickdeals",
       "title": "Mouse: P.I. For Hire (Nintendo Switch 2) $35 + Free S&H",
       "url": "https://slickdeals.net/f/20533998-mouse-p-i-for-hire-nintendo-switch-2-34-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20534871",
-      "sent": 1797376672,
-      "seq": "toy-26519f2ff03a5593",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Flip-to-Win Portable Wooden Travel Memory Game $5.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20534871-melissa-doug-flip-to-win-portable-wooden-travel-memory-game-5-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20526810",
@@ -4948,14 +4924,6 @@
       "url": "https://slickdeals.net/f/20559582-9-wm-cash-lego-one-piece-dr-hiriluk-s-hideout-75641-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20559621",
-      "sent": 1797685936,
-      "seq": "toy-bf373b46c1453c62",
-      "site": "slickdeals",
-      "title": "[+$9 Walmart Cash] LEGO Harry Potter Cornish Pixie 76461 $24",
-      "url": "https://slickdeals.net/f/20559621-9-walmart-cash-lego-harry-potter-cornish-pixie-76461-24?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20559612",
       "sent": 1797685936,
       "seq": "toy-978b8b857699ce04",
@@ -5249,7 +5217,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797719276,
+  "last_expiry_check": 1797720567,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5546,8 +5514,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-ukl"
     ],
     "slickdeals": [
-      "20559246",
-      "20559240",
       "20559237",
       "20559267",
       "20559273",
@@ -6145,7 +6111,9 @@
       "20551866",
       "20561319",
       "20561325",
-      "20561322"
+      "20561322",
+      "20523555",
+      "20561328"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
