@@ -5382,6 +5382,14 @@
       "site": "slickdeals",
       "title": "[+$12 WM Cash] LEGO Minecraft The Fox Building & Pretend Play Toy 21588 $32",
       "url": "https://slickdeals.net/f/20559630-12-wm-cash-lego-minecraft-the-fox-building-pretend-play-toy-21588-32?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559645",
+      "sent": 1797686306,
+      "seq": "toy-200dbd36aced11be",
+      "site": "slickdeals",
+      "title": "[+$21 WM Cash] LEGO Botanicals Hibiscus Flower 10372 $56",
+      "url": "https://slickdeals.net/f/20559645-21-wm-cash-lego-botanicals-hibiscus-flower-10372-56?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5684,7 +5692,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20555598",
       "20557719",
       "20557716",
       "20557737",
@@ -6283,7 +6290,8 @@
       "20559597",
       "20548668",
       "20559630",
-      "20559633"
+      "20559633",
+      "20559645"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
