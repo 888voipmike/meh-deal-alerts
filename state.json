@@ -4599,14 +4599,6 @@
       "url": "https://slickdeals.net/f/20523687-picassotiles-race-track-magnetic-tiles-for-kids-with-4-racing-cars-150pcs-stem-construction-building-blocks-educational-toy-set-69-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20553495",
-      "sent": 1797593120,
-      "seq": "toy-a3e4d357fbe13bd1",
-      "site": "slickdeals",
-      "title": "$86.99* | STAR WARS The Black Series Imperial Stormtrooper Premium Electronic Helmet at Amazon",
-      "url": "https://slickdeals.net/f/20553495-86-99-star-wars-the-black-series-imperial-stormtrooper-premium-electronic-helmet-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20553558",
       "sent": 1797593988,
       "seq": "toy-553bc5a29ecfa9e2",
@@ -4933,14 +4925,6 @@
       "site": "slickdeals",
       "title": "Super Mario Galaxy 5\" Yoshi Poseable Action Figure $9.99 + Free Store Pickup at Macy's or Free Shipping on $39+",
       "url": "https://slickdeals.net/f/20532033-super-mario-galaxy-5-yoshi-poseable-action-figure-9-99-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20557002",
-      "sent": 1797633824,
-      "seq": "toy-0fcec2daf2c81b2d",
-      "site": "slickdeals",
-      "title": "$23.99 | 344-Piece LEGO Minecraft: Buildable Figures - Chicken Jockey (21582, 2026) at Amazon",
-      "url": "https://slickdeals.net/f/20557002-23-99-344-piece-lego-minecraft-buildable-figures-chicken-jockey-21582-2026-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20556999",
@@ -5277,7 +5261,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797671244,
+  "last_expiry_check": 1797672531,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5572,8 +5556,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557158",
-      "20557221",
       "20557209",
       "20557206",
       "20557203",
@@ -6171,7 +6153,9 @@
       "20559216",
       "20559219",
       "20559228",
-      "20559222"
+      "20559222",
+      "20559234",
+      "20559231"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
