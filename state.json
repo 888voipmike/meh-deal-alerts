@@ -5374,6 +5374,14 @@
       "site": "slickdeals",
       "title": "[+$60 WM Cash] LEGO Icons Back to the Future Time Machine 10300 $170",
       "url": "https://slickdeals.net/f/20559600-60-wm-cash-lego-icons-back-to-the-future-time-machine-10300-170?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559630",
+      "sent": 1797686060,
+      "seq": "toy-2015ce9e35a277a3",
+      "site": "slickdeals",
+      "title": "[+$12 WM Cash] LEGO Minecraft The Fox Building & Pretend Play Toy 21588 $32",
+      "url": "https://slickdeals.net/f/20559630-12-wm-cash-lego-minecraft-the-fox-building-pretend-play-toy-21588-32?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5676,8 +5684,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557689",
-      "20557680",
       "20527470",
       "20555598",
       "20557719",
@@ -6275,7 +6281,9 @@
       "20559606",
       "20559603",
       "20559600",
-      "20559597"
+      "20559597",
+      "20548668",
+      "20559630"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
