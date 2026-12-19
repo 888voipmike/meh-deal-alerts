@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20521713",
-      "sent": 1797095445,
-      "seq": "toy-7f24a5d0cb415c73",
-      "site": "slickdeals",
-      "title": "Girls Waffle Knit Top and Pants Set, 2-Piece: Hello Kitty, Minnie, Pooh, Bluey $4.99",
-      "url": "https://slickdeals.net/f/20521713-girls-waffle-knit-top-and-pants-set-2-piece-hello-kitty-minnie-pooh-bluey-4-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20519496",
       "sent": 1797097716,
       "seq": "toy-8b5049d968a2cdba",
@@ -5364,7 +5356,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797699185,
+  "last_expiry_check": 1797700406,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5659,7 +5651,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20558370",
       "20558367",
       "20552340",
       "20536545",
@@ -6258,7 +6249,8 @@
       "20467608",
       "20542167",
       "20560290",
-      "20560287"
+      "20560287",
+      "20560296"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
