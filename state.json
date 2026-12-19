@@ -2453,14 +2453,6 @@
       "url": "https://slickdeals.net/f/20541099-star-wars-the-mandalorian-and-grogu-holiday-grogu-christmas-sweater-8-soft-plush-doll-collectible-stuffed-dolls-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541096",
-      "sent": 1797408469,
-      "seq": "toy-e59d0195d1112239",
-      "site": "slickdeals",
-      "title": "Star Wars Retro Collection: Leia, Obi-Wan, Vader, Luke, Han, Chewbacca 40% off--$7.79",
-      "url": "https://slickdeals.net/f/20541096-star-wars-retro-collection-leia-obi-wan-vader-luke-han-chewbacca-40-off-7-79?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541063",
       "sent": 1797408470,
       "seq": "toy-000b81de5cffe544",
@@ -2587,14 +2579,6 @@
       "site": "slickdeals",
       "title": "Nintendo Switch Sports Resort (Nintendo Switch 2 Digital Game Code) - $44.99 @ Amazon",
       "url": "https://slickdeals.net/f/20539248-nintendo-switch-sports-resort-nintendo-switch-2-digital-game-code-44-99-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20541426",
-      "sent": 1797415396,
-      "seq": "toy-5d51b6b246723f9f",
-      "site": "slickdeals",
-      "title": "1000-Pc Buffalo Games Pok\u00e9mon Pixel Rainbow Jigsaw Puzzle  $12.97 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20541426-1000-pc-buffalo-games-pok-mon-pixel-rainbow-jigsaw-puzzle-12-97-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20539302",
@@ -3204,14 +3188,6 @@
       "site": "slickdeals",
       "title": "34-Piece MAGNA-TILES microMAGS Advent Calendar Magnetic Construction Set $19.99 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20545887-34-piece-magna-tiles-micromags-advent-calendar-magnetic-construction-set-19-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20541426",
-      "sent": 1797473767,
-      "seq": "toy-5d51b6b246723f9f",
-      "site": "slickdeals",
-      "title": "1000-Pc Buffalo Games Pok\u00e9mon Pixel Rainbow Jigsaw Puzzle  $12.97 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20541426-1000-pc-buffalo-games-pok-mon-pixel-rainbow-jigsaw-puzzle-12-97-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20545920",
@@ -5348,7 +5324,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797707853,
+  "last_expiry_check": 1797709155,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5645,8 +5621,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-ukl"
     ],
     "slickdeals": [
-      "20555745",
-      "20558865",
       "20558874",
       "20553318",
       "20553666",
@@ -6244,7 +6218,9 @@
       "20560875",
       "20560893",
       "20560890",
-      "20560896"
+      "20560896",
+      "20560905",
+      "20560902"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
