@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20519496",
-      "sent": 1797097716,
-      "seq": "toy-8b5049d968a2cdba",
-      "site": "slickdeals",
-      "title": "Voyager Sonic the Hedgehog Electronic Double Shot Indoor Basketball Arcade Game w/ LED Scoreboard & 4 Balls $129.99 + Fr",
-      "url": "https://slickdeals.net/f/20519496-voyager-sonic-the-hedgehog-electronic-double-shot-indoor-basketball-arcade-game-w-led-scoreboard-4-balls-129-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20508990",
-      "sent": 1797097840,
-      "seq": "toy-d70d577f7599044c",
-      "site": "slickdeals",
-      "title": "PowerA Enhanced Switch/Switch 2 Wireless Controller (Pok\u00e9mon Blossom) $30.30",
-      "url": "https://slickdeals.net/f/20508990-30-29-powera-enhanced-wireless-controller-for-nintendo-switch-switch-2-switch-lite-oled-model-pok-mon-blossom-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20521968",
       "sent": 1797100117,
       "seq": "toy-fbd2cb9c6c619f69",
@@ -4542,14 +4526,6 @@
       "url": "https://slickdeals.net/f/20554143-14-39-25-pc-melissa-doug-super-smile-dentist-play-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20552250",
-      "sent": 1797601546,
-      "seq": "toy-612031c9d5c298b0",
-      "site": "slickdeals",
-      "title": "Call of Duty: Modern Warfare 4 (PS5, Xbox Series X or Nintendo Switch 2) $40 + Free S&H",
-      "url": "https://slickdeals.net/f/20552250-call-of-duty-modern-warfare-4-ps5-xbox-series-x-or-nintendo-switch-2-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20554332",
       "sent": 1797602686,
       "seq": "toy-1b8206493d174645",
@@ -5372,7 +5348,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797701631,
+  "last_expiry_check": 1797702850,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5668,10 +5644,6 @@
       "snow-diamond-series-teeth-whitening-kit-with-three-wands-ohb"
     ],
     "slickdeals": [
-      "20558436",
-      "20558460",
-      "20558463",
-      "20547321",
       "20542977",
       "20530521",
       "20540877",
@@ -6267,7 +6239,11 @@
       "20560404",
       "20560413",
       "20560410",
-      "20560407"
+      "20560407",
+      "20551077",
+      "20543187",
+      "20560419",
+      "20560416"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
