@@ -5358,12 +5358,28 @@
       "site": "slickdeals",
       "title": "[+$9 WM Cash] LEGO Creator 3 in 1 Cute Animals: Playful Puppy Dog 31382, 336 Pieces $24",
       "url": "https://slickdeals.net/f/20559576-9-wm-cash-lego-creator-3-in-1-cute-animals-playful-puppy-dog-31382-336-pieces-24?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20555838",
+      "sent": 1797685249,
+      "seq": "toy-9ad61d20ec531bcc",
+      "site": "slickdeals",
+      "title": "Melissa & Doug ABC Picture Boards - Educational Toy with 13 Double-Sided Wooden Boards and 52 Letters $10.19",
+      "url": "https://slickdeals.net/f/20555838-melissa-doug-abc-picture-boards-educational-toy-with-13-double-sided-wooden-boards-and-52-letters-10-19?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20559582",
+      "sent": 1797685249,
+      "seq": "toy-bc9a8b0c2d7e1c3e",
+      "site": "slickdeals",
+      "title": "[+$9 WM Cash] LEGO ONE PIECE Dr. Hiriluk's Hideout 75641 $24",
+      "url": "https://slickdeals.net/f/20559582-9-wm-cash-lego-one-piece-dr-hiriluk-s-hideout-75641-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "last_expiry_check": 1797684069,
   "meh": {
@@ -5660,11 +5676,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557611",
-      "20557644",
-      "20544591",
-      "20557653",
-      "20557656",
       "20557671",
       "20555157",
       "20551362",
@@ -6259,7 +6270,12 @@
       "20559564",
       "20533554",
       "20559576",
-      "20559573"
+      "20559573",
+      "20555838",
+      "20549961",
+      "20559585",
+      "20559582",
+      "20559579"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
