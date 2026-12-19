@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20520654",
-      "sent": 1797070720,
-      "seq": "toy-ab91f7dc6f6c080e",
-      "site": "slickdeals",
-      "title": "LEGO ONE PIECE Tony Tony Chopper 75643 Building Kit (577 Pieces) $41.99",
-      "url": "https://slickdeals.net/f/20520654-lego-one-piece-tony-tony-chopper-75643-building-kit-577-pieces-41-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20494941",
       "sent": 1797074273,
       "seq": "toy-6350e257fad66d64",
@@ -5269,7 +5261,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797675107,
+  "last_expiry_check": 1797676398,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5564,7 +5556,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557272",
       "20557227",
       "20557374",
       "20557371",
@@ -6163,7 +6154,8 @@
       "20559309",
       "20559306",
       "20559315",
-      "20559321"
+      "20559321",
+      "20559324"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
