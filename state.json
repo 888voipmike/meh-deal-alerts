@@ -5270,6 +5270,30 @@
       "site": "slickdeals",
       "title": "[+$5.50 WM Cash] LEGO Star Wars Darth Maul Mech 75411 $14",
       "url": "https://slickdeals.net/f/20559468-5-50-wm-cash-lego-star-wars-darth-maul-mech-75411-14?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559492",
+      "sent": 1797683551,
+      "seq": "toy-4799a804a35d8e5a",
+      "site": "slickdeals",
+      "title": "[+$24 WM Cash] LEGO Botanicals Woodland Mushrooms - 11505 $80",
+      "url": "https://slickdeals.net/f/20559492-24-wm-cash-lego-botanicals-woodland-mushrooms-11505-80?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559480",
+      "sent": 1797683551,
+      "seq": "toy-8148f171748294af",
+      "site": "slickdeals",
+      "title": "[+$21 WM Cash] LEGO Icons The Lord of the Rings: Sauron's Helmet Building Set, 11373 $70",
+      "url": "https://slickdeals.net/f/20559480-21-wm-cash-lego-icons-the-lord-of-the-rings-sauron-s-helmet-building-set-11373-70?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559471",
+      "sent": 1797683551,
+      "seq": "toy-44818101773454ae",
+      "site": "slickdeals",
+      "title": "[+$15 WM Cash] LEGO Icons Succulents, 771 Pcs - 10309 $35",
+      "url": "https://slickdeals.net/f/20559471-15-wm-cash-lego-icons-succulents-771-pcs-10309-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5572,16 +5596,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557482",
-      "20557452",
-      "20555514",
-      "20557521",
-      "20557518",
-      "20557527",
-      "20557524",
-      "20554869",
-      "20530368",
-      "20557539",
       "20557536",
       "20557533",
       "20557530",
@@ -6171,7 +6185,17 @@
       "20559459",
       "20559468",
       "20559465",
-      "20556726"
+      "20556726",
+      "20528655",
+      "20558664",
+      "20559501",
+      "20559495",
+      "20559492",
+      "20559489",
+      "20559483",
+      "20559480",
+      "20559477",
+      "20559471"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
