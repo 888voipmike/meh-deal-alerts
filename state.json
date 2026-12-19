@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20522265",
-      "sent": 1797108637,
-      "seq": "toy-e2fd3ca42bb6f04b",
-      "site": "slickdeals",
-      "title": "Nintendo amiibo (Super Mario Bros, Metroid) from $7.99 + Free Store Pickup at Best Buy",
-      "url": "https://slickdeals.net/f/20522265-nintendo-amiibo-super-mario-bros-metroid-from-7-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20518011",
       "sent": 1797110814,
       "seq": "toy-456ae4d4b71039be",
@@ -2227,14 +2219,6 @@
       "site": "slickdeals",
       "title": "PAW Patrol: The Dino Movie Megasaurus 18\" Dino Vehicle w/ 2.5-Ft Inflatable Dinosaur & Rocky Figure: $37.49 + Free Shipp",
       "url": "https://slickdeals.net/f/20524980-paw-patrol-the-dino-movie-megasaurus-18-dino-vehicle-w-2-5-ft-inflatable-dinosaur-rocky-figure-37-49-free-shipping-42-off?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20539596",
-      "sent": 1797383673,
-      "seq": "toy-9ea9d771a797ddb3",
-      "site": "slickdeals",
-      "title": "Just Dance 2027: Decades of Hits - Limited Edition - Nintendo Switch Code In Box $14.99 @Amazon",
-      "url": "https://slickdeals.net/f/20539596-just-dance-2027-decades-of-hits-limited-edition-nintendo-switch-code-in-box-14-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20539587",
@@ -5199,14 +5183,6 @@
       "url": "https://slickdeals.net/f/20550903-marvel-spider-man-avengers-guardians-of-the-galaxy-and-more-3d-look-and-find-activity-book-hardcover-6-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20560281",
-      "sent": 1797700036,
-      "seq": "toy-2099ff2909843bbf",
-      "site": "slickdeals",
-      "title": "Just Dance 2027: Decades of Hits - Limited Edition - Nintendo Switch Code In Box $13.99",
-      "url": "https://slickdeals.net/f/20560281-just-dance-2027-decades-of-hits-limited-edition-nintendo-switch-code-in-box-13-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20560287",
       "sent": 1797700282,
       "seq": "toy-e331b40aab05f127",
@@ -5324,7 +5300,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797713004,
+  "last_expiry_check": 1797714206,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5621,7 +5597,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-ukl"
     ],
     "slickdeals": [
-      "20559105",
       "20559102",
       "20559099",
       "20559096",
@@ -6220,7 +6195,8 @@
       "20561040",
       "20561037",
       "20561031",
-      "20530959"
+      "20530959",
+      "20527899"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
