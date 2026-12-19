@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20522163",
-      "sent": 1797104688,
-      "seq": "toy-237e656d1a0be86c",
-      "site": "slickdeals",
-      "title": "LEGO ONE PIECE Garp's Marine Battleship 75646 $144",
-      "url": "https://slickdeals.net/f/20522163-lego-one-piece-garp-s-marine-battleship-75646-144?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20522265",
       "sent": 1797108637,
       "seq": "toy-e2fd3ca42bb6f04b",
@@ -5332,7 +5324,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797709155,
+  "last_expiry_check": 1797710475,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5629,7 +5621,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-ukl"
     ],
     "slickdeals": [
-      "20538936",
       "20549322",
       "20547948",
       "20497176",
@@ -6228,7 +6219,8 @@
       "20558214",
       "20538225",
       "20560947",
-      "20560944"
+      "20560944",
+      "20551308"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
