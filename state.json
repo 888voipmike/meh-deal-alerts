@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20521470",
-      "sent": 1797091614,
-      "seq": "toy-896a305988d36d82",
-      "site": "slickdeals",
-      "title": "Minecraft Creeper 8-Can Crossbody Cooler $12",
-      "url": "https://slickdeals.net/f/20521470-minecraft-creeper-8-can-crossbody-cooler-12?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20521713",
       "sent": 1797095445,
       "seq": "toy-7f24a5d0cb415c73",
@@ -826,14 +818,6 @@
       "site": "slickdeals",
       "title": "151 Pieces LEGO Star Wars Clone Shock Trooper Mech (75448) $9.59 + Free S&H w/ Prime or $35+",
       "url": "https://slickdeals.net/f/20527344-151-pieces-lego-star-wars-clone-shock-trooper-mech-75448-9-59-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20527551",
-      "sent": 1797217360,
-      "seq": "toy-f30537e04d7d6ce6",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter $21.59",
-      "url": "https://slickdeals.net/f/20527551-melissa-doug-wooden-scoop-serve-ice-cream-counter-21-59?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20524695",
@@ -2541,14 +2525,6 @@
       "url": "https://slickdeals.net/f/20541063-star-wars-the-black-series-rotta-the-hutt-action-figure-or-star-wars-anakin-evolution-5-vehicle-and-4-figure-35-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541108",
-      "sent": 1797408593,
-      "seq": "toy-37ab30bcede56bb6",
-      "site": "slickdeals",
-      "title": "Star Wars 2.5\" Metalfigs Mini Figure or Star Wars Grogu Snack Attack 1.5\" Mystery Figure $2.69+",
-      "url": "https://slickdeals.net/f/20541108-star-wars-2-5-metalfigs-mini-figure-or-star-wars-grogu-snack-attack-1-5-mystery-figure-2-69?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541144",
       "sent": 1797409019,
       "seq": "toy-106abb22935c7573",
@@ -2611,14 +2587,6 @@
       "site": "slickdeals",
       "title": "Nintendo Switch/Switch 2 Digital Games: Keep Driving $12.60, Kingdom Two Crowns $2 & Many More",
       "url": "https://slickdeals.net/f/20531370-nintendo-eshop-kingdom-two-crowns-2-keep-driving-12-59-sword-of-the-sea-20-more?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20541159",
-      "sent": 1797409268,
-      "seq": "toy-59339aa382f3199e",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Credit Collection Ahsoka Tano Action Figure (Target Exclusive) $11.51",
-      "url": "https://slickdeals.net/f/20541159-star-wars-the-black-series-credit-collection-ahsoka-tano-action-figure-target-exclusive-11-51?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20541186",
@@ -5356,7 +5324,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797695432,
+  "last_expiry_check": 1797696660,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5651,9 +5619,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20558217",
-      "20558214",
-      "20558211",
       "20532012",
       "20558235",
       "20558232",
@@ -6250,7 +6215,10 @@
       "20546517",
       "20549556",
       "20560074",
-      "20560071"
+      "20560071",
+      "20557551",
+      "20555988",
+      "20560077"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
