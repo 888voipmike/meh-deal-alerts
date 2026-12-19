@@ -1942,14 +1942,6 @@
       "url": "https://slickdeals.net/f/20533410-lego-technic-porsche-911-gt3-r-rexy-ao-racing-car-42224-119-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20535513",
-      "sent": 1797338856,
-      "seq": "toy-9f0b888372501e2b",
-      "site": "slickdeals",
-      "title": "$23.99: Razer Cobra Wired Gaming Mouse Minecraft Edition w/ 8500 DPI RGB Lighting at Woot!",
-      "url": "https://slickdeals.net/f/20535513-23-99-razer-cobra-wired-gaming-mouse-minecraft-edition-w-8500-dpi-rgb-lighting-at-woot?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20535687",
       "sent": 1797340905,
       "seq": "toy-ca0baaa299dad819",
@@ -5302,6 +5294,14 @@
       "site": "slickdeals",
       "title": "[+$3 WM Cash] LEGO Pok\u00e9mon SMART Play Charmander and Geodude's Cavern Clash 72157 $20",
       "url": "https://slickdeals.net/f/20559504-3-wm-cash-lego-pok-mon-smart-play-charmander-and-geodude-s-cavern-clash-72157-20?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559510",
+      "sent": 1797684069,
+      "seq": "toy-333ac3f0a915607c",
+      "site": "slickdeals",
+      "title": "[+$9 WM Cash] LEGO Botanicals Lucky Bamboo 10344 (325 Pieces) $24",
+      "url": "https://slickdeals.net/f/20559510-9-wm-cash-lego-botanicals-lucky-bamboo-10344-325-pieces-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5309,7 +5309,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797682866,
+  "last_expiry_check": 1797684069,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5604,8 +5604,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20551182",
-      "20515311",
       "20517669",
       "20518998",
       "20557572",
@@ -6203,7 +6201,9 @@
       "20559471",
       "20559507",
       "20559504",
-      "20543616"
+      "20543616",
+      "20559519",
+      "20559510"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
