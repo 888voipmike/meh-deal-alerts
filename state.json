@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20518938",
-      "sent": 1797036352,
-      "seq": "toy-48e65279f5af4920",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Single Wire Puzzle Storage Rack $8.01",
-      "url": "https://slickdeals.net/f/20518938-melissa-doug-single-wire-puzzle-storage-rack-8-01?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20517072",
       "sent": 1797038302,
       "seq": "toy-84488cbc1c4b22ec",
@@ -1900,14 +1892,6 @@
       "site": "slickdeals",
       "title": "Star Wars: The Mandalorian & Grogu Movie Anzellan Droidsmith Plush, 9-inch $4.97",
       "url": "https://slickdeals.net/f/20534598-star-wars-the-mandalorian-grogu-movie-anzellan-droidsmith-plush-9-inch-4-97?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20534670",
-      "sent": 1797316352,
-      "seq": "toy-8b659dab5139a023",
-      "site": "slickdeals",
-      "title": "McFarlane Toys - DC Multiverse 7.1\" Batman and 6.9\" Robin (Batman Classic TV Series) Action Figure 2 Pack $29.99",
-      "url": "https://slickdeals.net/f/20534670-mcfarlane-toys-dc-multiverse-7-1-batman-and-6-9-robin-batman-classic-tv-series-action-figure-2-pack-29-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20534736",
@@ -4239,14 +4223,6 @@
       "url": "https://slickdeals.net/f/20550279-marvel-t-kon-fighting-souls-playstation-5-physical-29-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20534670",
-      "sent": 1797541267,
-      "seq": "toy-8b659dab5139a023",
-      "site": "slickdeals",
-      "title": "2-pk McFarlane Toys DC Multiverse 7.1\" Batman & 6.9\" Robin Action Figures $30 + Free S&H",
-      "url": "https://slickdeals.net/f/20534670-mcfarlane-toys-dc-multiverse-7-1-batman-and-6-9-robin-batman-classic-tv-series-action-figure-2-pack-29-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20547333",
       "sent": 1797542578,
       "seq": "toy-e2ed68efe27822ab",
@@ -4735,14 +4711,6 @@
       "site": "slickdeals",
       "title": "643-Pc LEGO Star Wars Venator-Class Attack Cruiser Building Set (75441) $64 + Free Shipping",
       "url": "https://slickdeals.net/f/20553222-643-pc-lego-star-wars-venator-class-attack-cruiser-building-set-75441-64-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20553255",
-      "sent": 1797590310,
-      "seq": "toy-0d72dbb38ae385e8",
-      "site": "slickdeals",
-      "title": "3402-Piece LEGO ONE PIECE The Baratie Floating Restaurant Building Set $230.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20553255-3402-piece-lego-one-piece-the-baratie-floating-restaurant-building-set-230-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20553243",
@@ -5294,7 +5262,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797640938,
+  "last_expiry_check": 1797642175,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5586,7 +5554,6 @@
       "wellbody-3-percussion-massager-with-3-speeds-heatball-mio"
     ],
     "slickdeals": [
-      "20555655",
       "20555652",
       "20555643",
       "20555640",
@@ -6185,7 +6152,8 @@
       "20557644",
       "20544591",
       "20557653",
-      "20557656"
+      "20557656",
+      "20557671"
     ],
     "woot": [
       "forums.woot.com-topic-2751775",
