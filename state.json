@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20520255",
-      "sent": 1797057748,
-      "seq": "toy-5daf2440ad2648a4",
-      "site": "slickdeals",
-      "title": "Teenage Mutant Ninja Turtles Arcade Cruisers Raphael Edition, 2-in-1 Arcade Cabinet to Transforming Vehicle w/ Lights & ",
-      "url": "https://slickdeals.net/f/20520255-teenage-mutant-ninja-turtles-arcade-cruisers-raphael-edition-2-in-1-arcade-cabinet-to-transforming-vehicle-w-lights-sounds-6-65-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20512947",
       "sent": 1797063933,
       "seq": "toy-ed38409d41e49267",
@@ -5245,7 +5237,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797662289,
+  "last_expiry_check": 1797663565,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
