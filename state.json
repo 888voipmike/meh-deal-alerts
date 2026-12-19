@@ -2662,14 +2662,6 @@
       "url": "https://slickdeals.net/f/20541186-star-wars-the-black-series-mon-calamari-halloween-edition-6-action-figure-or-star-wars-the-mandalorian-electronic-mask-12-59?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541198",
-      "sent": 1797409640,
-      "seq": "toy-3dfe983e671e5181",
-      "site": "slickdeals",
-      "title": "Star Wars ActionVerse Mandalorian Razor Crest Playset $26.99",
-      "url": "https://slickdeals.net/f/20541198-star-wars-actionverse-mandalorian-razor-crest-playset-26-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541192",
       "sent": 1797409640,
       "seq": "toy-cc2e0db44f3987ef",
@@ -4807,14 +4799,6 @@
       "url": "https://slickdeals.net/f/20532033-super-mario-galaxy-5-yoshi-poseable-action-figure-9-99-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20556999",
-      "sent": 1797633824,
-      "seq": "toy-1cc773a241c28107",
-      "site": "slickdeals",
-      "title": "$30* | 761-pc LEGO Up-Scaled Santa Minifigure (40820) at Amazon",
-      "url": "https://slickdeals.net/f/20556999-30-761-pc-lego-up-scaled-santa-minifigure-40820-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20557086",
       "sent": 1797635103,
       "seq": "toy-3ba988559d1f371b",
@@ -5384,14 +5368,6 @@
       "url": "https://slickdeals.net/f/20559690-dcu-batman-gotham-knight-dcu-batman-year-one-blu-ray-12-99-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541198",
-      "sent": 1797688951,
-      "seq": "toy-3dfe983e671e5181",
-      "site": "slickdeals",
-      "title": "Star Wars ActionVerse Mandalorian Razor Crest Playset $26.99",
-      "url": "https://slickdeals.net/f/20541198-star-wars-actionverse-mandalorian-razor-crest-playset-26-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20552100",
       "sent": 1797689074,
       "seq": "toy-b99386ece7ac91bc",
@@ -5405,7 +5381,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797689198,
+  "last_expiry_check": 1797690507,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5700,8 +5676,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20530788",
-      "20547021",
       "20523633",
       "20549697",
       "20557935",
@@ -6299,7 +6273,9 @@
       "20559753",
       "20559750",
       "20539338",
-      "20545842"
+      "20545842",
+      "20553450",
+      "20532075"
     ],
     "woot": [
       "forums.woot.com-topic-2752079",
