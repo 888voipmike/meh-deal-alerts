@@ -5390,6 +5390,14 @@
       "site": "slickdeals",
       "title": "DCU: Batman: Gotham Knight/DCU Batman Year One Blu Ray $12.99 Amazon.com",
       "url": "https://slickdeals.net/f/20559690-dcu-batman-gotham-knight-dcu-batman-year-one-blu-ray-12-99-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20541198",
+      "sent": 1797688951,
+      "seq": "toy-3dfe983e671e5181",
+      "site": "slickdeals",
+      "title": "Star Wars ActionVerse Mandalorian Razor Crest Playset $26.99",
+      "url": "https://slickdeals.net/f/20541198-star-wars-actionverse-mandalorian-razor-crest-playset-26-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5692,8 +5700,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557836",
-      "20557815",
       "20557812",
       "20555775",
       "20557881",
@@ -6291,7 +6297,9 @@
       "20559720",
       "20559714",
       "20559711",
-      "20559708"
+      "20559708",
+      "20541198",
+      "20559741"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
