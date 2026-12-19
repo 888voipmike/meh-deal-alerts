@@ -3254,14 +3254,6 @@
       "url": "https://slickdeals.net/f/20545542-books-a-million-lego-one-piece-dorry-vs-brogy-giants-of-little-garden-75644-62-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20545560",
-      "sent": 1797468833,
-      "seq": "toy-b830093dbbd98d34",
-      "site": "slickdeals",
-      "title": "12-Pack 10.5-Oz Campbell's Shaped Pasta Chicken Soup (Marvel's Spidey or Pok\u00e9mon) $10.73 w/ S&S + Free Shipping w/ Prime",
-      "url": "https://slickdeals.net/f/20545560-12-pack-10-5-oz-campbell-s-shaped-pasta-chicken-soup-marvel-s-spidey-or-pok-mon-10-73-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20545554",
       "sent": 1797468833,
       "seq": "toy-48b8f339c02b7e5c",
@@ -5356,7 +5348,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797700406,
+  "last_expiry_check": 1797701631,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5651,8 +5643,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20558379",
-      "20558376",
       "20554857",
       "20558421",
       "20548266",
@@ -6250,7 +6240,9 @@
       "20542539",
       "20560347",
       "20560350",
-      "20560353"
+      "20560353",
+      "20539182",
+      "20530308"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
