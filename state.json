@@ -5294,6 +5294,14 @@
       "site": "slickdeals",
       "title": "[+$15 WM Cash] LEGO Icons Succulents, 771 Pcs - 10309 $35",
       "url": "https://slickdeals.net/f/20559471-15-wm-cash-lego-icons-succulents-771-pcs-10309-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559504",
+      "sent": 1797683675,
+      "seq": "toy-13a35f264a806183",
+      "site": "slickdeals",
+      "title": "[+$3 WM Cash] LEGO Pok\u00e9mon SMART Play Charmander and Geodude's Cavern Clash 72157 $20",
+      "url": "https://slickdeals.net/f/20559504-3-wm-cash-lego-pok-mon-smart-play-charmander-and-geodude-s-cavern-clash-72157-20?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5596,8 +5604,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557536",
-      "20557533",
       "20557530",
       "20551182",
       "20515311",
@@ -6195,7 +6201,9 @@
       "20559483",
       "20559480",
       "20559477",
-      "20559471"
+      "20559471",
+      "20559507",
+      "20559504"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
