@@ -1,54 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20518638",
-      "sent": 1797032359,
-      "seq": "toy-1550849236a7533a",
-      "site": "slickdeals",
-      "title": "Hallmark Marvel Captain America Christmas Ornament (Captain America Stylized) $7.99",
-      "url": "https://slickdeals.net/f/20518638-hallmark-marvel-captain-america-christmas-ornament-captain-america-stylized-7-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20518677",
-      "sent": 1797032608,
-      "seq": "toy-57af119da6219c64",
-      "site": "slickdeals",
-      "title": "Hot Wheels Monster Trucks Charge & Chase Challenge Playset w/ 2 Trucks $17.35",
-      "url": "https://slickdeals.net/f/20518677-hot-wheels-monster-trucks-charge-chase-challenge-playset-w-2-trucks-17-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20518659",
-      "sent": 1797032609,
-      "seq": "toy-5b53e5b80e6781b4",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Splash Patrol Sprinkler Outdoor Water Toy (Multicolor) $7.63",
-      "url": "https://slickdeals.net/f/20518659-melissa-doug-splash-patrol-sprinkler-outdoor-water-toy-multicolor-7-63?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20518728",
-      "sent": 1797033356,
-      "seq": "toy-9ca5bec7ab27230e",
-      "site": "slickdeals",
-      "title": "Mattel Minecraft Diamond Level Sheep Action Figure (Sheep) $10.92",
-      "url": "https://slickdeals.net/f/20518728-mattel-minecraft-diamond-level-sheep-action-figure-sheep-10-92?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20516385",
-      "sent": 1797033480,
-      "seq": "toy-6b52822b8c6c0d76",
-      "site": "slickdeals",
-      "title": "Prime: RDS Game Traveler Deluxe Licensed Travel Case for Nintendo Switch / 2 / OLED $19 + Free S&H",
-      "url": "https://slickdeals.net/f/20516385-rds-game-traveler-deluxe-licensed-travel-case-for-nintendo-switch-2-18-99-18-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20518743",
-      "sent": 1797033480,
-      "seq": "toy-98404229a2fcf7ef",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Water Wow! Seasons Water-Reveal Pad $5.00",
-      "url": "https://slickdeals.net/f/20518743-melissa-doug-water-wow-seasons-water-reveal-pad-5-00?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20518770",
       "sent": 1797033934,
       "seq": "toy-7cc0b44d06e1f967",
@@ -5279,6 +5231,30 @@
       "site": "slickdeals",
       "title": "[+$3 WM Cash] LEGO Botanicals Cosmos Flowers - 11514 $14.24",
       "url": "https://slickdeals.net/f/20557386-3-wm-cash-lego-botanicals-cosmos-flowers-11514-14-24?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20553267",
+      "sent": 1797638374,
+      "seq": "toy-9de1d0ee3d0ca911",
+      "site": "slickdeals",
+      "title": "577-Piece LEGO One Piece Tony Tony Chopper Building Set $39.97 + Free Shipping",
+      "url": "https://slickdeals.net/f/20553267-577-piece-lego-one-piece-tony-tony-chopper-building-set-39-97-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20553693",
+      "sent": 1797638374,
+      "seq": "toy-d3b9935116d3742b",
+      "site": "slickdeals",
+      "title": "135 Pcs LEGO Marvel Miles Morales Mech vs. Spider-Man 2099 (76337) $8.99 + Free S&H w/ Prime or $35+",
+      "url": "https://slickdeals.net/f/20553693-135-pcs-lego-marvel-miles-morales-mech-vs-spider-man-2099-76337-8-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20557416",
+      "sent": 1797638374,
+      "seq": "toy-78e121609e671c9d",
+      "site": "slickdeals",
+      "title": "[+$6 WM Cash] LEGO Botanicals Flowering Cactus 11509 $28",
+      "url": "https://slickdeals.net/f/20557416-6-wm-cash-lego-botanicals-flowering-cactus-11509-28?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5286,7 +5262,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797636925,
+  "last_expiry_check": 1797638375,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5578,22 +5554,6 @@
       "wellbody-3-percussion-massager-with-3-speeds-heatball-mio"
     ],
     "slickdeals": [
-      "20555301",
-      "20555298",
-      "20555292",
-      "20555286",
-      "20555283",
-      "20553456",
-      "20553468",
-      "20555409",
-      "20555406",
-      "20555403",
-      "20555400",
-      "20528130",
-      "20552247",
-      "20549847",
-      "20547825",
-      "20555421",
       "20555418",
       "20555415",
       "20555412",
@@ -6177,7 +6137,23 @@
       "20554032",
       "20528685",
       "20557389",
-      "20557386"
+      "20557386",
+      "20553165",
+      "20553135",
+      "20553453",
+      "20553444",
+      "20553429",
+      "20553267",
+      "20553249",
+      "20542719",
+      "20554200",
+      "20553726",
+      "20553693",
+      "20553801",
+      "20557416",
+      "20557413",
+      "20557410",
+      "20557407"
     ],
     "woot": [
       "forums.woot.com-topic-2751442",
