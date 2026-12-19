@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20520987",
-      "sent": 1797083988,
-      "seq": "toy-37746c0020171603",
-      "site": "slickdeals",
-      "title": "Maestro - Nintendo Switch $29.99 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20520987-maestro-nintendo-switch-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "forums.woot.com-topic-2741538",
       "offer_url": "https://sellout.woot.com/offers/dc-comics-superheroes-batman-pet-costume-xl-4",
       "sent": 1797088580,
@@ -5413,7 +5405,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797687998,
+  "last_expiry_check": 1797689198,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5708,7 +5700,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557881",
       "20557890",
       "20557896",
       "20557893",
@@ -6307,7 +6298,8 @@
       "20541198",
       "20559741",
       "20552100",
-      "20559744"
+      "20559744",
+      "20559747"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
