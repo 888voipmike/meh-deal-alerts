@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20522055",
-      "sent": 1797101929,
-      "seq": "toy-c2d31aa6d1e0c3b9",
-      "site": "slickdeals",
-      "title": "Hori Piranha Plant USB Camera for Nintendo Switch 2 $19.89 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20522055-hori-piranha-plant-usb-camera-for-nintendo-switch-2-19-89-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20522076",
-      "sent": 1797102504,
-      "seq": "toy-e95c24d80a74bd9c",
-      "site": "slickdeals",
-      "title": "Nerf Super Soaker Hop & Chomp Shark Water Sprinkler Toy $2.51 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20522076-nerf-super-soaker-hop-chomp-shark-water-sprinkler-toy-2-51-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20522163",
       "sent": 1797104688,
       "seq": "toy-237e656d1a0be86c",
@@ -2501,14 +2485,6 @@
       "url": "https://slickdeals.net/f/20541138-star-wars-the-black-series-shoretrooper-action-figure-target-exclusive-16-19?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541129",
-      "sent": 1797409020,
-      "seq": "toy-4be6c0e8ffe53ce4",
-      "site": "slickdeals",
-      "title": "Star Wars: The Book of Boba Fett Luke Skywalker and Grogu Vintage Collection Action Figures (Target Exclusive) - 2pk $16",
-      "url": "https://slickdeals.net/f/20541129-star-wars-the-book-of-boba-fett-luke-skywalker-and-grogu-vintage-collection-action-figures-target-exclusive-2pk-16-79?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541126",
       "sent": 1797409020,
       "seq": "toy-7b74b9fd4af6c843",
@@ -3172,14 +3148,6 @@
       "site": "slickdeals",
       "title": "$0.89: The LEGO Movie 2 Videogame @ Loaded",
       "url": "https://slickdeals.net/f/20545356-0-89-the-lego-movie-2-videogame-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20541129",
-      "sent": 1797466638,
-      "seq": "toy-4be6c0e8ffe53ce4",
-      "site": "slickdeals",
-      "title": "Star Wars: The Book of Boba Fett Luke Skywalker and Grogu Vintage Collection Action Figures (Target Exclusive) - 2pk $16",
-      "url": "https://slickdeals.net/f/20541129-star-wars-the-book-of-boba-fett-luke-skywalker-and-grogu-vintage-collection-action-figures-target-exclusive-2pk-16-79?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20545536",
@@ -5356,7 +5324,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797706639,
+  "last_expiry_check": 1797707853,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5653,8 +5621,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-ukl"
     ],
     "slickdeals": [
-      "20556687",
-      "20558784",
       "20558781",
       "20558790",
       "20558787",
@@ -6252,7 +6218,9 @@
       "20560773",
       "20560803",
       "20560812",
-      "20560809"
+      "20560809",
+      "20558733",
+      "20560818"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
