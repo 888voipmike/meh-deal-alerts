@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20512782",
-      "sent": 1797080019,
-      "seq": "toy-de554b4c0d1668c4",
-      "site": "slickdeals",
-      "title": "Google Fitbit Air Special Edition Pok\u00e9mon Sleep Band $99.99",
-      "url": "https://slickdeals.net/f/20512782-google-fitbit-air-special-edition-pok-mon-sleep-band-99-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20517288",
       "sent": 1797082162,
       "seq": "toy-83c6ccbcbe75404a",
@@ -4439,14 +4431,6 @@
       "url": "https://slickdeals.net/f/20552901-persona-5-royal-standard-edition-nintendo-switch-23-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20552934",
-      "sent": 1797583138,
-      "seq": "toy-7128da4d65414777",
-      "site": "slickdeals",
-      "title": "281-Piece LEGO Birthday Numbers Party Decor Building Set $9.49 + Free Shipping",
-      "url": "https://slickdeals.net/f/20552934-281-piece-lego-birthday-numbers-party-decor-building-set-9-49-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20552949",
       "sent": 1797583262,
       "seq": "toy-19cac38d3c2012ca",
@@ -5312,14 +5296,6 @@
       "url": "https://slickdeals.net/f/20529897-melissa-doug-learn-to-play-blue-wooden-piano-toy-25-key-32-63?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20552934",
-      "sent": 1797684632,
-      "seq": "toy-7128da4d65414777",
-      "site": "slickdeals",
-      "title": "281-Piece LEGO Birthday Numbers Party Decor Building Set $9.49 + Free Shipping",
-      "url": "https://slickdeals.net/f/20552934-281-piece-lego-birthday-numbers-party-decor-building-set-9-49-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20559549",
       "sent": 1797684633,
       "seq": "toy-101550afbfe69592",
@@ -5379,9 +5355,9 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
-  "last_expiry_check": 1797684069,
+  "last_expiry_check": 1797685373,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5676,7 +5652,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557671",
       "20555157",
       "20551362",
       "20537919",
@@ -6275,7 +6250,8 @@
       "20549961",
       "20559585",
       "20559582",
-      "20559579"
+      "20559579",
+      "20544381"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
