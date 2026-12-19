@@ -4860,14 +4860,6 @@
       "url": "https://slickdeals.net/f/20559492-24-wm-cash-lego-botanicals-woodland-mushrooms-11505-80?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20559480",
-      "sent": 1797683551,
-      "seq": "toy-8148f171748294af",
-      "site": "slickdeals",
-      "title": "[+$21 WM Cash] LEGO Icons The Lord of the Rings: Sauron's Helmet Building Set, 11373 $70",
-      "url": "https://slickdeals.net/f/20559480-21-wm-cash-lego-icons-the-lord-of-the-rings-sauron-s-helmet-building-set-11373-70?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20559471",
       "sent": 1797683551,
       "seq": "toy-44818101773454ae",
@@ -5249,7 +5241,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797717993,
+  "last_expiry_check": 1797719276,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5546,7 +5538,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-ukl"
     ],
     "slickdeals": [
-      "20559219",
       "20559228",
       "20559222",
       "20559234",
@@ -6145,7 +6136,8 @@
       "20561262",
       "20561274",
       "20561277",
-      "20560056"
+      "20560056",
+      "20561289"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
