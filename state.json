@@ -5254,6 +5254,14 @@
       "site": "slickdeals",
       "title": "Hela: Harmony Edition - (Nintendo Switch 2) $29.99 + Free S&H w/ Prime or $35+",
       "url": "https://slickdeals.net/f/20559006-hela-harmony-edition-nintendo-switch-2-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559129",
+      "sent": 1797668667,
+      "seq": "toy-c2dc0f8f75611fb4",
+      "site": "slickdeals",
+      "title": "$9.99: Mario + Rabbids Kingdom Battle and Sparks of Hope - Nintendo Switch (Code in a Box) at Amazon",
+      "url": "https://slickdeals.net/f/20559129-9-99-mario-rabbids-kingdom-battle-and-sparks-of-hope-nintendo-switch-code-in-a-box-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5261,7 +5269,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797667405,
+  "last_expiry_check": 1797668668,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5556,8 +5564,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557044",
-      "20546574",
       "20550990",
       "20541927",
       "20529873",
@@ -6155,7 +6161,9 @@
       "20559111",
       "20554431",
       "20559120",
-      "20559117"
+      "20559117",
+      "20556240",
+      "20559129"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
