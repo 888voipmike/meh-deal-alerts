@@ -876,14 +876,6 @@
       "url": "https://slickdeals.net/f/20528199-lies-of-p-nintendo-switch-2-59-99-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20528193",
-      "sent": 1797229805,
-      "seq": "toy-2816c3ea58eb588a",
-      "site": "slickdeals",
-      "title": "$7.61: Melissa & Doug Created by Me! Horse Figurines Craft Kit (2 Resin Horses, 6 Paints, Paintbrush)",
-      "url": "https://slickdeals.net/f/20528193-7-61-melissa-doug-created-by-me-horse-figurines-craft-kit-2-resin-horses-6-paints-paintbrush?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20528217",
       "sent": 1797230301,
       "seq": "toy-cdb6224872287d4c",
@@ -5333,6 +5325,14 @@
       "site": "slickdeals",
       "title": "Costco - Hot Wheels R/C Ferrari Ultra-Wide Track set $19.97 in store only YMMV",
       "url": "https://slickdeals.net/f/20560119-costco-hot-wheels-r-c-ferrari-ultra-wide-track-set-19-97-in-store-only-ymmv?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20560233",
+      "sent": 1797699185,
+      "seq": "toy-5d784d1c581195c2",
+      "site": "slickdeals",
+      "title": "Super Mario Galaxy Movie, Hatchin' Yoshi Interactive Yoshi Figure, For Ages 4 and up $27.99",
+      "url": "https://slickdeals.net/f/20560233-super-mario-galaxy-movie-hatchin-yoshi-interactive-yoshi-figure-for-ages-4-and-up-27-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5340,7 +5340,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797697967,
+  "last_expiry_check": 1797699185,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5635,8 +5635,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20554242",
-      "20556156",
       "20546544",
       "20541678",
       "20558346",
@@ -6234,7 +6232,9 @@
       "20560209",
       "20510535",
       "20560224",
-      "20560227"
+      "20560227",
+      "20560233",
+      "20560230"
     ],
     "woot": [
       "forums.woot.com-topic-2752395",
