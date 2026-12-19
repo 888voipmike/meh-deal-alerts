@@ -1,23 +1,6 @@
 {
   "alerts": [
     {
-      "id": "forums.woot.com-topic-2741538",
-      "offer_url": "https://sellout.woot.com/offers/dc-comics-superheroes-batman-pet-costume-xl-4",
-      "sent": 1797088580,
-      "seq": "toy-9a9fff5c331bbe80",
-      "site": "woot",
-      "title": "DC Comics Superheroes: Batman Pet Costume XL",
-      "url": "https://forums.woot.com/t/dc-comics-superheroes-batman-pet-costume-xl/2741538"
-    },
-    {
-      "id": "20515935",
-      "sent": 1797089198,
-      "seq": "toy-8e33df161009d673",
-      "site": "slickdeals",
-      "title": "256GB Nintendo Switch 2 - The Duskbloods - Limited Edition Console $520 or less via Nintendo GC Purchase",
-      "url": "https://slickdeals.net/f/20515935-pre-order-nintendo-switch-2-the-duskbloods-limited-edition-console-at-nintendo-store-and-best-buy-519-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20521470",
       "sent": 1797091614,
       "seq": "toy-896a305988d36d82",
@@ -32,14 +15,6 @@
       "site": "slickdeals",
       "title": "Girls Waffle Knit Top and Pants Set, 2-Piece: Hello Kitty, Minnie, Pooh, Bluey $4.99",
       "url": "https://slickdeals.net/f/20521713-girls-waffle-knit-top-and-pants-set-2-piece-hello-kitty-minnie-pooh-bluey-4-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20521734",
-      "sent": 1797095569,
-      "seq": "toy-3d166fdff7081031",
-      "site": "slickdeals",
-      "title": "Baby Boy 3 Piece Fleece Jogger Set Disney, Bluey $4.99",
-      "url": "https://slickdeals.net/f/20521734-baby-boy-3-piece-fleece-jogger-set-disney-bluey-4-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20519496",
@@ -2454,14 +2429,6 @@
       "url": "https://slickdeals.net/f/20539911-47-95-9-50-walmart-cash-lego-botanicals-artificial-wildflower-bouquet-10313?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20539968",
-      "sent": 1797388790,
-      "seq": "toy-7baaedde58f8f4c5",
-      "site": "slickdeals",
-      "title": "$21.59 get $4.25 Walmart Cash LEGO Speed Champions Bugatti Centodieci Hyper Sports Car Toy - Model Kit & Pretend Play To",
-      "url": "https://slickdeals.net/f/20539968-21-59-get-4-25-walmart-cash-lego-speed-champions-bugatti-centodieci-hyper-sports-car-toy-model-kit-pretend-play-toy-for-boys-girls-ages-9?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20540022",
       "sent": 1797389881,
       "seq": "toy-6d8b06bbbf4bf1fb",
@@ -2964,14 +2931,6 @@
       "site": "slickdeals",
       "title": "Pokemon Pikachu Puppertronic 20\" Animatronic Figure - $49.99 + FS",
       "url": "https://slickdeals.net/f/20543673-pokemon-pikachu-puppertronic-20-animatronic-figure-49-99-fs?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20539968",
-      "sent": 1797442882,
-      "seq": "toy-7baaedde58f8f4c5",
-      "site": "slickdeals",
-      "title": "291-Pc. LEGO Speed Champions Bugatti Centodieci Hyper Sports Car + $4.25 WM Cash $21.60",
-      "url": "https://slickdeals.net/f/20539968-21-59-get-4-25-walmart-cash-lego-speed-champions-bugatti-centodieci-hyper-sports-car-toy-model-kit-pretend-play-toy-for-boys-girls-ages-9?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "20543724",
@@ -5088,14 +5047,6 @@
       "url": "https://slickdeals.net/f/20559006-hela-harmony-edition-nintendo-switch-2-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20559129",
-      "sent": 1797668667,
-      "seq": "toy-c2dc0f8f75611fb4",
-      "site": "slickdeals",
-      "title": "$9.99: Mario + Rabbids Kingdom Battle and Sparks of Hope - Nintendo Switch (Code in a Box) at Amazon",
-      "url": "https://slickdeals.net/f/20559129-9-99-mario-rabbids-kingdom-battle-and-sparks-of-hope-nintendo-switch-code-in-a-box-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20539872",
       "sent": 1797670622,
       "seq": "toy-328e48e93ee01a9a",
@@ -5397,7 +5348,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797692959,
+  "last_expiry_check": 1797694175,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5692,7 +5643,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20553612",
       "20540067",
       "20520531",
       "20558088",
@@ -6291,7 +6241,8 @@
       "20559954",
       "20544738",
       "20553510",
-      "20527800"
+      "20527800",
+      "20559963"
     ],
     "woot": [
       "forums.woot.com-topic-2752079",
