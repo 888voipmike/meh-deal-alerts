@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20519496",
-      "sent": 1797043113,
-      "seq": "toy-8b5049d968a2cdba",
-      "site": "slickdeals",
-      "title": "Voyager Sonic the Hedgehog Electronic Double Shot Indoor Basketball Arcade Game w/ LED Scoreboard & 4 Balls $129.99 + Fr",
-      "url": "https://slickdeals.net/f/20519496-voyager-sonic-the-hedgehog-electronic-double-shot-indoor-basketball-arcade-game-w-led-scoreboard-4-balls-129-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20519661",
       "sent": 1797046131,
       "seq": "toy-69333bf87b5d42e3",
@@ -5271,7 +5263,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797647295,
+  "last_expiry_check": 1797648497,
   "meh": {
     "last_change_utc": "2026-12-18T05:00:39+00:00",
     "last_key": "2-Pack: Ten West Men's Flannel Pajama Pants 2 for $19.99|https://meh.com/deals/2-pack-ten-west-men-s-flannel-pajama-pants-tly?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-ten-west-men-s-flannel-pajama-pants-tly",
@@ -5564,8 +5556,6 @@
       "circulon-a1-series-8-piece-scratchdefense-nonstick-cookware-set-sty"
     ],
     "slickdeals": [
-      "20555982",
-      "20555979",
       "20555976",
       "20554080",
       "20556036",
@@ -6163,7 +6153,9 @@
       "20553612",
       "20540067",
       "20520531",
-      "20558088"
+      "20558088",
+      "20558103",
+      "20558100"
     ],
     "woot": [
       "forums.woot.com-topic-2751761",
