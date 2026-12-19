@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20520612",
-      "sent": 1797069401,
-      "seq": "toy-65aa0d713924b300",
-      "site": "slickdeals",
-      "title": "tonies Toniebox Lite My Story or Sleepy Set Interactive Audio Player $47.99",
-      "url": "https://slickdeals.net/f/20520612-tonies-toniebox-lite-my-story-or-sleepy-set-interactive-audio-player-47-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20520630",
-      "sent": 1797069771,
-      "seq": "toy-18840881d63e28db",
-      "site": "slickdeals",
-      "title": "LEGO KPop Demon Hunters Derpy Tiger & Sussie Bird 72537 Building Kit (825 Pieces) $48.99+ more",
-      "url": "https://slickdeals.net/f/20520630-lego-kpop-demon-hunters-derpy-tiger-sussie-bird-72537-building-kit-825-pieces-48-99-more?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20520654",
       "sent": 1797070720,
       "seq": "toy-ab91f7dc6f6c080e",
@@ -5277,7 +5261,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797673827,
+  "last_expiry_check": 1797675107,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
