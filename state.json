@@ -5406,6 +5406,14 @@
       "site": "slickdeals",
       "title": "$29.99* | High on Life 2 (Nintendo Switch 2, Game-Key Card) at Amazon",
       "url": "https://slickdeals.net/f/20538564-29-99-high-on-life-2-nintendo-switch-2-game-key-card-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20559690",
+      "sent": 1797687506,
+      "seq": "toy-4c749fb84cb0fd6c",
+      "site": "slickdeals",
+      "title": "DCU: Batman: Gotham Knight/DCU Batman Year One Blu Ray $12.99 Amazon.com",
+      "url": "https://slickdeals.net/f/20559690-dcu-batman-gotham-knight-dcu-batman-year-one-blu-ray-12-99-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5708,8 +5716,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557758",
-      "20557752",
       "20557749",
       "20555640",
       "20557800",
@@ -6307,7 +6313,9 @@
       "20536098",
       "20521146",
       "20538564",
-      "20559681"
+      "20559681",
+      "20559690",
+      "20559687"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
