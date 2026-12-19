@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20517288",
-      "sent": 1797082162,
-      "seq": "toy-83c6ccbcbe75404a",
-      "site": "slickdeals",
-      "title": "LEGO Technic Fast & Furious Mitsubishi Eclipse Car Kit + $11.70 Walmart Cash $52 + Free S/H",
-      "url": "https://slickdeals.net/f/20517288-11-70-wm-cash-lego-technic-fast-and-furious-mitsubishi-eclipse-42229-52?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20503353",
-      "sent": 1797083151,
-      "seq": "toy-f3feb054b2a15acb",
-      "site": "slickdeals",
-      "title": "1705 Pcs LEGO ONE PIECE Garp's Marine Battleship Building Toys (75646) $143.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20503353-1705-pcs-lego-one-piece-garp-s-marine-battleship-building-toys-75646-143-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20520987",
       "sent": 1797083988,
       "seq": "toy-37746c0020171603",
@@ -3735,14 +3719,6 @@
       "url": "https://slickdeals.net/f/20548059-ivoler-4-pack-tempered-glass-screen-protector-designed-for-nintendo-switch-2-2025-with-alignment-frame-screen-protector-for-switch-2-7-9-7-98?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20548146",
-      "sent": 1797517466,
-      "seq": "toy-d282609c35791d73",
-      "site": "slickdeals",
-      "title": "LEGO - Editions FIFA World Cup Official Trophy, 2842 Pcs - 43020 $113",
-      "url": "https://slickdeals.net/f/20548146-lego-editions-fifa-world-cup-official-trophy-2842-pcs-43020-113?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20548218",
       "sent": 1797518127,
       "seq": "toy-e0527409cdb5b2a6",
@@ -5421,7 +5397,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797686676,
+  "last_expiry_check": 1797687998,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5716,9 +5692,6 @@
       "hammacher-schlemmer-northern-lights-flocked-fiber-optic-christmas-tree-ail"
     ],
     "slickdeals": [
-      "20557800",
-      "20557794",
-      "20557788",
       "20557785",
       "20541816",
       "20554659",
@@ -6315,7 +6288,10 @@
       "20559690",
       "20559687",
       "20550624",
-      "20559699"
+      "20559699",
+      "20530380",
+      "20556189",
+      "20559696"
     ],
     "woot": [
       "forums.woot.com-topic-2751993",
