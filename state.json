@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20526096",
-      "sent": 1797189673,
-      "seq": "toy-4bb7439821c02804",
-      "site": "slickdeals",
-      "title": "Hot Wheels City Shark Chomp Beach Playset w/ 1:64 Scale Die-Cast Car $12.59 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20526096-hot-wheels-city-shark-chomp-beach-playset-w-1-64-scale-die-cast-car-12-59-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20507574",
       "sent": 1797198669,
       "seq": "toy-b544f765b57c4128",
@@ -5057,7 +5049,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797793385,
+  "last_expiry_check": 1797794654,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5360,8 +5352,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20562384",
-      "20562381",
       "20562378",
       "20562393",
       "20562411",
@@ -5959,7 +5949,9 @@
       "20562354",
       "20564331",
       "20564325",
-      "20564343"
+      "20564343",
+      "20544375",
+      "20562363"
     ],
     "woot": [
       "forums.woot.com-topic-2752415",
