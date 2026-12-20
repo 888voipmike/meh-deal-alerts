@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20522871",
-      "sent": 1797122461,
-      "seq": "toy-31be4b4658bcca70",
-      "site": "slickdeals",
-      "title": "$23.99 | 320-Piece LEGO Harry Potter: Characters - Cornish Pixie (76461, 2026) at Amazon",
-      "url": "https://slickdeals.net/f/20522871-23-99-320-piece-lego-harry-potter-characters-cornish-pixie-76461-2026-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20522868",
-      "sent": 1797122462,
-      "seq": "toy-376999abbf2d1652",
-      "site": "slickdeals",
-      "title": "$112.99* | 2842-Pc LEGO Editions FIFA World Cup Official Trophy Building Set at Amazon",
-      "url": "https://slickdeals.net/f/20522868-112-99-2842-pc-lego-editions-fifa-world-cup-official-trophy-building-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20522892",
-      "sent": 1797122586,
-      "seq": "toy-7a6c175b90a14c10",
-      "site": "slickdeals",
-      "title": "$24.99* | Final Fantasy Tactics: The Ivalice Chronicles (Nintendo Switch) at Amazon",
-      "url": "https://slickdeals.net/f/20522892-24-99-final-fantasy-tactics-the-ivalice-chronicles-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20522886",
-      "sent": 1797122586,
-      "seq": "toy-c00e31f413877fc8",
-      "site": "slickdeals",
-      "title": "Roblox - $50 Gift Card Digital Download, Includes Exclusive Virtual Item $39.99 Costco.com",
-      "url": "https://slickdeals.net/f/20522886-roblox-50-gift-card-digital-download-includes-exclusive-virtual-item-39-99-costco-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20523300",
       "sent": 1797131166,
       "seq": "toy-74cd223c7a83c764",
@@ -5209,7 +5177,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797726982,
+  "last_expiry_check": 1797728298,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5506,7 +5474,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-ukl"
     ],
     "slickdeals": [
-      "20559585",
       "20559582",
       "20559579",
       "20544381",
@@ -6105,7 +6072,8 @@
       "20561667",
       "20561670",
       "20561682",
-      "20561679"
+      "20561679",
+      "20536929"
     ],
     "woot": [
       "forums.woot.com-topic-2752394",
