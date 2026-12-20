@@ -1,46 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20523657",
-      "sent": 1797139111,
-      "seq": "toy-f609a677dd80dbfa",
-      "site": "slickdeals",
-      "title": "Super Mario: Odyssey (Nintendo Switch) - $39.88 @ Walmart",
-      "url": "https://slickdeals.net/f/20523657-super-mario-odyssey-nintendo-switch-39-88-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20523648",
-      "sent": 1797139111,
-      "seq": "toy-aa4739e05419b5b3",
-      "site": "slickdeals",
-      "title": "Super Mario Bros. Wonder (Nintendo Switch) - $39.88 @ Walmart",
-      "url": "https://slickdeals.net/f/20523648-super-mario-bros-wonder-nintendo-switch-39-88-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20508690",
-      "sent": 1797139235,
-      "seq": "toy-74f2e40647da3441",
-      "site": "slickdeals",
-      "title": "TARGET: Electronic Arts EA SPORTS FC 27 - Nintendo Switch $29.99",
-      "url": "https://slickdeals.net/f/20508690-target-electronic-arts-ea-sports-fc-27-nintendo-switch-29-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20523666",
-      "sent": 1797139235,
-      "seq": "toy-f72d11a553cb8a47",
-      "site": "slickdeals",
-      "title": "Kirby and The Forgotten Land (Nintendo Switch)  $39.88 @ Walmart",
-      "url": "https://slickdeals.net/f/20523666-kirby-and-the-forgotten-land-nintendo-switch-39-88-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20523675",
-      "sent": 1797139478,
-      "seq": "toy-12bafe73bb8f407a",
-      "site": "slickdeals",
-      "title": "Animal Crossing: New Horizons (Nintendo Switch) - $39.88 @ Walmart",
-      "url": "https://slickdeals.net/f/20523675-animal-crossing-new-horizons-nintendo-switch-39-88-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20523687",
       "sent": 1797139727,
       "seq": "toy-0fa7b6ed5cb21a7f",
@@ -5249,7 +5209,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797743284,
+  "last_expiry_check": 1797744517,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
