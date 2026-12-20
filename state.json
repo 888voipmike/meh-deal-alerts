@@ -5290,6 +5290,22 @@
       "site": "sidedeal",
       "title": "Force1 Atomic X Remote Control Car",
       "url": "https://sidedeal.com/deals/force1-atomic-x-remote-control-car-ulh"
+    },
+    {
+      "id": "20563209",
+      "sent": 1797772255,
+      "seq": "toy-b8e46c69f4deb563",
+      "site": "slickdeals",
+      "title": "[+$18 WM Cash] LEGO Botanicals Dark Flower Arrangement 11513, 562 Pieces $60",
+      "url": "https://slickdeals.net/f/20563209-18-wm-cash-lego-botanicals-dark-flower-arrangement-11513-562-pieces-60?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20563194",
+      "sent": 1797772255,
+      "seq": "toy-bc980199c93744ba",
+      "site": "slickdeals",
+      "title": "[+$4.50 WM Cash] LEGO Botanicals Cosmos Flowers , 171 Pcs- 11514 $7.82",
+      "url": "https://slickdeals.net/f/20563194-4-50-wm-cash-lego-botanicals-cosmos-flowers-171-pcs-11514-7-82?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5598,12 +5614,6 @@
       "force1-atomic-x-remote-control-car-ulh"
     ],
     "slickdeals": [
-      "20537322",
-      "20541411",
-      "20543214",
-      "20545026",
-      "20561259",
-      "20561256",
       "20561253",
       "20561250",
       "20561247",
@@ -6197,7 +6207,13 @@
       "20560911",
       "20540499",
       "20555760",
-      "20563191"
+      "20563191",
+      "20545659",
+      "20544258",
+      "20545419",
+      "20563209",
+      "20563206",
+      "20563194"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
