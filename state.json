@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20523309",
-      "sent": 1797131414,
-      "seq": "toy-b36be5c3e10c9592",
-      "site": "slickdeals",
-      "title": "$15: Puyo Puyo Tetris 2S - Nintendo Switch 2, GAME-KEY CARD at Amazon",
-      "url": "https://slickdeals.net/f/20523309-15-puyo-puyo-tetris-2s-nintendo-switch-2-game-key-card-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20523318",
-      "sent": 1797131538,
-      "seq": "toy-7091496c786c89a2",
-      "site": "slickdeals",
-      "title": "$29.99: DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition - Nintendo Switch 2 at Amazon",
-      "url": "https://slickdeals.net/f/20523318-29-99-dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20523330",
-      "sent": 1797131787,
-      "seq": "toy-de0e0f39e9a9c1f7",
-      "site": "slickdeals",
-      "title": "$29.99: Garfield: Escape from Monday - Nintendo Switch at Amazon",
-      "url": "https://slickdeals.net/f/20523330-29-99-garfield-escape-from-monday-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20500494",
       "sent": 1797132775,
       "seq": "toy-6604476bd7f9ecd1",
@@ -5273,7 +5249,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797735971,
+  "last_expiry_check": 1797737187,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
