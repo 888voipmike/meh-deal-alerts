@@ -4839,7 +4839,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
   "last_expiry_check": 1797809855,
   "meh": {
@@ -5145,10 +5145,6 @@
       "aukey-magfusion-qi2-3-in-1-wireless-charging-station-tfc"
     ],
     "slickdeals": [
-      "20546376",
-      "20563230",
-      "20563224",
-      "20563221",
       "20539971",
       "20526189",
       "20563236",
@@ -5744,7 +5740,11 @@
       "20562840",
       "20550171",
       "20565126",
-      "20565123"
+      "20565123",
+      "20565150",
+      "20565147",
+      "20565144",
+      "20565141"
     ],
     "woot": [
       "forums.woot.com-topic-2752422",
