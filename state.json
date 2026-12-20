@@ -2315,14 +2315,6 @@
       "url": "https://slickdeals.net/f/20545134-sam-s-club-65-piece-lego-duplo-brick-box-building-set-13-91-free-s-h-on-50-for-plus-members?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20545155",
-      "sent": 1797460165,
-      "seq": "toy-4c1830b9505e71e8",
-      "site": "slickdeals",
-      "title": "Mattel Brick Shop Hot Wheels Elite Series '15 Audi R8 LMS 820-Piece 1:16 Scale Building Set $35.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20545155-mattel-brick-shop-hot-wheels-elite-series-15-audi-r8-lms-820-piece-1-16-scale-building-set-35-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20545272",
       "sent": 1797463292,
       "seq": "toy-17be99b82fb9e404",
@@ -3099,14 +3091,6 @@
       "url": "https://slickdeals.net/f/20548884-minecraft-java-bedrock-edition-windows-store-pc-game-13?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20551461",
-      "sent": 1797557931,
-      "seq": "toy-c1007bac69290783",
-      "site": "slickdeals",
-      "title": "Pok\u00e9mon 6\" Super-Articulated Figure - Blastoise $13.99",
-      "url": "https://slickdeals.net/f/20551461-pok-mon-6-super-articulated-figure-blastoise-13-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20551458",
       "sent": 1797557932,
       "seq": "toy-5b5fc1babbb50854",
@@ -3571,14 +3555,6 @@
       "url": "https://slickdeals.net/f/20553966-39-99-542-piece-lego-creator-3-in-1-beautiful-dolphins-31385-2026-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20553963",
-      "sent": 1797598936,
-      "seq": "toy-a3067a54d1edddef",
-      "site": "slickdeals",
-      "title": "$95.99 | 962-Piece LEGO Star Wars: SMART Play - Throne Room Duel & A-wing (75427, 2026) at Amazon",
-      "url": "https://slickdeals.net/f/20553963-95-99-962-piece-lego-star-wars-smart-play-throne-room-duel-a-wing-75427-2026-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20553954",
       "sent": 1797598936,
       "seq": "toy-4111af9f7ad39968",
@@ -3921,14 +3897,6 @@
       "site": "slickdeals",
       "title": "5\" The Super Mario Galaxy Movie Bowser Jr. Action Figure Series 1 w/ Paint Brush $5.85",
       "url": "https://slickdeals.net/f/20553579-5-the-super-mario-galaxy-movie-bowser-jr-action-figure-series-1-w-paint-brush-5-84-free-shipping-w-circle-card-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20554977",
-      "sent": 1797645730,
-      "seq": "toy-dcf76efee2725204",
-      "site": "slickdeals",
-      "title": "LEGO Horizon Adventures (PS5) $8 + Free S&H",
-      "url": "https://slickdeals.net/f/20554977-lego-horizon-adventures-playstation-5-physical-7-99-fs?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "forums.woot.com-topic-2755787",
@@ -4516,14 +4484,6 @@
       "url": "https://slickdeals.net/f/20541279-national-geographic-light-up-dinosaur-terrarium-kit-21-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20551461",
-      "sent": 1797733280,
-      "seq": "toy-c1007bac69290783",
-      "site": "slickdeals",
-      "title": "6\" Jazwares Pok\u00e9mon Select Super-Articulated Blastoise Figure Toy w/ Water Cannon $14 + Free Pickup",
-      "url": "https://slickdeals.net/f/20551461-pok-mon-6-super-articulated-figure-blastoise-13-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20561844",
       "sent": 1797733280,
       "seq": "toy-b52a1e016275063c",
@@ -5065,7 +5025,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797794654,
+  "last_expiry_check": 1797795941,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5368,8 +5328,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20562522",
-      "20562519",
       "20562513",
       "20562501",
       "20562498",
@@ -5967,7 +5925,9 @@
       "20562327",
       "20562267",
       "20562261",
-      "20564442"
+      "20564442",
+      "20564448",
+      "20564445"
     ],
     "woot": [
       "forums.woot.com-topic-2752415",
