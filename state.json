@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524980",
-      "sent": 1797172568,
-      "seq": "toy-3d3d2ff99afdfb20",
-      "site": "slickdeals",
-      "title": "PAW Patrol: The Dino Movie Megasaurus 18\" Dino Vehicle w/ 2.5-Ft Inflatable Dinosaur & Rocky Figure: $37.49 + Free Shipp",
-      "url": "https://slickdeals.net/f/20524980-paw-patrol-the-dino-movie-megasaurus-18-dino-vehicle-w-2-5-ft-inflatable-dinosaur-amp-rocky-figure-37-49-free-shipping-42-off?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20525067",
       "sent": 1797173965,
       "seq": "toy-5f3d17093bfc2fdf",
@@ -5218,6 +5210,14 @@
       "site": "slickdeals",
       "title": "LEGO Christmas Table Decoration Building Toy, 433 Pcs 40743 $20",
       "url": "https://slickdeals.net/f/20563419-lego-christmas-table-decoration-building-toy-433-pcs-40743-20?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20560389",
+      "sent": 1797777877,
+      "seq": "toy-abf6097f0dd672f6",
+      "site": "slickdeals",
+      "title": "[AC] $100.99 | RoyalBaby Aluminum Kids Bike 16 18 Inch Lightweight Bicycle at Amazon",
+      "url": "https://slickdeals.net/f/20560389-ac-100-99-royalbaby-aluminum-kids-bike-16-18-inch-lightweight-bicycle-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5225,7 +5225,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797776667,
+  "last_expiry_check": 1797777877,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5527,9 +5527,6 @@
       "london-fog-3-piece-vegan-leather-tote-set-aad"
     ],
     "slickdeals": [
-      "20561472",
-      "20561541",
-      "20561538",
       "20561535",
       "20561532",
       "20561529",
@@ -6126,7 +6123,10 @@
       "20563419",
       "20554707",
       "20563431",
-      "20563425"
+      "20563425",
+      "20561097",
+      "20560389",
+      "20563434"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
