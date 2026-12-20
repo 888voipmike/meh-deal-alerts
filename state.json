@@ -5250,6 +5250,14 @@
       "site": "slickdeals",
       "title": "$2.59: Minecraft Legends PC @ Loaded",
       "url": "https://slickdeals.net/f/20561910-2-59-minecraft-legends-pc-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20559510",
+      "sent": 1797734751,
+      "seq": "toy-333ac3f0a915607c",
+      "site": "slickdeals",
+      "title": "325-Pc LEGO Botanicals Lucky Bamboo Building Set + $9 Walmart Cash $24 + Free Pickup",
+      "url": "https://slickdeals.net/f/20559510-9-wm-cash-lego-botanicals-lucky-bamboo-10344-325-pieces-24?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5257,7 +5265,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797733529,
+  "last_expiry_check": 1797734752,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5555,8 +5563,6 @@
       "6-pack-bethlehem-lights-mini-faceted-17ft-battery-led-string-lights-pxn"
     ],
     "slickdeals": [
-      "20559837",
-      "20559831",
       "20559825",
       "20545899",
       "20536557",
@@ -6154,7 +6160,9 @@
       "20561865",
       "20561904",
       "20561901",
-      "20561910"
+      "20561910",
+      "20559510",
+      "20561913"
     ],
     "woot": [
       "forums.woot.com-topic-2752394",
