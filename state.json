@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524008",
-      "sent": 1797143808,
-      "seq": "toy-0363e171229b5fbb",
-      "site": "slickdeals",
-      "title": "Nintendo Switch 2 + Nintendo Switch Sports Resort Bundle - $499.99",
-      "url": "https://slickdeals.net/f/20524008-nintendo-switch-2-nintendo-switch-sports-resort-bundle-499-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20513763",
       "sent": 1797151807,
       "seq": "toy-6d469aa558b89f36",
@@ -5257,7 +5249,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797748436,
+  "last_expiry_check": 1797749736,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
