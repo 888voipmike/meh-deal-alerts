@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524632",
-      "sent": 1797166243,
-      "seq": "toy-9b691a192fcf15d0",
-      "site": "slickdeals",
-      "title": "$19.99: Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants Ninja Edition - Nintendo Switch 2 at Amazon",
-      "url": "https://slickdeals.net/f/20524632-19-99-teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants-ninja-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524644",
-      "sent": 1797166490,
-      "seq": "toy-105bb916ee9330d6",
-      "site": "slickdeals",
-      "title": "$44.99: Animal Crossing\u2122: New Horizons Nintendo Switch\u2122 2 Edition at Amazon",
-      "url": "https://slickdeals.net/f/20524644-44-99-animal-crossing-new-horizons-nintendo-switch-2-edition-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524671",
       "sent": 1797167261,
       "seq": "toy-bcc4574eb46b6821",
@@ -5313,7 +5297,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797770357,
+  "last_expiry_check": 1797771632,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5614,7 +5598,6 @@
       "force1-atomic-x-remote-control-car-ulh"
     ],
     "slickdeals": [
-      "20561211",
       "20537322",
       "20541411",
       "20543214",
@@ -6213,7 +6196,8 @@
       "20563182",
       "20560911",
       "20540499",
-      "20555760"
+      "20555760",
+      "20563191"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
