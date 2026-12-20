@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524287",
-      "sent": 1797153903,
-      "seq": "toy-281c0e959633b83d",
-      "site": "slickdeals",
-      "title": "Hades II - Nintendo Switch\u2122 2 Edition",
-      "url": "https://slickdeals.net/f/20524287-hades-ii-nintendo-switch-2-edition?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524314",
       "sent": 1797154648,
       "seq": "toy-59f7ace342dd0495",
@@ -5409,7 +5401,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797757420,
+  "last_expiry_check": 1797758709,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5709,7 +5701,6 @@
       "horsepower-pocket-pony-cordless-mini-scrubber-uko"
     ],
     "slickdeals": [
-      "20560869",
       "20555460",
       "20560887",
       "20560875",
@@ -6308,7 +6299,8 @@
       "20562840",
       "20562834",
       "20562843",
-      "20559579"
+      "20559579",
+      "20554968"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
