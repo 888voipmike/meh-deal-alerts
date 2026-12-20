@@ -5018,6 +5018,22 @@
       "site": "slickdeals",
       "title": "LEGO Polybag sale Minecraft Alex's Campfire Conflict 30732 and more $3.49",
       "url": "https://slickdeals.net/f/20564613-lego-polybag-sale-minecraft-alex-s-campfire-conflict-30732-and-more-3-49?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562693",
+      "sent": 1797799289,
+      "seq": "toy-47a51d1bf91c4038",
+      "site": "slickdeals",
+      "title": "171-Pc LEGO Botanicals Cosmos Flowers Building Set (11514) $7.50",
+      "url": "https://slickdeals.net/f/20562693-171-pcs-lego-botanicals-cosmos-flowers-11514-7-49-free-s-h-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20564628",
+      "sent": 1797799289,
+      "seq": "toy-c1abb5968949737b",
+      "site": "slickdeals",
+      "title": "Persona 3 Reload: Launch Edition - Nintendo Switch 2 $24.49",
+      "url": "https://slickdeals.net/f/20564628-persona-3-reload-launch-edition-nintendo-switch-2-24-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5328,9 +5344,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20562699",
-      "20562708",
-      "20562705",
       "20560488",
       "20562717",
       "20562714",
@@ -5927,7 +5940,10 @@
       "20564613",
       "20564610",
       "20564604",
-      "20564601"
+      "20564601",
+      "20562693",
+      "20551380",
+      "20564628"
     ],
     "woot": [
       "forums.woot.com-topic-2752415",
