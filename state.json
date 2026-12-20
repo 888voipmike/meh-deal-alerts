@@ -5042,6 +5042,14 @@
       "site": "slickdeals",
       "title": "Stray (Nintendo Switch / Switch 2 Digital) - $14.99",
       "url": "https://slickdeals.net/f/20564268-stray-nintendo-switch-switch-2-digital-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20564412",
+      "sent": 1797795691,
+      "seq": "toy-fe1f7cc8e9b4cf8f",
+      "site": "slickdeals",
+      "title": "$12.59* | Hasbro Gaming The Game of Life: Super Mario Edition Board Game at Amazon",
+      "url": "https://slickdeals.net/f/20564412-12-59-hasbro-gaming-the-game-of-life-super-mario-edition-board-game-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5352,10 +5360,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20562429",
-      "20562477",
-      "20556285",
-      "20542146",
       "20562480",
       "20562486",
       "20562483",
@@ -5951,7 +5955,11 @@
       "20558691",
       "20564400",
       "20564397",
-      "20564394"
+      "20564394",
+      "20564412",
+      "20564409",
+      "20564406",
+      "20564403"
     ],
     "woot": [
       "forums.woot.com-topic-2752415",
