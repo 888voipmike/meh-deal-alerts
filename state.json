@@ -673,14 +673,6 @@
       "url": "https://slickdeals.net/f/20524401-632-pc-lego-technic-nasa-artemis-space-launch-system-rocket-building-set-47-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20526810",
-      "sent": 1797202209,
-      "seq": "toy-edb4d71a98b915f4",
-      "site": "slickdeals",
-      "title": "30-Piece Melissa & Doug Disney Princess: Cinderella Magnetic Wooden Dress-Up Doll Set $7.19 + Free Shipping w/ Prime or ",
-      "url": "https://slickdeals.net/f/20526810-30-piece-melissa-doug-disney-princess-cinderella-magnetic-wooden-dress-up-doll-set-7-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524521",
       "sent": 1797208025,
       "seq": "toy-3dcaceac99adf117",
@@ -5218,6 +5210,14 @@
       "site": "slickdeals",
       "title": "NBA 2K27 (Nintendo Switch 2) $30 + Free Shipping w/ Circle Card or on $35+",
       "url": "https://slickdeals.net/f/20534766-nba-2k27-nintendo-switch-2-30-free-shipping-w-circle-card-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20561589",
+      "sent": 1797725677,
+      "seq": "toy-a2d17081f7ac8077",
+      "site": "slickdeals",
+      "title": "RoomMates Minecraft Creeper Giant Peel & Stick Wall Decals $9.47 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20561589-roommates-minecraft-creeper-giant-peel-stick-wall-decals-9-47-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5225,7 +5225,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797724430,
+  "last_expiry_check": 1797725678,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5522,8 +5522,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-ukl"
     ],
     "slickdeals": [
-      "20559489",
-      "20559483",
       "20559480",
       "20559477",
       "20559471",
@@ -6121,7 +6119,9 @@
       "20529231",
       "20534004",
       "20522898",
-      "20561586"
+      "20561586",
+      "20526837",
+      "20561589"
     ],
     "woot": [
       "forums.woot.com-topic-2752394",
