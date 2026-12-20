@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20525250",
-      "sent": 1797177034,
-      "seq": "toy-13534a28acf41984",
-      "site": "slickdeals",
-      "title": "$59.88: ELDEN RING: Tarnished Edition - Nintendo Switch 2 at Amazon",
-      "url": "https://slickdeals.net/f/20525250-59-88-elden-ring-tarnished-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20522868",
-      "sent": 1797178189,
-      "seq": "toy-376999abbf2d1652",
-      "site": "slickdeals",
-      "title": "$112.99* | 2842-Pc LEGO Editions FIFA World Cup Official Trophy Building Set at Amazon",
-      "url": "https://slickdeals.net/f/20522868-112-99-2842-pc-lego-editions-fifa-world-cup-official-trophy-building-set-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20523309",
       "sent": 1797178685,
       "seq": "toy-b36be5c3e10c9592",
@@ -167,14 +151,6 @@
       "site": "slickdeals",
       "title": "Pok\u00e9mon Pikachu Puppetronic by RealFX - 16\" Interactive Plush with 120+ Animations of Movement, Lights, and Sounds $55.9",
       "url": "https://slickdeals.net/f/20526738-pok-mon-pikachu-puppetronic-by-realfx-16-interactive-plush-with-120-animations-of-movement-lights-and-sounds-55-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20526756",
-      "sent": 1797201222,
-      "seq": "toy-fecae7c736d88563",
-      "site": "slickdeals",
-      "title": "30-Count Melissa & Doug Ms. Rachel First Words Textured Sensory Flashcards $5.39 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20526756-30-count-melissa-doug-ms-rachel-first-words-textured-sensory-flashcards-5-39-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20524401",
@@ -5209,7 +5185,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797781783,
+  "last_expiry_check": 1797783099,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
