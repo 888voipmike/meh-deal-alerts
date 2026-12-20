@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20513763",
-      "sent": 1797151807,
-      "seq": "toy-6d469aa558b89f36",
-      "site": "slickdeals",
-      "title": "LEGO Nike Air Max 95 Sneaker Building Kit w/ Exclusive Minifigure $71 + Free S&H",
-      "url": "https://slickdeals.net/f/20513763-lego-nike-air-max-95-sneaker-building-kit-w-exclusive-minifigure-grey-multi-color-70-97-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20524242",
-      "sent": 1797152301,
-      "seq": "toy-92fea5dc15c59ea7",
-      "site": "slickdeals",
-      "title": "Diablo IV: Age of Hatred Collection - Nintendo Switch 2",
-      "url": "https://slickdeals.net/f/20524242-diablo-iv-age-of-hatred-collection-nintendo-switch-2?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524287",
       "sent": 1797153903,
       "seq": "toy-281c0e959633b83d",
@@ -5425,7 +5409,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797756119,
+  "last_expiry_check": 1797757420,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5725,10 +5709,6 @@
       "horsepower-pocket-pony-cordless-mini-scrubber-uko"
     ],
     "slickdeals": [
-      "20560863",
-      "20560860",
-      "20560857",
-      "20560854",
       "20560851",
       "20560848",
       "20560842",
@@ -6324,7 +6304,11 @@
       "20553096",
       "20562816",
       "20543568",
-      "20562819"
+      "20562819",
+      "20544111",
+      "20562828",
+      "20562825",
+      "20562822"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
