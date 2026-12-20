@@ -4839,7 +4839,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "last_expiry_check": 1797806147,
   "meh": {
@@ -5144,10 +5144,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20556024",
-      "20563032",
-      "20563017",
-      "20563038",
       "20563047",
       "20563044",
       "20563050",
@@ -5743,7 +5739,11 @@
       "20564925",
       "20564922",
       "20564913",
-      "20562417"
+      "20562417",
+      "20551917",
+      "20564940",
+      "20564937",
+      "20564934"
     ],
     "woot": [
       "forums.woot.com-topic-2752415",
