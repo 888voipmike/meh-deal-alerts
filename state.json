@@ -297,14 +297,6 @@
       "url": "https://slickdeals.net/f/20529096-melissa-doug-sticker-pad-w-5-scenes-over-165-reusable-stickers-vehicles-5-39-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20529093",
-      "sent": 1797245151,
-      "seq": "toy-ee8b008524183c80",
-      "site": "slickdeals",
-      "title": "Hyrule Warriors: Age of Imprisonment - Nintendo Switch 2 (Digital)",
-      "url": "https://slickdeals.net/f/20529093-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-digital?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529135",
       "sent": 1797245275,
       "seq": "toy-be2c664fe0431508",
@@ -1498,14 +1490,6 @@
       "url": "https://slickdeals.net/f/20539587-melissa-doug-2-pack-magnetic-wooden-puzzle-game-set-fishing-bug-catching-15-29-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20539632",
-      "sent": 1797384087,
-      "seq": "toy-94ec325f2db53523",
-      "site": "slickdeals",
-      "title": "Amazon Prime: Nintendo Switch 2 + Nintendo Switch Sports Resort Bundle $479 @Amazon",
-      "url": "https://slickdeals.net/f/20539632-amazon-prime-nintendo-switch-2-nintendo-switch-sports-resort-bundle-479-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20522892",
       "sent": 1797384950,
       "seq": "toy-7a6c175b90a14c10",
@@ -1816,14 +1800,6 @@
       "site": "slickdeals",
       "title": "Citizen Men's Eco-Drive Marvel X-Men 42.3mm Stainless Steel Watch (AW5007-17W) $261.83 + Free Shipping",
       "url": "https://slickdeals.net/f/20541702-citizen-men-s-eco-drive-marvel-x-men-42-3mm-stainless-steel-watch-aw5007-17w-261-83-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20539632",
-      "sent": 1797421646,
-      "seq": "toy-94ec325f2db53523",
-      "site": "slickdeals",
-      "title": "Prime Members: Nintendo Switch 2 Console w/ Nintendo Switch Sports Resort Bundle $479 + Free S&H",
-      "url": "https://slickdeals.net/f/20539632-prime-members-nintendo-switch-2-console-w-nintendo-switch-sports-resort-bundle-479-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "20541849",
@@ -5009,7 +4985,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797797224,
+  "last_expiry_check": 1797798516,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5312,8 +5288,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20562672",
-      "20562669",
       "20562666",
       "20562660",
       "20562657",
@@ -5911,7 +5885,9 @@
       "20564580",
       "20562270",
       "20564592",
-      "20564589"
+      "20564589",
+      "20540679",
+      "20564598"
     ],
     "woot": [
       "forums.woot.com-topic-2752415",
