@@ -1,54 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524389",
-      "sent": 1797157488,
-      "seq": "toy-b8ff535c73e29a09",
-      "site": "slickdeals",
-      "title": "643-Pc LEGO Star Wars Venator-Class Attack Cruiser Building Set $68.87 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524389-643-pc-lego-star-wars-venator-class-attack-cruiser-building-set-68-87-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524386",
-      "sent": 1797157488,
-      "seq": "toy-500e5ecb8c4d7027",
-      "site": "slickdeals",
-      "title": "577-Pc LEGO One Piece: Tony Tony Chopper Building Set $39.97 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524386-577-pc-lego-one-piece-tony-tony-chopper-building-set-39-97-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524383",
-      "sent": 1797157488,
-      "seq": "toy-c44cbf2c8e6b9599",
-      "site": "slickdeals",
-      "title": "LEGO Shrek: Shrek, Donkey & Puss in Boots $103.95 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524383-lego-shrek-shrek-donkey-puss-in-boots-103-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524395",
-      "sent": 1797157613,
-      "seq": "toy-a8fb8c47a23a7a6a",
-      "site": "slickdeals",
-      "title": "LEGO Speed Champions Time Machine from Back to the Future  $22.39 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20524395-lego-speed-champions-time-machine-from-back-to-the-future-22-39-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524392",
-      "sent": 1797157613,
-      "seq": "toy-c44ac30e3fbc798e",
-      "site": "slickdeals",
-      "title": "166-Piece LEGO Creator 3 in 1 Cute Hamster with a Flower $6.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20524392-166-piece-lego-creator-3-in-1-cute-hamster-with-a-flower-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524398",
-      "sent": 1797157737,
-      "seq": "toy-a39e8183d1ee8e44",
-      "site": "slickdeals",
-      "title": "284-Pc LEGO Speed Champions Bugatti Vision Gran Turismo Hyper Sports Car $22.35 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20524398-284-pc-lego-speed-champions-bugatti-vision-gran-turismo-hyper-sports-car-22-35-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524407",
       "sent": 1797157998,
       "seq": "toy-241e6cabac9971d4",
@@ -5401,7 +5353,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797761310,
+  "last_expiry_check": 1797762622,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5701,7 +5653,6 @@
       "horsepower-pocket-pony-cordless-mini-scrubber-uko"
     ],
     "slickdeals": [
-      "20560947",
       "20560944",
       "20551308",
       "20558421",
@@ -6300,7 +6251,8 @@
       "20562900",
       "20562897",
       "20503749",
-      "20562906"
+      "20562906",
+      "20562909"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
