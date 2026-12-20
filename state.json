@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524581",
-      "sent": 1797164741,
-      "seq": "toy-1927424191ac7e8c",
-      "site": "slickdeals",
-      "title": "$24.99: Warrior Cats: Clans of the Forest Feral Edition - Nintendo Switch 2 / PS5 / Switch at Amazon",
-      "url": "https://slickdeals.net/f/20524581-24-99-warrior-cats-clans-of-the-forest-feral-edition-nintendo-switch-2-ps5-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524593",
-      "sent": 1797165236,
-      "seq": "toy-40df2cfd0cd25468",
-      "site": "slickdeals",
-      "title": "$39.99: Digimon Story: Time Stranger - Nintendo Switch 2 at Amazon",
-      "url": "https://slickdeals.net/f/20524593-39-99-digimon-story-time-stranger-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524632",
       "sent": 1797166243,
       "seq": "toy-9b691a192fcf15d0",
@@ -5321,7 +5305,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797769091,
+  "last_expiry_check": 1797770357,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5621,10 +5605,6 @@
       "horsepower-pocket-pony-cordless-mini-scrubber-uko"
     ],
     "slickdeals": [
-      "20561193",
-      "20561190",
-      "20561187",
-      "20561181",
       "20561178",
       "20561175",
       "20561172",
@@ -6220,7 +6200,11 @@
       "20558490",
       "20525415",
       "20563143",
-      "20563140"
+      "20563140",
+      "20540178",
+      "20552775",
+      "20563149",
+      "20563146"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
