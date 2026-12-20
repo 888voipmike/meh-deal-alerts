@@ -4420,14 +4420,6 @@
       "url": "https://slickdeals.net/f/20560365-47-melissa-doug-let-s-explore-camper-rv-pop-up-indoor-play-tent-17-09-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20560482",
-      "sent": 1797703604,
-      "seq": "toy-830a2ac81a344925",
-      "site": "slickdeals",
-      "title": "Marvel's Wolverine (PlayStation 5) - $34.99 @ Amazon $34.98",
-      "url": "https://slickdeals.net/f/20560482-marvel-s-wolverine-playstation-5-34-99-amazon-34-98?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20557209",
       "sent": 1797704809,
       "seq": "toy-ec0c25771ee3c3f2",
@@ -5137,7 +5129,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797785591,
+  "last_expiry_check": 1797786903,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5440,10 +5432,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20562027",
-      "20562021",
-      "20562042",
-      "20562039",
       "20551275",
       "20562063",
       "20562060",
@@ -6039,7 +6027,11 @@
       "20554830",
       "20563944",
       "20563941",
-      "20563950"
+      "20563950",
+      "20562033",
+      "20563962",
+      "20563959",
+      "20563956"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
