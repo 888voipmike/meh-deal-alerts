@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524491",
-      "sent": 1797160492,
-      "seq": "toy-3d2dd8fa407182f8",
-      "site": "slickdeals",
-      "title": "Capcom Fighting Collection 2 - Nintendo Switch $24.99 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20524491-capcom-fighting-collection-2-nintendo-switch-24-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20513661",
-      "sent": 1797160987,
-      "seq": "toy-f3edfbf089a37179",
-      "site": "slickdeals",
-      "title": "166-Pc LEGO Creator 3-in-1 Cute Hamster with a Flower Toy Building Set $7",
-      "url": "https://slickdeals.net/f/20513661-lego-creator-3-in-1-cute-hamster-with-a-flower-166-pcs-31376-7?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20524521",
-      "sent": 1797161111,
-      "seq": "toy-3dcaceac99adf117",
-      "site": "slickdeals",
-      "title": "$39.99: Monster Hunter Stories 3: Twisted Reflection - Nintendo Switch 2 at Amazon",
-      "url": "https://slickdeals.net/f/20524521-39-99-monster-hunter-stories-3-twisted-reflection-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524581",
       "sent": 1797164741,
       "seq": "toy-1927424191ac7e8c",
@@ -5329,7 +5305,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797765224,
+  "last_expiry_check": 1797766509,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5629,7 +5605,6 @@
       "horsepower-pocket-pony-cordless-mini-scrubber-uko"
     ],
     "slickdeals": [
-      "20561037",
       "20561031",
       "20530959",
       "20527899",
@@ -6228,7 +6203,8 @@
       "20563005",
       "20553438",
       "20563008",
-      "20535441"
+      "20535441",
+      "20563014"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
