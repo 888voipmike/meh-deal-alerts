@@ -5282,6 +5282,22 @@
       "site": "slickdeals",
       "title": "LEGO Icons Wreath-Making Kit and Holiday Garland 10340: Christmas $59.99",
       "url": "https://slickdeals.net/f/20562657-lego-icons-wreath-making-kit-and-holiday-garland-10340-christmas-59-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562687",
+      "sent": 1797754317,
+      "seq": "toy-689a1b9ece1d8ac5",
+      "site": "slickdeals",
+      "title": "LEGO Sunflowers Building Toy Set 40524 $8.99",
+      "url": "https://slickdeals.net/f/20562687-lego-sunflowers-building-toy-set-40524-8-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562684",
+      "sent": 1797754317,
+      "seq": "toy-fac6fe6764f962ce",
+      "site": "slickdeals",
+      "title": "LEGO Technic Mighty Machines Building Toy 42233 $3.49",
+      "url": "https://slickdeals.net/f/20562684-lego-technic-mighty-machines-building-toy-42233-3-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5589,8 +5605,6 @@
       "horsepower-pocket-pony-cordless-mini-scrubber-uko"
     ],
     "slickdeals": [
-      "20542872",
-      "20560641",
       "20560662",
       "20560659",
       "20560656",
@@ -6188,7 +6202,9 @@
       "20562651",
       "20562648",
       "20562642",
-      "20562639"
+      "20562639",
+      "20562687",
+      "20562684"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
