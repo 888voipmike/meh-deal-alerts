@@ -5188,14 +5188,6 @@
       "url": "https://slickdeals.net/f/20562366-lego-bluey-grannies-with-bingo-and-bluey-11216-7-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20562390",
-      "sent": 1797746636,
-      "seq": "toy-e3c7637b0864a779",
-      "site": "slickdeals",
-      "title": "LEGO - Star Wars: Andor K-2SO Security Droid 75434 $44.99",
-      "url": "https://slickdeals.net/f/20562390-lego-star-wars-andor-k-2so-security-droid-75434-44-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562387",
       "sent": 1797746636,
       "seq": "toy-3d4ddbc316f55355",
@@ -5257,7 +5249,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797749736,
+  "last_expiry_check": 1797751021,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
