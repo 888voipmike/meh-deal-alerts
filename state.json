@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20500494",
-      "sent": 1797132775,
-      "seq": "toy-6604476bd7f9ecd1",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Pretend Play Set (41-Piece) $23.49 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20500494-melissa-doug-top-bake-wooden-pizza-counter-pretend-play-set-41-piece-23-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20513538",
       "sent": 1797134261,
       "seq": "toy-626a118d010b610b",
@@ -5249,7 +5241,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797737187,
+  "last_expiry_check": 1797738394,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5547,7 +5539,6 @@
       "6-pack-bethlehem-lights-mini-faceted-17ft-battery-led-string-lights-pxn"
     ],
     "slickdeals": [
-      "20549076",
       "20556594",
       "20559978",
       "20559975",
@@ -6146,7 +6137,8 @@
       "20562054",
       "20562048",
       "20562069",
-      "20562066"
+      "20562066",
+      "20562072"
     ],
     "woot": [
       "forums.woot.com-topic-2752394",
