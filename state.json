@@ -369,14 +369,6 @@
       "url": "https://slickdeals.net/f/20529201-super-monkey-ball-banana-rumble-launch-edition-nintendo-switch-19-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20529192",
-      "sent": 1797246602,
-      "seq": "toy-e168fbfa05a1cf22",
-      "site": "slickdeals",
-      "title": "402-Piece LEGO Baby Elephant in the Sky (40814, 2025) $20.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20529192-402-piece-lego-baby-elephant-in-the-sky-40814-2025-20-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529294",
       "sent": 1797248317,
       "seq": "toy-f615d864d4c590be",
@@ -5049,7 +5041,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797792082,
+  "last_expiry_check": 1797793385,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5352,8 +5344,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20562324",
-      "20562327",
       "20562336",
       "20559444",
       "20562375",
@@ -5951,7 +5941,9 @@
       "20564217",
       "20527602",
       "20542596",
-      "20564226"
+      "20564226",
+      "20564235",
+      "20564232"
     ],
     "woot": [
       "forums.woot.com-topic-2752415",
