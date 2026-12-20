@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524893",
-      "sent": 1797170819,
-      "seq": "toy-a36beaa8d833d68a",
-      "site": "slickdeals",
-      "title": "Diablo IV Age of Hatred Collection Nintendo Switch 2 [Code in a Box] $34.99 @Amazon",
-      "url": "https://slickdeals.net/f/20524893-diablo-iv-age-of-hatred-collection-nintendo-switch-2-code-in-a-box-34-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524914",
-      "sent": 1797171190,
-      "seq": "toy-13514dd40602ec0a",
-      "site": "slickdeals",
-      "title": "LEGO ONE PIECE Tony Tony Chopper - 75643 $40",
-      "url": "https://slickdeals.net/f/20524914-lego-one-piece-tony-tony-chopper-75643-40?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524980",
       "sent": 1797172568,
       "seq": "toy-3d3d2ff99afdfb20",
@@ -4131,14 +4115,6 @@
       "url": "https://slickdeals.net/f/20553579-5-the-super-mario-galaxy-movie-bowser-jr-action-figure-series-1-w-paint-brush-5-84-free-shipping-w-circle-card-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20557935",
-      "sent": 1797645356,
-      "seq": "toy-3a922290360db32a",
-      "site": "slickdeals",
-      "title": "LEGO - Animal Crossing Able Sisters Clothing Shop 77055 $24",
-      "url": "https://slickdeals.net/f/20557935-lego-animal-crossing-able-sisters-clothing-shop-77055-24?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20554977",
       "sent": 1797645730,
       "seq": "toy-dcf76efee2725204",
@@ -4618,14 +4594,6 @@
       "site": "slickdeals",
       "title": "[+$24 WM Cash] LEGO Harry Potter Hogwarts Herbology Plants - 76474 $80",
       "url": "https://slickdeals.net/f/20557209-24-wm-cash-lego-harry-potter-hogwarts-herbology-plants-76474-80?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20557935",
-      "sent": 1797704809,
-      "seq": "toy-3a922290360db32a",
-      "site": "slickdeals",
-      "title": "LEGO - Animal Crossing Able Sisters Clothing Shop 77055 $24",
-      "url": "https://slickdeals.net/f/20557935-lego-animal-crossing-able-sisters-clothing-shop-77055-24?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20557536",
@@ -5249,7 +5217,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797775453,
+  "last_expiry_check": 1797776667,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5551,7 +5519,6 @@
       "london-fog-3-piece-vegan-leather-tote-set-aad"
     ],
     "slickdeals": [
-      "20561400",
       "20561397",
       "20556972",
       "20561436",
@@ -6150,7 +6117,8 @@
       "20563353",
       "20551041",
       "20541915",
-      "20563362"
+      "20563362",
+      "20556144"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
