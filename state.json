@@ -5034,6 +5034,14 @@
       "site": "slickdeals",
       "title": "Persona 3 Reload: Launch Edition - Nintendo Switch 2 $24.49",
       "url": "https://slickdeals.net/f/20564628-persona-3-reload-launch-edition-nintendo-switch-2-24-49?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562465",
+      "sent": 1797801084,
+      "seq": "toy-1fe6e5a45bcb57d6",
+      "site": "slickdeals",
+      "title": "Boys Long Sleeve Top and Pant Pajama Set, 2PC: Avengers Doomsday, Minecraft, Sonic, Monster Jam $5.99",
+      "url": "https://slickdeals.net/f/20562465-boys-long-sleeve-top-and-pant-pajama-set-2pc-avengers-doomsday-minecraft-sonic-monster-jam-5-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5041,7 +5049,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797799788,
+  "last_expiry_check": 1797801085,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5344,9 +5352,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20562771",
-      "20562786",
-      "20562783",
       "20562789",
       "20555685",
       "20562813",
@@ -5943,7 +5948,10 @@
       "20526732",
       "20564706",
       "20564703",
-      "20564709"
+      "20564709",
+      "20562465",
+      "20555703",
+      "20564712"
     ],
     "woot": [
       "forums.woot.com-topic-2752415",
