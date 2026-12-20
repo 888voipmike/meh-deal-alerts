@@ -5202,6 +5202,38 @@
       "site": "slickdeals",
       "title": "LEGO - Bluey Grannies with Bingo and Bluey 11216 $7.49",
       "url": "https://slickdeals.net/f/20562366-lego-bluey-grannies-with-bingo-and-bluey-11216-7-49?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562390",
+      "sent": 1797746636,
+      "seq": "toy-e3c7637b0864a779",
+      "site": "slickdeals",
+      "title": "LEGO - Star Wars: Andor K-2SO Security Droid 75434 $44.99",
+      "url": "https://slickdeals.net/f/20562390-lego-star-wars-andor-k-2so-security-droid-75434-44-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562387",
+      "sent": 1797746636,
+      "seq": "toy-3d4ddbc316f55355",
+      "site": "slickdeals",
+      "title": "LEGO - Creator 3 in 1 Retro Telephone Kids Building Toy, 31174 $14.99",
+      "url": "https://slickdeals.net/f/20562387-lego-creator-3-in-1-retro-telephone-kids-building-toy-31174-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562384",
+      "sent": 1797746636,
+      "seq": "toy-a4159887012181e1",
+      "site": "slickdeals",
+      "title": "LEGO - Ideas River Steamboat 3D Puzzle for Adults 21356 $241.49",
+      "url": "https://slickdeals.net/f/20562384-lego-ideas-river-steamboat-3d-puzzle-for-adults-21356-241-49?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562378",
+      "sent": 1797746636,
+      "seq": "toy-4080d87bb10929f8",
+      "site": "slickdeals",
+      "title": "LEGO - Botanicals Cosmos Flowers 11514 $7.49",
+      "url": "https://slickdeals.net/f/20562378-lego-botanicals-cosmos-flowers-11514-7-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5509,12 +5541,6 @@
       "horsepower-pocket-pony-cordless-mini-scrubber-uko"
     ],
     "slickdeals": [
-      "20560344",
-      "20560332",
-      "20560329",
-      "20560326",
-      "20560311",
-      "20560305",
       "20560302",
       "20560299",
       "20542539",
@@ -6108,7 +6134,13 @@
       "20562354",
       "20562351",
       "20562348",
-      "20562342"
+      "20562342",
+      "20549325",
+      "20562390",
+      "20562387",
+      "20562384",
+      "20562381",
+      "20562378"
     ],
     "woot": [
       "forums.woot.com-topic-2752407",
