@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524458",
-      "sent": 1797159369,
-      "seq": "toy-8454fc548568f69f",
-      "site": "slickdeals",
-      "title": "1410-Piece LEGO Technic: Licensed - 2 Fast 2 Furious Nissan Skyline GT-R (R34) Car $111.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524458-1410-piece-lego-technic-licensed-2-fast-2-furious-nissan-skyline-gt-r-r34-car-111-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524479",
-      "sent": 1797159863,
-      "seq": "toy-45ff3d6516303b0e",
-      "site": "slickdeals",
-      "title": "$19.99: Turok Trilogy Bundle - PlayStation 5 / Nintendo Switch at Amazon",
-      "url": "https://slickdeals.net/f/20524479-19-99-turok-trilogy-bundle-playstation-5-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524491",
       "sent": 1797160492,
       "seq": "toy-3d2dd8fa407182f8",
@@ -5345,7 +5329,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797763944,
+  "last_expiry_check": 1797765224,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
