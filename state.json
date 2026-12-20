@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20523300",
-      "sent": 1797131166,
-      "seq": "toy-74cd223c7a83c764",
-      "site": "slickdeals",
-      "title": "$19.99: Bluey's Happy Snaps: Deluxe Edition | AMAZON EXCLUSIVE - Nintendo Switch 2 / Nintendo Switch at Amazon",
-      "url": "https://slickdeals.net/f/20523300-19-99-bluey-s-happy-snaps-deluxe-edition-amazon-exclusive-nintendo-switch-2-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20523309",
       "sent": 1797131414,
       "seq": "toy-b36be5c3e10c9592",
@@ -5265,7 +5257,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797734752,
+  "last_expiry_check": 1797735971,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5563,7 +5555,6 @@
       "6-pack-bethlehem-lights-mini-faceted-17ft-battery-led-string-lights-pxn"
     ],
     "slickdeals": [
-      "20543277",
       "20544975",
       "20533446",
       "20559882",
@@ -6162,7 +6153,8 @@
       "20561919",
       "20561916",
       "20561940",
-      "20558085"
+      "20558085",
+      "20558403"
     ],
     "woot": [
       "forums.woot.com-topic-2752394",
