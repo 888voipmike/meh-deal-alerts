@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524314",
-      "sent": 1797154648,
-      "seq": "toy-59f7ace342dd0495",
-      "site": "slickdeals",
-      "title": "Mega Man Star Force Legacy Collection (Nintendo Switch) $25 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20524314-mega-man-star-force-legacy-collection-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524389",
       "sent": 1797157488,
       "seq": "toy-b8ff535c73e29a09",
@@ -5401,7 +5393,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797758709,
+  "last_expiry_check": 1797760003,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
