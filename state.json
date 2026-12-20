@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20513538",
-      "sent": 1797134261,
-      "seq": "toy-626a118d010b610b",
-      "site": "slickdeals",
-      "title": "Hori Piranha Plant Camera for Nintendo Switch 2 $19.90",
-      "url": "https://slickdeals.net/f/20513538-prime-hori-piranha-plant-usb-camera-for-nintendo-switch-2-19-89-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20523657",
       "sent": 1797139111,
       "seq": "toy-f609a677dd80dbfa",
@@ -5241,7 +5233,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797738394,
+  "last_expiry_check": 1797739631,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5539,8 +5531,6 @@
       "6-pack-bethlehem-lights-mini-faceted-17ft-battery-led-string-lights-pxn"
     ],
     "slickdeals": [
-      "20560032",
-      "20560029",
       "20560026",
       "20560059",
       "20560053",
@@ -6138,7 +6128,9 @@
       "20534655",
       "20562111",
       "20562120",
-      "20562117"
+      "20562117",
+      "20562126",
+      "20562123"
     ],
     "woot": [
       "forums.woot.com-topic-2752394",
