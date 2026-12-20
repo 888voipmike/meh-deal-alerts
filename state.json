@@ -1002,14 +1002,6 @@
       "url": "https://slickdeals.net/f/20533458-target-amazon-lego-art-love-collectible-building-set-home-decor-gift-idea-31214-44-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20533494",
-      "sent": 1797298120,
-      "seq": "toy-de9e63aededfb87a",
-      "site": "slickdeals",
-      "title": "LEGO Disney Moana Kakamora Building Toy 43293 $27.99",
-      "url": "https://slickdeals.net/f/20533494-lego-disney-moana-kakamora-building-toy-43293-27-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529084",
       "sent": 1797298369,
       "seq": "toy-409e58d39c962102",
@@ -1778,14 +1770,6 @@
       "url": "https://slickdeals.net/f/20539887-23-99-6-50-walmart-cash-lego-one-piece-dr-hiriluk-s-hideout-building-toy-set-75641?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20539878",
-      "sent": 1797387348,
-      "seq": "toy-8d489dedb6938aef",
-      "site": "slickdeals",
-      "title": "$27.99: $8 Walmart Cash + LEGO Disney Moana Kakamora Building Toy Set with Kotu, 43293",
-      "url": "https://slickdeals.net/f/20539878-27-99-8-walmart-cash-lego-disney-moana-kakamora-building-toy-set-with-kotu-43293?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20539902",
       "sent": 1797387911,
       "seq": "toy-cf073ae28b86b760",
@@ -1816,14 +1800,6 @@
       "site": "slickdeals",
       "title": "$9.87 or less S&S clip Q: SpaghettiOs Super Mario Bros Canned Pasta with Meatballs, 15.6 oz Can (Pack of 12)",
       "url": "https://slickdeals.net/f/20540022-9-87-or-less-s-s-clip-q-spaghettios-super-mario-bros-canned-pasta-with-meatballs-15-6-oz-can-pack-of-12?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20540130",
-      "sent": 1797392201,
-      "seq": "toy-1f13904de2dac957",
-      "site": "slickdeals",
-      "title": "210 Pcs LEGO Fortnite Tomatohead - Building Toy (77079) $9.99 + $4.5 WM Cash",
-      "url": "https://slickdeals.net/f/20540130-210-pcs-lego-fortnite-tomatohead-building-toy-77079-9-99-4-5-wm-cash?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20540154",
@@ -2939,14 +2915,6 @@
       "url": "https://slickdeals.net/f/20548218-73-piece-melissa-doug-blockables-town-play-set-connectable-wooden-building-blocks-13-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20539878",
-      "sent": 1797520673,
-      "seq": "toy-8d489dedb6938aef",
-      "site": "slickdeals",
-      "title": "$27.99: $8 Walmart Cash + LEGO Disney Moana Kakamora Building Toy Set with Kotu, 43293",
-      "url": "https://slickdeals.net/f/20539878-27-99-8-walmart-cash-lego-disney-moana-kakamora-building-toy-set-with-kotu-43293?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20548467",
       "sent": 1797520920,
       "seq": "toy-e6bbfb97b9975e27",
@@ -3049,14 +3017,6 @@
       "site": "slickdeals",
       "title": "[+$5.50 WM Cash] LEGO DUPLO Disney Mickey & Minnie Mouse Birthday Train Toy 10941 $24",
       "url": "https://slickdeals.net/f/20548902-5-50-wm-cash-lego-duplo-disney-mickey-minnie-mouse-birthday-train-toy-10941-24?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548950",
-      "sent": 1797525750,
-      "seq": "toy-b211e3149006c935",
-      "site": "slickdeals",
-      "title": "[+$8 WM Cash] LEGO Disney Moana Kakamora Building Toy Set with Kotu, 407 Pcs, 43293 $25",
-      "url": "https://slickdeals.net/f/20548950-8-wm-cash-lego-disney-moana-kakamora-building-toy-set-with-kotu-407-pcs-43293-25?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20548971",
@@ -5281,7 +5241,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797774162,
+  "last_expiry_check": 1797775453,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5583,7 +5543,6 @@
       "london-fog-3-piece-vegan-leather-tote-set-aad"
     ],
     "slickdeals": [
-      "20544294",
       "20561370",
       "20561367",
       "20561364",
@@ -6182,7 +6141,8 @@
       "20552181",
       "20558238",
       "20563293",
-      "20563308"
+      "20563308",
+      "20559087"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
