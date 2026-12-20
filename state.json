@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20523687",
-      "sent": 1797139727,
-      "seq": "toy-0fa7b6ed5cb21a7f",
-      "site": "slickdeals",
-      "title": "PicassoTiles Race Track Magnetic Tiles for Kids with 4 Racing Cars \u2013 150PCS STEM Construction Building Blocks Educationa",
-      "url": "https://slickdeals.net/f/20523687-picassotiles-race-track-magnetic-tiles-for-kids-with-4-racing-cars-150pcs-stem-construction-building-blocks-educational-toy-set-69-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20523729",
-      "sent": 1797140354,
-      "seq": "toy-0983dfceb578ad8a",
-      "site": "slickdeals",
-      "title": "$59.88 FS Walmart Super Mario Bros.\u2122 Wonder Nintendo Switch\u2122 2 Edition + Meetup in Bellabel",
-      "url": "https://slickdeals.net/f/20523729-59-88-fs-walmart-super-mario-bros-wonder-nintendo-switch-2-edition-meetup-in-bellabel?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20523759",
-      "sent": 1797140717,
-      "seq": "toy-446688c43bd5e409",
-      "site": "slickdeals",
-      "title": "Hades II (Nintendo Switch 2) - $29.83 @ Walmart",
-      "url": "https://slickdeals.net/f/20523759-hades-ii-nintendo-switch-2-29-83-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20523744",
-      "sent": 1797140717,
-      "seq": "toy-ca0dc72b2f610ec0",
-      "site": "slickdeals",
-      "title": "Hyrule Warriors: Age of Imprisonment (Nintendo Switch 2) - $49.94 @ Walmart",
-      "url": "https://slickdeals.net/f/20523744-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-49-94-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20523795",
       "sent": 1797141213,
       "seq": "toy-ce373b9ec8e4210f",
@@ -5217,7 +5185,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797744517,
+  "last_expiry_check": 1797745839,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5517,7 +5485,6 @@
       "horsepower-pocket-pony-cordless-mini-scrubber-uko"
     ],
     "slickdeals": [
-      "20560254",
       "20560251",
       "20560245",
       "20560272",
@@ -6116,7 +6083,8 @@
       "20562300",
       "20562297",
       "20562324",
-      "20562327"
+      "20562327",
+      "20562336"
     ],
     "woot": [
       "forums.woot.com-topic-2752394",
