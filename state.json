@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20525517",
-      "sent": 1797179828,
-      "seq": "toy-01272bf98fa35fcb",
-      "site": "slickdeals",
-      "title": "Walmart Stocking Stuffers or Donations: $1 Jumbo Character Coloring or Word Search Books (Spongebob, Bluey, Spiderman, K",
-      "url": "https://slickdeals.net/f/20525517-walmart-stocking-stuffers-or-donations-1-jumbo-character-coloring-or-word-search-books-spongebob-bluey-spiderman-kitty-bible-stories-etc?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20525541",
-      "sent": 1797180075,
-      "seq": "toy-947d5ac2bc7ab9e3",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars AT-ST Walker 75417 $160",
-      "url": "https://slickdeals.net/f/20525541-lego-star-wars-at-st-walker-75417-160?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20523648",
       "sent": 1797184541,
       "seq": "toy-aa4739e05419b5b3",
@@ -5153,7 +5137,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797784300,
+  "last_expiry_check": 1797785591,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5456,9 +5440,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20561916",
-      "20561940",
-      "20558085",
       "20558403",
       "20553750",
       "20550237",
@@ -6055,7 +6036,10 @@
       "20546631",
       "20563869",
       "20563866",
-      "20563863"
+      "20563863",
+      "20543028",
+      "20563878",
+      "20563875"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
