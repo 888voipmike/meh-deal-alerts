@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20525109",
-      "sent": 1797174495,
-      "seq": "toy-f54df86f107ceca7",
-      "site": "slickdeals",
-      "title": "880-Piece LEGO Ideas - Mineral Collection (21362, 2025) $47.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20525109-880-piece-lego-ideas-mineral-collection-21362-2025-47-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20525103",
-      "sent": 1797174495,
-      "seq": "toy-fc082d2a18817c59",
-      "site": "slickdeals",
-      "title": "2,050-Pc LEGO Pok\u00e9mon Pikachu and Pok\u00e9 Ball (72152) $159.95 + Free Shipping",
-      "url": "https://slickdeals.net/f/20525103-2-050-pc-lego-pok-mon-pikachu-and-pok-ball-72152-159-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20525250",
       "sent": 1797177034,
       "seq": "toy-13534a28acf41984",
@@ -5201,7 +5185,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797779201,
+  "last_expiry_check": 1797780477,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
