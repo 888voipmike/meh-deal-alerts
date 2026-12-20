@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524731",
-      "sent": 1797168279,
-      "seq": "toy-068b2fb41c7d643a",
-      "site": "slickdeals",
-      "title": "$24.99: The Grinch 2: Saving Christmas (Amazon Exclusive w/ Sticker Sheet) - Nintendo Switch at Amazon",
-      "url": "https://slickdeals.net/f/20524731-24-99-the-grinch-2-saving-christmas-amazon-exclusive-w-sticker-sheet-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524893",
       "sent": 1797170819,
       "seq": "toy-a36beaa8d833d68a",
@@ -4067,14 +4059,6 @@
       "url": "https://slickdeals.net/f/20557278-12-wm-cash-lego-botanicals-tulip-bouquet-11501-57?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20557386",
-      "sent": 1797637951,
-      "seq": "toy-678ea3acdfa3b390",
-      "site": "slickdeals",
-      "title": "[+$3 WM Cash] LEGO Botanicals Cosmos Flowers - 11514 $14.24",
-      "url": "https://slickdeals.net/f/20557386-3-wm-cash-lego-botanicals-cosmos-flowers-11514-14-24?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20553267",
       "sent": 1797638374,
       "seq": "toy-9de1d0ee3d0ca911",
@@ -5297,7 +5281,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797772877,
+  "last_expiry_check": 1797774162,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5598,7 +5582,6 @@
       "force1-atomic-x-remote-control-car-ulh"
     ],
     "slickdeals": [
-      "20561325",
       "20561322",
       "20523555",
       "20561328",
@@ -6197,7 +6180,8 @@
       "20563254",
       "20537637",
       "20555460",
-      "20528340"
+      "20528340",
+      "20549745"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
