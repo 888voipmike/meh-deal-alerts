@@ -5330,6 +5330,22 @@
       "site": "slickdeals",
       "title": "LEGO Minecraft First Night Adventure 21593 $27.99",
       "url": "https://slickdeals.net/f/20562705-lego-minecraft-first-night-adventure-21593-27-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562714",
+      "sent": 1797754814,
+      "seq": "toy-a70b5dba16fa400c",
+      "site": "slickdeals",
+      "title": "LEGO Speed Champions F1 ACADEMY LEGO Race Car 77258 $18.49",
+      "url": "https://slickdeals.net/f/20562714-lego-speed-champions-f1-academy-lego-race-car-77258-18-49?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562711",
+      "sent": 1797754814,
+      "seq": "toy-f7c3ef5e5646d989",
+      "site": "slickdeals",
+      "title": "LEGO Ideas Gremlins: Gizmo Building Set 21361 $65.99",
+      "url": "https://slickdeals.net/f/20562711-lego-ideas-gremlins-gizmo-building-set-21361-65-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5337,7 +5353,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797753513,
+  "last_expiry_check": 1797754816,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5637,10 +5653,6 @@
       "horsepower-pocket-pony-cordless-mini-scrubber-uko"
     ],
     "slickdeals": [
-      "20558439",
-      "20560731",
-      "20560728",
-      "20560725",
       "20560698",
       "20560692",
       "20560689",
@@ -6236,7 +6248,11 @@
       "20562702",
       "20562699",
       "20562708",
-      "20562705"
+      "20562705",
+      "20560488",
+      "20562717",
+      "20562714",
+      "20562711"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
