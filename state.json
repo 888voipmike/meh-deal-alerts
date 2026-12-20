@@ -2090,14 +2090,6 @@
       "url": "https://slickdeals.net/f/20533998-mouse-p-i-for-hire-nintendo-switch-2-34-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20526810",
-      "sent": 1797378243,
-      "seq": "toy-edb4d71a98b915f4",
-      "site": "slickdeals",
-      "title": "30-pc Melissa & Doug Disney Princess Cinderella Magnetic Dress-Up Wooden Doll Set $7.20",
-      "url": "https://slickdeals.net/f/20526810-30-piece-melissa-doug-disney-princess-magnetic-wooden-dress-up-doll-set-cinderella-7-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20537166",
       "sent": 1797378367,
       "seq": "toy-48dee8e0c74b8208",
@@ -5210,6 +5202,14 @@
       "site": "slickdeals",
       "title": "Melissa & Doug Take-Along Town Play Mat w/ 9 Soft Vehicles $11.15",
       "url": "https://slickdeals.net/f/20561301-melissa-doug-take-along-town-play-mat-w-9-soft-vehicles-11-15?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20546847",
+      "sent": 1797724429,
+      "seq": "toy-b0b5f9a09a414202",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Pretend Play Set | 41 Pieces, Wooden Pizza Countertop and Oven - $23.68",
+      "url": "https://slickdeals.net/f/20546847-melissa-doug-top-bake-wooden-pizza-counter-pretend-play-set-41-pieces-wooden-pizza-countertop-and-oven-23-68?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5217,7 +5217,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797723141,
+  "last_expiry_check": 1797724430,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
@@ -5514,8 +5514,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-ukl"
     ],
     "slickdeals": [
-      "20559450",
-      "20559456",
       "20559453",
       "20543856",
       "20559459",
@@ -6113,7 +6111,9 @@
       "20556984",
       "20561559",
       "20544531",
-      "20561562"
+      "20561562",
+      "20546847",
+      "20561565"
     ],
     "woot": [
       "forums.woot.com-topic-2752394",
