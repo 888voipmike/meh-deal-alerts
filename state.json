@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20522802",
-      "sent": 1797121117,
-      "seq": "toy-420935f81e1de605",
-      "site": "slickdeals",
-      "title": "Pop It! Mini - Star Wars - Darth Vader $1.93",
-      "url": "https://slickdeals.net/f/20522802-pop-it-mini-star-wars-darth-vader-1-93?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20522826",
-      "sent": 1797121859,
-      "seq": "toy-3a58c84702c59322",
-      "site": "slickdeals",
-      "title": "$39.94* | Metroid Dread (Nintendo Switch Digital Code) at Amazon",
-      "url": "https://slickdeals.net/f/20522826-39-94-metroid-dread-nintendo-switch-digital-code-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20522871",
       "sent": 1797122461,
       "seq": "toy-31be4b4658bcca70",
@@ -5225,7 +5209,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797725678,
+  "last_expiry_check": 1797726982,
   "meh": {
     "last_change_utc": "2026-12-19T05:02:34+00:00",
     "last_key": "CAT 18V Brushless 1/2\" Standard or Hammer Drill/Driver with 2 Batteries $59 - $79|https://meh.com/deals/cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf?utm_source=deals&utm_medium=rss&utm_campaign=cat-18v-brushless-1-2-standard-or-hammer-drill-driver-with-2-batteries-jpf",
