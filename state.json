@@ -4940,14 +4940,6 @@
       "url": "https://slickdeals.net/f/20563209-18-wm-cash-lego-botanicals-dark-flower-arrangement-11513-562-pieces-60?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20563194",
-      "sent": 1797772255,
-      "seq": "toy-bc980199c93744ba",
-      "site": "slickdeals",
-      "title": "[+$4.50 WM Cash] LEGO Botanicals Cosmos Flowers , 171 Pcs- 11514 $7.82",
-      "url": "https://slickdeals.net/f/20563194-4-50-wm-cash-lego-botanicals-cosmos-flowers-171-pcs-11514-7-82?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20563260",
       "sent": 1797773542,
       "seq": "toy-5099431418d8ce63",
@@ -5057,7 +5049,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797790763,
+  "last_expiry_check": 1797792082,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5360,11 +5352,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20562210",
-      "20562207",
-      "20562255",
-      "20556504",
-      "20562261",
       "20547798",
       "20562267",
       "20537982",
@@ -5959,7 +5946,12 @@
       "20564133",
       "20564154",
       "20517429",
-      "20564157"
+      "20564157",
+      "20541510",
+      "20560770",
+      "20564175",
+      "20564172",
+      "20564169"
     ],
     "woot": [
       "forums.woot.com-topic-2752415",
