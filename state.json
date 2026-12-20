@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20523648",
-      "sent": 1797184541,
-      "seq": "toy-aa4739e05419b5b3",
-      "site": "slickdeals",
-      "title": "Super Mario Bros. Wonder: Switch 2 $59.90, Switch $39.90 + Free S&H",
-      "url": "https://slickdeals.net/f/20523648-super-mario-bros-wonder-nintendo-switch-39-88?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20525841",
       "sent": 1797184914,
       "seq": "toy-675128fea1a795ad",
@@ -4148,14 +4140,6 @@
       "url": "https://slickdeals.net/f/20559450-raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-20-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20559459",
-      "sent": 1797682617,
-      "seq": "toy-a05ded179690eded",
-      "site": "slickdeals",
-      "title": "[+$33 WM Cash] LEGO Creator 3 in 1 Iconic Pirate Ship 31387 $110",
-      "url": "https://slickdeals.net/f/20559459-33-wm-cash-lego-creator-3-in-1-iconic-pirate-ship-31387-110?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20559468",
       "sent": 1797682741,
       "seq": "toy-bdcb2ddbb39b5235",
@@ -4546,14 +4530,6 @@
       "site": "slickdeals",
       "title": "1363-Pc LEGO Icons Tranquil Garden Building Set + $33 Walmart Cash $90 + Free S&H",
       "url": "https://slickdeals.net/f/20559612-1363-pc-lego-icons-tranquil-garden-building-set-33-walmart-cash-90-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20559459",
-      "sent": 1797730297,
-      "seq": "toy-a05ded179690eded",
-      "site": "slickdeals",
-      "title": "1,074-Pc LEGO Creator 3 in 1 Iconic Pirate Ship Toy + $33 Walmart Cash $110 + Free S&H",
-      "url": "https://slickdeals.net/f/20559459-33-wm-cash-lego-creator-3-in-1-iconic-pirate-ship-31387-110?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "20559450",
@@ -5113,7 +5089,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797788186,
+  "last_expiry_check": 1797789481,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5416,7 +5392,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20534655",
       "20562111",
       "20562120",
       "20562117",
@@ -6015,7 +5990,8 @@
       "20510475",
       "20559345",
       "20564031",
-      "20545296"
+      "20545296",
+      "20564040"
     ],
     "woot": [
       "forums.woot.com-topic-2752415",
