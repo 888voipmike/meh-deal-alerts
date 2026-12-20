@@ -2939,14 +2939,6 @@
       "url": "https://slickdeals.net/f/20545920-301-piece-lego-minecraft-first-night-adventure-building-set-27-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20526756",
-      "sent": 1797524494,
-      "seq": "toy-fecae7c736d88563",
-      "site": "slickdeals",
-      "title": "30-Count Melissa & Doug Ms. Rachel First Words Textured Sensory Flashcards $5.39 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20526756-30-count-melissa-doug-ms-rachel-first-words-textured-sensory-flashcards-5-39-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20548884",
       "sent": 1797524740,
       "seq": "toy-2148faa3b77bb9bb",
@@ -5194,6 +5186,14 @@
       "site": "slickdeals",
       "title": "Pok\u00e9mon Legends: Z-A (Nintendo Switch) - $29.99 @ Amazon",
       "url": "https://slickdeals.net/f/20563557-pok-mon-legends-z-a-nintendo-switch-29-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20563644",
+      "sent": 1797781783,
+      "seq": "toy-6335bde66d816a31",
+      "site": "slickdeals",
+      "title": "Nintendo eShop: LEGO Bricktales $3; Viewfinder $6.24; The Pathless $8; Stray $15 & More (Switch 1 / 2 Digital Games)",
+      "url": "https://slickdeals.net/f/20563644-nintendo-eshop-lego-bricktales-3-viewfinder-6-24-the-pathless-8-stray-15-more-switch-1-2-digital-games?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5201,7 +5201,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797780477,
+  "last_expiry_check": 1797781783,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5504,9 +5504,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20561691",
-      "20561688",
-      "20558607",
       "20561712",
       "20561700",
       "20558574",
@@ -6103,7 +6100,10 @@
       "20544966",
       "20558499",
       "20563641",
-      "20563635"
+      "20563635",
+      "20563650",
+      "20563647",
+      "20563644"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
