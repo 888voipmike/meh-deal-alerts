@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20523795",
-      "sent": 1797141213,
-      "seq": "toy-ce373b9ec8e4210f",
-      "site": "slickdeals",
-      "title": "Amscan Spider-Man Webbed Wonder 11.4\" Table Decoration $3.78 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20523795-amscan-spider-man-webbed-wonder-11-4-table-decoration-3-78-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524008",
       "sent": 1797143808,
       "seq": "toy-0363e171229b5fbb",
@@ -5220,28 +5212,12 @@
       "url": "https://slickdeals.net/f/20562387-lego-creator-3-in-1-retro-telephone-kids-building-toy-31174-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20562384",
-      "sent": 1797746636,
-      "seq": "toy-a4159887012181e1",
-      "site": "slickdeals",
-      "title": "LEGO - Ideas River Steamboat 3D Puzzle for Adults 21356 $241.49",
-      "url": "https://slickdeals.net/f/20562384-lego-ideas-river-steamboat-3d-puzzle-for-adults-21356-241-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562378",
       "sent": 1797746636,
       "seq": "toy-4080d87bb10929f8",
       "site": "slickdeals",
       "title": "LEGO - Botanicals Cosmos Flowers 11514 $7.49",
       "url": "https://slickdeals.net/f/20562378-lego-botanicals-cosmos-flowers-11514-7-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562393",
-      "sent": 1797746760,
-      "seq": "toy-c7d5eed90eff1b00",
-      "site": "slickdeals",
-      "title": "LEGO - ONE PIECE Windmill Village Hut Kids Toy 75636 $14.99",
-      "url": "https://slickdeals.net/f/20562393-lego-one-piece-windmill-village-hut-kids-toy-75636-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -5249,7 +5225,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797745839,
+  "last_expiry_check": 1797747134,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5549,8 +5525,6 @@
       "horsepower-pocket-pony-cordless-mini-scrubber-uko"
     ],
     "slickdeals": [
-      "20560353",
-      "20539182",
       "20530308",
       "20544159",
       "20558313",
@@ -6148,7 +6122,9 @@
       "20562411",
       "20562405",
       "20562417",
-      "20562414"
+      "20562414",
+      "20562426",
+      "20562423"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
