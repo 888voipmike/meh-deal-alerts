@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524671",
-      "sent": 1797167261,
-      "seq": "toy-bcc4574eb46b6821",
-      "site": "slickdeals",
-      "title": "$49.99: Hyrule Warriors: Age of Imprisonment (Nintendo Switch 2) at Amazon",
-      "url": "https://slickdeals.net/f/20524671-49-99-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524695",
-      "sent": 1797167757,
-      "seq": "toy-62d5d30c9457ef1b",
-      "site": "slickdeals",
-      "title": "$29.99: The Crew Motorfest - Nintendo Switch 2 at Amazon, Free Shipping",
-      "url": "https://slickdeals.net/f/20524695-29-99-the-crew-motorfest-nintendo-switch-2-at-amazon-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524710",
-      "sent": 1797168031,
-      "seq": "toy-1037cc5d72dd2c36",
-      "site": "slickdeals",
-      "title": "$29.99: METAL GEAR SOLID | MASTER COLLECTION Vol. 2 - Nintendo Switch 2 / Nintendo Switch at Amazon",
-      "url": "https://slickdeals.net/f/20524710-29-99-metal-gear-solid-master-collection-vol-2-nintendo-switch-2-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524731",
       "sent": 1797168279,
       "seq": "toy-068b2fb41c7d643a",
@@ -5313,7 +5289,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797771632,
+  "last_expiry_check": 1797772877,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5614,9 +5590,6 @@
       "force1-atomic-x-remote-control-car-ulh"
     ],
     "slickdeals": [
-      "20561262",
-      "20561274",
-      "20561277",
       "20560056",
       "20561289",
       "20553519",
@@ -6213,7 +6186,10 @@
       "20546376",
       "20563230",
       "20563224",
-      "20563221"
+      "20563221",
+      "20539971",
+      "20526189",
+      "20563236"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
