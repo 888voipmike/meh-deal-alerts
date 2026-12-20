@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20525841",
-      "sent": 1797184914,
-      "seq": "toy-675128fea1a795ad",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Caterpillar Wooden Xylophone Musical Toy Set $7.07 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20525841-melissa-doug-caterpillar-wooden-xylophone-musical-toy-set-7-07-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20525898",
-      "sent": 1797185815,
-      "seq": "toy-8291e59f0258f683",
-      "site": "slickdeals",
-      "title": "$8.99: Jurassic World Evolution @ Steam",
-      "url": "https://slickdeals.net/f/20525898-8-99-jurassic-world-evolution-steam?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20525892",
-      "sent": 1797185816,
-      "seq": "toy-98f29fffeed577c7",
-      "site": "slickdeals",
-      "title": "YMMV, LEGO Star Wars Gingerbread AT-AT Walker 40806 $41.49",
-      "url": "https://slickdeals.net/f/20525892-ymmv-lego-star-wars-gingerbread-at-at-walker-40806-41-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20526096",
       "sent": 1797189673,
       "seq": "toy-4bb7439821c02804",
@@ -4780,14 +4756,6 @@
       "url": "https://slickdeals.net/f/20562690-lego-disney-princess-ariel-flounder-s-birthday-music-fun-30720-3-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20562699",
-      "sent": 1797754566,
-      "seq": "toy-3654769cd4376f20",
-      "site": "slickdeals",
-      "title": "79 Pcs LEGO NINJAGO NYA vs. Mutation Monster Spinner (71849) $6.99 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20562699-79-pcs-lego-ninjago-nya-vs-mutation-monster-spinner-71849-6-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562705",
       "sent": 1797754690,
       "seq": "toy-1ff3a131e0eacaa2",
@@ -4898,14 +4866,6 @@
       "site": "slickdeals",
       "title": "Hyrule Warriors: Age of Imprisonment (Nintendo Switch 2) $34.99",
       "url": "https://slickdeals.net/f/20562960-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-34-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562966",
-      "sent": 1797764726,
-      "seq": "toy-a015f9b7a6b6656c",
-      "site": "slickdeals",
-      "title": "64-Pc LEGO City Rides Gaming Race Car Building Toy $5.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20562966-64-pc-lego-city-rides-gaming-race-car-building-toy-5-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20562975",
@@ -5089,7 +5049,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797789481,
+  "last_expiry_check": 1797790763,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5392,8 +5352,6 @@
       "shark-wandvac-cordless-handheld-vacuum-certified-renewed"
     ],
     "slickdeals": [
-      "20562201",
-      "20525640",
       "20552316",
       "20539338",
       "20556621",
@@ -5991,7 +5949,9 @@
       "20564097",
       "20564109",
       "20564115",
-      "20564112"
+      "20564112",
+      "20564130",
+      "20564127"
     ],
     "woot": [
       "forums.woot.com-topic-2752415",
