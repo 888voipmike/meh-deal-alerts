@@ -4980,14 +4980,6 @@
       "url": "https://slickdeals.net/f/20562327-marsupilami-2-salsa-palombia-nintendo-switch-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20562372",
-      "sent": 1797746511,
-      "seq": "toy-2c0bd593fa9c4bb8",
-      "site": "slickdeals",
-      "title": "LEGO - Minifigures Shrek Series 6-Pack 66815 $14.99",
-      "url": "https://slickdeals.net/f/20562372-lego-minifigures-shrek-series-6-pack-66815-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562369",
       "sent": 1797746511,
       "seq": "toy-293eec615e34ae1c",
@@ -5321,7 +5313,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797767775,
+  "last_expiry_check": 1797769091,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5621,7 +5613,6 @@
       "horsepower-pocket-pony-cordless-mini-scrubber-uko"
     ],
     "slickdeals": [
-      "20561112",
       "20561133",
       "20561130",
       "20561118",
@@ -6220,7 +6211,8 @@
       "20563086",
       "20563095",
       "20563092",
-      "20563089"
+      "20563089",
+      "20563101"
     ],
     "woot": [
       "forums.woot.com-topic-2752413",
