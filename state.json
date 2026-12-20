@@ -1,70 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524407",
-      "sent": 1797157998,
-      "seq": "toy-241e6cabac9971d4",
-      "site": "slickdeals",
-      "title": "124-pc LEGO Harry Potter Hagrid & Harry\u2019s Privet Drive Escape $15.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20524407-124-pc-lego-harry-potter-hagrid-harry-s-privet-drive-escape-15-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524404",
-      "sent": 1797157999,
-      "seq": "toy-bda510cf34828d6d",
-      "site": "slickdeals",
-      "title": "1513-Pc LEGO Star Wars AT-ST Walker Building Set $159.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524404-1513-pc-lego-star-wars-at-st-walker-building-set-159-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524401",
-      "sent": 1797157999,
-      "seq": "toy-e76fa5f2064cdcd6",
-      "site": "slickdeals",
-      "title": "632-Pc LEGO Technic NASA Artemis Space Launch System Rocket Building Set  $47.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524401-632-pc-lego-technic-nasa-artemis-space-launch-system-rocket-building-set-47-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524413",
-      "sent": 1797158123,
-      "seq": "toy-d432229b37993794",
-      "site": "slickdeals",
-      "title": "1190-Pc LEGO Pok\u00e9mon Arcanine Building Set (72160) $87.95 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524413-1190-pc-lego-pok-mon-arcanine-building-set-72160-87-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524428",
-      "sent": 1797158371,
-      "seq": "toy-43859024fc1295b8",
-      "site": "slickdeals",
-      "title": "2386-pc LEGO Pok\u00e9mon Iconic Trainer Moments Pok\u00e9 Ball (72154) $224.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524428-2386-pc-lego-pok-mon-iconic-trainer-moments-pok-ball-72154-224-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524422",
-      "sent": 1797158371,
-      "seq": "toy-12fe62ee32b9188a",
-      "site": "slickdeals",
-      "title": "736-Pc. LEGO Chinese Festivals Prosperity Carp Leaping Building Kit $47.95 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524422-736-pc-lego-chinese-festivals-prosperity-carp-leaping-building-kit-47-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524431",
-      "sent": 1797158617,
-      "seq": "toy-01449d1e06ad171f",
-      "site": "slickdeals",
-      "title": "1710 Pcs LEGO Ideas Tuxedo Cat Building Set (21349) $79.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524431-1710-pcs-lego-ideas-tuxedo-cat-building-set-21349-79-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524437",
-      "sent": 1797158741,
-      "seq": "toy-d2d3c197d632b514",
-      "site": "slickdeals",
-      "title": "1,293-Piece LEGO NINJAGO Lloyd\u2019s Titan Mech 15th Anniversary (71860) Building Set  $103.95 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524437-1-293-piece-lego-ninjago-lloyd-s-titan-mech-15th-anniversary-71860-building-set-103-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524458",
       "sent": 1797159369,
       "seq": "toy-8454fc548568f69f",
@@ -5361,7 +5297,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797762622,
+  "last_expiry_check": 1797763944,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
