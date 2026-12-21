@@ -1,86 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20526699",
-      "sent": 1797199942,
-      "seq": "toy-aa7a85eb36a3a1f6",
-      "site": "slickdeals",
-      "title": "$3.74 | Black Book (Nintendo Switch Digital Download)",
-      "url": "https://slickdeals.net/f/20526699-3-74-black-book-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20526696",
-      "sent": 1797199942,
-      "seq": "toy-b732ccf1256d658d",
-      "site": "slickdeals",
-      "title": "$39.99 | Animal Crossings New Horizons (Nintendo Switch Digital Code) at Amazon",
-      "url": "https://slickdeals.net/f/20526696-39-99-animal-crossings-new-horizons-nintendo-switch-digital-code-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20520630",
-      "sent": 1797200436,
-      "seq": "toy-18840881d63e28db",
-      "site": "slickdeals",
-      "title": "Select Kohl's Stores: 825-Pc LEGO KPop Demon Hunters Derpy Tiger & Sussie Bird Set $49 + Free Pickup",
-      "url": "https://slickdeals.net/f/20520630-lego-kpop-demon-hunters-derpy-tiger-sussie-bird-72537-building-kit-825-pieces-48-99-more?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20526738",
-      "sent": 1797200808,
-      "seq": "toy-4725225be49032b5",
-      "site": "slickdeals",
-      "title": "Pok\u00e9mon Pikachu Puppetronic by RealFX - 16\" Interactive Plush with 120+ Animations of Movement, Lights, and Sounds $55.9",
-      "url": "https://slickdeals.net/f/20526738-pok-mon-pikachu-puppetronic-by-realfx-16-interactive-plush-with-120-animations-of-movement-lights-and-sounds-55-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20524401",
-      "sent": 1797202085,
-      "seq": "toy-e76fa5f2064cdcd6",
-      "site": "slickdeals",
-      "title": "632-Pc LEGO Technic NASA Artemis Space Launch System Rocket Building Set  $47.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524401-632-pc-lego-technic-nasa-artemis-space-launch-system-rocket-building-set-47-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20524521",
-      "sent": 1797208025,
-      "seq": "toy-3dcaceac99adf117",
-      "site": "slickdeals",
-      "title": "$39.99: Monster Hunter Stories 3: Twisted Reflection - Nintendo Switch 2 at Amazon",
-      "url": "https://slickdeals.net/f/20524521-39-99-monster-hunter-stories-3-twisted-reflection-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20527098",
-      "sent": 1797209081,
-      "seq": "toy-150e46d94228bdfb",
-      "site": "slickdeals",
-      "title": "Pok\u00e9mon Boys' Sherpa Fleece Hoodie (11-12 Years, Grey Mewtwo) $21.49",
-      "url": "https://slickdeals.net/f/20527098-pok-mon-boys-sherpa-fleece-hoodie-11-12-years-grey-mewtwo-21-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20527308",
-      "sent": 1797213325,
-      "seq": "toy-d9d78692ba2f9e0c",
-      "site": "slickdeals",
-      "title": "$27.69: King of Tokyo: Limited Edition - Nintendo Switch at Amazon",
-      "url": "https://slickdeals.net/f/20527308-27-69-king-of-tokyo-limited-edition-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20527332",
-      "sent": 1797213820,
-      "seq": "toy-d275e2156af03ce9",
-      "site": "slickdeals",
-      "title": "15-Piece Melissa & Doug Tote & Tour Pet Travel Play Set $15.29",
-      "url": "https://slickdeals.net/f/20527332-15-piece-melissa-doug-tote-tour-pet-travel-play-set-15-29?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20527344",
-      "sent": 1797214152,
-      "seq": "toy-bea859f980153fc0",
-      "site": "slickdeals",
-      "title": "151 Pieces LEGO Star Wars Clone Shock Trooper Mech (75448) $9.59 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20527344-151-pieces-lego-star-wars-clone-shock-trooper-mech-75448-9-59-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524695",
       "sent": 1797218784,
       "seq": "toy-62d5d30c9457ef1b",
@@ -1042,14 +962,6 @@
       "url": "https://slickdeals.net/f/20535165-348-pc-lego-speed-champions-porsche-911-gt3-rs-super-car-model-kit-21-55-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20525841",
-      "sent": 1797335324,
-      "seq": "toy-675128fea1a795ad",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Caterpillar Wooden Xylophone Musical Toy Set $7.07 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20525841-melissa-doug-caterpillar-wooden-xylophone-musical-toy-set-7-07-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20524431",
       "sent": 1797336788,
       "seq": "toy-01449d1e06ad171f",
@@ -1514,46 +1426,6 @@
       "url": "https://slickdeals.net/f/20532672-lego-botanical-garden-puzzle-1000-pieces-5-96?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20539854",
-      "sent": 1797386855,
-      "seq": "toy-6be5b1f071c616ea",
-      "site": "slickdeals",
-      "title": "$39.97 - $10 Walmart Cash + LEGO ONE PIECE Tony Tony Chopper - 75643",
-      "url": "https://slickdeals.net/f/20539854-39-97-10-walmart-cash-lego-one-piece-tony-tony-chopper-75643?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20539872",
-      "sent": 1797387224,
-      "seq": "toy-328e48e93ee01a9a",
-      "site": "slickdeals",
-      "title": "$47.95 - $13 Walmart Cash + LEGO Disney Pixar Kevin & Dug - Up Movie Building Toy - 43290",
-      "url": "https://slickdeals.net/f/20539872-47-95-13-walmart-cash-lego-disney-pixar-kevin-dug-up-movie-building-toy-43290?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20539887",
-      "sent": 1797387348,
-      "seq": "toy-4cd41c9ca2c346b7",
-      "site": "slickdeals",
-      "title": "$23.99: $6.50 Walmart Cash + LEGO ONE PIECE Dr. Hiriluk's Hideout Building Toy Set 75641",
-      "url": "https://slickdeals.net/f/20539887-23-99-6-50-walmart-cash-lego-one-piece-dr-hiriluk-s-hideout-building-toy-set-75641?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20539902",
-      "sent": 1797387911,
-      "seq": "toy-cf073ae28b86b760",
-      "site": "slickdeals",
-      "title": "$39.96: $15 Walmart Cash + LEGO Pok\u00e9mon SMART Play: Drone Search for Mythical Mew - 72161",
-      "url": "https://slickdeals.net/f/20539902-39-96-15-walmart-cash-lego-pok-mon-smart-play-drone-search-for-mythical-mew-72161?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20539911",
-      "sent": 1797388035,
-      "seq": "toy-1636565b63da7d72",
-      "site": "slickdeals",
-      "title": "$47.95: $9.50 Walmart Cash + LEGO Botanicals Artificial Wildflower Bouquet - 10313",
-      "url": "https://slickdeals.net/f/20539911-47-95-9-50-walmart-cash-lego-botanicals-artificial-wildflower-bouquet-10313?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20540022",
       "sent": 1797389881,
       "seq": "toy-6d8b06bbbf4bf1fb",
@@ -1786,14 +1658,6 @@
       "url": "https://slickdeals.net/f/20541702-citizen-men-s-eco-drive-marvel-x-men-42-3mm-stainless-steel-watch-aw5007-17w-261-83-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541849",
-      "sent": 1797422975,
-      "seq": "toy-b9a2a3a2188e65c9",
-      "site": "slickdeals",
-      "title": "40% off Pre-order Star Wars 5\" Long Time Ago Multipack Tie Bomber & A-Wing Toy Vehicle $17.99",
-      "url": "https://slickdeals.net/f/20541849-40-off-pre-order-star-wars-5-long-time-ago-multipack-tie-bomber-a-wing-toy-vehicle-17-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542092",
       "sent": 1797427102,
       "seq": "toy-1bc786e18ac2eb2f",
@@ -1832,14 +1696,6 @@
       "site": "slickdeals",
       "title": "$6.27: LEGO\u00ae Icons El Dorado Puzzle, 1000 Pieces | 26.75 x 19.75-inch at Amazon",
       "url": "https://slickdeals.net/f/20542485-6-27-lego-icons-el-dorado-puzzle-1000-pieces-26-75-x-19-75-inch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20542503",
-      "sent": 1797431100,
-      "seq": "toy-5d4bdcb7324aa1e7",
-      "site": "slickdeals",
-      "title": "$6.36: LEGO\u00ae Ideas Italian Riviera Puzzle, 1000 Pieces | 1000 Pieces, 26.75 x 19.75-inch at Amazon",
-      "url": "https://slickdeals.net/f/20542503-6-36-lego-ideas-italian-riviera-puzzle-1000-pieces-1000-pieces-26-75-x-19-75-inch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20542551",
@@ -1970,14 +1826,6 @@
       "url": "https://slickdeals.net/f/20541702-citizen-men-s-eco-drive-marvel-x-men-42-3mm-stainless-steel-watch-aw5007-17w-261-83-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20543796",
-      "sent": 1797443623,
-      "seq": "toy-262b107eb28d23e2",
-      "site": "slickdeals",
-      "title": "$4.25 WM CASH+ LEGO Speed Champions Visa Cash App RB VCARB 01 F1 Race Car - 77246 $21.57",
-      "url": "https://slickdeals.net/f/20543796-4-25-wm-cash-lego-speed-champions-visa-cash-app-rb-vcarb-01-f1-race-car-77246-21-57?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20541279",
       "sent": 1797444124,
       "seq": "toy-6c7a32b498678518",
@@ -1994,36 +1842,12 @@
       "url": "https://slickdeals.net/f/20541324-harvest-moon-the-winds-of-anthos-nintendo-switch-17-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20543871",
-      "sent": 1797444125,
-      "seq": "toy-a70c90ba2c9d4b2e",
-      "site": "slickdeals",
-      "title": "$5.50 WM Cash + LEGO Pok\u00e9mon SMART Play: Sprigatito, Fuecoco and Quaxly Battle 72158 $27.97",
-      "url": "https://slickdeals.net/f/20543871-5-50-wm-cash-lego-pok-mon-smart-play-sprigatito-fuecoco-and-quaxly-battle-72158-27-97?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20543862",
-      "sent": 1797444125,
-      "seq": "toy-e1d209db70c0c9eb",
-      "site": "slickdeals",
-      "title": "$6 WM Cash + LEGO Harry Potter Cornish Pixie Building Toy, 1:1 Scale Model 76461, $23.99",
-      "url": "https://slickdeals.net/f/20543862-6-wm-cash-lego-harry-potter-cornish-pixie-building-toy-1-1-scale-model-76461-23-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20543844",
       "sent": 1797444125,
       "seq": "toy-163e97d107564f70",
       "site": "slickdeals",
       "title": "Nintendo Switch Digital Games: Risk of Rain 2 $6.24; 1000xRESIST $10; Red Dead Redemption $20 & More",
       "url": "https://slickdeals.net/f/20543844-nintendo-switch-digital-games-risk-of-rain-2-6-24-1000xresist-10-red-dead-redemption-20-more?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20543904",
-      "sent": 1797444373,
-      "seq": "toy-2cc3ab84886abe46",
-      "site": "slickdeals",
-      "title": "$7 WM Cash + LEGO Icons Succulents Building Kit, Model 10309, $35",
-      "url": "https://slickdeals.net/f/20543904-7-wm-cash-lego-icons-succulents-building-kit-model-10309-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20507454",
@@ -2034,28 +1858,12 @@
       "url": "https://slickdeals.net/f/20507454-vvinca-2-pack-2-way-radio-dinosaur-wrist-walkie-talkies-for-kids-age-3-9-47-ac?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20543949",
-      "sent": 1797444620,
-      "seq": "toy-a858e72c08985f37",
-      "site": "slickdeals",
-      "title": "$11 WM Cash + LEGO Harry Potter Hogwarts House Crest - 76462 $39.99",
-      "url": "https://slickdeals.net/f/20543949-11-wm-cash-lego-harry-potter-hogwarts-house-crest-76462-39-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20544081",
       "sent": 1797445353,
       "seq": "toy-8b94722a3a3deaf4",
       "site": "slickdeals",
       "title": "Baby Boy Long Sleeve Coverall & Hat Stitch, Bluey, Nightmare Before Christmas $4",
       "url": "https://slickdeals.net/f/20544081-baby-boy-long-sleeve-coverall-hat-stitch-bluey-nightmare-before-christmas-4?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20544027",
-      "sent": 1797445353,
-      "seq": "toy-c3b7d1f530734633",
-      "site": "slickdeals",
-      "title": "NEW ROUND of $18 WM Cash + LEGO Pok\u00e9mon SMART Play: Eevee and Lapras's Treasure Hunt 72161 $47.96",
-      "url": "https://slickdeals.net/f/20544027-new-round-of-18-wm-cash-lego-pok-mon-smart-play-eevee-and-lapras-s-treasure-hunt-72161-47-96?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20540895",
@@ -2643,30 +2451,6 @@
       "url": "https://slickdeals.net/f/20548218-73-piece-melissa-doug-blockables-town-play-set-connectable-wooden-building-blocks-13-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20548467",
-      "sent": 1797520920,
-      "seq": "toy-e6bbfb97b9975e27",
-      "site": "slickdeals",
-      "title": "[+$4.50 WM Cash] LEGO Fortnite Tomatohead - 77079 $8.97",
-      "url": "https://slickdeals.net/f/20548467-4-50-wm-cash-lego-fortnite-tomatohead-77079-8-97?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548491",
-      "sent": 1797521410,
-      "seq": "toy-0ff9cc41e0bff6c7",
-      "site": "slickdeals",
-      "title": "[+$7.50 WM Cash] LEGO Fortnite Supply Drop, 77080, 314 Pieces $36",
-      "url": "https://slickdeals.net/f/20548491-7-50-wm-cash-lego-fortnite-supply-drop-77080-314-pieces-36?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548533",
-      "sent": 1797521946,
-      "seq": "toy-448be7295e151ff2",
-      "site": "slickdeals",
-      "title": "[+$10 WM Cash] LEGO Botanicals Peace Lily 11504 $40",
-      "url": "https://slickdeals.net/f/20548533-10-wm-cash-lego-botanicals-peace-lily-11504-40?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20548512",
       "sent": 1797521947,
       "seq": "toy-cd9fe0ea2fc25be7",
@@ -2675,44 +2459,12 @@
       "url": "https://slickdeals.net/f/20548512-1230-pc-lego-fortnite-kit-mech-building-set-77081-87-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20548602",
-      "sent": 1797522440,
-      "seq": "toy-dc8c0bbc82ad0ec9",
-      "site": "slickdeals",
-      "title": "[+$15 WM Cash] LEGO Bluey Brick-Built Bluey Family, 11217 $56",
-      "url": "https://slickdeals.net/f/20548602-15-wm-cash-lego-bluey-brick-built-bluey-family-11217-56?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548704",
-      "sent": 1797523238,
-      "seq": "toy-9a35c32be6275540",
-      "site": "slickdeals",
-      "title": "[+$6 WM Cash] LEGO Creator 3 in 1 Cute Animals: Playful Puppy Dog, 31382, 336 Pieces $24",
-      "url": "https://slickdeals.net/f/20548704-6-wm-cash-lego-creator-3-in-1-cute-animals-playful-puppy-dog-31382-336-pieces-24?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20548701",
       "sent": 1797523238,
       "seq": "toy-057100d205c0097a",
       "site": "slickdeals",
       "title": "LEGO Horizon Adventures (PC Game) $9.19",
       "url": "https://slickdeals.net/f/20548701-lego-horizon-adventures-pc-game-9-19?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548677",
-      "sent": 1797523239,
-      "seq": "toy-17fee69e118840c5",
-      "site": "slickdeals",
-      "title": "[+$15 WM Cash] LEGO Star Wars SMART Play: Darth Vader\u2019s TIE Fighter Interactive 75421 $56",
-      "url": "https://slickdeals.net/f/20548677-15-wm-cash-lego-star-wars-smart-play-darth-vader-s-tie-fighter-interactive-75421-56?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548671",
-      "sent": 1797523239,
-      "seq": "toy-c3bbc43f31dacf04",
-      "site": "slickdeals",
-      "title": "[+$9 WM Cash] LEGO Pok\u00e9mon Eevee - 72151 $48",
-      "url": "https://slickdeals.net/f/20548671-9-wm-cash-lego-pok-mon-eevee-72151-48?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20545920",
@@ -2729,14 +2481,6 @@
       "site": "slickdeals",
       "title": "Minecraft: Java & Bedrock Edition (Windows Store PC Game) $13",
       "url": "https://slickdeals.net/f/20548884-minecraft-java-bedrock-edition-windows-store-pc-game-13?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548902",
-      "sent": 1797524865,
-      "seq": "toy-b854b2547c0b4b05",
-      "site": "slickdeals",
-      "title": "[+$5.50 WM Cash] LEGO DUPLO Disney Mickey & Minnie Mouse Birthday Train Toy 10941 $24",
-      "url": "https://slickdeals.net/f/20548902-5-50-wm-cash-lego-duplo-disney-mickey-minnie-mouse-birthday-train-toy-10941-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20548971",
@@ -3211,14 +2955,6 @@
       "url": "https://slickdeals.net/f/20552670-dragon-quest-vii-reimagined-ps5-xbox-nintendo-switch-2-34-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20525067",
-      "sent": 1797581384,
-      "seq": "toy-5f3d17093bfc2fdf",
-      "site": "slickdeals",
-      "title": "Dollar General In-Stores Only Offer: Roblox Physical Gift Cards 30% Off (Valid 12/18 Only)",
-      "url": "https://slickdeals.net/f/20525067-12-18-dollar-general-30-off-roblox-gift-cards?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20545272",
       "sent": 1797581384,
       "seq": "toy-17be99b82fb9e404",
@@ -3353,14 +3089,6 @@
       "site": "slickdeals",
       "title": "133-Piece LEGO Botanicals Daisies Building Set (11508) $9.89 + Free Shipping",
       "url": "https://slickdeals.net/f/20553288-133-piece-lego-botanicals-daisies-building-set-11508-9-89-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548704",
-      "sent": 1797591523,
-      "seq": "toy-9a35c32be6275540",
-      "site": "slickdeals",
-      "title": "[+$6 WM Cash] LEGO Creator 3 in 1 Cute Animals: Playful Puppy Dog, 31382, 336 Pieces $24",
-      "url": "https://slickdeals.net/f/20548704-6-wm-cash-lego-creator-3-in-1-cute-animals-playful-puppy-dog-31382-336-pieces-24?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20523687",
@@ -3882,14 +3610,6 @@
       "site": "slickdeals",
       "title": "Hela: Harmony Edition - (Nintendo Switch 2) $29.99 + Free S&H w/ Prime or $35+",
       "url": "https://slickdeals.net/f/20559006-hela-harmony-edition-nintendo-switch-2-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20539872",
-      "sent": 1797670622,
-      "seq": "toy-328e48e93ee01a9a",
-      "site": "slickdeals",
-      "title": "$47.95 - $13 Walmart Cash + LEGO Disney Pixar Kevin & Dug - Up Movie Building Toy - 43290",
-      "url": "https://slickdeals.net/f/20539872-47-95-13-walmart-cash-lego-disney-pixar-kevin-dug-up-movie-building-toy-43290?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20559183",
@@ -4484,14 +4204,6 @@
       "url": "https://slickdeals.net/f/20503749-disney-marvel-spider-man-kids-clogs-various-colors-sizes-11-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20562960",
-      "sent": 1797764602,
-      "seq": "toy-ec06d40a0c940450",
-      "site": "slickdeals",
-      "title": "Hyrule Warriors: Age of Imprisonment (Nintendo Switch 2) $34.99",
-      "url": "https://slickdeals.net/f/20562960-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-34-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562975",
       "sent": 1797764850,
       "seq": "toy-fdad1d13b161a682",
@@ -4841,7 +4553,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797822291,
+  "last_expiry_check": 1797823521,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5147,9 +4859,6 @@
       "thule-chasm-130l-duffel-bag"
     ],
     "slickdeals": [
-      "20536914",
-      "20563710",
-      "20560914",
       "20563719",
       "20563713",
       "20557482",
@@ -5746,7 +5455,10 @@
       "20531394",
       "20561235",
       "20554626",
-      "20565645"
+      "20565645",
+      "20548365",
+      "20565660",
+      "20565651"
     ],
     "woot": [
       "forums.woot.com-topic-2752422",
