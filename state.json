@@ -4841,7 +4841,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797821047,
+  "last_expiry_check": 1797822291,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5147,8 +5147,6 @@
       "thule-chasm-130l-duffel-bag"
     ],
     "slickdeals": [
-      "20554110",
-      "20545026",
       "20555811",
       "20536926",
       "20544855",
@@ -5746,7 +5744,9 @@
       "20565546",
       "20565543",
       "20553606",
-      "20565585"
+      "20565585",
+      "20556990",
+      "20565597"
     ],
     "woot": [
       "forums.woot.com-topic-2752422",
