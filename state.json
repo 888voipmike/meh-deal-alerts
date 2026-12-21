@@ -4594,6 +4594,22 @@
       "site": "slickdeals",
       "title": "$14.97 Ubisoft Star Wars Outlaws - PlayStation 5 Game",
       "url": "https://slickdeals.net/f/20567523-14-97-ubisoft-star-wars-outlaws-playstation-5-game?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20561844",
+      "sent": 1797862952,
+      "seq": "toy-b52a1e016275063c",
+      "site": "slickdeals",
+      "title": "Sonic the Hedgehog Kids' 10\" Patches Mini Backpack, Blue $6.99, Jurassic $7.99",
+      "url": "https://slickdeals.net/f/20561844-sonic-the-hedgehog-kids-10-patches-mini-backpack-blue-6-99-jurassic-7-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20567529",
+      "sent": 1797862952,
+      "seq": "toy-5af546b116b3e692",
+      "site": "slickdeals",
+      "title": "SEGA Modern Sonic Collection - Nintendo Switch [Physical] - $29.99",
+      "url": "https://slickdeals.net/f/20567529-sega-modern-sonic-collection-nintendo-switch-physical-29-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4909,11 +4925,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20565471",
-      "20565483",
-      "20550726",
-      "20565486",
-      "20562660",
       "20555508",
       "20531871",
       "20545176",
@@ -5508,7 +5519,12 @@
       "20567511",
       "20567508",
       "20567526",
-      "20567523"
+      "20567523",
+      "20561844",
+      "20553228",
+      "20567535",
+      "20567532",
+      "20567529"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
