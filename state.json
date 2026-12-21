@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20531532",
-      "sent": 1797272530,
-      "seq": "toy-3469484cc6bb1fcd",
-      "site": "slickdeals",
-      "title": "Tonies Kids' Toniebox Lite Starter Set Screen-Free Audio Player (Gray) $47.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20531532-tonies-kids-toniebox-lite-starter-set-screen-free-audio-player-gray-47-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529150",
-      "sent": 1797273028,
-      "seq": "toy-0b1efabfef70eb24",
-      "site": "slickdeals",
-      "title": "LEGO DUPLO Green Building Plate Construction Toy 10460 $8.99",
-      "url": "https://slickdeals.net/f/20529150-lego-duplo-green-building-plate-construction-toy-10460-8-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20529054",
       "sent": 1797274278,
       "seq": "toy-112899953f7cd268",
@@ -3307,14 +3291,6 @@
       "url": "https://slickdeals.net/f/20557536-1000-piece-just-play-lego-icons-seasonal-holiday-express-train-jigsaw-puzzle-6-45-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20560629",
-      "sent": 1797704809,
-      "seq": "toy-1fd79b31ec4bf683",
-      "site": "slickdeals",
-      "title": "[Prime] $13.99* | Just Dance: Decades of Hits Limited Edition (Nintendo Switch, Code in Box) at Amazon",
-      "url": "https://slickdeals.net/f/20560629-prime-13-99-just-dance-decades-of-hits-limited-edition-nintendo-switch-code-in-box-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20560785",
       "sent": 1797707357,
       "seq": "toy-5d4e190cdc310719",
@@ -4599,7 +4575,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797876754,
+  "last_expiry_check": 1797877991,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4908,11 +4884,6 @@
       "voss-agin-12-5-ct-dew-lab-created-brilliant-sapphire-tennis-necklace-wle"
     ],
     "slickdeals": [
-      "20566917",
-      "20566914",
-      "20566911",
-      "20566905",
-      "20566902",
       "20532321",
       "20566923",
       "20538024",
@@ -5507,7 +5478,12 @@
       "20560200",
       "20566890",
       "20568858",
-      "20568855"
+      "20568855",
+      "20542809",
+      "20568885",
+      "20568882",
+      "20568873",
+      "20568867"
     ],
     "woot": [
       "forums.woot.com-topic-2752687",
