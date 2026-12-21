@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20520987",
-      "sent": 1797240248,
-      "seq": "toy-37746c0020171603",
-      "site": "slickdeals",
-      "title": "Maestro (Nintendo Switch) $30",
-      "url": "https://slickdeals.net/f/20520987-maestro-nintendo-switch-29-99-free-s-h-w-prime-or-35-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20528886",
       "sent": 1797241543,
       "seq": "toy-b5f85c266e316f70",
@@ -4641,7 +4633,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797844472,
+  "last_expiry_check": 1797845687,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
