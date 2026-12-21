@@ -4642,6 +4642,14 @@
       "site": "slickdeals",
       "title": "LEGO Pok\u00e9mon Pikachu and Pok\u00e9 Ball - 72152, 2050 Pcs $160",
       "url": "https://slickdeals.net/f/20566770-lego-pok-mon-pikachu-and-pok-ball-72152-2050-pcs-160?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20566800",
+      "sent": 1797847996,
+      "seq": "toy-5061468d2f91d0fd",
+      "site": "slickdeals",
+      "title": "LEGO Editions McLaren F1 Team Oscar Piastri Helmet - 43017, 793 Pieces $51.52",
+      "url": "https://slickdeals.net/f/20566800-lego-editions-mclaren-f1-team-oscar-piastri-helmet-43017-793-pieces-51-52?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4957,8 +4965,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20564799",
-      "20564796",
       "20513496",
       "20542557",
       "20562369",
@@ -5556,7 +5562,9 @@
       "20566770",
       "20566767",
       "20566791",
-      "20566785"
+      "20566785",
+      "20566800",
+      "20566797"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
