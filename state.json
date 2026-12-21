@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20525214",
-      "sent": 1797285190,
-      "seq": "toy-91e077cb34800870",
-      "site": "slickdeals",
-      "title": "Walgreens: Pick up or FS: add $63 of Lego/HotWheels/Games/Toys/Plush, etc at link, pay $50  and earn $20 Wags Cash (see ",
-      "url": "https://slickdeals.net/f/20525214-walgreens-pick-up-or-fs-add-63-of-lego-hotwheels-games-toys-plush-etc-at-link-pay-50-and-earn-20-wags-cash-see-post?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20532672",
       "sent": 1797285813,
       "seq": "toy-96b8b9eed1c64046",
@@ -3883,14 +3875,6 @@
       "url": "https://slickdeals.net/f/20562369-save-up-to-50-on-select-lego-sets-from?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20564814",
-      "sent": 1797804303,
-      "seq": "toy-e23d64da5d95109f",
-      "site": "slickdeals",
-      "title": "$5.99 | Nerf Netflix One Piece Going Merry Blaster, Clip On Holster, 8 Nerf Elite Darts at Amazon",
-      "url": "https://slickdeals.net/f/20564814-5-99-nerf-netflix-one-piece-going-merry-blaster-clip-on-holster-8-nerf-elite-darts-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20565702",
       "sent": 1797824197,
       "seq": "toy-06782ade15d2abe4",
@@ -4640,14 +4624,22 @@
       "site": "slickdeals",
       "title": "2-Piece Beanie & Gloves Set (The Grinch, Pok\u00e9mon, Sonic, The Mandalorian & More) from $3.99 + Free Shipping w/ Walmart+ ",
       "url": "https://slickdeals.net/f/20569860-2-piece-beanie-gloves-set-the-grinch-pok-mon-sonic-the-mandalorian-more-from-3-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20570133",
+      "sent": 1797890464,
+      "seq": "toy-e776f4c53e16d11a",
+      "site": "slickdeals",
+      "title": "$3.89: LEGO Batman Trilogy @ Loaded",
+      "url": "https://slickdeals.net/f/20570133-3-89-lego-batman-trilogy-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
-  "last_expiry_check": 1797889250,
+  "last_expiry_check": 1797890466,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4960,9 +4952,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20563002",
-      "20568030",
-      "20568027",
       "20568024",
       "20568054",
       "20568051",
@@ -5559,7 +5548,10 @@
       "20570115",
       "20570112",
       "20570109",
-      "20570106"
+      "20570106",
+      "20568009",
+      "20570133",
+      "20570130"
     ],
     "woot": [
       "forums.woot.com-topic-2752686",
