@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529897",
-      "sent": 1797258037,
-      "seq": "toy-e6ada525926dcd10",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Learn-to-Play Blue Wooden Piano Toy 25-Key $32.63",
-      "url": "https://slickdeals.net/f/20529897-melissa-doug-learn-to-play-blue-wooden-piano-toy-25-key-32-63?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20523657",
       "sent": 1797258657,
       "seq": "toy-f609a677dd80dbfa",
@@ -4331,15 +4323,6 @@
       "url": "https://forums.woot.com/t/blue-1-18-transforming-rc-car/2758635"
     },
     {
-      "id": "forums.woot.com-topic-2758631",
-      "offer_url": "https://home.woot.com/offers/disney-tsum-tsum-marvel-adventures-mini-figures-2z-4",
-      "sent": 1797832895,
-      "seq": "toy-43950f7a35102e28",
-      "site": "woot",
-      "title": "Disney Tsum Tsum Marvel Adventures Mini Figures #2",
-      "url": "https://forums.woot.com/t/disney-tsum-tsum-marvel-adventures-mini-figures-2/2758631"
-    },
-    {
       "id": "20560893",
       "sent": 1797833990,
       "seq": "toy-82858484c1eabf13",
@@ -4617,7 +4600,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797861762,
+  "last_expiry_check": 1797863078,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4925,9 +4908,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20555508",
-      "20531871",
-      "20545176",
       "20551425",
       "20542341",
       "20565507",
@@ -5524,7 +5504,10 @@
       "20553228",
       "20567535",
       "20567532",
-      "20567529"
+      "20567529",
+      "20531187",
+      "20567550",
+      "20567544"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
