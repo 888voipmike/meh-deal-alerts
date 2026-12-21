@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20531898",
-      "sent": 1797276292,
-      "seq": "toy-b3f7117201af5db9",
-      "site": "slickdeals",
-      "title": "Jurassic World Evolution 3 (PS5) $39.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20531898-jurassic-world-evolution-3-ps5-39-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20531952",
-      "sent": 1797276666,
-      "seq": "toy-627fd53b590ccbde",
-      "site": "slickdeals",
-      "title": "Yoshi's Crafted World (Nintendo Switch Digital) - $26.97 @ Eneba",
-      "url": "https://slickdeals.net/f/20531952-yoshi-s-crafted-world-nintendo-switch-digital-26-97-eneba?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20531961",
-      "sent": 1797276791,
-      "seq": "toy-e9f0f6d234bd3cc9",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Mine to Love Wooden Doll High Chair $13.49",
-      "url": "https://slickdeals.net/f/20531961-melissa-doug-mine-to-love-wooden-doll-high-chair-13-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20531985",
       "sent": 1797277040,
       "seq": "toy-5a51adac03cdc39d",
@@ -4648,6 +4624,22 @@
       "site": "slickdeals",
       "title": "eShop: Carrion (Nintendo Switch Digital Download) $2.99",
       "url": "https://slickdeals.net/f/20569299-eshop-carrion-nintendo-switch-digital-download-2-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562741",
+      "sent": 1797881676,
+      "seq": "toy-94b8d3d2e82dc468",
+      "site": "slickdeals",
+      "title": "60-Pc LEGO Storage Brick Square w/ Santa Recruitment Bag Building Set (Red) $7.80 + Free Pickup",
+      "url": "https://slickdeals.net/f/20562741-lego-storage-brick-square-with-santa-recruitment-bag-red-7-79?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20569311",
+      "sent": 1797881676,
+      "seq": "toy-828d1df8d16b6256",
+      "site": "slickdeals",
+      "title": "Lovers in a Dangerous Spacetime (Nintendo Switch Digital Download) $7.49",
+      "url": "https://slickdeals.net/f/20569311-lovers-in-a-dangerous-spacetime-nintendo-switch-digital-download-7-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4655,7 +4647,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797880453,
+  "last_expiry_check": 1797881677,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4966,15 +4958,6 @@
       "4-pack-under-project-micro-modal-boxer-briefs"
     ],
     "slickdeals": [
-      "20530845",
-      "20567283",
-      "20564031",
-      "20567298",
-      "20558256",
-      "20559186",
-      "20556132",
-      "20567310",
-      "20567307",
       "20567304",
       "20557950",
       "20549499",
@@ -5565,7 +5548,16 @@
       "20569299",
       "20569296",
       "20569293",
-      "20569290"
+      "20569290",
+      "20562741",
+      "20554590",
+      "20545104",
+      "20569320",
+      "20569317",
+      "20569314",
+      "20569311",
+      "20569308",
+      "20569305"
     ],
     "woot": [
       "forums.woot.com-topic-2752687",
