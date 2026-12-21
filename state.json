@@ -4600,6 +4600,14 @@
       "site": "slickdeals",
       "title": "eShop: Pentiment (Nintendo Switch Digital Download) $4.99",
       "url": "https://slickdeals.net/f/20569044-eshop-pentiment-nintendo-switch-digital-download-4-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20569089",
+      "sent": 1797879954,
+      "seq": "toy-d14016aec4c9358d",
+      "site": "slickdeals",
+      "title": "eShop: Kingdom Hearts HD 1.5+2.5 ReMIX (Nintendo Switch 2) $23.99",
+      "url": "https://slickdeals.net/f/20569089-eshop-kingdom-hearts-hd-1-5-2-5-remix-nintendo-switch-2-23-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4917,10 +4925,6 @@
       "4-pack-hypergear-aircover-silicone-loop-for-airtag-multi-color-36"
     ],
     "slickdeals": [
-      "20567043",
-      "20567082",
-      "20567079",
-      "20567076",
       "20567073",
       "20567088",
       "20567085",
@@ -5516,7 +5520,11 @@
       "20569050",
       "20569047",
       "20569044",
-      "20569035"
+      "20569035",
+      "20569089",
+      "20569086",
+      "20569083",
+      "20569080"
     ],
     "woot": [
       "forums.woot.com-topic-2752687",
