@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20531361",
-      "sent": 1797271242,
-      "seq": "toy-a2250f91551bcb8f",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Alphabet Wooden Lacing Cards (26 Cards + Laces) $17.69",
-      "url": "https://slickdeals.net/f/20531361-melissa-doug-alphabet-wooden-lacing-cards-26-cards-laces-17-69?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20531532",
       "sent": 1797272530,
       "seq": "toy-3469484cc6bb1fcd",
@@ -3939,14 +3931,6 @@
       "url": "https://slickdeals.net/f/20526642-pok-mon-the-series-xy-kalos-quest-complete-season-dvd-17-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20564493",
-      "sent": 1797796601,
-      "seq": "toy-b68dd20edcdd3a3e",
-      "site": "slickdeals",
-      "title": "$5.60 | Hallmark Nintendo Christmas Ornament (Super Mario Bowser) at Amazon",
-      "url": "https://slickdeals.net/f/20564493-5-60-hallmark-nintendo-christmas-ornament-super-mario-bowser-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20564490",
       "sent": 1797796602,
       "seq": "toy-96a9d2dc938bca05",
@@ -4599,7 +4583,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797875532,
+  "last_expiry_check": 1797876754,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4908,8 +4892,6 @@
       "voss-agin-12-5-ct-dew-lab-created-brilliant-sapphire-tennis-necklace-wle"
     ],
     "slickdeals": [
-      "20566785",
-      "20566800",
       "20566797",
       "20566818",
       "20566806",
@@ -5507,7 +5489,9 @@
       "20566113",
       "20566776",
       "20568762",
-      "20568759"
+      "20568759",
+      "20553486",
+      "20568765"
     ],
     "woot": [
       "forums.woot.com-topic-2752688",
