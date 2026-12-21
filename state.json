@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20532231",
-      "sent": 1797280925,
-      "seq": "toy-2f8024893386775e",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Take-Along Show-Horse Stable Wooden Barn Toy Set $25.19",
-      "url": "https://slickdeals.net/f/20532231-melissa-doug-take-along-show-horse-stable-wooden-barn-toy-set-25-19?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20532228",
-      "sent": 1797280925,
-      "seq": "toy-8c915723d6823b09",
-      "site": "slickdeals",
-      "title": "Vecukty 1:18 High Speed All Terrain RC Car Up to 32+MPH w/ 4WD Off-Road Monster Truck and 2 Batteries $39.99",
-      "url": "https://slickdeals.net/f/20532228-vecukty-1-18-high-speed-all-terrain-rc-car-up-to-32-mph-w-4wd-off-road-monster-truck-and-2-batteries-39-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529078",
       "sent": 1797282198,
       "seq": "toy-69ffeb3ebedcfb27",
@@ -4679,7 +4663,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797885486,
+  "last_expiry_check": 1797886720,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4992,10 +4976,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20567859",
-      "20567856",
-      "20567853",
-      "20567850",
       "20567847",
       "20567844",
       "20567841",
@@ -5591,7 +5571,11 @@
       "20569830",
       "20558931",
       "20550846",
-      "20569833"
+      "20569833",
+      "20567526",
+      "20569851",
+      "20569848",
+      "20569845"
     ],
     "woot": [
       "forums.woot.com-topic-2752686",
