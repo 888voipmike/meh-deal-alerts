@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20531985",
-      "sent": 1797277040,
-      "seq": "toy-5a51adac03cdc39d",
-      "site": "slickdeals",
-      "title": "190-Pc LEGO Friends Pizza Truck Building Set (42694) $10.49 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20531985-190-pc-lego-friends-pizza-truck-building-set-42694-10-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20532033",
-      "sent": 1797277531,
-      "seq": "toy-a10a5606e77d5102",
-      "site": "slickdeals",
-      "title": "Super Mario Galaxy 5\" Yoshi Poseable Action Figure $9.99 + Free Store Pickup at Macy's or Free Shipping on $39+",
-      "url": "https://slickdeals.net/f/20532033-super-mario-galaxy-5-yoshi-poseable-action-figure-9-99-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20532138",
       "sent": 1797279161,
       "seq": "toy-ef2fa68a6eb9a207",
@@ -4711,7 +4695,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797881677,
+  "last_expiry_check": 1797882911,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -5023,12 +5007,6 @@
       "2-pack-verbatim-30w-4-port-usb-wall-chargers"
     ],
     "slickdeals": [
-      "20567475",
-      "20567472",
-      "20567466",
-      "20567460",
-      "20567457",
-      "20567454",
       "20567451",
       "20567448",
       "20551230",
@@ -5622,7 +5600,13 @@
       "20566713",
       "20566698",
       "20569503",
-      "20569500"
+      "20569500",
+      "20566503",
+      "20566479",
+      "20569515",
+      "20569512",
+      "20569509",
+      "20569506"
     ],
     "woot": [
       "forums.woot.com-topic-2752686",
