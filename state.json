@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20532819",
-      "sent": 1797288128,
-      "seq": "toy-386d153c76e65ed3",
-      "site": "slickdeals",
-      "title": "Lego Mayor Manor 11383",
-      "url": "https://slickdeals.net/f/20532819-lego-mayor-manor-11383?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20533161",
       "sent": 1797292952,
       "seq": "toy-791d47a759eac5c1",
@@ -4623,7 +4615,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797891682,
+  "last_expiry_check": 1797892933,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4936,8 +4928,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20560917",
-      "20553828",
       "20568183",
       "20568180",
       "20568177",
@@ -5535,7 +5525,9 @@
       "20536044",
       "20570268",
       "20570274",
-      "20570271"
+      "20570271",
+      "20568123",
+      "20559300"
     ],
     "woot": [
       "forums.woot.com-topic-2752686",
