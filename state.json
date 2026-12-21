@@ -4618,6 +4618,22 @@
       "site": "slickdeals",
       "title": "LEGO - Star Wars Venator-Class Attack Cruiser 75441 $64",
       "url": "https://slickdeals.net/f/20566683-lego-star-wars-venator-class-attack-cruiser-75441-64?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20566704",
+      "sent": 1797845438,
+      "seq": "toy-2557df3de94f8957",
+      "site": "slickdeals",
+      "title": "Spider-Man: Brand New Day (2026) (4K UHD Digital Film; MA) $9.99 via Amazon/Fandango at Home",
+      "url": "https://slickdeals.net/f/20566704-spider-man-brand-new-day-2026-4k-uhd-digital-film-ma-9-99-via-amazon-fandango-at-home?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20566698",
+      "sent": 1797845438,
+      "seq": "toy-73220b4b18a827dc",
+      "site": "slickdeals",
+      "title": "LEGO Technic 1966 Ford GT40 MKII Race Car 42223, 793 Pcs $60",
+      "url": "https://slickdeals.net/f/20566698-lego-technic-1966-ford-gt40-mkii-race-car-42223-793-pcs-60?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4933,10 +4949,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20564667",
-      "20564688",
-      "20562462",
-      "20564691",
       "20526732",
       "20564706",
       "20564703",
@@ -5532,7 +5544,11 @@
       "20566668",
       "20564685",
       "20545257",
-      "20536578"
+      "20536578",
+      "20556006",
+      "20566704",
+      "20566701",
+      "20566698"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
