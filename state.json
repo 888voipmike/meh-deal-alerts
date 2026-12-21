@@ -4841,7 +4841,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797817308,
+  "last_expiry_check": 1797818533,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -5146,8 +5146,6 @@
       "thule-enroute-21l-backpack-urg"
     ],
     "slickdeals": [
-      "20551776",
-      "20526180",
       "20538567",
       "20563539",
       "20563536",
@@ -5745,7 +5743,9 @@
       "20545677",
       "20565426",
       "20541837",
-      "20565432"
+      "20565432",
+      "20560347",
+      "20565441"
     ],
     "woot": [
       "forums.woot.com-topic-2752422",
