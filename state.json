@@ -4554,6 +4554,14 @@
       "site": "slickdeals",
       "title": "Garfield Kart 2 - All You Can Drift (Nintendo Switch) - $15.99 @ Amazon",
       "url": "https://slickdeals.net/f/20565813-garfield-kart-2-all-you-can-drift-nintendo-switch-15-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20558247",
+      "sent": 1797827014,
+      "seq": "toy-959db2684ff05fda",
+      "site": "slickdeals",
+      "title": "BJ's Club Members: Splatoon Raiders (Nintendo Switch 2) $40 + Free Pickup on $50+",
+      "url": "https://slickdeals.net/f/20558247-bj-s-club-members-splatoon-raiders-nintendo-switch-2-40-free-pickup-on-50?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4867,9 +4875,6 @@
       "thule-chasm-130l-duffel-bag"
     ],
     "slickdeals": [
-      "20563800",
-      "20499531",
-      "20526741",
       "20559477",
       "20544090",
       "20538129",
@@ -5466,7 +5471,10 @@
       "20565816",
       "20565813",
       "20558685",
-      "20565819"
+      "20565819",
+      "20558247",
+      "20554746",
+      "20565825"
     ],
     "woot": [
       "forums.woot.com-topic-2752422",
