@@ -193,14 +193,6 @@
       "url": "https://slickdeals.net/f/20534370-marvel-s-spider-man-miles-morales-pc-steam-key-15-69-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20534397",
-      "sent": 1797311436,
-      "seq": "toy-58e7f548f3d14f08",
-      "site": "slickdeals",
-      "title": "BoxLunch at the Movies Select locations: Free Tix+ Refreshments to Avengers: Doomsday screening",
-      "url": "https://slickdeals.net/f/20534397-boxlunch-at-the-movies-select-locations-free-tix-refreshments-to-avengers-doomsday-screening?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20534598",
       "sent": 1797314866,
       "seq": "toy-6c2c21ee1c4a6780",
@@ -919,14 +911,6 @@
       "site": "slickdeals",
       "title": "Nintendo Switch/Switch 2 Digital Games: Keep Driving $12.60, Kingdom Two Crowns $2 & Many More",
       "url": "https://slickdeals.net/f/20531370-nintendo-eshop-kingdom-two-crowns-2-keep-driving-12-59-sword-of-the-sea-20-more?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20541186",
-      "sent": 1797409516,
-      "seq": "toy-a1a5af527da8125f",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Mon Calamari Halloween Edition 6\" Action Figure or Star Wars The Mandalorian Electronic Mask ",
-      "url": "https://slickdeals.net/f/20541186-star-wars-the-black-series-mon-calamari-halloween-edition-6-action-figure-or-star-wars-the-mandalorian-electronic-mask-12-59?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20541192",
@@ -2704,14 +2688,6 @@
       "site": "slickdeals",
       "title": "Melissa & Doug Smarty Pants Preschool Card Set $7.97 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20556786-melissa-doug-smarty-pants-preschool-card-set-7-97-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20532033",
-      "sent": 1797632578,
-      "seq": "toy-a10a5606e77d5102",
-      "site": "slickdeals",
-      "title": "Super Mario Galaxy 5\" Yoshi Poseable Action Figure $9.99 + Free Store Pickup at Macy's or Free Shipping on $39+",
-      "url": "https://slickdeals.net/f/20532033-super-mario-galaxy-5-yoshi-poseable-action-figure-9-99-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20557086",
@@ -4591,7 +4567,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797894159,
+  "last_expiry_check": 1797895408,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4904,9 +4880,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20568318",
-      "20568315",
-      "20568312",
       "20568306",
       "20568303",
       "20568294",
@@ -5503,7 +5476,10 @@
       "20570403",
       "20567514",
       "20570409",
-      "20570412"
+      "20570412",
+      "20550201",
+      "20558595",
+      "20570421"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
