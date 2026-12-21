@@ -2282,14 +2282,6 @@
       "url": "https://slickdeals.net/f/20552457-bluey-fuzzies-cricket-episode-pack-w-3-flocked-mini-figures-7-53-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20552535",
-      "sent": 1797576356,
-      "seq": "toy-5e3cdce42af666de",
-      "site": "slickdeals",
-      "title": "107-Piece LEGO Star Wars Grogu's Homestead Building Toy $10 + Free Shipping",
-      "url": "https://slickdeals.net/f/20552535-107-piece-lego-star-wars-grogu-s-homestead-building-toy-10-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20552670",
       "sent": 1797577989,
       "seq": "toy-58701802a510cf53",
@@ -2522,14 +2514,6 @@
       "url": "https://slickdeals.net/f/20553693-135-pcs-lego-marvel-miles-morales-mech-vs-spider-man-2099-76337-8-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20553717",
-      "sent": 1797595608,
-      "seq": "toy-50537bc420670e31",
-      "site": "slickdeals",
-      "title": "$5.72: LEGO\u00ae Ideas Italian Riviera Puzzle, 1000 Pieces | 26.75 x 19.75-inch at Amazon",
-      "url": "https://slickdeals.net/f/20553717-5-72-lego-ideas-italian-riviera-puzzle-1000-pieces-26-75-x-19-75-inch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20522802",
       "sent": 1797596471,
       "seq": "toy-420935f81e1de605",
@@ -2760,14 +2744,6 @@
       "site": "slickdeals",
       "title": "135 Pcs LEGO Marvel Miles Morales Mech vs. Spider-Man 2099 (76337) $8.99 + Free S&H w/ Prime or $35+",
       "url": "https://slickdeals.net/f/20553693-135-pcs-lego-marvel-miles-morales-mech-vs-spider-man-2099-76337-8-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20552535",
-      "sent": 1797639043,
-      "seq": "toy-5e3cdce42af666de",
-      "site": "slickdeals",
-      "title": "107-Piece LEGO Star Wars Grogu's Homestead Building Toy $10 + Free Shipping",
-      "url": "https://slickdeals.net/f/20552535-107-piece-lego-star-wars-grogu-s-homestead-building-toy-10-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20552430",
@@ -3147,14 +3123,6 @@
       "url": "https://slickdeals.net/f/20560893-boys-baseball-hat-spiderman-or-toy-story-3-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20541186",
-      "sent": 1797710103,
-      "seq": "toy-a1a5af527da8125f",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Mon Calamari Halloween Edition 6\" Action Figure or Star Wars The Mandalorian Electronic Mask ",
-      "url": "https://slickdeals.net/f/20541186-star-wars-the-black-series-mon-calamari-halloween-edition-6-action-figure-or-star-wars-the-mandalorian-electronic-mask-12-59?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20561079",
       "sent": 1797715035,
       "seq": "toy-e26fd002d93efcdc",
@@ -3289,14 +3257,6 @@
       "site": "slickdeals",
       "title": "Save up to 50% on select LEGO building sets and figures",
       "url": "https://slickdeals.net/f/20562369-save-up-to-50-on-select-lego-building-sets-and-figures?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562366",
-      "sent": 1797746511,
-      "seq": "toy-5f8811e598f09dc1",
-      "site": "slickdeals",
-      "title": "LEGO - Bluey Grannies with Bingo and Bluey 11216 $7.49",
-      "url": "https://slickdeals.net/f/20562366-lego-bluey-grannies-with-bingo-and-bluey-11216-7-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20562387",
@@ -4623,7 +4583,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797892933,
+  "last_expiry_check": 1797894159,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4936,9 +4896,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20568267",
-      "20568261",
-      "20568258",
       "20568255",
       "20566050",
       "20561466",
@@ -5535,7 +5492,10 @@
       "20570343",
       "20570340",
       "20570337",
-      "20570346"
+      "20570346",
+      "20555880",
+      "20570355",
+      "20570352"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
