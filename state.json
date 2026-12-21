@@ -481,14 +481,6 @@
       "url": "https://slickdeals.net/f/20534736-166-pc-lego-creator-3-in-1-cute-hamster-with-a-flower-building-set-7?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20536842",
-      "sent": 1797351679,
-      "seq": "toy-60aa0d718edb8f4d",
-      "site": "slickdeals",
-      "title": "Amazon: LEGO Botanicals Purple Flower Arrangement Puzzle, 1001 Pieces (Reg $12.99, ~51% Off) from $6.32 + Free Shipping ",
-      "url": "https://slickdeals.net/f/20536842-amazon-lego-botanicals-purple-flower-arrangement-puzzle-1001-pieces-reg-12-99-51-off-from-6-32-free-shipping-w-prime-or-on-25-6-29?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20504628",
       "sent": 1797352507,
       "seq": "toy-68c30ffdf8a9e6bd",
@@ -3771,14 +3763,6 @@
       "url": "https://slickdeals.net/f/20564796-lego-ninjago-lloyd-vs-earth-monster-spinner-71850-6-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20562369",
-      "sent": 1797804303,
-      "seq": "toy-293eec615e34ae1c",
-      "site": "slickdeals",
-      "title": "LEGO: 80-Pc Bluey Grannies w/ Bingo & Bluey or 171-Pc Botanicals Cosmos Flowers $7.50 + Free S&H",
-      "url": "https://slickdeals.net/f/20562369-save-up-to-50-on-select-lego-sets-from?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20565702",
       "sent": 1797824197,
       "seq": "toy-06782ade15d2abe4",
@@ -4583,7 +4567,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797895408,
+  "last_expiry_check": 1797896632,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4896,9 +4880,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20566449",
-      "20568438",
-      "20568432",
       "20568429",
       "20568426",
       "20568417",
@@ -5495,7 +5476,10 @@
       "20570508",
       "20540271",
       "20570517",
-      "20570514"
+      "20570514",
+      "20570526",
+      "20570523",
+      "20570520"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
