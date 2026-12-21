@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524491",
-      "sent": 1797222427,
-      "seq": "toy-3d2dd8fa407182f8",
-      "site": "slickdeals",
-      "title": "Capcom Fighting Collection 2 - Nintendo Switch $24.99 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20524491-capcom-fighting-collection-2-nintendo-switch-24-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20525892",
       "sent": 1797228491,
       "seq": "toy-98f29fffeed577c7",
@@ -4569,7 +4561,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797826042,
+  "last_expiry_check": 1797827261,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
@@ -4875,8 +4867,6 @@
       "thule-chasm-130l-duffel-bag"
     ],
     "slickdeals": [
-      "20559477",
-      "20544090",
       "20538129",
       "20563842",
       "20563839",
@@ -5474,7 +5464,9 @@
       "20565819",
       "20558247",
       "20554746",
-      "20565825"
+      "20565825",
+      "20563794",
+      "20565831"
     ],
     "woot": [
       "forums.woot.com-topic-2752422",
