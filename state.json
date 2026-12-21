@@ -4642,6 +4642,14 @@
       "site": "slickdeals",
       "title": "LEGO Editions McLaren F1 Team Oscar Piastri Helmet - 43017, 793 Pieces $51.52",
       "url": "https://slickdeals.net/f/20566800-lego-editions-mclaren-f1-team-oscar-piastri-helmet-43017-793-pieces-51-52?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20566818",
+      "sent": 1797848721,
+      "seq": "toy-4be985890af5103e",
+      "site": "slickdeals",
+      "title": "LEGO 2026 US Soccer National Team Jersey, 43033 $15",
+      "url": "https://slickdeals.net/f/20566818-lego-2026-us-soccer-national-team-jersey-43033-15?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4957,9 +4965,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20513496",
-      "20542557",
-      "20562369",
       "20561700",
       "20544948",
       "20564838",
@@ -5556,7 +5561,10 @@
       "20566791",
       "20566785",
       "20566800",
-      "20566797"
+      "20566797",
+      "20566818",
+      "20566806",
+      "20566803"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
