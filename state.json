@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20528787",
-      "sent": 1797280178,
-      "seq": "toy-05207bf77d06f361",
-      "site": "slickdeals",
-      "title": "Bluey's Quest for The Gold Pen (Nintendo Switch) $19.93 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20528787-bluey-s-quest-for-the-gold-pen-nintendo-switch-19-93-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20522802",
-      "sent": 1797280426,
-      "seq": "toy-420935f81e1de605",
-      "site": "slickdeals",
-      "title": "Pop It! Mini - Star Wars - Darth Vader $1.93",
-      "url": "https://slickdeals.net/f/20522802-pop-it-mini-star-wars-darth-vader-1-93?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20532231",
       "sent": 1797280925,
       "seq": "toy-2f8024893386775e",
@@ -4679,7 +4663,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797884220,
+  "last_expiry_check": 1797885486,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
