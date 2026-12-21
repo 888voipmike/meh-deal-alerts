@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20503353",
-      "sent": 1797268659,
-      "seq": "toy-f3feb054b2a15acb",
-      "site": "slickdeals",
-      "title": "1705 Pcs LEGO ONE PIECE Garp's Marine Battleship Building Toy $144 + Free S&H",
-      "url": "https://slickdeals.net/f/20503353-1705-pcs-lego-one-piece-garp-s-marine-battleship-building-toys-75646-143-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20529144",
-      "sent": 1797268794,
-      "seq": "toy-6a5dc4538ea6e8da",
-      "site": "slickdeals",
-      "title": "LEGO Minecraft Alex's Campfire Conflict 30732, LEGO Creator Orange Cat 30714 $3.99, Creator Christmas Chimney 30692 $4",
-      "url": "https://slickdeals.net/f/20529144-lego-minecraft-alex-s-campfire-conflict-30732-lego-creator-orange-cat-30714-3-99-creator-christmas-chimney-30692-4?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20529309",
       "sent": 1797270323,
       "seq": "toy-75f980a918f9ca7c",
@@ -4600,6 +4584,14 @@
       "site": "slickdeals",
       "title": "LEGO Sunflowers Building Toy Set 40524 $8.99",
       "url": "https://slickdeals.net/f/20562687-lego-sunflowers-building-toy-set-40524-8-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20545134",
+      "sent": 1797874260,
+      "seq": "toy-f01982b62f66943a",
+      "site": "slickdeals",
+      "title": "Sam's Club: 65-Piece LEGO DUPLO Brick Box Building Set $13.91 + Free S/H on $50+ for Plus Members",
+      "url": "https://slickdeals.net/f/20545134-sam-s-club-65-piece-lego-duplo-brick-box-building-set-13-91-free-s-h-on-50-for-plus-members?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4607,7 +4599,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797873051,
+  "last_expiry_check": 1797874261,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4915,10 +4907,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20566635",
-      "20564613",
-      "20566644",
-      "20566641",
       "20566653",
       "20566650",
       "20566647",
@@ -5514,10 +5502,13 @@
       "20563416",
       "20541588",
       "20542338",
-      "20568543"
+      "20568543",
+      "20556066",
+      "20545134",
+      "20564040",
+      "20568549"
     ],
     "woot": [
-      "forums.woot.com-topic-2752691",
       "forums.woot.com-topic-2752690",
       "forums.woot.com-topic-2752689",
       "forums.woot.com-topic-2752688",
@@ -6116,7 +6107,8 @@
       "forums.woot.com-topic-2758624",
       "forums.woot.com-topic-2758623",
       "forums.woot.com-topic-2758622",
-      "forums.woot.com-topic-2758658"
+      "forums.woot.com-topic-2758658",
+      "forums.woot.com-topic-2758661"
     ]
   }
 }
