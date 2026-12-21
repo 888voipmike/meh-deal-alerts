@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529738",
-      "sent": 1797256440,
-      "seq": "toy-4ea7adb9cce55c94",
-      "site": "slickdeals",
-      "title": "Minecraft Dinosaur Magnetic Building Tiles $14.99",
-      "url": "https://slickdeals.net/f/20529738-minecraft-dinosaur-magnetic-building-tiles-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529897",
       "sent": 1797258037,
       "seq": "toy-e6ada525926dcd10",
@@ -703,14 +695,6 @@
       "site": "slickdeals",
       "title": "Melissa & Doug Classic Wooden Christmas Nativity Set (Stable + 11 Figures) $20.09",
       "url": "https://slickdeals.net/f/20535717-melissa-doug-classic-wooden-christmas-nativity-set-stable-11-figures-20-09?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20535729",
-      "sent": 1797341598,
-      "seq": "toy-4561017bc7dfd69a",
-      "site": "slickdeals",
-      "title": "Spend $100 on LEGO ITEMS at link, get a $20 AMAZON Credit",
-      "url": "https://slickdeals.net/f/20535729-spend-100-on-lego-items-at-link-get-a-20-amazon-credit?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20532714",
@@ -4601,7 +4585,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797860488,
+  "last_expiry_check": 1797861762,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4909,9 +4893,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20565396",
-      "20565387",
-      "20565384",
       "20565417",
       "20565414",
       "20553357",
@@ -5508,7 +5489,10 @@
       "20563137",
       "20556150",
       "20541063",
-      "20567427"
+      "20567427",
+      "20530446",
+      "20567433",
+      "20567430"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
