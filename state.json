@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529678",
-      "sent": 1797255480,
-      "seq": "toy-abf648888ec171a2",
-      "site": "slickdeals",
-      "title": "$30 AMAZON or Best Buy  OCTOPATH TRAVELER 0  (Nintendo Switch / Switch 2, PS5, or Xbox Series X)",
-      "url": "https://slickdeals.net/f/20529678-30-amazon-or-best-buy-octopath-traveler-0-nintendo-switch-switch-2-ps5-or-xbox-series-x?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529738",
       "sent": 1797256440,
       "seq": "toy-4ea7adb9cce55c94",
@@ -4593,7 +4585,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797859253,
+  "last_expiry_check": 1797860488,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
