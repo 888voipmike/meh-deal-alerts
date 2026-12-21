@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524695",
-      "sent": 1797218784,
-      "seq": "toy-62d5d30c9457ef1b",
-      "site": "slickdeals",
-      "title": "$29.99: The Crew Motorfest - Nintendo Switch 2 at Amazon, Free Shipping",
-      "url": "https://slickdeals.net/f/20524695-29-99-the-crew-motorfest-nintendo-switch-2-at-amazon-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20527644",
-      "sent": 1797219347,
-      "seq": "toy-7685f832abf4e5f6",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Teddy Wear Stuffed Bear Educational Toy $11.75",
-      "url": "https://slickdeals.net/f/20527644-melissa-doug-teddy-wear-stuffed-bear-educational-toy-11-75?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524491",
       "sent": 1797222427,
       "seq": "toy-3d2dd8fa407182f8",
@@ -4561,7 +4545,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797823521,
+  "last_expiry_check": 1797824816,
   "meh": {
     "last_change_utc": "2026-12-20T05:01:48+00:00",
     "last_key": "Star Patrol Rechargeable 4000L Platinum Edition Flashlight $14.99|https://meh.com/deals/star-patrol-rechargeable-4000l-platinum-edition-flashlight?utm_source=deals&utm_medium=rss&utm_campaign=star-patrol-rechargeable-4000l-platinum-edition-flashlight",
