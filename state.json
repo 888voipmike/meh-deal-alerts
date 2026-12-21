@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529165",
-      "sent": 1797245772,
-      "seq": "toy-21b9a3381d39f8ed",
-      "site": "slickdeals",
-      "title": "LEGO Creator 3 in 1 Magical Unicorn - 31140 $10",
-      "url": "https://slickdeals.net/f/20529165-lego-creator-3-in-1-magical-unicorn-31140-10?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529180",
-      "sent": 1797246477,
-      "seq": "toy-3ab53f6b5afe0e4e",
-      "site": "slickdeals",
-      "title": "LEGO City F1 Driver with McLaren 60442 $8.39",
-      "url": "https://slickdeals.net/f/20529180-lego-city-f1-driver-with-mclaren-60442-8-39?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529201",
-      "sent": 1797246602,
-      "seq": "toy-218c19ff5ac31c6d",
-      "site": "slickdeals",
-      "title": "Super Monkey Ball Banana Rumble: Launch Edition (Nintendo Switch) $19.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20529201-super-monkey-ball-banana-rumble-launch-edition-nintendo-switch-19-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529294",
       "sent": 1797248317,
       "seq": "toy-f615d864d4c590be",
@@ -4601,7 +4577,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797850571,
+  "last_expiry_check": 1797851804,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4909,8 +4885,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20562921",
-      "20564895",
       "20564892",
       "20564889",
       "20564883",
@@ -5508,7 +5482,9 @@
       "20532321",
       "20566923",
       "20538024",
-      "20566926"
+      "20566926",
+      "20554065",
+      "20566935"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
