@@ -4428,14 +4428,6 @@
       "url": "https://slickdeals.net/f/20566647-1000-count-lego-ideas-vending-machine-jigsaw-puzzle-5-50-italian-riviera-6-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20566659",
-      "sent": 1797844471,
-      "seq": "toy-0c77b2ada4cbcd62",
-      "site": "slickdeals",
-      "title": "LEGO - Art LOVE, 791 Pcs, 31214 $40",
-      "url": "https://slickdeals.net/f/20566659-lego-art-love-791-pcs-31214-40?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20566683",
       "sent": 1797845064,
       "seq": "toy-aeed2a198db4e055",
@@ -4594,6 +4586,14 @@
       "site": "slickdeals",
       "title": "Hitman World of Assasination Signature Edition Nintendo Switch 2 GKC Ebay Free S&H",
       "url": "https://slickdeals.net/f/20545347-hitman-world-of-assasination-signature-edition-nintendo-switch-2-gkc-ebay-free-s-h?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20567208",
+      "sent": 1797858014,
+      "seq": "toy-86d8522c74ef0225",
+      "site": "slickdeals",
+      "title": "$6.99, FS Prime,  Amazon Essentials Men's vests, Marvel, Happy Mickey, or Star Wars, lim sizes, Woot",
+      "url": "https://slickdeals.net/f/20567208-6-99-fs-prime-amazon-essentials-men-s-vests-marvel-happy-mickey-or-star-wars-lim-sizes-woot?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4601,7 +4601,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797856727,
+  "last_expiry_check": 1797858015,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4909,10 +4909,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20565162",
-      "20562642",
-      "20528994",
-      "20562162",
       "20563653",
       "20555970",
       "20565186",
@@ -5508,7 +5504,11 @@
       "20558352",
       "20567193",
       "20567205",
-      "20567202"
+      "20567202",
+      "20559189",
+      "20559174",
+      "20567211",
+      "20567208"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
