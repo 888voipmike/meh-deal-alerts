@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20528556",
-      "sent": 1797236320,
-      "seq": "toy-cf514140c7b58c96",
-      "site": "slickdeals",
-      "title": "Virtua Fighter 5 R.E.V.O. World Stage: 30th Anniv. Ed. (Nintendo Switch 2) $20 + Free Shipping w/ Prime or on orders ove",
-      "url": "https://slickdeals.net/f/20528556-virtua-fighter-5-r-e-v-o-world-stage-30th-anniv-ed-nintendo-switch-2-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20528700",
       "sent": 1797238488,
       "seq": "toy-f2deb3c65c308d54",
@@ -4609,7 +4601,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797840793,
+  "last_expiry_check": 1797842003,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4917,7 +4909,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20554713",
       "20564517",
       "20564532",
       "20555142",
@@ -5516,7 +5507,8 @@
       "20566509",
       "20566506",
       "20566518",
-      "20566515"
+      "20566515",
+      "20566521"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
