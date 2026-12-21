@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20532138",
-      "sent": 1797279161,
-      "seq": "toy-ef2fa68a6eb9a207",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Chef's Wooden Pretend Play Kitchen for Kids with \"Ice\" Cube Dispenser - Charcoal Gray: Creative Play Kitc",
-      "url": "https://slickdeals.net/f/20532138-melissa-doug-chef-s-wooden-pretend-play-kitchen-for-kids-with-ice-cube-dispenser-charcoal-gray-creative-play-kitchen-sets?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20528787",
       "sent": 1797280178,
       "seq": "toy-05207bf77d06f361",
@@ -4226,14 +4218,6 @@
       "url": "https://slickdeals.net/f/20566884-171-pc-lego-botanicals-cosmos-flowers-building-set-11514-7-82-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20566887",
-      "sent": 1797850446,
-      "seq": "toy-89572dcfb50a915f",
-      "site": "slickdeals",
-      "title": "65-Piece LEGO City Police Motorcycle Chase Building Toy (60455) $5.00 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20566887-65-piece-lego-city-police-motorcycle-chase-building-toy-60455-5-00-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20566893",
       "sent": 1797850570,
       "seq": "toy-bc7b2b661241518c",
@@ -4666,14 +4650,6 @@
       "url": "https://slickdeals.net/f/20567070-hori-piranha-plant-camera-for-nintendo-switch-2-18-89-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20566887",
-      "sent": 1797882661,
-      "seq": "toy-89572dcfb50a915f",
-      "site": "slickdeals",
-      "title": "65-Piece LEGO City Police Motorcycle Chase Building Toy (60455) $5.00 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20566887-65-piece-lego-city-police-motorcycle-chase-building-toy-60455-5-00-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20569467",
       "sent": 1797882661,
       "seq": "toy-efe84ccac2818c14",
@@ -4703,7 +4679,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797882911,
+  "last_expiry_check": 1797884220,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -5015,7 +4991,6 @@
       "2-pack-verbatim-30w-4-port-usb-wall-chargers"
     ],
     "slickdeals": [
-      "20567646",
       "20567643",
       "20567640",
       "20544822",
@@ -5614,7 +5589,8 @@
       "20548917",
       "20569674",
       "20569671",
-      "20551737"
+      "20551737",
+      "20468013"
     ],
     "woot": [
       "forums.woot.com-topic-2752686",
