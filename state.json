@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20514762",
-      "sent": 1797275159,
-      "seq": "toy-87c63d0d539ba67a",
-      "site": "slickdeals",
-      "title": "Hasbro Gaming Guess Who? Bluey Edition Board Game $11.49 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20514762-hasbro-gaming-guess-who-bluey-edition-board-game-11-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20531898",
       "sent": 1797276292,
       "seq": "toy-b3f7117201af5db9",
@@ -2216,14 +2208,6 @@
       "site": "slickdeals",
       "title": "Marvel Spider-man, Avengers, Guardians of the Galaxy, and More! - 3D Look and Find Activity Book! Hardcover $6.49",
       "url": "https://slickdeals.net/f/20550903-marvel-spider-man-avengers-guardians-of-the-galaxy-and-more-3d-look-and-find-activity-book-hardcover-6-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20551101",
-      "sent": 1797551540,
-      "seq": "toy-8d9a0dd6bfd0fd08",
-      "site": "slickdeals",
-      "title": "PRIME: MONGERY Hard Shel Carrying Case for Nintendo Switch 2 (2025) with Soft Interior and 10 Game Card Slots $8.99 AC",
-      "url": "https://slickdeals.net/f/20551101-prime-mongery-hard-shel-carrying-case-for-nintendo-switch-2-2025-with-soft-interior-and-10-game-card-slots-8-99-ac?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20551212",
@@ -4615,7 +4599,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797879240,
+  "last_expiry_check": 1797880453,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4925,8 +4909,6 @@
       "4-pack-hypergear-aircover-silicone-loop-for-airtag-multi-color-36"
     ],
     "slickdeals": [
-      "20567160",
-      "20567157",
       "20567154",
       "20567151",
       "20567148",
@@ -5524,7 +5506,9 @@
       "20569146",
       "20569143",
       "20569137",
-      "20569134"
+      "20569134",
+      "20569164",
+      "20569161"
     ],
     "woot": [
       "forums.woot.com-topic-2752687",
