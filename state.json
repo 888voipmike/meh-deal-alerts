@@ -4613,7 +4613,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "last_expiry_check": 1797892933,
   "meh": {
@@ -4928,7 +4928,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20538174",
       "20568246",
       "20568243",
       "20568240",
@@ -5527,7 +5526,8 @@
       "20542266",
       "20570310",
       "20570307",
-      "20570301"
+      "20570301",
+      "20543202"
     ],
     "woot": [
       "forums.woot.com-topic-2752686",
