@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20523657",
-      "sent": 1797258657,
-      "seq": "toy-f609a677dd80dbfa",
-      "site": "slickdeals",
-      "title": "Super Mario Odyssey (Nintendo Switch) $39.90 + Free S&H",
-      "url": "https://slickdeals.net/f/20523657-super-mario-odyssey-nintendo-switch-39-88?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20529975",
-      "sent": 1797258657,
-      "seq": "toy-c99abdae6444e846",
-      "site": "slickdeals",
-      "title": "Crayola Scribble Scrubbie Pets Dinosaur Waterslide, Dinosaur Toys for Kids | Pet Grooming Toy, Gifts for Boys & Girls, A",
-      "url": "https://slickdeals.net/f/20529975-crayola-scribble-scrubbie-pets-dinosaur-waterslide-dinosaur-toys-for-kids-pet-grooming-toy-gifts-for-boys-girls-ages-3-14-22?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529972",
-      "sent": 1797258657,
-      "seq": "toy-51c3727653a41c7a",
-      "site": "slickdeals",
-      "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge - Ultimate Edition (PC/Steam) $3.29",
-      "url": "https://slickdeals.net/f/20529972-teenage-mutant-ninja-turtles-shredder-s-revenge-ultimate-edition-pc-steam-3-29?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20527344",
-      "sent": 1797259030,
-      "seq": "toy-bea859f980153fc0",
-      "site": "slickdeals",
-      "title": "151 Pieces LEGO Star Wars Clone Shock Trooper Mech (75448) $9.59 + Free S&H w/ Prime or $25+",
-      "url": "https://slickdeals.net/f/20527344-151-pieces-lego-star-wars-clone-shock-trooper-mech-75448-9-59-free-s-h-w-prime-or-25?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20509530",
       "sent": 1797262029,
       "seq": "toy-c730fa2a55c2c9a1",
@@ -4624,7 +4592,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797863078,
+  "last_expiry_check": 1797864379,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4932,8 +4900,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20565645",
-      "20548365",
       "20565660",
       "20565651",
       "20557731",
@@ -5531,7 +5497,9 @@
       "20567679",
       "20567676",
       "20567670",
-      "20567667"
+      "20567667",
+      "20567697",
+      "20567694"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
