@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20525892",
-      "sent": 1797228491,
-      "seq": "toy-98f29fffeed577c7",
-      "site": "slickdeals",
-      "title": "YMMV, LEGO Star Wars Gingerbread AT-AT Walker 40806 $41.49",
-      "url": "https://slickdeals.net/f/20525892-ymmv-lego-star-wars-gingerbread-at-at-walker-40806-41-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20528133",
       "sent": 1797228860,
       "seq": "toy-05afd8adc5a61e24",
@@ -4580,15 +4572,8 @@
       "url": "https://slickdeals.net/f/20562792-lego-wicked-glinda-elphaba-bookends-75691-77-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "forums.woot.com-topic-2758650",
-      "sent": 1797832894,
-      "seq": "toy-e337b9b1df713ef1",
-      "site": "woot",
-      "title": "1:20 Transforming RC Car",
-      "url": "https://forums.woot.com/t/1-20-transforming-rc-car/2758650"
-    },
-    {
       "id": "forums.woot.com-topic-2758645",
+      "offer_url": "https://home.woot.com/offers/3-set-dinosaur-excavation-tool-kit",
       "sent": 1797832894,
       "seq": "toy-c11749a5a95d9c64",
       "site": "woot",
@@ -4597,6 +4582,7 @@
     },
     {
       "id": "forums.woot.com-topic-2758644",
+      "offer_url": "https://home.woot.com/offers/10-set-dinosaur-excavation-tool-kit",
       "sent": 1797832894,
       "seq": "toy-3cd914bca7bea6b3",
       "site": "woot",
@@ -4605,6 +4591,7 @@
     },
     {
       "id": "forums.woot.com-topic-2758640",
+      "offer_url": "https://home.woot.com/offers/remote-control-dinosaur-2",
       "sent": 1797832894,
       "seq": "toy-b471e024d24884e0",
       "site": "woot",
@@ -4613,6 +4600,7 @@
     },
     {
       "id": "forums.woot.com-topic-2758639",
+      "offer_url": "https://home.woot.com/offers/red-2-in-1-dinosaur-cars",
       "sent": 1797832894,
       "seq": "toy-1cdabd57825c150c",
       "site": "woot",
@@ -4621,6 +4609,7 @@
     },
     {
       "id": "forums.woot.com-topic-2758638",
+      "offer_url": "https://home.woot.com/offers/rechargeable-all-terrain-rc-truck",
       "sent": 1797832894,
       "seq": "toy-0f208c3381f967c4",
       "site": "woot",
@@ -4629,6 +4618,7 @@
     },
     {
       "id": "forums.woot.com-topic-2758637",
+      "offer_url": "https://home.woot.com/offers/green-all-terrain-rc-car",
       "sent": 1797832895,
       "seq": "toy-ee05c67fe59942de",
       "site": "woot",
@@ -4637,6 +4627,7 @@
     },
     {
       "id": "forums.woot.com-topic-2758636",
+      "offer_url": "https://home.woot.com/offers/sturdy-all-terrain-rc-truck",
       "sent": 1797832895,
       "seq": "toy-ce8f79f92457580f",
       "site": "woot",
@@ -4645,6 +4636,7 @@
     },
     {
       "id": "forums.woot.com-topic-2758635",
+      "offer_url": "https://home.woot.com/offers/blue-118-transforming-rc-car",
       "sent": 1797832895,
       "seq": "toy-71125c76adacfbb3",
       "site": "woot",
@@ -4653,6 +4645,7 @@
     },
     {
       "id": "forums.woot.com-topic-2758634",
+      "offer_url": "https://home.woot.com/offers/spider-robot-rc-car-with-leds",
       "sent": 1797832895,
       "seq": "toy-8bb3e7faec717ae7",
       "site": "woot",
@@ -4661,6 +4654,7 @@
     },
     {
       "id": "forums.woot.com-topic-2758631",
+      "offer_url": "https://home.woot.com/offers/disney-tsum-tsum-marvel-adventures-mini-figures-2z-4",
       "sent": 1797832895,
       "seq": "toy-43950f7a35102e28",
       "site": "woot",
@@ -4673,7 +4667,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797832170,
+  "last_expiry_check": 1797833392,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4981,11 +4975,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20564109",
-      "20564115",
-      "20564112",
-      "20564130",
-      "20564127",
       "20553618",
       "20532252",
       "20564148",
@@ -5580,7 +5569,12 @@
       "20566152",
       "20566149",
       "20566146",
-      "20566140"
+      "20566140",
+      "20566170",
+      "20566164",
+      "20566161",
+      "20566158",
+      "20566155"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
