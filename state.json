@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529033",
-      "sent": 1797244077,
-      "seq": "toy-75f405d01d54b87e",
-      "site": "slickdeals",
-      "title": "LEGO Build, Paint and Play! \u2013 149-Piece Building Set with Astronaut Minifigure, 40889 $35",
-      "url": "https://slickdeals.net/f/20529033-lego-build-paint-and-play-149-piece-building-set-with-astronaut-minifigure-40889-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529045",
-      "sent": 1797244326,
-      "seq": "toy-3ee723b0ef749eee",
-      "site": "slickdeals",
-      "title": "LEGO Disney & Pixar Wall-E & EVE 43279 $56",
-      "url": "https://slickdeals.net/f/20529045-lego-disney-pixar-wall-e-eve-43279-56?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529054",
-      "sent": 1797244450,
-      "seq": "toy-112899953f7cd268",
-      "site": "slickdeals",
-      "title": "[Walmart] LEGO Art Love Building Set 31214 (791 Pieces, Ages 18+) - $44.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20529054-walmart-lego-art-love-building-set-31214-791-pieces-ages-18-44-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529078",
       "sent": 1797244698,
       "seq": "toy-69ffeb3ebedcfb27",
@@ -2296,14 +2272,6 @@
       "site": "slickdeals",
       "title": "ivoler 4-Pack Tempered Glass Screen Protector Designed for Nintendo Switch 2 2025 with [Alignment Frame] Screen Protecto",
       "url": "https://slickdeals.net/f/20548059-ivoler-4-pack-tempered-glass-screen-protector-designed-for-nintendo-switch-2-2025-with-alignment-frame-screen-protector-for-switch-2-7-9-7-98?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548218",
-      "sent": 1797518127,
-      "seq": "toy-e0527409cdb5b2a6",
-      "site": "slickdeals",
-      "title": "73-Piece Melissa & Doug Blockables Town Play Set Connectable Wooden Building Blocks $13.19 + Free Shipping w/ Prime or o",
-      "url": "https://slickdeals.net/f/20548218-73-piece-melissa-doug-blockables-town-play-set-connectable-wooden-building-blocks-13-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20548512",
@@ -4657,7 +4625,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797848121,
+  "last_expiry_check": 1797849340,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
