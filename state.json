@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20530950",
-      "sent": 1797267410,
-      "seq": "toy-0adc0ee217c21b11",
-      "site": "slickdeals",
-      "title": "52-Piece Melissa & Doug Slice and Toss Salad Wooden & Felt Play Food Set $13.49 + Free Store Pickup at Target or Free Sh",
-      "url": "https://slickdeals.net/f/20530950-52-piece-melissa-doug-slice-and-toss-salad-wooden-felt-play-food-set-13-49-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20498958",
-      "sent": 1797268032,
-      "seq": "toy-d022bf54a0c4c0c1",
-      "site": "slickdeals",
-      "title": "LEGO Editions Vini Jr. 43027 $21",
-      "url": "https://slickdeals.net/f/20498958-lego-editions-vini-jr-43027-21?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20528556",
-      "sent": 1797268157,
-      "seq": "toy-cf514140c7b58c96",
-      "site": "slickdeals",
-      "title": "Virtua Fighter 5 R.E.V.O. World Stage: 30th Anniv. Ed. (Nintendo Switch 2) $20 + Free Shipping w/ Prime or on orders ove",
-      "url": "https://slickdeals.net/f/20528556-virtua-fighter-5-r-e-v-o-world-stage-30th-anniv-ed-nintendo-switch-2-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20503353",
       "sent": 1797268659,
       "seq": "toy-f3feb054b2a15acb",
@@ -4623,7 +4599,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797871845,
+  "last_expiry_check": 1797873051,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4931,9 +4907,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20566533",
-      "20566530",
-      "20566527",
       "20564556",
       "20566566",
       "20557026",
@@ -5530,7 +5503,10 @@
       "20548947",
       "20568468",
       "20568453",
-      "20549367"
+      "20549367",
+      "20566545",
+      "20550483",
+      "20568471"
     ],
     "woot": [
       "forums.woot.com-topic-2752691",
