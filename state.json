@@ -4259,14 +4259,6 @@
       "url": "https://slickdeals.net/f/20564814-5-99-nerf-netflix-one-piece-going-merry-blaster-clip-on-holster-8-nerf-elite-darts-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20564808",
-      "sent": 1797804303,
-      "seq": "toy-619ea5ddca54beaf",
-      "site": "slickdeals",
-      "title": "LEGO - Marvel Miles Morales Mech vs. Spider-Man 2099 - 76337",
-      "url": "https://slickdeals.net/f/20564808-lego-marvel-miles-morales-mech-vs-spider-man-2099-76337?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20565702",
       "sent": 1797824197,
       "seq": "toy-06782ade15d2abe4",
@@ -4570,14 +4562,6 @@
       "site": "slickdeals",
       "title": "$6: LEGO\u00ae Botanicals Purple Flower Arrangement Puzzle (1001 pcs), 30.38 x 22.39 inches, with Poster at Amazon",
       "url": "https://slickdeals.net/f/20566893-6-lego-botanicals-purple-flower-arrangement-puzzle-1001-pcs-30-38-x-22-39-inches-with-poster-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20564808",
-      "sent": 1797852409,
-      "seq": "toy-619ea5ddca54beaf",
-      "site": "slickdeals",
-      "title": "LEGO - Marvel Miles Morales Mech vs. Spider-Man 2099 -  $8.99",
-      "url": "https://slickdeals.net/f/20564808-lego-marvel-miles-morales-mech-vs-spider-man-2099-8-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4585,7 +4569,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797851804,
+  "last_expiry_check": 1797853027,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
