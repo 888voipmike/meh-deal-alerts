@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20528133",
-      "sent": 1797228860,
-      "seq": "toy-05afd8adc5a61e24",
-      "site": "slickdeals",
-      "title": "FINAL FANTASY VII REBIRTH Day One Edition (Nintendo Switch 2) - $24.99",
-      "url": "https://slickdeals.net/f/20528133-final-fantasy-vii-rebirth-day-one-edition-nintendo-switch-2-24-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20528151",
-      "sent": 1797229119,
-      "seq": "toy-32a2172a7b720d7d",
-      "site": "slickdeals",
-      "title": "Sonic the Hedgehog 2 (Blu-ray) $5 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20528151-sonic-the-hedgehog-2-blu-ray-5-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20528199",
-      "sent": 1797229805,
-      "seq": "toy-da37b0b6bc66db27",
-      "site": "slickdeals",
-      "title": "Lies of P (Nintendo Switch 2) - $59.99 @ Best Buy",
-      "url": "https://slickdeals.net/f/20528199-lies-of-p-nintendo-switch-2-59-99-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20528217",
       "sent": 1797230301,
       "seq": "toy-cdb6224872287d4c",
@@ -327,15 +303,6 @@
       "site": "slickdeals",
       "title": "Mega Man Star Force Legacy Collection (Nintendo Switch) $25",
       "url": "https://slickdeals.net/f/20524314-mega-man-star-force-legacy-collection-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "forums.woot.com-topic-2744412",
-      "offer_url": "https://sellout.woot.com/offers/jurassic-world-rebirth-weighted-comfort-plush-t-rex-3",
-      "sent": 1797264065,
-      "seq": "toy-f0e0ec2b4689736d",
-      "site": "woot",
-      "title": "JURASSIC WORLD Rebirth Weighted Comfort Plush T. rex",
-      "url": "https://forums.woot.com/t/jurassic-world-rebirth-weighted-comfort-plush-t-rex/2744412"
     },
     {
       "id": "20530668",
@@ -4668,6 +4635,14 @@
       "site": "slickdeals",
       "title": "Boys' Baseball Hat (Avengers, Spiderman, or Disney Pixar Toy Story) $4 + Free Pickup",
       "url": "https://slickdeals.net/f/20560893-boys-baseball-hat-spiderman-avengers-or-toy-story-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20561982",
+      "sent": 1797834611,
+      "seq": "toy-b6b1701996d709a3",
+      "site": "slickdeals",
+      "title": "Marvel's Spider-Man: Miles Morales (PS5) $19.99 + Free Store Pickup at Target or Free Shipping on $35+",
+      "url": "https://slickdeals.net/f/20561982-marvel-s-spider-man-miles-morales-ps5-19-99-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4675,7 +4650,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797833392,
+  "last_expiry_check": 1797834612,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4983,8 +4958,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20564172",
-      "20564169",
       "20561541",
       "20555988",
       "20560182",
@@ -5582,7 +5555,9 @@
       "20563161",
       "20553582",
       "20566206",
-      "20566218"
+      "20566218",
+      "20561982",
+      "20536335"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
