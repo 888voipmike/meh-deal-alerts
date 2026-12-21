@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529054",
-      "sent": 1797274278,
-      "seq": "toy-112899953f7cd268",
-      "site": "slickdeals",
-      "title": "[Walmart] LEGO Art Love Building Set 31214 (791 Pieces, Ages 18+) - $44.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20529054-walmart-lego-art-love-building-set-31214-791-pieces-ages-18-44-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20514762",
       "sent": 1797275159,
       "seq": "toy-87c63d0d539ba67a",
@@ -4599,7 +4591,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797877991,
+  "last_expiry_check": 1797879240,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4909,12 +4901,6 @@
       "4-pack-hypergear-aircover-silicone-loop-for-airtag-multi-color-36"
     ],
     "slickdeals": [
-      "20567028",
-      "20567022",
-      "20567019",
-      "20567016",
-      "20567013",
-      "20554881",
       "20567037",
       "20532030",
       "20542950",
@@ -5508,7 +5494,13 @@
       "20569017",
       "20569014",
       "20569011",
-      "20569008"
+      "20569008",
+      "20542905",
+      "20569032",
+      "20569029",
+      "20569026",
+      "20569023",
+      "20569020"
     ],
     "woot": [
       "forums.woot.com-topic-2752687",
