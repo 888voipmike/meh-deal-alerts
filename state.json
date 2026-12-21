@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20523318",
-      "sent": 1797284277,
-      "seq": "toy-7091496c786c89a2",
-      "site": "slickdeals",
-      "title": "$29.99: DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition - Nintendo Switch 2 at Amazon",
-      "url": "https://slickdeals.net/f/20523318-29-99-dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20521470",
-      "sent": 1797284402,
-      "seq": "toy-896a305988d36d82",
-      "site": "slickdeals",
-      "title": "Igloo: Minecraft Creeper 8-Can Crossbody Cooler $12",
-      "url": "https://slickdeals.net/f/20521470-igloo-minecraft-creeper-8-can-crossbody-cooler-12?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20525214",
       "sent": 1797285190,
       "seq": "toy-91e077cb34800870",
@@ -4663,7 +4647,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797887962,
+  "last_expiry_check": 1797889250,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4976,8 +4960,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20567964",
-      "20567961",
       "20567955",
       "20567952",
       "20567949",
@@ -5575,7 +5557,9 @@
       "20548860",
       "20570040",
       "20570037",
-      "20570034"
+      "20570034",
+      "20570049",
+      "20570046"
     ],
     "woot": [
       "forums.woot.com-topic-2752686",
