@@ -1,78 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529078",
-      "sent": 1797244698,
-      "seq": "toy-69ffeb3ebedcfb27",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars Brick-Built Star Wars Logo - 75407 $48",
-      "url": "https://slickdeals.net/f/20529078-lego-star-wars-brick-built-star-wars-logo-75407-48?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529084",
-      "sent": 1797244822,
-      "seq": "toy-409e58d39c962102",
-      "site": "slickdeals",
-      "title": "Melissa & Doug 25-Key Kids Learn-to-Play Wooden Upright Piano Toy w/ Color-Coded Songbook $38.39 + Free Shipping",
-      "url": "https://slickdeals.net/f/20529084-melissa-doug-25-key-kids-learn-to-play-wooden-upright-piano-toy-w-color-coded-songbook-38-39-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529129",
-      "sent": 1797245150,
-      "seq": "toy-f7c93e0f35a6abc9",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars New Republic X-Wing Starfighter 75460 $60",
-      "url": "https://slickdeals.net/f/20529129-lego-star-wars-new-republic-x-wing-starfighter-75460-60?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529120",
-      "sent": 1797245151,
-      "seq": "toy-0482b4fb84d2e3f5",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars The Razor Crest Mini-Build 30728 $3.99",
-      "url": "https://slickdeals.net/f/20529120-lego-star-wars-the-razor-crest-mini-build-30728-3-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529114",
-      "sent": 1797245151,
-      "seq": "toy-2a9f63ae2a7b0e9d",
-      "site": "slickdeals",
-      "title": "LEGO Harry Potter Dumbledore's Office with Harry Potter 30724 $3.99",
-      "url": "https://slickdeals.net/f/20529114-lego-harry-potter-dumbledore-s-office-with-harry-potter-30724-3-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529135",
-      "sent": 1797245275,
-      "seq": "toy-be2c664fe0431508",
-      "site": "slickdeals",
-      "title": "Microsoft Rewards Offer: End of Year Hits Digital Movies: Chernobyl: Limited Series, Friends: S1, Gone With the Wind, In",
-      "url": "https://slickdeals.net/f/20529135-microsoft-rewards-offer-end-of-year-hits-digital-movies-chernobyl-limited-series-friends-s1-gone-with-the-wind-inception-batman-begins-redeem-for-1750-ms-points-more?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529147",
-      "sent": 1797245399,
-      "seq": "toy-7e0f97e4ce87252b",
-      "site": "slickdeals",
-      "title": "LEGO Classic White Baseplate 11026 Building Kit $4.99",
-      "url": "https://slickdeals.net/f/20529147-lego-classic-white-baseplate-11026-building-kit-4-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529144",
-      "sent": 1797245399,
-      "seq": "toy-6a5dc4538ea6e8da",
-      "site": "slickdeals",
-      "title": "LEGO Minecraft Alex's Campfire Conflict 30732, LEGO Creator Orange Cat 30714 $3.99, Creator Christmas Chimney 30692 $4",
-      "url": "https://slickdeals.net/f/20529144-lego-minecraft-alex-s-campfire-conflict-30732-lego-creator-orange-cat-30714-3-99-creator-christmas-chimney-30692-4?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529150",
-      "sent": 1797245524,
-      "seq": "toy-0b1efabfef70eb24",
-      "site": "slickdeals",
-      "title": "LEGO DUPLO Green Building Plate Construction Toy 10460 $8.99",
-      "url": "https://slickdeals.net/f/20529150-lego-duplo-green-building-plate-construction-toy-10460-8-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529165",
       "sent": 1797245772,
       "seq": "toy-21b9a3381d39f8ed",
@@ -4658,6 +4586,14 @@
       "site": "slickdeals",
       "title": "65-Piece LEGO City Police Motorcycle Chase Building Toy (60455) $5.00 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20566887-65-piece-lego-city-police-motorcycle-chase-building-toy-60455-5-00-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20566893",
+      "sent": 1797850570,
+      "seq": "toy-bc7b2b661241518c",
+      "site": "slickdeals",
+      "title": "$6: LEGO\u00ae Botanicals Purple Flower Arrangement Puzzle (1001 pcs), 30.38 x 22.39 inches, with Poster at Amazon",
+      "url": "https://slickdeals.net/f/20566893-6-lego-botanicals-purple-flower-arrangement-puzzle-1001-pcs-30-38-x-22-39-inches-with-poster-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4665,7 +4601,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797849340,
+  "last_expiry_check": 1797850571,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4973,7 +4909,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20564856",
       "20554365",
       "20561451",
       "20562675",
@@ -5572,7 +5507,8 @@
       "20566881",
       "20564841",
       "20566890",
-      "20566887"
+      "20566887",
+      "20566893"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
