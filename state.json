@@ -4562,6 +4562,14 @@
       "site": "slickdeals",
       "title": "Costco - Star Wars AT-AT R/C + 2-inch Mini Figures $14.97 in store only YMMV",
       "url": "https://slickdeals.net/f/20565888-costco-star-wars-at-at-r-c-2-inch-mini-figures-14-97-in-store-only-ymmv?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20550891",
+      "sent": 1797829730,
+      "seq": "toy-fa60ce1e1903cef9",
+      "site": "slickdeals",
+      "title": "Teenage Mutant Ninja Turtles: The Last Ronin II--Re-Evolution Hardcover 12.51 $12.51",
+      "url": "https://slickdeals.net/f/20550891-teenage-mutant-ninja-turtles-the-last-ronin-ii-re-evolution-hardcover-12-51-12-51?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4569,7 +4577,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797828495,
+  "last_expiry_check": 1797829730,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4877,8 +4885,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20553015",
-      "20544309",
       "20563908",
       "20563902",
       "20563896",
@@ -5476,7 +5482,9 @@
       "20565915",
       "20565912",
       "20553825",
-      "20565918"
+      "20565918",
+      "20550891",
+      "20565930"
     ],
     "woot": [
       "forums.woot.com-topic-2752422",
