@@ -3163,14 +3163,6 @@
       "url": "https://slickdeals.net/f/20558247-bj-s-club-members-splatoon-raiders-nintendo-switch-2-40-free-pickup-on-50?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20558262",
-      "sent": 1797651635,
-      "seq": "toy-ba147c4de51f9b87",
-      "site": "slickdeals",
-      "title": "$5.99  Nintendo eShop WRC Collection feat. WRC 8, 9 & 10 (Nintendo Switch Digital Download",
-      "url": "https://slickdeals.net/f/20558262-5-99-nintendo-eshop-wrc-collection-feat-wrc-8-9-10-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20554680",
       "sent": 1797652008,
       "seq": "toy-760a0b425cef3cf7",
@@ -4213,15 +4205,6 @@
       "url": "https://forums.woot.com/t/10-set-dinosaur-excavation-tool-kit/2758644"
     },
     {
-      "id": "forums.woot.com-topic-2758640",
-      "offer_url": "https://home.woot.com/offers/remote-control-dinosaur-2",
-      "sent": 1797832894,
-      "seq": "toy-b471e024d24884e0",
-      "site": "woot",
-      "title": "Remote Control Dinosaur",
-      "url": "https://forums.woot.com/t/remote-control-dinosaur/2758640"
-    },
-    {
       "id": "forums.woot.com-topic-2758639",
       "offer_url": "https://home.woot.com/offers/red-2-in-1-dinosaur-cars",
       "sent": 1797832894,
@@ -4640,7 +4623,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797869337,
+  "last_expiry_check": 1797870635,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4948,11 +4931,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20564184",
-      "20566389",
-      "20566386",
-      "20566380",
-      "20566374",
       "20566371",
       "20566410",
       "20566407",
@@ -5547,7 +5525,12 @@
       "20561466",
       "20568276",
       "20568273",
-      "20568270"
+      "20568270",
+      "20552976",
+      "20553492",
+      "20568291",
+      "20568285",
+      "20568282"
     ],
     "woot": [
       "forums.woot.com-topic-2752691",
