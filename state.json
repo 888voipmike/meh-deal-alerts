@@ -4586,6 +4586,14 @@
       "site": "slickdeals",
       "title": "$17.99 Star Wars Outlaws Deluxe Edition for PS5 (Gold Edition is $21.99)",
       "url": "https://slickdeals.net/f/20567490-17-99-star-wars-outlaws-deluxe-edition-for-ps5-gold-edition-is-21-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20567523",
+      "sent": 1797862827,
+      "seq": "toy-7e45779942f7c55d",
+      "site": "slickdeals",
+      "title": "$14.97 Ubisoft Star Wars Outlaws - PlayStation 5 Game",
+      "url": "https://slickdeals.net/f/20567523-14-97-ubisoft-star-wars-outlaws-playstation-5-game?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4901,8 +4909,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20565480",
-      "20565477",
       "20565471",
       "20565483",
       "20550726",
@@ -5500,7 +5506,9 @@
       "20567517",
       "20567514",
       "20567511",
-      "20567508"
+      "20567508",
+      "20567526",
+      "20567523"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
