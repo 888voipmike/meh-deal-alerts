@@ -4624,6 +4624,14 @@
       "site": "slickdeals",
       "title": "eShop: Yakuza 0 Director's Cut (Nintendo Switch 2 Digital Download) $19.99",
       "url": "https://slickdeals.net/f/20569170-eshop-yakuza-0-director-s-cut-nintendo-switch-2-digital-download-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20569248",
+      "sent": 1797881178,
+      "seq": "toy-d59a83d842d0ebd5",
+      "site": "slickdeals",
+      "title": "eShop: Loop Hero (Nintendo Switch Digital Download) $2.49",
+      "url": "https://slickdeals.net/f/20569248-eshop-loop-hero-nintendo-switch-digital-download-2-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4941,8 +4949,6 @@
       "4-pack-hypergear-aircover-silicone-loop-for-airtag-multi-color-36"
     ],
     "slickdeals": [
-      "20567202",
-      "20559189",
       "20559174",
       "20567211",
       "20567208",
@@ -5540,7 +5546,9 @@
       "20569191",
       "20569188",
       "20569170",
-      "20569167"
+      "20569167",
+      "20569251",
+      "20569248"
     ],
     "woot": [
       "forums.woot.com-topic-2752687",
