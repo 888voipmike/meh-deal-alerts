@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529078",
-      "sent": 1797282198,
-      "seq": "toy-69ffeb3ebedcfb27",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars Brick-Built Star Wars Logo - 75407 $48",
-      "url": "https://slickdeals.net/f/20529078-lego-star-wars-brick-built-star-wars-logo-75407-48?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20532483",
-      "sent": 1797283097,
-      "seq": "toy-85b0a7468c903315",
-      "site": "slickdeals",
-      "title": "16-Piece Melissa & Doug Love Your Look: Pretend Makeup Play Set $13.19 + Free Store Pickup at Target or Free Shipping on",
-      "url": "https://slickdeals.net/f/20532483-16-piece-melissa-doug-love-your-look-pretend-makeup-play-set-13-19-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20523318",
       "sent": 1797284277,
       "seq": "toy-7091496c786c89a2",
@@ -4677,9 +4661,9 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
-  "last_expiry_check": 1797886720,
+  "last_expiry_check": 1797887962,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4992,7 +4976,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20567901",
       "20567898",
       "20476695",
       "20567910",
@@ -5591,7 +5574,8 @@
       "20569941",
       "20569938",
       "20569935",
-      "20569959"
+      "20569959",
+      "20569962"
     ],
     "woot": [
       "forums.woot.com-topic-2752686",
