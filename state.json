@@ -4624,7 +4624,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797864379,
+  "last_expiry_check": 1797865604,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4932,11 +4932,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20565813",
-      "20558685",
-      "20565819",
-      "20558247",
-      "20554746",
       "20565825",
       "20563794",
       "20565831",
@@ -5531,7 +5526,12 @@
       "20567793",
       "20567805",
       "20567802",
-      "20567799"
+      "20567799",
+      "20542923",
+      "20567820",
+      "20567817",
+      "20567814",
+      "20567808"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
