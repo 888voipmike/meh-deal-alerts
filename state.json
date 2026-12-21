@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529294",
-      "sent": 1797248317,
-      "seq": "toy-f615d864d4c590be",
-      "site": "slickdeals",
-      "title": "LEGO Shrek: Shrek, Donkey & Puss in Boots - 72423 $104",
-      "url": "https://slickdeals.net/f/20529294-lego-shrek-shrek-donkey-puss-in-boots-72423-104?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529309",
-      "sent": 1797248922,
-      "seq": "toy-75f980a918f9ca7c",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars: Revenge of the Sith ARC-170 Starfighter 75402 $56",
-      "url": "https://slickdeals.net/f/20529309-lego-star-wars-revenge-of-the-sith-arc-170-starfighter-75402-56?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529519",
       "sent": 1797253759,
       "seq": "toy-e2e14afec07fd001",
@@ -4569,7 +4553,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797853027,
+  "last_expiry_check": 1797854250,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4877,7 +4861,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20563680",
       "20564988",
       "20564985",
       "20564982",
@@ -5476,7 +5459,8 @@
       "20566998",
       "20566995",
       "20538834",
-      "20567001"
+      "20567001",
+      "20567007"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
