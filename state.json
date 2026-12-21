@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20528700",
-      "sent": 1797238488,
-      "seq": "toy-f2deb3c65c308d54",
-      "site": "slickdeals",
-      "title": "DreamWorks Gabby's Dollhouse: Ready to Party (Nintendo Switch) $17.97 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20528700-dreamworks-gabby-s-dollhouse-ready-to-party-nintendo-switch-17-97-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20528736",
-      "sent": 1797238918,
-      "seq": "toy-b36fb154babc63db",
-      "site": "slickdeals",
-      "title": "390-Pc LEGO Speed Champions Dodge Challenger SRT Hellcat Sports Car Building Set (77237) $21.55 + Free Shipping w/ Prime",
-      "url": "https://slickdeals.net/f/20528736-390-pc-lego-speed-champions-dodge-challenger-srt-hellcat-sports-car-building-set-77237-21-55-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20528787",
-      "sent": 1797239662,
-      "seq": "toy-05207bf77d06f361",
-      "site": "slickdeals",
-      "title": "Bluey's Quest for The Gold Pen (Nintendo Switch) $19.93 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20528787-bluey-s-quest-for-the-gold-pen-nintendo-switch-19-93-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20520987",
       "sent": 1797240248,
       "seq": "toy-37746c0020171603",
@@ -4626,6 +4602,14 @@
       "site": "slickdeals",
       "title": "1000-Count LEGO Ideas Vending Machine Jigsaw Puzzle $5.50, Italian Riviera $6  + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20566647-1000-count-lego-ideas-vending-machine-jigsaw-puzzle-5-50-italian-riviera-6-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20566659",
+      "sent": 1797844471,
+      "seq": "toy-0c77b2ada4cbcd62",
+      "site": "slickdeals",
+      "title": "LEGO - Art LOVE, 791 Pcs, 31214 $40",
+      "url": "https://slickdeals.net/f/20566659-lego-art-love-791-pcs-31214-40?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4633,7 +4617,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797843228,
+  "last_expiry_check": 1797844472,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4941,9 +4925,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20559996",
-      "20564640",
-      "20564649",
       "20555847",
       "20564658",
       "20517855",
@@ -5540,7 +5521,10 @@
       "20566641",
       "20566653",
       "20566650",
-      "20566647"
+      "20566647",
+      "20566665",
+      "20566662",
+      "20566659"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
