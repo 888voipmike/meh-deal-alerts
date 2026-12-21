@@ -4578,6 +4578,14 @@
       "site": "slickdeals",
       "title": "$24 Star Wars Power Crystal Lightsaber Toy w/ Lights & Sounds (10 Kyber Crystals)",
       "url": "https://slickdeals.net/f/20567304-24-star-wars-power-crystal-lightsaber-toy-w-lights-sounds-10-kyber-crystals?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562672",
+      "sent": 1797861263,
+      "seq": "toy-1a9905209ae30e95",
+      "site": "slickdeals",
+      "title": "LEGO Star Wars The Razor Crest Mini-Build 30728 $3.49",
+      "url": "https://slickdeals.net/f/20562672-lego-star-wars-the-razor-crest-mini-build-30728-3-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4893,9 +4901,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20561619",
-      "20553369",
-      "20565369",
       "20565381",
       "20542770",
       "20565411",
@@ -5492,7 +5497,10 @@
       "20567382",
       "20567379",
       "20567376",
-      "20567367"
+      "20567367",
+      "20562672",
+      "20554599",
+      "20567406"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
