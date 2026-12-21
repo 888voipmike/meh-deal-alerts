@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529519",
-      "sent": 1797253759,
-      "seq": "toy-e2e14afec07fd001",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Deluxe Sparkle & Shine 11-Piece Cleaning Play Set $23.69",
-      "url": "https://slickdeals.net/f/20529519-melissa-doug-deluxe-sparkle-shine-11-piece-cleaning-play-set-23-69?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529531",
-      "sent": 1797254130,
-      "seq": "toy-db22a6e33216b9cd",
-      "site": "slickdeals",
-      "title": "Get Trend Sonic the Hedgehog Kids' Beanie and Gloves Set (Red Knuckles, Ages 4-12) $9.49",
-      "url": "https://slickdeals.net/f/20529531-get-trend-sonic-the-hedgehog-kids-beanie-and-gloves-set-red-knuckles-ages-4-12-9-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529678",
       "sent": 1797255480,
       "seq": "toy-abf648888ec171a2",
@@ -4594,6 +4578,14 @@
       "site": "slickdeals",
       "title": "$6.99, FS Prime,  Amazon Essentials Men's vests, Marvel, Happy Mickey, or Star Wars, lim sizes, Woot",
       "url": "https://slickdeals.net/f/20567208-6-99-fs-prime-amazon-essentials-men-s-vests-marvel-happy-mickey-or-star-wars-lim-sizes-woot?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20567304",
+      "sent": 1797859252,
+      "seq": "toy-9ba43ab1a287d0fa",
+      "site": "slickdeals",
+      "title": "$24 Star Wars Power Crystal Lightsaber Toy w/ Lights & Sounds (10 Kyber Crystals)",
+      "url": "https://slickdeals.net/f/20567304-24-star-wars-power-crystal-lightsaber-toy-w-lights-sounds-10-kyber-crystals?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4601,7 +4593,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797858015,
+  "last_expiry_check": 1797859253,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4909,11 +4901,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20562765",
-      "20565255",
-      "20558523",
-      "20554233",
-      "20555688",
       "20528685",
       "20565279",
       "20559114",
@@ -5508,7 +5495,12 @@
       "20567283",
       "20564031",
       "20567298",
-      "20558256"
+      "20558256",
+      "20559186",
+      "20556132",
+      "20567310",
+      "20567307",
+      "20567304"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
