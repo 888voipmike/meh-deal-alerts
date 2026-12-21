@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20509530",
-      "sent": 1797262029,
-      "seq": "toy-c730fa2a55c2c9a1",
-      "site": "slickdeals",
-      "title": "23.6\" x 38.2\" Toddler Kid's Inflatable Chair (Bluey, Spidey, Disney Princess, Mikey Mouse, Minnie Mouse) $6.88 + Free S&",
-      "url": "https://slickdeals.net/f/20509530-23-6-x-38-2-toddler-kid-s-inflatable-chair-bluey-spidey-disney-princess-mikey-mouse-minnie-mouse-6-88-free-s-h-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20524314",
-      "sent": 1797262419,
-      "seq": "toy-59f7ace342dd0495",
-      "site": "slickdeals",
-      "title": "Mega Man Star Force Legacy Collection (Nintendo Switch) $25",
-      "url": "https://slickdeals.net/f/20524314-mega-man-star-force-legacy-collection-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20530668",
       "sent": 1797264314,
       "seq": "toy-846d138a6dad76e0",
@@ -4640,7 +4624,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797866804,
+  "last_expiry_check": 1797868032,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4948,10 +4932,6 @@
       "laegendary-digger-1-14-scale-remote-control-excavator-odd"
     ],
     "slickdeals": [
-      "20566089",
-      "20566137",
-      "20566134",
-      "20566131",
       "20566128",
       "20566122",
       "20566119",
@@ -5547,7 +5527,11 @@
       "20563002",
       "20568030",
       "20568027",
-      "20568024"
+      "20568024",
+      "20568054",
+      "20568051",
+      "20568036",
+      "20568033"
     ],
     "woot": [
       "forums.woot.com-topic-2752692",
