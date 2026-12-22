@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20537355",
-      "sent": 1797356630,
-      "seq": "toy-5131a687f584d071",
-      "site": "slickdeals",
-      "title": "Star Wars Men's The Mandalorian Mando Landscape Button-Up Shirt (Small-2XL) $5.30 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20537355-star-wars-men-s-the-mandalorian-mando-landscape-button-up-shirt-small-2xl-5-30-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20537685",
       "sent": 1797360097,
       "seq": "toy-f8c839a922882a58",
@@ -4210,14 +4202,6 @@
       "url": "https://slickdeals.net/f/20567643-tamagotchi-nano-x-star-wars-grogu-blue-15-46-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20572827",
-      "sent": 1797938587,
-      "seq": "toy-7a112e6381a5a5b0",
-      "site": "slickdeals",
-      "title": "Metroid Prime 4: Beyond (Nintendo Switch) $30 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20572827-metroid-prime-4-beyond-nintendo-switch-30-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20572875",
       "sent": 1797940403,
       "seq": "toy-d404b48991bcfbee",
@@ -4449,7 +4433,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797960715,
+  "last_expiry_check": 1797961977,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4767,10 +4751,6 @@
       "100-pack-strawberry-splash-gushers-0-8oz-packs"
     ],
     "slickdeals": [
-      "20572467",
-      "20572494",
-      "20572491",
-      "20572488",
       "20572485",
       "20572482",
       "20572506",
@@ -5366,7 +5346,11 @@
       "20574489",
       "20570271",
       "20574501",
-      "20574498"
+      "20574498",
+      "20558289",
+      "20557050",
+      "20574519",
+      "20574516"
     ],
     "woot": [
       "forums.woot.com-topic-2755151",
