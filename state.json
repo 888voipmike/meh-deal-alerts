@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20531985",
-      "sent": 1797347904,
-      "seq": "toy-5a51adac03cdc39d",
-      "site": "slickdeals",
-      "title": "190-Pc LEGO Friends Pizza Truck Building Set (42694) $10.49 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20531985-190-pc-lego-friends-pizza-truck-building-set-42694-10-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20530950",
-      "sent": 1797348277,
-      "seq": "toy-0adc0ee217c21b11",
-      "site": "slickdeals",
-      "title": "52-Piece Melissa & Doug Slice and Toss Salad Wooden & Felt Play Food Set $13.49 + Free Store Pickup at Target or Free Sh",
-      "url": "https://slickdeals.net/f/20530950-52-piece-melissa-doug-slice-and-toss-salad-wooden-felt-play-food-set-13-49-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20530899",
       "sent": 1797348411,
       "seq": "toy-38c760cb18485896",
@@ -4431,7 +4415,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797951947,
+  "last_expiry_check": 1797953202,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4747,10 +4731,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20559720",
-      "20571657",
-      "20571663",
-      "20542776",
       "20545221",
       "20571666",
       "20571678",
@@ -5346,7 +5326,11 @@
       "20555700",
       "20573739",
       "20573736",
-      "20573733"
+      "20573733",
+      "20551428",
+      "20541450",
+      "20573748",
+      "20573742"
     ],
     "woot": [
       "forums.woot.com-topic-2753545",
