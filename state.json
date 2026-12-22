@@ -4346,14 +4346,6 @@
       "url": "https://slickdeals.net/f/20571891-hallmark-pok-mon-sprigatito-christmas-ornament-5-6?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20572065",
-      "sent": 1797921715,
-      "seq": "toy-97cf45ac6b7f5d86",
-      "site": "slickdeals",
-      "title": "LEGO - Editions FIFA World Cup Official Trophy 43020 $100",
-      "url": "https://slickdeals.net/f/20572065-lego-editions-fifa-world-cup-official-trophy-43020-100?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20572296",
       "sent": 1797930467,
       "seq": "toy-3915eca8a8b9886e",
@@ -4399,7 +4391,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797931812,
+  "last_expiry_check": 1797933029,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4715,9 +4707,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20550201",
-      "20558595",
-      "20570421",
       "20561067",
       "20570469",
       "20570466",
@@ -5314,7 +5303,10 @@
       "20572497",
       "20572524",
       "20572518",
-      "20572512"
+      "20572512",
+      "20572536",
+      "20572530",
+      "20572527"
     ],
     "woot": [
       "forums.woot.com-topic-2753375",
