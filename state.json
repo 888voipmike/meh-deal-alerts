@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20534322",
-      "sent": 1797309708,
-      "seq": "toy-d30dc9f1bf2d1172",
-      "site": "slickdeals",
-      "title": "$4.99: Batman: Arkham Collection @ Loaded",
-      "url": "https://slickdeals.net/f/20534322-4-99-batman-arkham-collection-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20534346",
       "sent": 1797310570,
       "seq": "toy-b8fb6fc0d21a28e4",
@@ -4503,7 +4495,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797914046,
+  "last_expiry_check": 1797915347,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
