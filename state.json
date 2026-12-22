@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20536134",
-      "sent": 1797345210,
-      "seq": "toy-88f947900214d0df",
-      "site": "slickdeals",
-      "title": "Yakuza 0 Director's Cut (Nintendo Switch 2) $21.16 + Free S/H @ eBay $26.68",
-      "url": "https://slickdeals.net/f/20536134-yakuza-0-director-s-cut-nintendo-switch-2-21-16-free-s-h-ebay-26-68?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20536191",
-      "sent": 1797345832,
-      "seq": "toy-7d103f1b377878cf",
-      "site": "slickdeals",
-      "title": "Dinosaur Rescue Truck Toy with 10 Sounds for Kids w/ Promo Code $17.99 w/ Prime",
-      "url": "https://slickdeals.net/f/20536191-dinosaur-rescue-truck-toy-with-10-sounds-for-kids-w-promo-code-17-99-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20536188",
-      "sent": 1797345832,
-      "seq": "toy-838daa9148abb234",
-      "site": "slickdeals",
-      "title": "Dinosaur Park Gate Velociraptor Toy for Kids w/ Promo Code $19.18 w/ Prime",
-      "url": "https://slickdeals.net/f/20536188-dinosaur-park-gate-velociraptor-toy-for-kids-w-promo-code-19-18-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20536209",
       "sent": 1797345956,
       "seq": "toy-45e67ab58d83bb07",
@@ -4440,6 +4416,14 @@
       "site": "slickdeals",
       "title": "Nintendo Switch 32GB Monster Hunter Rise Deluxe Edition Console Bundle $319.40 + Free Shipping",
       "url": "https://slickdeals.net/f/20573538-nintendo-switch-32gb-monster-hunter-rise-deluxe-edition-console-bundle-319-40-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20573568",
+      "sent": 1797950672,
+      "seq": "toy-f80378b18127eced",
+      "site": "slickdeals",
+      "title": "STAR WARS The Black Series Clone Commander Cody, Revenge of the Sith Premium Electronic Roleplay Helmet",
+      "url": "https://slickdeals.net/f/20573568-star-wars-the-black-series-clone-commander-cody-revenge-of-the-sith-premium-electronic-roleplay-helmet?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4447,7 +4431,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797949423,
+  "last_expiry_check": 1797950672,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4763,10 +4747,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20571453",
-      "20571444",
-      "20571441",
-      "20571438",
       "20571435",
       "20571432",
       "20571423",
@@ -5362,7 +5342,11 @@
       "20573553",
       "20566356",
       "20550180",
-      "20573565"
+      "20573565",
+      "20569353",
+      "20573574",
+      "20573571",
+      "20573568"
     ],
     "woot": [
       "forums.woot.com-topic-2753547",
