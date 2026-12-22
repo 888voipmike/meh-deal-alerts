@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20504628",
-      "sent": 1797352507,
-      "seq": "toy-68c30ffdf8a9e6bd",
-      "site": "slickdeals",
-      "title": "GuliKit 4K TV Dock Station for Nintendo Switch 2 / Switch / Switch OLED (NS35) $21.89 + Free Shipping w/ Prime or on $35",
-      "url": "https://slickdeals.net/f/20504628-gulikit-4k-tv-dock-station-for-nintendo-switch-2-switch-switch-oled-ns35-21-89-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20537166",
       "sent": 1797354914,
       "seq": "toy-48dee8e0c74b8208",
@@ -4415,7 +4407,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797956964,
+  "last_expiry_check": 1797958224,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4732,10 +4724,6 @@
       "duracell-portable-charging-hub-kuc"
     ],
     "slickdeals": [
-      "20572134",
-      "20572149",
-      "20572143",
-      "20572140",
       "20572137",
       "20572161",
       "20569134",
@@ -5331,10 +5319,13 @@
       "20555382",
       "20574207",
       "20574204",
-      "20574201"
+      "20574201",
+      "20542143",
+      "20574216",
+      "20574213",
+      "20574210"
     ],
     "woot": [
-      "forums.woot.com-topic-2753542",
       "forums.woot.com-topic-2753541",
       "forums.woot.com-topic-2753540",
       "forums.woot.com-topic-2753539",
@@ -5933,7 +5924,8 @@
       "forums.woot.com-topic-2759535",
       "forums.woot.com-topic-2759536",
       "forums.woot.com-topic-2759539",
-      "forums.woot.com-topic-2759540"
+      "forums.woot.com-topic-2759540",
+      "forums.woot.com-topic-2759541"
     ]
   }
 }
