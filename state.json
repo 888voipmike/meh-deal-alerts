@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524431",
-      "sent": 1797336788,
-      "seq": "toy-01449d1e06ad171f",
-      "site": "slickdeals",
-      "title": "1710 Pcs LEGO Ideas Tuxedo Cat Building Set (21349) $79.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20524431-1710-pcs-lego-ideas-tuxedo-cat-building-set-21349-79-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20535429",
       "sent": 1797337572,
       "seq": "toy-02b13be3f023b033",
@@ -4424,6 +4416,14 @@
       "site": "slickdeals",
       "title": "Final Fantasy VII Remake Intergrade (Nintendo Switch 2, Game-Key Card) $20 + Free Shipping w/ Prime or on orders over $3",
       "url": "https://slickdeals.net/f/20572887-final-fantasy-vii-remake-intergrade-nintendo-switch-2-game-key-card-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20572935",
+      "sent": 1797941865,
+      "seq": "toy-7e08d84e05d13f31",
+      "site": "slickdeals",
+      "title": "Girls Ski Gloves Hello Kitty, Super Mario, Snoopy $5.99",
+      "url": "https://slickdeals.net/f/20572935-girls-ski-gloves-hello-kitty-super-mario-snoopy-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4431,7 +4431,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797940653,
+  "last_expiry_check": 1797941866,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4747,7 +4747,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20570892",
       "20570889",
       "20570907",
       "20570895",
@@ -5346,7 +5345,8 @@
       "20572923",
       "20572929",
       "20547708",
-      "20572932"
+      "20572932",
+      "20572935"
     ],
     "woot": [
       "forums.woot.com-topic-2753552",
