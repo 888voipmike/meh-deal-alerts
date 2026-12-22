@@ -4464,6 +4464,14 @@
       "site": "slickdeals",
       "title": "1705 Pcs LEGO ONE PIECE Garp's Marine Battleship Building Toy $143.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20569233-1705-pcs-lego-one-piece-garp-s-marine-battleship-building-toy-143-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20571513",
+      "sent": 1797909727,
+      "seq": "toy-961f85c98bcae3fe",
+      "site": "slickdeals",
+      "title": "SnowRunner - (Nintendo Switch 2) $15.99 + Free S&H w/ Prime or $35+",
+      "url": "https://slickdeals.net/f/20571513-snowrunner-nintendo-switch-2-15-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4785,8 +4793,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20569494",
-      "20569470",
       "20569467",
       "20569461",
       "20566575",
@@ -5384,7 +5390,9 @@
       "20571504",
       "20571501",
       "20571498",
-      "20571477"
+      "20571477",
+      "20571513",
+      "20571507"
     ],
     "woot": [
       "forums.woot.com-topic-2753238",
