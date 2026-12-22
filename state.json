@@ -4441,7 +4441,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797965751,
+  "last_expiry_check": 1797966964,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4760,11 +4760,6 @@
       "vornado-qube50-true-hepa-3-stage-air-purifier-awa"
     ],
     "slickdeals": [
-      "20572752",
-      "20572791",
-      "20572788",
-      "20572785",
-      "20569197",
       "20568957",
       "20536554",
       "20572800",
@@ -5359,12 +5354,14 @@
       "20574864",
       "20574888",
       "20574885",
-      "20574879"
+      "20574879",
+      "20566680",
+      "20574915",
+      "20574909",
+      "20574906",
+      "20574903"
     ],
     "woot": [
-      "forums.woot.com-topic-2755422",
-      "forums.woot.com-topic-2755421",
-      "forums.woot.com-topic-2755420",
       "forums.woot.com-topic-2755419",
       "forums.woot.com-topic-2755418",
       "forums.woot.com-topic-2755417",
@@ -5961,7 +5958,10 @@
       "forums.woot.com-topic-2760526",
       "forums.woot.com-topic-2760525",
       "forums.woot.com-topic-2760529",
-      "forums.woot.com-topic-2760528"
+      "forums.woot.com-topic-2760528",
+      "forums.woot.com-topic-2760533",
+      "forums.woot.com-topic-2760532",
+      "forums.woot.com-topic-2760531"
     ]
   }
 }
