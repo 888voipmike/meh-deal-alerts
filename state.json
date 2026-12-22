@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20533161",
-      "sent": 1797292952,
-      "seq": "toy-791d47a759eac5c1",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Hi-Rise Wooden Dollhouse w/ 3 Dolls & 15 Pcs Furniture $59.99",
-      "url": "https://slickdeals.net/f/20533161-melissa-doug-hi-rise-wooden-dollhouse-w-3-dolls-15-pcs-furniture-59-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20533179",
       "sent": 1797293450,
       "seq": "toy-1f18bc8b87fb6551",
@@ -3003,14 +2995,6 @@
       "url": "https://slickdeals.net/f/20559939-25-woot-digital-code-minecraft-java-and-bedrock-edition-windows?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20560038",
-      "sent": 1797696044,
-      "seq": "toy-382dc7327399e1a7",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Pirate Role Play Costume Set (Toddler) $12.59",
-      "url": "https://slickdeals.net/f/20560038-melissa-doug-pirate-role-play-costume-set-toddler-12-59?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20560128",
       "sent": 1797697227,
       "seq": "toy-3a621e06ad81cfa2",
@@ -3217,14 +3201,6 @@
       "site": "slickdeals",
       "title": "Marsupilami 2: Salsa Palombia - Nintendo Switch $29.99 + Free S&H w/ Prime or $35+",
       "url": "https://slickdeals.net/f/20562327-marsupilami-2-salsa-palombia-nintendo-switch-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562369",
-      "sent": 1797746511,
-      "seq": "toy-293eec615e34ae1c",
-      "site": "slickdeals",
-      "title": "Save up to 50% on select LEGO building sets and figures",
-      "url": "https://slickdeals.net/f/20562369-save-up-to-50-on-select-lego-building-sets-and-figures?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20562387",
@@ -4583,7 +4559,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797896632,
+  "last_expiry_check": 1797897854,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4896,7 +4872,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20561628",
       "20568519",
       "20568513",
       "20568510",
@@ -5495,7 +5470,8 @@
       "20570601",
       "20556720",
       "20570616",
-      "20570613"
+      "20570613",
+      "20567232"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
