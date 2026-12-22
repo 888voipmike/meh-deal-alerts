@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20534766",
-      "sent": 1797319744,
-      "seq": "toy-5be029c34f9891d0",
-      "site": "slickdeals",
-      "title": "NBA 2K27 (Nintendo Switch 2) $30 + Free Shipping w/ Circle Card or on $35+",
-      "url": "https://slickdeals.net/f/20534766-nba-2k27-nintendo-switch-2-30-free-shipping-w-circle-card-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20534784",
-      "sent": 1797320237,
-      "seq": "toy-8c8e5429515bb270",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Laundry Basket Play Set with Wooden Iron, Ironing Board, and Accessories (14 Pcs) Pretend Play Laundry Se",
-      "url": "https://slickdeals.net/f/20534784-melissa-doug-laundry-basket-play-set-with-wooden-iron-ironing-board-and-accessories-14-pcs-pretend-play-laundry-set-for-kids-with-iron-13-43?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20534787",
-      "sent": 1797320361,
-      "seq": "toy-f06e313f128ceca6",
-      "site": "slickdeals",
-      "title": "The Rogue Prince of Persia Immortal Edition (Nintendo Switch) $24.98 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20534787-the-rogue-prince-of-persia-immortal-edition-nintendo-switch-24-98-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20534793",
-      "sent": 1797320608,
-      "seq": "toy-24c24ae18885e96c",
-      "site": "slickdeals",
-      "title": "Yakuza 0: Director\u2019s Cut (Nintendo Switch 2 Game-Key Card) $24.88 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20534793-yakuza-0-director-s-cut-nintendo-switch-2-game-key-card-24-88-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20534799",
       "sent": 1797321118,
       "seq": "toy-d4767f5ea6d23cef",
@@ -4447,7 +4415,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797924439,
+  "last_expiry_check": 1797925678,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4763,8 +4731,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20553729",
-      "20541165",
       "20570097",
       "20570094",
       "20570091",
@@ -5362,7 +5328,9 @@
       "20572143",
       "20572140",
       "20572137",
-      "20572161"
+      "20572161",
+      "20569134",
+      "20566275"
     ],
     "woot": [
       "forums.woot.com-topic-2753385",
