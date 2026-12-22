@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20533410",
-      "sent": 1797338856,
-      "seq": "toy-68b850bbf6dd35a2",
-      "site": "slickdeals",
-      "title": "1313-Pc. LEGO Technic Porsche 911 GT3 R Rexy AO Racing Car Building Set $120 + Free S/H",
-      "url": "https://slickdeals.net/f/20533410-lego-technic-porsche-911-gt3-r-rexy-ao-racing-car-42224-119-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20535687",
       "sent": 1797340905,
       "seq": "toy-ca0baaa299dad819",
@@ -4439,7 +4431,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797943180,
+  "last_expiry_check": 1797944391,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4755,7 +4747,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20570958",
       "20570955",
       "20570949",
       "20570946",
@@ -5354,7 +5345,8 @@
       "20573043",
       "20570691",
       "20573052",
-      "20573058"
+      "20573058",
+      "20570508"
     ],
     "woot": [
       "forums.woot.com-topic-2753552",
