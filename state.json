@@ -4477,9 +4477,9 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 503: Service Unavailable"
   },
-  "last_expiry_check": 1797917946,
+  "last_expiry_check": 1797919250,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4795,9 +4795,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20569800",
-      "20569794",
-      "20569791",
       "20569779",
       "20569776",
       "20569773",
@@ -5394,7 +5391,10 @@
       "20571921",
       "20571918",
       "20571924",
-      "20571927"
+      "20571927",
+      "20571936",
+      "20571933",
+      "20571930"
     ],
     "woot": [
       "forums.woot.com-topic-2753232",
