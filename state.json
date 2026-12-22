@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20534598",
-      "sent": 1797314866,
-      "seq": "toy-6c2c21ee1c4a6780",
-      "site": "slickdeals",
-      "title": "Star Wars: The Mandalorian & Grogu Movie Anzellan Droidsmith Plush, 9-inch $4.97",
-      "url": "https://slickdeals.net/f/20534598-star-wars-the-mandalorian-grogu-movie-anzellan-droidsmith-plush-9-inch-4-97?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20534736",
       "sent": 1797318856,
       "seq": "toy-339f1da6a5400a01",
@@ -4479,7 +4471,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797919250,
+  "last_expiry_check": 1797920529,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
