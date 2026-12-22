@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20535429",
-      "sent": 1797337572,
-      "seq": "toy-02b13be3f023b033",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Let's Explore Indoor/Outdoor Scavenger Hunt Play Set w/ 80 Double-Sided Cards $7.9 1+ Free S/H w/ Prime o",
-      "url": "https://slickdeals.net/f/20535429-melissa-doug-let-s-explore-indoor-outdoor-scavenger-hunt-play-set-w-80-double-sided-cards-7-9-1-free-s-h-w-prime-or-on-35-7-91?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20533410",
       "sent": 1797338856,
       "seq": "toy-68b850bbf6dd35a2",
@@ -4314,14 +4306,6 @@
       "url": "https://slickdeals.net/f/20569089-eshop-kingdom-hearts-hd-1-5-2-5-remix-nintendo-switch-2-23-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20571891",
-      "sent": 1797918501,
-      "seq": "toy-f71208f14c8ee197",
-      "site": "slickdeals",
-      "title": "Hallmark Pok\u00e9mon Sprigatito Christmas Ornament $5.6",
-      "url": "https://slickdeals.net/f/20571891-hallmark-pok-mon-sprigatito-christmas-ornament-5-6?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20572296",
       "sent": 1797930467,
       "seq": "toy-3915eca8a8b9886e",
@@ -4455,7 +4439,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797941866,
+  "last_expiry_check": 1797943180,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4771,7 +4755,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20570994",
       "20570991",
       "20570985",
       "20570979",
@@ -5370,7 +5353,8 @@
       "20537094",
       "20573013",
       "20573010",
-      "20573004"
+      "20573004",
+      "20544930"
     ],
     "woot": [
       "forums.woot.com-topic-2753552",
