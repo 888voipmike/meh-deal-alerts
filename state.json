@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20528199",
-      "sent": 1797322234,
-      "seq": "toy-da37b0b6bc66db27",
-      "site": "slickdeals",
-      "title": "Lies of P: Complete Edition (Nintendo Switch 2) $60 + Free S&H",
-      "url": "https://slickdeals.net/f/20528199-lies-of-p-complete-edition-nintendo-switch-2-59-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20529972",
-      "sent": 1797322974,
-      "seq": "toy-51c3727653a41c7a",
-      "site": "slickdeals",
-      "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge: Ultimate Edition (PCDD/Steam) $3.30",
-      "url": "https://slickdeals.net/f/20529972-teenage-mutant-ninja-turtles-shredder-s-revenge-ultimate-edition-pc-steam-3-29?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20534913",
       "sent": 1797324868,
       "seq": "toy-9d2f53e7b25a2099",
@@ -4391,7 +4375,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797926882,
+  "last_expiry_check": 1797928187,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4707,7 +4691,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20570106",
       "20568009",
       "20570133",
       "20570130",
@@ -5306,7 +5289,8 @@
       "20568318",
       "20548026",
       "20572188",
-      "20556966"
+      "20556966",
+      "20572212"
     ],
     "woot": [
       "forums.woot.com-topic-2753382",
