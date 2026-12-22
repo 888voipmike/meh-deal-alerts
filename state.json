@@ -4410,6 +4410,14 @@
       "site": "slickdeals",
       "title": "[+$12 WM Cash] LEGO Disney Moana Kakamora with Kotu, 43293 $25",
       "url": "https://slickdeals.net/f/20575986-12-wm-cash-lego-disney-moana-kakamora-with-kotu-43293-25?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20576028",
+      "sent": 1797983885,
+      "seq": "toy-c2af21069468eaa2",
+      "site": "slickdeals",
+      "title": "[+$21 WM Cash] LEGO Botanicals Hibiscus Building Set 10372 (660 Pieces) $56",
+      "url": "https://slickdeals.net/f/20576028-21-wm-cash-lego-botanicals-hibiscus-building-set-10372-660-pieces-56?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4738,8 +4746,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20573943",
-      "20571702",
       "20573958",
       "20571300",
       "20570949",
@@ -5337,7 +5343,9 @@
       "20575971",
       "20575968",
       "20575965",
-      "20576025"
+      "20576025",
+      "20576031",
+      "20576028"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
