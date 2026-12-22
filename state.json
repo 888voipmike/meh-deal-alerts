@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20534913",
-      "sent": 1797324868,
-      "seq": "toy-9d2f53e7b25a2099",
-      "site": "slickdeals",
-      "title": "McFarlane Toys - DC Multiverse Battle Damaged Catwoman (Batman Returns) 6.9\" Action Figure $19.99",
-      "url": "https://slickdeals.net/f/20534913-mcfarlane-toys-dc-multiverse-battle-damaged-catwoman-batman-returns-6-9-action-figure-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20535090",
       "sent": 1797329849,
       "seq": "toy-daa9427aa73856de",
@@ -4368,6 +4360,14 @@
       "site": "slickdeals",
       "title": "$4.99 | Portal: Companion Collection (Nintendo Switch Digital Download)",
       "url": "https://slickdeals.net/f/20572296-4-99-portal-companion-collection-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20572299",
+      "sent": 1797930592,
+      "seq": "toy-e84a4ca5e17fbee6",
+      "site": "slickdeals",
+      "title": "$2.49 | GRIS (Nintendo Switch Digital Download)",
+      "url": "https://slickdeals.net/f/20572299-2-49-gris-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4375,7 +4375,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797929387,
+  "last_expiry_check": 1797930593,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4691,7 +4691,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20566071",
       "20570193",
       "20563344",
       "20570196",
@@ -5290,7 +5289,8 @@
       "20572275",
       "20572269",
       "20544609",
-      "20572296"
+      "20572296",
+      "20572299"
     ],
     "woot": [
       "forums.woot.com-topic-2753378",
