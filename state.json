@@ -4480,6 +4480,14 @@
       "site": "slickdeals",
       "title": "eShop: NieR:Automata The End of YoRHa Edition (Nintendo Switch Digital Download) $15.99",
       "url": "https://slickdeals.net/f/20569467-eshop-nier-automata-the-end-of-yorha-edition-nintendo-switch-digital-download-15-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20569389",
+      "sent": 1797910225,
+      "seq": "toy-a99b06495b7c0021",
+      "site": "slickdeals",
+      "title": "Star Wars Men's and Big Men's Mandalorian Graphic Cosplay Tee and Beanie Set, 2-Piece, Sizes XS-3XL - $4.16",
+      "url": "https://slickdeals.net/f/20569389-star-wars-men-s-and-big-men-s-mandalorian-graphic-cosplay-tee-and-beanie-set-2-piece-sizes-xs-3xl-4-16?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4487,7 +4495,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797909002,
+  "last_expiry_check": 1797910225,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4801,10 +4809,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20566479",
-      "20569515",
-      "20569512",
-      "20569509",
       "20569506",
       "20564790",
       "20564709",
@@ -5400,7 +5404,11 @@
       "20571522",
       "20571519",
       "20567898",
-      "20571525"
+      "20571525",
+      "20566482",
+      "20569389",
+      "20569137",
+      "20571528"
     ],
     "woot": [
       "forums.woot.com-topic-2753235",
