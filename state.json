@@ -4408,6 +4408,14 @@
       "site": "slickdeals",
       "title": "Nerf Netflix One Piece Going Merry Blaster $5.99 w/ Prime or Red Card s/h",
       "url": "https://slickdeals.net/f/20574300-nerf-netflix-one-piece-going-merry-blaster-5-99-w-prime-or-red-card-s-h?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20565759",
+      "sent": 1797959468,
+      "seq": "toy-7c4fa6be7063a31d",
+      "site": "slickdeals",
+      "title": "$5 Walmart - Reallly Nice Long Sleeve  Character Christmas PJ's Toddlers size 18m-5T (Bluey, Disney, Spiderman and more)",
+      "url": "https://slickdeals.net/f/20565759-5-walmart-reallly-nice-long-sleeve-character-christmas-pj-s-toddlers-size-18m-5t-bluey-disney-spiderman-and-more-2-piece-sets?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4415,7 +4423,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797958224,
+  "last_expiry_check": 1797959468,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4732,9 +4740,6 @@
       "duracell-portable-charging-hub-kuc"
     ],
     "slickdeals": [
-      "20572320",
-      "20572317",
-      "20572308",
       "20572305",
       "20572326",
       "20572323",
@@ -5331,7 +5336,10 @@
       "20574312",
       "20574309",
       "20574303",
-      "20574315"
+      "20574315",
+      "20565759",
+      "20574321",
+      "20574318"
     ],
     "woot": [
       "forums.woot.com-topic-2753541",
