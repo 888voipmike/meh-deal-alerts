@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20513022",
-      "sent": 1797363851,
-      "seq": "toy-fc8c582bbae2c5ca",
-      "site": "slickdeals",
-      "title": "$16.09: [Prime] Marvel vs. Capcom Fighting Collection: Arcade Classics - PlayStation PS4 at Amazon",
-      "url": "https://slickdeals.net/f/20513022-16-09-prime-marvel-vs-capcom-fighting-collection-arcade-classics-playstation-ps4-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20533938",
-      "sent": 1797364100,
-      "seq": "toy-6103ddc834c059bc",
-      "site": "slickdeals",
-      "title": "24-Piece Melissa & Doug Let's Play House Wash & Dry Dish Set $9.23 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20533938-24-piece-melissa-doug-let-s-play-house-wash-dry-dish-set-9-23-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20538132",
       "sent": 1797366093,
       "seq": "toy-60b4cec0bee0eede",
@@ -4457,7 +4441,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797968183,
+  "last_expiry_check": 1797969395,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
