@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20530899",
-      "sent": 1797348411,
-      "seq": "toy-38c760cb18485896",
-      "site": "slickdeals",
-      "title": "28-Piece Melissa & Doug Salad Spinner Pretend Play Food Set $10.61 + Free Store Pickup at Target or Free Shipping on $35",
-      "url": "https://slickdeals.net/f/20530899-28-piece-melissa-doug-salad-spinner-pretend-play-food-set-10-61-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20533746",
       "sent": 1797350091,
       "seq": "toy-449fbe97f3287b6d",
@@ -4423,7 +4415,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797953202,
+  "last_expiry_check": 1797954467,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4739,8 +4731,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20571819",
-      "20571816",
       "20571813",
       "20549265",
       "20571828",
@@ -5338,7 +5328,9 @@
       "20573835",
       "20573829",
       "20566668",
-      "20573838"
+      "20573838",
+      "20537256",
+      "20573850"
     ],
     "woot": [
       "forums.woot.com-topic-2753544",
