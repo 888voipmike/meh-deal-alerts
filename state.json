@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529120",
-      "sent": 1797370061,
-      "seq": "toy-0482b4fb84d2e3f5",
-      "site": "slickdeals",
-      "title": "74-Pc LEGO Star Wars The Razor Crest Mini-Build $4 + Free Pickup",
-      "url": "https://slickdeals.net/f/20529120-lego-star-wars-the-razor-crest-mini-build-30728-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20538564",
-      "sent": 1797370061,
-      "seq": "toy-1bf3e3738264888e",
-      "site": "slickdeals",
-      "title": "$29.99* | High on Life 2 (Nintendo Switch 2, Game-Key Card) at Amazon",
-      "url": "https://slickdeals.net/f/20538564-29-99-high-on-life-2-nintendo-switch-2-game-key-card-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20536710",
       "sent": 1797371526,
       "seq": "toy-1d8189995aeda452",
@@ -4378,6 +4362,14 @@
       "site": "slickdeals",
       "title": "Bestbuy: KINGDOM HEARTS Collection [I\u2013III] - Nintendo Switch 2 $59.99",
       "url": "https://slickdeals.net/f/20575494-bestbuy-kingdom-hearts-collection-i-iii-nintendo-switch-2-59-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20575509",
+      "sent": 1797975584,
+      "seq": "toy-4faa58826271db9a",
+      "site": "slickdeals",
+      "title": "Minecraft Marketplace: Aether Legends DLC for Minecraft Bedrock Edition ~$6.99",
+      "url": "https://slickdeals.net/f/20575509-minecraft-marketplace-aether-legends-dlc-for-minecraft-bedrock-edition-6-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4385,7 +4377,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797974335,
+  "last_expiry_check": 1797975585,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4705,8 +4697,6 @@
       "national-tree-company-luxury-stripe-waterproof-cooler-jkk"
     ],
     "slickdeals": [
-      "20573487",
-      "20573484",
       "20573478",
       "20573472",
       "20573469",
@@ -5304,7 +5294,9 @@
       "20573424",
       "20575497",
       "20564793",
-      "20575503"
+      "20575503",
+      "20563152",
+      "20575509"
     ],
     "woot": [
       "forums.woot.com-topic-2755461",
