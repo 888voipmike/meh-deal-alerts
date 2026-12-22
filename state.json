@@ -4424,6 +4424,14 @@
       "site": "slickdeals",
       "title": "$3.73 | Roadwarden (Nintendo Switch Digital Download)",
       "url": "https://slickdeals.net/f/20573010-3-73-roadwarden-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20562690",
+      "sent": 1797945009,
+      "seq": "toy-bd82fda6d5c00330",
+      "site": "slickdeals",
+      "title": "LEGO Disney Princess Ariel & Flounder's Birthday Music Fun 30720 $3.49",
+      "url": "https://slickdeals.net/f/20562690-lego-disney-princess-ariel-flounder-s-birthday-music-fun-30720-3-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4747,7 +4755,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20567154",
       "20536482",
       "20571018",
       "20571015",
@@ -5346,7 +5353,8 @@
       "20573073",
       "20573070",
       "20573067",
-      "20573061"
+      "20573061",
+      "20562690"
     ],
     "woot": [
       "forums.woot.com-topic-2753549",
