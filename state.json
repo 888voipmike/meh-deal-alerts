@@ -4793,9 +4793,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20569467",
-      "20569461",
-      "20566575",
       "20566713",
       "20566698",
       "20569503",
@@ -5392,11 +5389,12 @@
       "20571498",
       "20571477",
       "20571513",
-      "20571507"
+      "20571507",
+      "20560455",
+      "20538855",
+      "20571516"
     ],
     "woot": [
-      "forums.woot.com-topic-2753238",
-      "forums.woot.com-topic-2753237",
       "forums.woot.com-topic-2753236",
       "forums.woot.com-topic-2753235",
       "forums.woot.com-topic-2753234",
@@ -5994,7 +5992,9 @@
       "forums.woot.com-topic-2758725",
       "forums.woot.com-topic-2758727",
       "forums.woot.com-topic-2758726",
-      "forums.woot.com-topic-2758728"
+      "forums.woot.com-topic-2758728",
+      "forums.woot.com-topic-2758730",
+      "forums.woot.com-topic-2758729"
     ]
   }
 }
