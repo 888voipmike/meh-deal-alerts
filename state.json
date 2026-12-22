@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20533671",
-      "sent": 1797299543,
-      "seq": "toy-6170c714e9fe7b76",
-      "site": "slickdeals",
-      "title": "Star Wars Men's and Big Men's The Mandalorian Mando Landscape Graphic Button-Up Shirt $5.30+",
-      "url": "https://slickdeals.net/f/20533671-star-wars-men-s-and-big-men-s-the-mandalorian-mando-landscape-graphic-button-up-shirt-5-30?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20533662",
-      "sent": 1797299543,
-      "seq": "toy-ae123482c5d3e0a2",
-      "site": "slickdeals",
-      "title": "Star Wars Men's Short-Sleeve Button-Up Shirt, The Mandalorian, Black $5.91",
-      "url": "https://slickdeals.net/f/20533662-star-wars-men-s-short-sleeve-button-up-shirt-the-mandalorian-black-5-91?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20533746",
       "sent": 1797300715,
       "seq": "toy-449fbe97f3287b6d",
@@ -4330,14 +4314,6 @@
       "url": "https://slickdeals.net/f/20567028-124-pc-lego-creator-3-in-1-turtle-w-a-water-lily-flower-31377-7-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20569920",
-      "sent": 1797887333,
-      "seq": "toy-a3ad98f602ddf9f2",
-      "site": "slickdeals",
-      "title": "LEGO City Police Motorcycle Chase Building Set (60455) $5 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20569920-lego-city-police-motorcycle-chase-building-set-60455-5-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20569860",
       "sent": 1797887333,
       "seq": "toy-a5bc6f91a70052ef",
@@ -4511,7 +4487,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797903981,
+  "last_expiry_check": 1797905302,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4825,9 +4801,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20565366",
-      "20563674",
-      "20566488",
       "20565414",
       "20569242",
       "20569239",
@@ -5424,12 +5397,12 @@
       "20571210",
       "20571207",
       "20571201",
-      "20571198"
+      "20571198",
+      "20571228",
+      "20571225",
+      "20571222"
     ],
     "woot": [
-      "forums.woot.com-topic-2752996",
-      "forums.woot.com-topic-2752995",
-      "forums.woot.com-topic-2752994",
       "forums.woot.com-topic-2753024",
       "forums.woot.com-topic-2753026",
       "forums.woot.com-topic-2753027",
@@ -6026,7 +5999,10 @@
       "forums.woot.com-topic-2758713",
       "forums.woot.com-topic-2758712",
       "forums.woot.com-topic-2758711",
-      "forums.woot.com-topic-2758710"
+      "forums.woot.com-topic-2758710",
+      "forums.woot.com-topic-2758717",
+      "forums.woot.com-topic-2758716",
+      "forums.woot.com-topic-2758715"
     ]
   }
 }
