@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20533881",
-      "sent": 1797302025,
-      "seq": "toy-42c80b419d310314",
-      "site": "slickdeals",
-      "title": "Monster Jam Toddler Boys Short Sleeve Football Tee and Shorts Set, 2 Piece, Cerulean, Size 12M $5.83",
-      "url": "https://slickdeals.net/f/20533881-monster-jam-toddler-boys-short-sleeve-football-tee-and-shorts-set-2-piece-cerulean-size-12m-5-83?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20533938",
-      "sent": 1797302896,
-      "seq": "toy-6103ddc834c059bc",
-      "site": "slickdeals",
-      "title": "24-Piece Melissa & Doug Let's Play House Wash & Dry Dish Set $9.23 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20533938-24-piece-melissa-doug-let-s-play-house-wash-dry-dish-set-9-23-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20533998",
       "sent": 1797303462,
       "seq": "toy-d1d1a82f143c1103",
@@ -4495,7 +4479,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797906593,
+  "last_expiry_check": 1797907794,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4809,8 +4793,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20569368",
-      "20569359",
       "20569356",
       "20569353",
       "20569350",
@@ -5408,7 +5390,9 @@
       "20571399",
       "20553009",
       "20571408",
-      "20571405"
+      "20571405",
+      "20569383",
+      "20571411"
     ],
     "woot": [
       "forums.woot.com-topic-2753033",
