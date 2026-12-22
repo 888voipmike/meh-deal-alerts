@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20535090",
-      "sent": 1797329849,
-      "seq": "toy-daa9427aa73856de",
-      "site": "slickdeals",
-      "title": "Samsung P9 Express 512GB microSDXC Card for Nintendo Switch 2 $89.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20535090-samsung-p9-express-512gb-microsdxc-card-for-nintendo-switch-2-89-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20535165",
-      "sent": 1797330719,
-      "seq": "toy-2ded8c6f50e62fbb",
-      "site": "slickdeals",
-      "title": "348-pc LEGO Speed Champions Porsche 911 GT3 RS Super Car Model Kit $21.55 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20535165-348-pc-lego-speed-champions-porsche-911-gt3-rs-super-car-model-kit-21-55-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20524431",
       "sent": 1797336788,
       "seq": "toy-01449d1e06ad171f",
@@ -4400,6 +4384,14 @@
       "site": "slickdeals",
       "title": "[AC] $19.84* | The Rogue Prince of Persia (Nintendo Switch) at Amazon",
       "url": "https://slickdeals.net/f/20572608-ac-19-84-the-rogue-prince-of-persia-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20567643",
+      "sent": 1797935592,
+      "seq": "toy-719465097bda285c",
+      "site": "slickdeals",
+      "title": "Tamagotchi Nano x Star Wars - Grogu (Blue) - $15.46 @ Amazon",
+      "url": "https://slickdeals.net/f/20567643-tamagotchi-nano-x-star-wars-grogu-blue-15-46-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4407,7 +4399,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797934271,
+  "last_expiry_check": 1797935593,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4723,7 +4715,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20570673",
       "20570670",
       "20570667",
       "20570661",
@@ -5322,7 +5313,8 @@
       "20572737",
       "20572746",
       "20569344",
-      "20556030"
+      "20556030",
+      "20567643"
     ],
     "woot": [
       "forums.woot.com-topic-2753371",
