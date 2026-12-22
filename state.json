@@ -4472,6 +4472,14 @@
       "site": "slickdeals",
       "title": "SnowRunner - (Nintendo Switch 2) $15.99 + Free S&H w/ Prime or $35+",
       "url": "https://slickdeals.net/f/20571513-snowrunner-nintendo-switch-2-15-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20569467",
+      "sent": 1797909976,
+      "seq": "toy-efe84ccac2818c14",
+      "site": "slickdeals",
+      "title": "eShop: NieR:Automata The End of YoRHa Edition (Nintendo Switch Digital Download) $15.99",
+      "url": "https://slickdeals.net/f/20569467-eshop-nier-automata-the-end-of-yorha-edition-nintendo-switch-digital-download-15-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4793,9 +4801,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20566713",
-      "20566698",
-      "20569503",
       "20569500",
       "20566503",
       "20566479",
@@ -5392,10 +5397,12 @@
       "20571507",
       "20560455",
       "20538855",
-      "20571516"
+      "20571516",
+      "20569467",
+      "20571522",
+      "20571519"
     ],
     "woot": [
-      "forums.woot.com-topic-2753236",
       "forums.woot.com-topic-2753235",
       "forums.woot.com-topic-2753234",
       "forums.woot.com-topic-2753233",
@@ -5994,7 +6001,8 @@
       "forums.woot.com-topic-2758726",
       "forums.woot.com-topic-2758728",
       "forums.woot.com-topic-2758730",
-      "forums.woot.com-topic-2758729"
+      "forums.woot.com-topic-2758729",
+      "forums.woot.com-topic-2758731"
     ]
   }
 }
