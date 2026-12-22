@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20533179",
-      "sent": 1797293450,
-      "seq": "toy-1f18bc8b87fb6551",
-      "site": "slickdeals",
-      "title": "$10.01: Melissa & Doug Shape, Model, and Mold Clay Activity Set, 4 Tubs of Modeling Dough",
-      "url": "https://slickdeals.net/f/20533179-10-01-melissa-doug-shape-model-and-mold-clay-activity-set-4-tubs-of-modeling-dough?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529120",
-      "sent": 1797293824,
-      "seq": "toy-0482b4fb84d2e3f5",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars The Razor Crest Mini-Build 30728 $3.99",
-      "url": "https://slickdeals.net/f/20529120-lego-star-wars-the-razor-crest-mini-build-30728-3-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20529294",
       "sent": 1797295529,
       "seq": "toy-f615d864d4c590be",
@@ -785,22 +769,6 @@
       "url": "https://slickdeals.net/f/20533746-star-wars-men-s-and-big-men-s-mandalorian-graphic-cosplay-tee-and-beanie-set-2-piece-4-14?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20540439",
-      "sent": 1797397156,
-      "seq": "toy-cb2a7baeefdaa8b4",
-      "site": "slickdeals",
-      "title": "Pre-Owned: Nintendo Switch Consoles - $150 @ GameStop",
-      "url": "https://slickdeals.net/f/20540439-pre-owned-nintendo-switch-consoles-150-gamestop?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20540697",
-      "sent": 1797400981,
-      "seq": "toy-5da97d31d94db7dc",
-      "site": "slickdeals",
-      "title": "Sonic Frontiers Definitive Edition - Nintendo Switch 2 - $19.99",
-      "url": "https://slickdeals.net/f/20540697-sonic-frontiers-definitive-edition-nintendo-switch-2-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20540754",
       "sent": 1797401533,
       "seq": "toy-8aac6f36bfa277f4",
@@ -1031,14 +999,6 @@
       "site": "slickdeals",
       "title": "$16.19: Mattel Marvel Avengers: Doomsday Doctor Doom 12\" Feature Plush w/ Lights & Sounds at Amazon",
       "url": "https://slickdeals.net/f/20542551-16-19-mattel-marvel-avengers-doomsday-doctor-doom-12-feature-plush-w-lights-sounds-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20540439",
-      "sent": 1797431980,
-      "seq": "toy-cb2a7baeefdaa8b4",
-      "site": "slickdeals",
-      "title": "Pre-Owned Condition: Nintendo Switch Consoles w/ Joy-Cons (various colors) $150 + $8 S&H",
-      "url": "https://slickdeals.net/f/20540439-pre-owned-nintendo-switch-consoles-150-gamestop?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "20542710",
@@ -1320,14 +1280,6 @@
       "site": "slickdeals",
       "title": "Bluey's Happy Snaps - Nintendo Switch/Switch 2, PS5, Xbox Series X - $19.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20544873-bluey-s-happy-snaps-nintendo-switch-switch-2-ps5-xbox-series-x-19-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20540697",
-      "sent": 1797456363,
-      "seq": "toy-5da97d31d94db7dc",
-      "site": "slickdeals",
-      "title": "Sonic Frontiers Definitive Edition (Nintendo Switch 2, Game-Key Card) $20 + Free S&H",
-      "url": "https://slickdeals.net/f/20540697-sonic-frontiers-definitive-edition-nintendo-switch-2-19-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "20544885",
@@ -3475,14 +3427,6 @@
       "url": "https://slickdeals.net/f/20563050-yakuza-0-director-s-cut-nintendo-switch-2-game-key-card-24-21-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20563143",
-      "sent": 1797770232,
-      "seq": "toy-a874710da13732ae",
-      "site": "slickdeals",
-      "title": "Target has LEGO Jurassic World: Jurassic Park Jeep Wrangler 77984 $119 40% off MSRP",
-      "url": "https://slickdeals.net/f/20563143-target-has-lego-jurassic-world-jurassic-park-jeep-wrangler-77984-119-40-off-msrp?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "force1-atomic-x-remote-control-car-ulh",
       "sent": 1797771014,
       "seq": "toy-7239c1fbefc12aa1",
@@ -4583,7 +4527,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797897854,
+  "last_expiry_check": 1797899082,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4896,7 +4840,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20568591",
       "20568588",
       "20568582",
       "20568576",
@@ -5495,7 +5438,8 @@
       "20570670",
       "20570667",
       "20570661",
-      "20570679"
+      "20570679",
+      "20570685"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
