@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529294",
-      "sent": 1797295529,
-      "seq": "toy-f615d864d4c590be",
-      "site": "slickdeals",
-      "title": "LEGO Shrek: Shrek, Donkey & Puss in Boots - 72423 $104",
-      "url": "https://slickdeals.net/f/20529294-lego-shrek-shrek-donkey-puss-in-boots-72423-104?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20529114",
-      "sent": 1797296399,
-      "seq": "toy-2a9f63ae2a7b0e9d",
-      "site": "slickdeals",
-      "title": "42-Pc LEGO Harry Potter Dumbledore's Office Building Set (30724) $4 + Free Store Pickup",
-      "url": "https://slickdeals.net/f/20529114-lego-harry-potter-dumbledore-s-office-with-harry-potter-30724-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20528187",
       "sent": 1797296816,
       "seq": "toy-667362cafa169819",
@@ -143,14 +127,6 @@
       "site": "slickdeals",
       "title": "$4.99: Batman: Arkham Collection @ Loaded",
       "url": "https://slickdeals.net/f/20534322-4-99-batman-arkham-collection-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20534301",
-      "sent": 1797309708,
-      "seq": "toy-c26cfc35a501f314",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Deluxe Wooden Magnetic Responsibility Chart w/ 90 Magnets $8.87 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20534301-melissa-doug-deluxe-wooden-magnetic-responsibility-chart-w-90-magnets-8-87-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20534346",
@@ -4535,7 +4511,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797900300,
+  "last_expiry_check": 1797901505,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4849,7 +4825,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20568744",
       "20568741",
       "20566374",
       "20568750",
@@ -5448,7 +5423,8 @@
       "20570787",
       "20570808",
       "20565999",
-      "20563944"
+      "20563944",
+      "20570811"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
