@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20533746",
-      "sent": 1797350091,
-      "seq": "toy-449fbe97f3287b6d",
-      "site": "slickdeals",
-      "title": "Star Wars Men's and Big Men's Mandalorian Graphic Cosplay Tee and Beanie Set, 2-Piece $4.14",
-      "url": "https://slickdeals.net/f/20533746-star-wars-men-s-and-big-men-s-mandalorian-graphic-cosplay-tee-and-beanie-set-2-piece-4-14?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20536710",
-      "sent": 1797350720,
-      "seq": "toy-1d8189995aeda452",
-      "site": "slickdeals",
-      "title": "$10 Off $20+ @ Ubisoft Store: Star Wars Outlaws - Gold Edition $12;  Assassin's Creed Black Flag Resynced $35 & More",
-      "url": "https://slickdeals.net/f/20536710-10-off-20-ubisoft-store-star-wars-outlaws-gold-edition-12-assassin-s-creed-black-flag-resynced-35-more?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20536770",
       "sent": 1797351304,
       "seq": "toy-c7d27c99a2e80e7b",
@@ -4416,6 +4400,14 @@
       "site": "slickdeals",
       "title": "Minecraft (PS5 / PS4 Digital Download) $14.99",
       "url": "https://slickdeals.net/f/20573949-minecraft-ps5-ps4-digital-download-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20573997",
+      "sent": 1797955720,
+      "seq": "toy-c5d82c8ddfc58507",
+      "site": "slickdeals",
+      "title": "Cadence of Hyrule Crypt of the Necro Dancer Featuring The Legend of Zelda Season Pass Bundle - Nintendo Switch [Digital]",
+      "url": "https://slickdeals.net/f/20573997-cadence-of-hyrule-crypt-of-the-necro-dancer-featuring-the-legend-of-zelda-season-pass-bundle-nintendo-switch-digital-16-18?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4423,7 +4415,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797954467,
+  "last_expiry_check": 1797955720,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4739,9 +4731,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20571978",
-      "20571975",
-      "20571972",
       "20571969",
       "20571966",
       "20571963",
@@ -5338,7 +5327,10 @@
       "20573958",
       "20571300",
       "20570949",
-      "20573964"
+      "20573964",
+      "20574000",
+      "20573997",
+      "20573991"
     ],
     "woot": [
       "forums.woot.com-topic-2753544",
