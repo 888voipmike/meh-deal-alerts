@@ -4378,6 +4378,14 @@
       "site": "slickdeals",
       "title": "LEGO Icons Back to The Future Time Machine Building Set + $60 WM Cash $170",
       "url": "https://slickdeals.net/f/20575884-lego-icons-back-to-the-future-time-machine-building-set-60-wm-cash-170?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20575962",
+      "sent": 1797983019,
+      "seq": "toy-e0fadc744a4590d4",
+      "site": "slickdeals",
+      "title": "[+$4.50 WM Cash] LEGO Botanicals Cosmos Flowers - 11514 $7.82",
+      "url": "https://slickdeals.net/f/20575962-4-50-wm-cash-lego-botanicals-cosmos-flowers-11514-7-82?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4385,7 +4393,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797981785,
+  "last_expiry_check": 1797983020,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4705,9 +4713,6 @@
       "national-tree-company-luxury-stripe-waterproof-cooler-jkk"
     ],
     "slickdeals": [
-      "20573892",
-      "20573889",
-      "20573886",
       "20573871",
       "20573868",
       "20573865",
@@ -5304,7 +5309,10 @@
       "20575956",
       "20575953",
       "20575950",
-      "20575944"
+      "20575944",
+      "20570634",
+      "20575962",
+      "20575959"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
