@@ -4512,6 +4512,14 @@
       "site": "slickdeals",
       "title": "$14.39* | 25-pc Melissa & Doug Super Smile Dentist Play Set at Amazon",
       "url": "https://slickdeals.net/f/20554143-14-39-25-pc-melissa-doug-super-smile-dentist-play-set-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20570796",
+      "sent": 1797901132,
+      "seq": "toy-4a7cfc75ab094e34",
+      "site": "slickdeals",
+      "title": "Angry Birds or Super Mario Pajama Set $5.99",
+      "url": "https://slickdeals.net/f/20570796-angry-birds-or-super-mario-pajama-set-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4833,9 +4841,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20568702",
-      "20568693",
-      "20568690",
       "20568684",
       "20566056",
       "20543313",
@@ -5432,7 +5437,10 @@
       "20570757",
       "20570754",
       "20567964",
-      "20553003"
+      "20553003",
+      "20570796",
+      "20570793",
+      "20570787"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
