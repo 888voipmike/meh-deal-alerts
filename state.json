@@ -505,14 +505,6 @@
       "url": "https://slickdeals.net/f/20533938-24-piece-melissa-doug-let-s-play-house-wash-dry-dish-set-9-23-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20534301",
-      "sent": 1797364349,
-      "seq": "toy-c26cfc35a501f314",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Deluxe Wooden Magnetic Responsibility Chart w/ 90 Magnets $8.87 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20534301-melissa-doug-deluxe-wooden-magnetic-responsibility-chart-w-90-magnets-8-87-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20538132",
       "sent": 1797366093,
       "seq": "toy-60b4cec0bee0eede",
@@ -3139,14 +3131,6 @@
       "url": "https://slickdeals.net/f/20562132-melissa-doug-paw-patrol-dino-adventure-water-wow-role-play-set-15-piece-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20556255",
-      "sent": 1797740838,
-      "seq": "toy-fbe44dae19cae816",
-      "site": "slickdeals",
-      "title": "Sam's Club Members: Magic The Gathering: Marvel Superheroes Assemble & Play Box $17.90 + Free S&H on $50+ w/ Plus",
-      "url": "https://slickdeals.net/f/20556255-magic-the-gathering-marvel-6-pack-plus-lands-17-91?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20562327",
       "sent": 1797745590,
       "seq": "toy-cdf4cd96d5c39180",
@@ -3425,14 +3409,6 @@
       "site": "slickdeals",
       "title": "Yakuza 0: Director\u2019s Cut (Nintendo Switch 2 Game-Key Card) $24.21 + Free Shipping w/ Prime or on orders over $35",
       "url": "https://slickdeals.net/f/20563050-yakuza-0-director-s-cut-nintendo-switch-2-game-key-card-24-21-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "force1-atomic-x-remote-control-car-ulh",
-      "sent": 1797771014,
-      "seq": "toy-7239c1fbefc12aa1",
-      "site": "sidedeal",
-      "title": "Force1 Atomic X Remote Control Car",
-      "url": "https://sidedeal.com/deals/force1-atomic-x-remote-control-car-ulh"
     },
     {
       "id": "20563260",
@@ -4535,7 +4511,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797899082,
+  "last_expiry_check": 1797900300,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4848,7 +4824,6 @@
       "apricoat-men-s-adventure-2-0-jacket-hzf"
     ],
     "slickdeals": [
-      "20544156",
       "20539740",
       "20552040",
       "20538657",
@@ -5447,7 +5422,8 @@
       "20570733",
       "20570739",
       "20568177",
-      "20570751"
+      "20570751",
+      "20567655"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
