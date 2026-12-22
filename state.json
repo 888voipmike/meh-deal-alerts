@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20534346",
-      "sent": 1797310570,
-      "seq": "toy-b8fb6fc0d21a28e4",
-      "site": "slickdeals",
-      "title": "PowerA Nintendo Switch Enhanced Wired Controller (Sonic Boost or Mario) - $14.99 or Less @ Best Buy",
-      "url": "https://slickdeals.net/f/20534346-powera-nintendo-switch-enhanced-wired-controller-sonic-boost-or-mario-14-99-or-less-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20534370",
-      "sent": 1797311066,
-      "seq": "toy-1f49fad4da7b36ea",
-      "site": "slickdeals",
-      "title": "Marvel's Spider-Man: Miles Morales (PC Steam Key) $15.69 @ Loaded",
-      "url": "https://slickdeals.net/f/20534370-marvel-s-spider-man-miles-morales-pc-steam-key-15-69-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20534598",
       "sent": 1797314866,
       "seq": "toy-6c2c21ee1c4a6780",
@@ -4495,7 +4479,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797915347,
+  "last_expiry_check": 1797916649,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -5413,7 +5397,6 @@
       "20571810"
     ],
     "woot": [
-      "forums.woot.com-topic-2753233",
       "forums.woot.com-topic-2753232",
       "forums.woot.com-topic-2753231",
       "forums.woot.com-topic-2753230",
@@ -6012,7 +5995,8 @@
       "forums.woot.com-topic-2758729",
       "forums.woot.com-topic-2758731",
       "forums.woot.com-topic-2758733",
-      "forums.woot.com-topic-2758741"
+      "forums.woot.com-topic-2758741",
+      "forums.woot.com-topic-2758742"
     ]
   }
 }
