@@ -4426,6 +4426,14 @@
       "site": "slickdeals",
       "title": "Star Wars Zero Company (Steam) 30% off. $34.99",
       "url": "https://slickdeals.net/f/20551290-star-wars-zero-company-steam-30-off-34-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20574846",
+      "sent": 1797966340,
+      "seq": "toy-b23830ef2ae2dac6",
+      "site": "slickdeals",
+      "title": "256GB Samsung P9 Express microSD Express Card for Nintendo Switch 2 - $47.89 @ Amazon",
+      "url": "https://slickdeals.net/f/20574846-256gb-samsung-p9-express-microsd-express-card-for-nintendo-switch-2-47-89-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4752,13 +4760,6 @@
       "vornado-qube50-true-hepa-3-stage-air-purifier-awa"
     ],
     "slickdeals": [
-      "20572740",
-      "20572737",
-      "20572746",
-      "20569344",
-      "20556030",
-      "20567643",
-      "20549127",
       "20569830",
       "20572779",
       "20572776",
@@ -5351,12 +5352,16 @@
       "20572686",
       "20574819",
       "20574816",
-      "20574813"
+      "20574813",
+      "20539947",
+      "20574849",
+      "20574846",
+      "20574840",
+      "20574837",
+      "20574834",
+      "20574825"
     ],
     "woot": [
-      "forums.woot.com-topic-2755427",
-      "forums.woot.com-topic-2755426",
-      "forums.woot.com-topic-2755425",
       "forums.woot.com-topic-2755424",
       "forums.woot.com-topic-2755423",
       "forums.woot.com-topic-2755422",
@@ -5953,7 +5958,10 @@
       "forums.woot.com-topic-2760523",
       "forums.woot.com-topic-2760521",
       "forums.woot.com-topic-2760520",
-      "forums.woot.com-topic-2760524"
+      "forums.woot.com-topic-2760524",
+      "forums.woot.com-topic-2760527",
+      "forums.woot.com-topic-2760526",
+      "forums.woot.com-topic-2760525"
     ]
   }
 }
