@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20535687",
-      "sent": 1797340905,
-      "seq": "toy-ca0baaa299dad819",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Classic Wooden Christmas Nativity Set w/ 4-Piece Stable & 11 Figures $20.09 @Amazon / Target",
-      "url": "https://slickdeals.net/f/20535687-melissa-doug-classic-wooden-christmas-nativity-set-w-4-piece-stable-11-figures-20-09-amazon-target?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20535720",
-      "sent": 1797341473,
-      "seq": "toy-b348d7490629ea67",
-      "site": "slickdeals",
-      "title": "$103.28 with small filler, get $20 AMAZON CREDIT LEGO 1230pcs Fortnite Kit 77081",
-      "url": "https://slickdeals.net/f/20535720-103-28-with-small-filler-get-20-amazon-credit-lego-1230pcs-fortnite-kit-77081?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20535717",
-      "sent": 1797341474,
-      "seq": "toy-46864c84db9001bc",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Classic Wooden Christmas Nativity Set (Stable + 11 Figures) $20.09",
-      "url": "https://slickdeals.net/f/20535717-melissa-doug-classic-wooden-christmas-nativity-set-stable-11-figures-20-09?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20532714",
       "sent": 1797342095,
       "seq": "toy-f595eec6b6a1da54",
@@ -4370,14 +4346,6 @@
       "url": "https://slickdeals.net/f/20572827-metroid-prime-4-beyond-nintendo-switch-30-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20572839",
-      "sent": 1797939086,
-      "seq": "toy-f392bc4af7c36c78",
-      "site": "slickdeals",
-      "title": "LEGO City Water Police Detective Missions 60355 $17.48",
-      "url": "https://slickdeals.net/f/20572839-lego-city-water-police-detective-missions-60355-17-48?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20572875",
       "sent": 1797940403,
       "seq": "toy-d404b48991bcfbee",
@@ -4463,7 +4431,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797945624,
+  "last_expiry_check": 1797946881,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4779,10 +4747,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20571069",
-      "20564898",
-      "20571153",
-      "20571150",
       "20571147",
       "20555976",
       "20549781",
@@ -5378,7 +5342,11 @@
       "20573202",
       "20573199",
       "20573208",
-      "20573205"
+      "20573205",
+      "20550846",
+      "20569047",
+      "20573214",
+      "20573211"
     ],
     "woot": [
       "forums.woot.com-topic-2753549",
