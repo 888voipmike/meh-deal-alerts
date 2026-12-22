@@ -2867,14 +2867,6 @@
       "url": "https://slickdeals.net/f/20562327-marsupilami-2-salsa-palombia-nintendo-switch-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20562387",
-      "sent": 1797746636,
-      "seq": "toy-3d4ddbc316f55355",
-      "site": "slickdeals",
-      "title": "LEGO - Creator 3 in 1 Retro Telephone Kids Building Toy, 31174 $14.99",
-      "url": "https://slickdeals.net/f/20562387-lego-creator-3-in-1-retro-telephone-kids-building-toy-31174-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562378",
       "sent": 1797746636,
       "seq": "toy-4080d87bb10929f8",
@@ -4368,14 +4360,6 @@
       "site": "slickdeals",
       "title": "LEGO - Editions FIFA World Cup Official Trophy 43020 $100",
       "url": "https://slickdeals.net/f/20572065-lego-editions-fifa-world-cup-official-trophy-43020-100?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562387",
-      "sent": 1797929262,
-      "seq": "toy-3d4ddbc316f55355",
-      "site": "slickdeals",
-      "title": "383 Pcs LEGO Creator 3 in 1 Retro Telephone Kids Building Toy (31174) $14.99 at Best Buy",
-      "url": "https://slickdeals.net/f/20562387-383-pcs-lego-creator-3-in-1-retro-telephone-kids-building-toy-31174-14-99-at-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4383,7 +4367,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797928187,
+  "last_expiry_check": 1797929387,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4699,7 +4683,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20570163",
       "20570142",
       "20570136",
       "20570172",
@@ -5298,7 +5281,8 @@
       "20568489",
       "20556102",
       "20572245",
-      "20562387"
+      "20562387",
+      "20572263"
     ],
     "woot": [
       "forums.woot.com-topic-2753378",
