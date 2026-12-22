@@ -4364,12 +4364,12 @@
       "url": "https://slickdeals.net/f/20564796-lego-ninjago-lloyd-vs-earth-monster-spinner-71850-6-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20575719",
-      "sent": 1797979808,
-      "seq": "toy-1fd88087b9c14a8b",
+      "id": "20563470",
+      "sent": 1797981784,
+      "seq": "toy-06940fe444690d8c",
       "site": "slickdeals",
-      "title": "Nintendo Switch 2 Joy-Con 2 L/R Set (Light Blue / Light Red) $57.04 + Free S&H @ eBay",
-      "url": "https://slickdeals.net/f/20575719-nintendo-switch-2-joy-con-2-l-r-set-light-blue-light-red-57-04-free-s-h-ebay?utm_source=rss&utm_content=&utm_medium=RSS2"
+      "title": "Star Wars Zero Company (Xbox Series X) $39.99 + Free Shipping",
+      "url": "https://slickdeals.net/f/20563470-star-wars-zero-company-xbox-series-x-39-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4377,7 +4377,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797980554,
+  "last_expiry_check": 1797981785,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4697,11 +4697,6 @@
       "national-tree-company-luxury-stripe-waterproof-cooler-jkk"
     ],
     "slickdeals": [
-      "20573763",
-      "20573760",
-      "20573757",
-      "20573754",
-      "20573751",
       "20569914",
       "20571666",
       "20573796",
@@ -5296,7 +5291,12 @@
       "20575845",
       "20565579",
       "20554989",
-      "20575866"
+      "20575866",
+      "20563470",
+      "20575878",
+      "20575875",
+      "20575872",
+      "20575869"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
