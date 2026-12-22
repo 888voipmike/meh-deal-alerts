@@ -4504,6 +4504,14 @@
       "site": "slickdeals",
       "title": "$5.99: Batman - The Telltale Series @ Steam",
       "url": "https://slickdeals.net/f/20570808-5-99-batman-the-telltale-series-steam?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20568018",
+      "sent": 1797902108,
+      "seq": "toy-f250b302494f6a78",
+      "site": "slickdeals",
+      "title": "71-pc LEGO City Rides Police Truck (60481) $6.99 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20568018-71-pc-lego-city-rides-police-truck-60481-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4825,14 +4833,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20568741",
-      "20566374",
-      "20568750",
-      "20561787",
-      "20568756",
-      "20566113",
-      "20566776",
-      "20568762",
       "20568759",
       "20553486",
       "20568765",
@@ -5424,7 +5424,15 @@
       "20570808",
       "20565999",
       "20563944",
-      "20570811"
+      "20570811",
+      "20565024",
+      "20568720",
+      "20567184",
+      "20535585",
+      "20568018",
+      "20570829",
+      "20570826",
+      "20570820"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
