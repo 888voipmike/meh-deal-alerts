@@ -4504,6 +4504,14 @@
       "site": "slickdeals",
       "title": "$24.33* | DC Finest: Batman: A Death in the Family (paperback) at Amazon",
       "url": "https://slickdeals.net/f/20553699-24-33-dc-finest-batman-a-death-in-the-family-paperback-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20566704",
+      "sent": 1797903731,
+      "seq": "toy-2557df3de94f8957",
+      "site": "slickdeals",
+      "title": "Spider-Man: Brand New Day (2026) (4K UHD Digital Film; MA) $9.99 via Amazon/Fandango at Home",
+      "url": "https://slickdeals.net/f/20566704-spider-man-brand-new-day-2026-4k-uhd-digital-film-ma-9-99-via-amazon-fandango-at-home?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4825,10 +4833,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20568921",
-      "20568918",
-      "20568915",
-      "20568912",
       "20568909",
       "20568906",
       "20568900",
@@ -5424,7 +5428,11 @@
       "20571018",
       "20571015",
       "20571030",
-      "20571024"
+      "20571024",
+      "20566413",
+      "20566050",
+      "20566704",
+      "20571039"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
