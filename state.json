@@ -4432,6 +4432,14 @@
       "site": "slickdeals",
       "title": "LEGO Disney Princess Ariel & Flounder's Birthday Music Fun 30720 $3.49",
       "url": "https://slickdeals.net/f/20562690-lego-disney-princess-ariel-flounder-s-birthday-music-fun-30720-3-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20573121",
+      "sent": 1797945624,
+      "seq": "toy-57f06952397b2304",
+      "site": "slickdeals",
+      "title": "Polaroid Now Gen 3 I-Type Instant Camera (Pok\u00e9mon Edition) $89.99 + Free Shipping w/ Prime or $6 Fee per Order",
+      "url": "https://slickdeals.net/f/20573121-polaroid-now-gen-3-i-type-instant-camera-pok-mon-edition-89-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4439,7 +4447,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797944391,
+  "last_expiry_check": 1797945624,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4755,12 +4763,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20571030",
-      "20571024",
-      "20566413",
-      "20566050",
-      "20566704",
-      "20571039",
       "20550300",
       "20571057",
       "20571054",
@@ -5354,7 +5356,13 @@
       "20562690",
       "20573094",
       "20573106",
-      "20573103"
+      "20573103",
+      "20553957",
+      "20551512",
+      "20573121",
+      "20573115",
+      "20573112",
+      "20573109"
     ],
     "woot": [
       "forums.woot.com-topic-2753549",
