@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20529084",
-      "sent": 1797298369,
-      "seq": "toy-409e58d39c962102",
-      "site": "slickdeals",
-      "title": "Melissa & Doug 25-Key Kids Learn-to-Play Wooden Upright Piano Toy w/ Color-Coded Songbook $38.39 + Free Shipping",
-      "url": "https://slickdeals.net/f/20529084-melissa-doug-25-key-kids-learn-to-play-wooden-upright-piano-toy-w-color-coded-songbook-38-39-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20529045",
-      "sent": 1797298494,
-      "seq": "toy-3ee723b0ef749eee",
-      "site": "slickdeals",
-      "title": "LEGO Disney & Pixar Wall-E & EVE 43279 $56",
-      "url": "https://slickdeals.net/f/20529045-lego-disney-pixar-wall-e-eve-43279-56?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20533671",
       "sent": 1797299543,
       "seq": "toy-6170c714e9fe7b76",
@@ -4519,7 +4503,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797902728,
+  "last_expiry_check": 1797903981,
   "meh": {
     "last_change_utc": "2026-12-21T05:00:32+00:00",
     "last_key": "100-Pack: Strawberry Splash Gushers (0.8oz packs) 100 for $19.99|https://meh.com/deals/100-pack-strawberry-splash-gushers-0-8oz-packs-gen?utm_source=deals&utm_medium=rss&utm_campaign=100-pack-strawberry-splash-gushers-0-8oz-packs-gen",
@@ -4833,9 +4817,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20568972",
-      "20568969",
-      "20568996",
       "20568993",
       "20568987",
       "20568978",
@@ -5432,7 +5413,10 @@
       "20571054",
       "20571051",
       "20571048",
-      "20571045"
+      "20571045",
+      "20565492",
+      "20561430",
+      "20571066"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
