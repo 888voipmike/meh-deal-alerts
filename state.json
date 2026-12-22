@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20537685",
-      "sent": 1797360097,
-      "seq": "toy-f8c839a922882a58",
-      "site": "slickdeals",
-      "title": "88-Pc LEGO Pok\u00e9mon SMART Play: Jigglypuff Concert (72159) $11.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20537685-88-pc-lego-pok-mon-smart-play-jigglypuff-concert-72159-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20513022",
       "sent": 1797363851,
       "seq": "toy-fc8c582bbae2c5ca",
@@ -2379,14 +2371,6 @@
       "url": "https://slickdeals.net/f/20549397-minecraft-dungeons-pc-digital-download-standard-edition-9-99-ultimate-edition-w-all-6-dlcs-2-player-skins-chicken-pet-19-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20559309",
-      "sent": 1797675778,
-      "seq": "toy-d4d3d3bb43b862f0",
-      "site": "slickdeals",
-      "title": "[Best Buy] LEGO Star Wars SMART Play Mos Eisley Cantina 75425 (666 Pieces) - $47.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20559309-best-buy-lego-star-wars-smart-play-mos-eisley-cantina-75425-666-pieces-47-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20559450",
       "sent": 1797682368,
       "seq": "toy-ca263523efd464b8",
@@ -3914,14 +3898,6 @@
       "url": "https://slickdeals.net/f/20570133-3-89-lego-batman-trilogy-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20570181",
-      "sent": 1797891309,
-      "seq": "toy-7d5e907b67ebc9f8",
-      "site": "slickdeals",
-      "title": "LEGO Easter Bunny and Chick Egg Hunt Building Set (40808) $9.09 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20570181-lego-easter-bunny-and-chick-egg-hunt-building-set-40808-9-09-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562684",
       "sent": 1797893909,
       "seq": "toy-fac6fe6764f962ce",
@@ -4457,7 +4433,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797964498,
+  "last_expiry_check": 1797965751,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4776,11 +4752,6 @@
       "vornado-qube50-true-hepa-3-stage-air-purifier-awa"
     ],
     "slickdeals": [
-      "20572674",
-      "20572671",
-      "20570583",
-      "20542632",
-      "20572743",
       "20572740",
       "20572737",
       "20572746",
@@ -5375,7 +5346,12 @@
       "20574807",
       "20566530",
       "20546316",
-      "20574810"
+      "20574810",
+      "20571231",
+      "20572686",
+      "20574819",
+      "20574816",
+      "20574813"
     ],
     "woot": [
       "forums.woot.com-topic-2755427",
