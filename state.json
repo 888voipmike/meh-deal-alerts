@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20536770",
-      "sent": 1797351304,
-      "seq": "toy-c7d27c99a2e80e7b",
-      "site": "slickdeals",
-      "title": "BLDR Monster Jam Grave Digger Smash & Launch 166-Piece Building Set $9.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20536770-bldr-monster-jam-grave-digger-smash-launch-166-piece-building-set-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20534736",
-      "sent": 1797351429,
-      "seq": "toy-339f1da6a5400a01",
-      "site": "slickdeals",
-      "title": "166-Pc. LEGO Creator 3 in 1 Cute Hamster with a Flower Building Set $7",
-      "url": "https://slickdeals.net/f/20534736-166-pc-lego-creator-3-in-1-cute-hamster-with-a-flower-building-set-7?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20504628",
       "sent": 1797352507,
       "seq": "toy-68c30ffdf8a9e6bd",
@@ -4423,7 +4407,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797955720,
+  "last_expiry_check": 1797956964,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4739,10 +4723,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20572065",
-      "20568726",
-      "20572077",
-      "20572071",
       "20568744",
       "20572086",
       "20568804",
@@ -5338,7 +5318,11 @@
       "20574102",
       "20536833",
       "20574123",
-      "20574111"
+      "20574111",
+      "20574138",
+      "20574135",
+      "20574132",
+      "20574129"
     ],
     "woot": [
       "forums.woot.com-topic-2753544",
