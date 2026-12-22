@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20534736",
-      "sent": 1797318856,
-      "seq": "toy-339f1da6a5400a01",
-      "site": "slickdeals",
-      "title": "166-Pc LEGO Creator 3 in 1 Cute Hamster w/ a Flower (31376) $7 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20534736-166-pc-lego-creator-3-in-1-cute-hamster-w-a-flower-31376-7-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20534739",
-      "sent": 1797318980,
-      "seq": "toy-438a50ef334c19c1",
-      "site": "slickdeals",
-      "title": "124-Pc LEGO Harry Potter Hagrid & Harry\u2019s Privet Drive Escape (76459) $16 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20534739-124-pc-lego-harry-potter-hagrid-harry-s-privet-drive-escape-76459-16-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20534751",
-      "sent": 1797319350,
-      "seq": "toy-6933df3528dc040f",
-      "site": "slickdeals",
-      "title": "DRAGON QUEST XI S: Echoes of an Elusive Age Definitive Edition (Nintendo Switch 2) $30 + Free Shipping w/ Circle Card or",
-      "url": "https://slickdeals.net/f/20534751-dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition-nintendo-switch-2-30-free-shipping-w-circle-card-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20534766",
       "sent": 1797319744,
       "seq": "toy-5be029c34f9891d0",
@@ -4471,7 +4447,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797923131,
+  "last_expiry_check": 1797924439,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4787,7 +4763,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20570085",
       "20570079",
       "20570067",
       "20570064",
@@ -5386,7 +5361,8 @@
       "20558109",
       "20570040",
       "20570034",
-      "20538342"
+      "20538342",
+      "20572134"
     ],
     "woot": [
       "forums.woot.com-topic-2753387",
