@@ -4010,14 +4010,6 @@
       "url": "https://slickdeals.net/f/20568822-2-pack-mldka-kids-t-rex-dinosaur-wrist-walkie-talkies-various-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20568858",
-      "sent": 1797877865,
-      "seq": "toy-af3618cf1b0affe6",
-      "site": "slickdeals",
-      "title": "Hot Wheels City Shark Chomp Beach Playset w/ 1:64 Scale Die-Cast Car $8.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20568858-hot-wheels-city-shark-chomp-beach-playset-w-1-64-scale-die-cast-car-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20568942",
       "sent": 1797878617,
       "seq": "toy-def8990ea81f8a77",
@@ -4479,7 +4471,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797920529,
+  "last_expiry_check": 1797921840,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4795,9 +4787,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20569959",
-      "20569962",
-      "20547981",
       "20561838",
       "20554158",
       "20569983",
@@ -5394,11 +5383,12 @@
       "20568147",
       "20572074",
       "20572068",
-      "20572065"
+      "20572065",
+      "20568726",
+      "20572077",
+      "20572071"
     ],
     "woot": [
-      "forums.woot.com-topic-2753391",
-      "forums.woot.com-topic-2753390",
       "forums.woot.com-topic-2753389",
       "forums.woot.com-topic-2753388",
       "forums.woot.com-topic-2753387",
@@ -5996,7 +5986,9 @@
       "forums.woot.com-topic-2759478",
       "forums.woot.com-topic-2759477",
       "forums.woot.com-topic-2759476",
-      "forums.woot.com-topic-2759475"
+      "forums.woot.com-topic-2759475",
+      "forums.woot.com-topic-2759506",
+      "forums.woot.com-topic-2759505"
     ]
   }
 }
