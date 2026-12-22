@@ -4434,14 +4434,6 @@
       "url": "https://slickdeals.net/f/20569233-1705-pcs-lego-one-piece-garp-s-marine-battleship-building-toy-143-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20571513",
-      "sent": 1797909727,
-      "seq": "toy-961f85c98bcae3fe",
-      "site": "slickdeals",
-      "title": "SnowRunner - (Nintendo Switch 2) $15.99 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20571513-snowrunner-nintendo-switch-2-15-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20569467",
       "sent": 1797909976,
       "seq": "toy-efe84ccac2818c14",
@@ -4479,7 +4471,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797916649,
+  "last_expiry_check": 1797917946,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4795,7 +4787,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20569692",
       "20569689",
       "20569734",
       "20569737",
@@ -5394,7 +5385,8 @@
       "20571846",
       "20571840",
       "20571852",
-      "20571864"
+      "20571864",
+      "20571867"
     ],
     "woot": [
       "forums.woot.com-topic-2753232",
