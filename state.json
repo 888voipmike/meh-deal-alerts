@@ -1,46 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20538132",
-      "sent": 1797366093,
-      "seq": "toy-60b4cec0bee0eede",
-      "site": "slickdeals",
-      "title": "LEGO The Hobbit (PC/Steam) $1.69",
-      "url": "https://slickdeals.net/f/20538132-lego-the-hobbit-pc-steam-1-69?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529201",
-      "sent": 1797366218,
-      "seq": "toy-218c19ff5ac31c6d",
-      "site": "slickdeals",
-      "title": "Super Monkey Ball Banana Rumble: Launch Edition (Nintendo Switch) $20",
-      "url": "https://slickdeals.net/f/20529201-super-monkey-ball-banana-rumble-launch-edition-nintendo-switch-19-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20534346",
-      "sent": 1797366342,
-      "seq": "toy-b8fb6fc0d21a28e4",
-      "site": "slickdeals",
-      "title": "PowerA Nintendo Switch Enhanced Wired Controller (Sonic Boost or Mario) - $14.99 or Less @ Best Buy",
-      "url": "https://slickdeals.net/f/20534346-powera-nintendo-switch-enhanced-wired-controller-sonic-boost-or-mario-14-99-or-less-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20538207",
-      "sent": 1797366591,
-      "seq": "toy-cbc7949c2c0a5ca8",
-      "site": "slickdeals",
-      "title": "eShop: Phoenix Wright: Ace Attorney Trilogy (Nintendo Switch Digital Download) $7.49",
-      "url": "https://slickdeals.net/f/20538207-eshop-phoenix-wright-ace-attorney-trilogy-nintendo-switch-digital-download-7-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20528289",
-      "sent": 1797366965,
-      "seq": "toy-c57e5f69f8f35fb7",
-      "site": "slickdeals",
-      "title": "Grand Theft Auto: The Trilogy Definitive Edition (Nintendo Switch) $20",
-      "url": "https://slickdeals.net/f/20528289-grand-theft-auto-the-trilogy-definitive-edition-nintendo-switch-19-97?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20538288",
       "sent": 1797367415,
       "seq": "toy-aaafe3ae9ae3bae2",
@@ -4457,7 +4417,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797970625,
+  "last_expiry_check": 1797971842,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4777,7 +4737,6 @@
       "national-tree-company-luxury-stripe-waterproof-cooler-jkk"
     ],
     "slickdeals": [
-      "20573151",
       "20573148",
       "20573145",
       "20573136",
@@ -5376,7 +5335,8 @@
       "20555640",
       "20564019",
       "20575230",
-      "20575227"
+      "20575227",
+      "20575233"
     ],
     "woot": [
       "forums.woot.com-topic-2755462",
