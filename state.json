@@ -4520,6 +4520,14 @@
       "site": "slickdeals",
       "title": "Angry Birds or Super Mario Pajama Set $5.99",
       "url": "https://slickdeals.net/f/20570796-angry-birds-or-super-mario-pajama-set-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20570808",
+      "sent": 1797901256,
+      "seq": "toy-689e274605f72c3e",
+      "site": "slickdeals",
+      "title": "$5.99: Batman - The Telltale Series @ Steam",
+      "url": "https://slickdeals.net/f/20570808-5-99-batman-the-telltale-series-steam?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4841,7 +4849,6 @@
       "force1-tornado-led-stunt-car-uid"
     ],
     "slickdeals": [
-      "20568684",
       "20566056",
       "20543313",
       "20568744",
@@ -5440,7 +5447,8 @@
       "20553003",
       "20570796",
       "20570793",
-      "20570787"
+      "20570787",
+      "20570808"
     ],
     "woot": [
       "forums.woot.com-topic-2752719",
