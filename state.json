@@ -4424,6 +4424,14 @@
       "site": "slickdeals",
       "title": "DAVE THE DIVER - Ichiban's Holiday Content Pack (Nintendo Switch Digital Download) $0.97",
       "url": "https://slickdeals.net/f/20573394-dave-the-diver-ichiban-s-holiday-content-pack-nintendo-switch-digital-download-0-97?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20573439",
+      "sent": 1797949423,
+      "seq": "toy-7e309f4de4d25bad",
+      "site": "slickdeals",
+      "title": "Costco Members: Pok\u00e9mon Pokopia - Nintendo Switch 2 $62.99 + Free Shipping",
+      "url": "https://slickdeals.net/f/20573439-costco-members-pok-mon-pokopia-nintendo-switch-2-62-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4431,7 +4439,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797948132,
+  "last_expiry_check": 1797949423,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4747,9 +4755,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-dif"
     ],
     "slickdeals": [
-      "20563254",
-      "20560497",
-      "20571309",
       "20556561",
       "20545854",
       "20571330",
@@ -5346,7 +5351,10 @@
       "20573424",
       "20555133",
       "20573433",
-      "20573427"
+      "20573427",
+      "20573448",
+      "20573439",
+      "20573436"
     ],
     "woot": [
       "forums.woot.com-topic-2753549",
