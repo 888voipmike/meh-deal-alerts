@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20542710",
-      "sent": 1797433599,
-      "seq": "toy-3f50a0f2e336bdfe",
-      "site": "slickdeals",
-      "title": "24 Dinosaur Eggs Excavation Dig Kit for Kids w/ Promo Code $17.99 w/ Prime",
-      "url": "https://slickdeals.net/f/20542710-24-dinosaur-eggs-excavation-dig-kit-for-kids-w-promo-code-17-99-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542863",
       "sent": 1797434624,
       "seq": "toy-a4c962b03a8aac31",
@@ -4473,7 +4465,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798038125,
+  "last_expiry_check": 1798039370,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4798,11 +4790,6 @@
       "thule-chasm-70l-duffel-bag-ymu"
     ],
     "slickdeals": [
-      "20576370",
-      "20576367",
-      "20576373",
-      "20576379",
-      "20576376",
       "20563575",
       "20574399",
       "20571747",
@@ -5397,7 +5384,12 @@
       "20578857",
       "20578854",
       "20578872",
-      "20578866"
+      "20578866",
+      "20548905",
+      "20578884",
+      "20578881",
+      "20578878",
+      "20578875"
     ],
     "woot": [
       "forums.woot.com-topic-2755706",
