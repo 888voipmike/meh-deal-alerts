@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20544366",
-      "sent": 1797448494,
-      "seq": "toy-6f26c87e001accbb",
-      "site": "slickdeals",
-      "title": "LEGO Creator 3 in 1 Iconic Ferris Wheel 31389 $80",
-      "url": "https://slickdeals.net/f/20544366-lego-creator-3-in-1-iconic-ferris-wheel-31389-80?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20544405",
-      "sent": 1797449147,
-      "seq": "toy-0055d3c815941b4b",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars The Razor Crest 75447 $138.36",
-      "url": "https://slickdeals.net/f/20544405-lego-star-wars-the-razor-crest-75447-138-36?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20544501",
       "sent": 1797450451,
       "seq": "toy-5f0cfa8d4e07b8f8",
@@ -4514,7 +4498,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798053036,
+  "last_expiry_check": 1798054331,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4855,10 +4839,6 @@
       "star-patrol-rechargeable-4000l-flashlight-platinum-edition-nur"
     ],
     "slickdeals": [
-      "20563497",
-      "20578191",
-      "20578188",
-      "20577429",
       "20562444",
       "20578209",
       "20578206",
@@ -5454,7 +5434,11 @@
       "20580096",
       "20580114",
       "20580111",
-      "20580108"
+      "20580108",
+      "20569674",
+      "20562798",
+      "20580120",
+      "20580117"
     ],
     "woot": [
       "forums.woot.com-topic-2756481",
