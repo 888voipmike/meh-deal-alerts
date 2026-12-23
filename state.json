@@ -4498,6 +4498,14 @@
       "site": "slickdeals",
       "title": "Boys Character Holiday Hoodie and Joggers, 2-Piece Set Spider-Man, Grinch, Monster Jam, Minecraft $9.49",
       "url": "https://slickdeals.net/f/20570643-boys-character-holiday-hoodie-and-joggers-2-piece-set-spider-man-grinch-monster-jam-minecraft-9-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20562705",
+      "sent": 1797994277,
+      "seq": "toy-1ff3a131e0eacaa2",
+      "site": "slickdeals",
+      "title": "LEGO Minecraft First Night Adventure 21593 $27.99",
+      "url": "https://slickdeals.net/f/20562705-lego-minecraft-first-night-adventure-21593-27-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4505,7 +4513,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797993056,
+  "last_expiry_check": 1797994278,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4826,9 +4834,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20574801",
-      "20566485",
-      "20574807",
       "20566530",
       "20546316",
       "20574810",
@@ -5425,7 +5430,10 @@
       "20567868",
       "20566497",
       "20548875",
-      "20576676"
+      "20576676",
+      "20562705",
+      "20576685",
+      "20576679"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
