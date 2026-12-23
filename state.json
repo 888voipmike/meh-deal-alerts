@@ -4458,6 +4458,14 @@
       "site": "slickdeals",
       "title": "LEGO\u00ae Star Wars\u2122: The Skywalker Saga (Nintendo Switch Digital) $5.99",
       "url": "https://slickdeals.net/f/20578695-lego-star-wars-the-skywalker-saga-nintendo-switch-digital-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20578716",
+      "sent": 1798036658,
+      "seq": "toy-34dcb1c43a3849b2",
+      "site": "slickdeals",
+      "title": "Marvel's Spider-Man: Miles Morales (PC Digital Download) $15.49",
+      "url": "https://slickdeals.net/f/20578716-marvel-s-spider-man-miles-morales-pc-digital-download-15-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4789,7 +4797,6 @@
       "bibb-home-thermal-sherpa-flannel-jacquard-blanket-med"
     ],
     "slickdeals": [
-      "20576142",
       "20576139",
       "20574180",
       "20572566",
@@ -5388,7 +5395,8 @@
       "20577942",
       "20573622",
       "20578713",
-      "20578710"
+      "20578710",
+      "20578716"
     ],
     "woot": [
       "forums.woot.com-topic-2755706",
