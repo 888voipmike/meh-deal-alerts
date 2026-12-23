@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20542200",
-      "sent": 1797427989,
-      "seq": "toy-3df0bc7101d23ea8",
-      "site": "slickdeals",
-      "title": "$4.49: STAR WARS ActionVerse The Mandalorian 4.5-Inch Action Figure & Accessories at Amazon",
-      "url": "https://slickdeals.net/f/20542200-4-49-star-wars-actionverse-the-mandalorian-4-5-inch-action-figure-accessories-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542260",
       "sent": 1797429138,
       "seq": "toy-cc57b056bf8d130f",
@@ -4433,7 +4425,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798031961,
+  "last_expiry_check": 1798033214,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4757,8 +4749,6 @@
       "bibb-home-thermal-sherpa-flannel-jacquard-blanket-med"
     ],
     "slickdeals": [
-      "20575986",
-      "20575977",
       "20575971",
       "20575968",
       "20575965",
@@ -5356,7 +5346,9 @@
       "20565453",
       "20578524",
       "20578521",
-      "20578518"
+      "20578518",
+      "20578002",
+      "20578527"
     ],
     "woot": [
       "forums.woot.com-topic-2755706",
