@@ -4522,6 +4522,14 @@
       "site": "slickdeals",
       "title": "[+$19.50 WM Cash] LEGO Disney Lilo & Stitch Angel, 43257, 784 Pcs $52",
       "url": "https://slickdeals.net/f/20576196-19-50-wm-cash-lego-disney-lilo-stitch-angel-43257-784-pcs-52?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20576202",
+      "sent": 1797986501,
+      "seq": "toy-94bd778cb277c8c3",
+      "site": "slickdeals",
+      "title": "[+$15 WM Cash] LEGO Creator 3 in 1 Sea Animals: Beautiful Dolphins 31385 $40",
+      "url": "https://slickdeals.net/f/20576202-15-wm-cash-lego-creator-3-in-1-sea-animals-beautiful-dolphins-31385-40?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4850,9 +4858,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20565339",
-      "20549934",
-      "20571228",
       "20574264",
       "20574261",
       "20574258",
@@ -5449,7 +5454,10 @@
       "20546658",
       "20576196",
       "20576193",
-      "20576190"
+      "20576190",
+      "20548401",
+      "20576202",
+      "20576199"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
