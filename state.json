@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20545272",
-      "sent": 1797463292,
-      "seq": "toy-17be99b82fb9e404",
-      "site": "slickdeals",
-      "title": "Mega Man Games: Mega Man 11 $4.49, Legacy Collections $4.99 Each, & More (Nintendo Switch Digital Download)",
-      "url": "https://slickdeals.net/f/20545272-mega-man-games-mega-man-11-4-49-legacy-collections-4-99-each-more-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20545356",
       "sent": 1797465336,
       "seq": "toy-af9efc5348f85e7f",
@@ -4361,7 +4353,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798067989,
+  "last_expiry_check": 1798069307,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4708,8 +4700,6 @@
       "bulbhead-horsepower-waterproof-power-scrubber-deluxe-cbl"
     ],
     "slickdeals": [
-      "20546676",
-      "20565477",
       "20578944",
       "20578938",
       "20577420",
@@ -5307,7 +5297,9 @@
       "20580921",
       "20568411",
       "20547093",
-      "20580927"
+      "20580927",
+      "20572233",
+      "20580930"
     ],
     "woot": [
       "forums.woot.com-topic-2756469",
