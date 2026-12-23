@@ -4427,6 +4427,14 @@
       "site": "slickdeals",
       "title": "$2.59: Batman: Arkham Knight Premium Edition @ Loaded",
       "url": "https://slickdeals.net/f/20579883-2-59-batman-arkham-knight-premium-edition-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20579889",
+      "sent": 1798051471,
+      "seq": "toy-c13b3e34a97f5c4c",
+      "site": "slickdeals",
+      "title": "Batman: Arkham Collection PC Steam Key | $4.89 (92% OFF)",
+      "url": "https://slickdeals.net/f/20579889-batman-arkham-collection-pc-steam-key-4-89-92-off?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4774,9 +4782,6 @@
       "latoua-mille-obsidian-element-led-face-neck-mask-duo-wmf"
     ],
     "slickdeals": [
-      "20577264",
-      "20577261",
-      "20577258",
       "20577255",
       "20577249",
       "20577246",
@@ -5373,7 +5378,10 @@
       "20579883",
       "20579880",
       "20579877",
-      "20579874"
+      "20579874",
+      "20577273",
+      "20579889",
+      "20579886"
     ],
     "woot": [
       "forums.woot.com-topic-2756481",
