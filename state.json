@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20542446",
-      "sent": 1797430605,
-      "seq": "toy-b749418fef141a47",
-      "site": "slickdeals",
-      "title": "$79.99: Lego Harry Potter Hogwarts Herbology Plants 76474 817-Piece Building Set, Ages 12+ at Macy's",
-      "url": "https://slickdeals.net/f/20542446-79-99-lego-harry-potter-hogwarts-herbology-plants-76474-817-piece-building-set-ages-12-at-macy-s?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542485",
       "sent": 1797430976,
       "seq": "toy-498cf83f351547a2",
@@ -632,14 +624,6 @@
       "site": "slickdeals",
       "title": "Play-Doh 3-Oz Summer Ice Pop Modeling Compound $1.54 + Free Shipping w/ Walmart+ or on $35+",
       "url": "https://slickdeals.net/f/20547264-play-doh-3-oz-summer-ice-pop-modeling-compound-1-54-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20547285",
-      "sent": 1797504228,
-      "seq": "toy-2ff70c8ac1d75443",
-      "site": "slickdeals",
-      "title": "Monster Jam Showdown (PS5) $14.97 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20547285-monster-jam-showdown-ps5-14-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20547297",
@@ -1328,14 +1312,6 @@
       "site": "slickdeals",
       "title": "643-Pc LEGO Star Wars Venator-Class Attack Cruiser Building Set (75441) $64 + Free Shipping",
       "url": "https://slickdeals.net/f/20553222-643-pc-lego-star-wars-venator-class-attack-cruiser-building-set-75441-64-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20553240",
-      "sent": 1797590311,
-      "seq": "toy-954395f1689cd736",
-      "site": "slickdeals",
-      "title": "665-Pc LEGO Minecraft The Creeper (21276) $31.95 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20553240-665-pc-lego-minecraft-the-creeper-21276-31-95-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20553261",
@@ -4465,7 +4441,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798034445,
+  "last_expiry_check": 1798035689,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4789,8 +4765,6 @@
       "bibb-home-thermal-sherpa-flannel-jacquard-blanket-med"
     ],
     "slickdeals": [
-      "20576124",
-      "20576121",
       "20573937",
       "20561817",
       "20572791",
@@ -5388,7 +5362,9 @@
       "20577531",
       "20578650",
       "20578656",
-      "20578653"
+      "20578653",
+      "20574339",
+      "20578668"
     ],
     "woot": [
       "forums.woot.com-topic-2755706",
