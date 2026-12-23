@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20542485",
-      "sent": 1797430976,
-      "seq": "toy-498cf83f351547a2",
-      "site": "slickdeals",
-      "title": "$6.27: LEGO\u00ae Icons El Dorado Puzzle, 1000 Pieces | 26.75 x 19.75-inch at Amazon",
-      "url": "https://slickdeals.net/f/20542485-6-27-lego-icons-el-dorado-puzzle-1000-pieces-26-75-x-19-75-inch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20542551",
-      "sent": 1797431732,
-      "seq": "toy-e806cd03619bb396",
-      "site": "slickdeals",
-      "title": "$16.19: Mattel Marvel Avengers: Doomsday Doctor Doom 12\" Feature Plush w/ Lights & Sounds at Amazon",
-      "url": "https://slickdeals.net/f/20542551-16-19-mattel-marvel-avengers-doomsday-doctor-doom-12-feature-plush-w-lights-sounds-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542710",
       "sent": 1797433599,
       "seq": "toy-3f50a0f2e336bdfe",
@@ -4473,7 +4457,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798035689,
+  "last_expiry_check": 1798036908,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
