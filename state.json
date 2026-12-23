@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20534799",
-      "sent": 1797386731,
-      "seq": "toy-d4767f5ea6d23cef",
-      "site": "slickdeals",
-      "title": "61-Piece LEGO City Rides Construction Loader (60483) $6.59 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20534799-61-piece-lego-city-rides-construction-loader-60483-6-59-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20532672",
-      "sent": 1797386731,
-      "seq": "toy-96b8b9eed1c64046",
-      "site": "slickdeals",
-      "title": "LEGO Botanical Garden Puzzle, 1000 Pieces $5.96",
-      "url": "https://slickdeals.net/f/20532672-lego-botanical-garden-puzzle-1000-pieces-5-96?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20540022",
       "sent": 1797389881,
       "seq": "toy-6d8b06bbbf4bf1fb",
@@ -4513,7 +4497,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797990529,
+  "last_expiry_check": 1797991850,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4834,10 +4818,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20553630",
-      "20574609",
-      "20574600",
-      "20574597",
       "20572470",
       "20574687",
       "20574684",
@@ -5433,7 +5413,11 @@
       "20545590",
       "20576523",
       "20543646",
-      "20555952"
+      "20555952",
+      "20538417",
+      "20576541",
+      "20576538",
+      "20576535"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
