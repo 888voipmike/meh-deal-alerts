@@ -4434,6 +4434,14 @@
       "site": "woot",
       "title": "Transformers Transformers Studio Series The Matrix",
       "url": "https://forums.woot.com/t/transformers-transformers-studio-series-the-matrix/2762203"
+    },
+    {
+      "id": "20546658",
+      "sent": 1798050003,
+      "seq": "toy-150ee4a47e607411",
+      "site": "slickdeals",
+      "title": "$87.95: LEGO Fortnite KIT Building Toy for Kids (1230 Pcs, 77081) at Best Buy",
+      "url": "https://slickdeals.net/f/20546658-87-95-lego-fortnite-kit-building-toy-for-kids-1230-pcs-77081-at-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4781,8 +4789,6 @@
       "latoua-mille-obsidian-element-led-face-neck-mask-duo-wmf"
     ],
     "slickdeals": [
-      "20577129",
-      "20577123",
       "20542818",
       "20571684",
       "20577174",
@@ -5380,10 +5386,11 @@
       "20553525",
       "20579787",
       "20579784",
-      "20579781"
+      "20579781",
+      "20546658",
+      "20579790"
     ],
     "woot": [
-      "forums.woot.com-topic-2755761",
       "forums.woot.com-topic-2755760",
       "forums.woot.com-topic-2755759",
       "forums.woot.com-topic-2755758",
@@ -5982,7 +5989,8 @@
       "forums.woot.com-topic-2762200",
       "forums.woot.com-topic-2762202",
       "forums.woot.com-topic-2762203",
-      "forums.woot.com-topic-2762204"
+      "forums.woot.com-topic-2762204",
+      "forums.woot.com-topic-2762205"
     ]
   }
 }
