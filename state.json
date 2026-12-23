@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20539302",
-      "sent": 1797379537,
-      "seq": "toy-d2758390902cfcd4",
-      "site": "slickdeals",
-      "title": "LUNAR Remastered Collection (Nintendo Switch) - $37.40 @ Amazon",
-      "url": "https://slickdeals.net/f/20539302-lunar-remastered-collection-nintendo-switch-37-40-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20533854",
       "sent": 1797382009,
       "seq": "toy-21b9bb7833ba382a",
@@ -4466,6 +4458,14 @@
       "site": "slickdeals",
       "title": "[+$9 WM Cash] LEGO ONE PIECE Dr. Hiriluk's Hideout 75641 $24",
       "url": "https://slickdeals.net/f/20576103-9-wm-cash-lego-one-piece-dr-hiriluk-s-hideout-75641-24?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20576121",
+      "sent": 1797985491,
+      "seq": "toy-21d48b795b8d22c4",
+      "site": "slickdeals",
+      "title": "[+$15 WM Cash] LEGO Harry Potter Norbert: Hagrid's Baby Dragon 76477 $50",
+      "url": "https://slickdeals.net/f/20576121-15-wm-cash-lego-harry-potter-norbert-hagrid-s-baby-dragon-76477-50?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4473,7 +4473,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797984259,
+  "last_expiry_check": 1797985492,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4794,12 +4794,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20574111",
-      "20574138",
-      "20574135",
-      "20574132",
-      "20574129",
-      "20541279",
       "20537304",
       "20551386",
       "20574174",
@@ -5393,7 +5387,13 @@
       "20576112",
       "20576109",
       "20568591",
-      "20576115"
+      "20576115",
+      "20568834",
+      "20557410",
+      "20567928",
+      "20576130",
+      "20576124",
+      "20576121"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
