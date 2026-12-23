@@ -4530,6 +4530,14 @@
       "site": "slickdeals",
       "title": "[+$15 WM Cash] LEGO Creator 3 in 1 Sea Animals: Beautiful Dolphins 31385 $40",
       "url": "https://slickdeals.net/f/20576202-15-wm-cash-lego-creator-3-in-1-sea-animals-beautiful-dolphins-31385-40?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20576217",
+      "sent": 1797986749,
+      "seq": "toy-352a43d278393458",
+      "site": "slickdeals",
+      "title": "[+$6 WM Cash] LEGO City Fries Food Truck 60488, 216 Pcs $16",
+      "url": "https://slickdeals.net/f/20576217-6-wm-cash-lego-city-fries-food-truck-60488-216-pcs-16?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4537,7 +4545,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797985492,
+  "last_expiry_check": 1797986750,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4858,7 +4866,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20574258",
       "20574252",
       "20574246",
       "20574243",
@@ -5457,7 +5464,8 @@
       "20576202",
       "20576199",
       "20576214",
-      "20576211"
+      "20576211",
+      "20576217"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
