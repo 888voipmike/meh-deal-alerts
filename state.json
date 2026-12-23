@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20528700",
-      "sent": 1797459418,
-      "seq": "toy-f2deb3c65c308d54",
-      "site": "slickdeals",
-      "title": "DreamWorks Gabby's Dollhouse: Ready to Party (Nintendo Switch) $17.97 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20528700-dreamworks-gabby-s-dollhouse-ready-to-party-nintendo-switch-17-97-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20545092",
-      "sent": 1797459418,
-      "seq": "toy-1a8456a935185677",
-      "site": "slickdeals",
-      "title": "Marvel Spidey and his Amazing Friends Dance \u2018N Rescue Miles 'Spin' Morales | 10-inch Electronic Toy with Sounds and Phra",
-      "url": "https://slickdeals.net/f/20545092-marvel-spidey-and-his-amazing-friends-dance-n-rescue-miles-spin-morales-10-inch-electronic-toy-with-sounds-and-phrases-amazon-exclusive?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20545101",
       "sent": 1797459542,
       "seq": "toy-e92e17492801772b",
@@ -3691,14 +3675,6 @@
       "url": "https://slickdeals.net/f/20575998-9-wm-cash-lego-botanicals-lucky-bamboo-10344-325-pieces-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20575986",
-      "sent": 1797983637,
-      "seq": "toy-c5e348b5a5c7c068",
-      "site": "slickdeals",
-      "title": "[+$12 WM Cash] LEGO Disney Moana Kakamora with Kotu, 43293 $25",
-      "url": "https://slickdeals.net/f/20575986-12-wm-cash-lego-disney-moana-kakamora-with-kotu-43293-25?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20576028",
       "sent": 1797983885,
       "seq": "toy-c2af21069468eaa2",
@@ -3729,14 +3705,6 @@
       "site": "slickdeals",
       "title": "[+$19.50 WM Cash] LEGO Minecraft Wither Battle 21590, 494 Pcs $52",
       "url": "https://slickdeals.net/f/20576070-19-50-wm-cash-lego-minecraft-wither-battle-21590-494-pcs-52?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20576052",
-      "sent": 1797984870,
-      "seq": "toy-8c33b4ccb2f6b0fe",
-      "site": "slickdeals",
-      "title": "[+$18 WM Cash] LEGO Botanicals Artificial Wildflower Bouquet - 10313 $48",
-      "url": "https://slickdeals.net/f/20576052-18-wm-cash-lego-botanicals-artificial-wildflower-bouquet-10313-48?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20576094",
@@ -4268,14 +4236,6 @@
       "url": "https://slickdeals.net/f/20579916-harvestella-nintendo-switch-game-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20580012",
-      "sent": 1798053035,
-      "seq": "toy-ed572185171ccb12",
-      "site": "slickdeals",
-      "title": "Hot Wheels - Batman-Themed 1:64 Scale Die-Cast Vehicle Set (10-Pack) - $12",
-      "url": "https://slickdeals.net/f/20580012-hot-wheels-batman-themed-1-64-scale-die-cast-vehicle-set-10-pack-12?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20577048",
       "sent": 1798053705,
       "seq": "toy-ce85747c939bd294",
@@ -4409,7 +4369,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798063011,
+  "last_expiry_check": 1798064253,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4754,7 +4714,6 @@
       "3-pack-hakol-10-led-motion-sensor-stick-on-light-bars-mxh"
     ],
     "slickdeals": [
-      "20578677",
       "20578671",
       "20577942",
       "20573622",
@@ -5353,7 +5312,8 @@
       "20580639",
       "20580654",
       "20580651",
-      "20580648"
+      "20580648",
+      "20580660"
     ],
     "woot": [
       "forums.woot.com-topic-2756470",
