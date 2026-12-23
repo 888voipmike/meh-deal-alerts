@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20540154",
-      "sent": 1797392915,
-      "seq": "toy-45865dfafd5969ce",
-      "site": "slickdeals",
-      "title": "512GB Samsung P9 Express microSDXC Card (Nintendo Switch 2) $89.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20540154-512gb-samsung-p9-express-microsdxc-card-nintendo-switch-2-89-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20533746",
       "sent": 1797396535,
       "seq": "toy-449fbe97f3287b6d",
@@ -4530,6 +4522,14 @@
       "site": "slickdeals",
       "title": "15-Count Play-Doh 1-Oz Modeling Compound Mini Cans $6.97 + Free Shipping w/ Walmart+ or on $35+",
       "url": "https://slickdeals.net/f/20576829-15-count-play-doh-1-oz-modeling-compound-mini-cans-6-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20576886",
+      "sent": 1797998033,
+      "seq": "toy-f6c1d6990b426614",
+      "site": "slickdeals",
+      "title": "LEGO Botanicals Happy Plants Building Set (10349) $18.35 + Free Shipping w/ Walmart+ or on $35+",
+      "url": "https://slickdeals.net/f/20576886-lego-botanicals-happy-plants-building-set-10349-18-35-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4537,7 +4537,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797996712,
+  "last_expiry_check": 1797998034,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4858,8 +4858,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20565255",
-      "20572851",
       "20551470",
       "20566470",
       "20551791",
@@ -5457,7 +5455,9 @@
       "20576844",
       "20576841",
       "20555088",
-      "20576877"
+      "20576877",
+      "20576886",
+      "20576883"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
