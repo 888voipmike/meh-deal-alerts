@@ -4505,7 +4505,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798044313,
+  "last_expiry_check": 1798045521,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4844,8 +4844,6 @@
       "parsecs-3-in-1-rechargeable-cordless-tire-inflator-vacuum-and-blower-dam"
     ],
     "slickdeals": [
-      "20576754",
-      "20576751",
       "20574888",
       "20576760",
       "20576769",
@@ -5443,7 +5441,9 @@
       "20579325",
       "20579352",
       "20579349",
-      "20579343"
+      "20579343",
+      "20579358",
+      "20579355"
     ],
     "woot": [
       "forums.woot.com-topic-2755765",
