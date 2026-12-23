@@ -4474,6 +4474,14 @@
       "site": "slickdeals",
       "title": "Death's Door (Nintendo Switch Digital) $3.49",
       "url": "https://slickdeals.net/f/20579184-death-s-door-nintendo-switch-digital-3-49?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20579238",
+      "sent": 1798043814,
+      "seq": "toy-c260cf27bd559320",
+      "site": "slickdeals",
+      "title": "The Rogue Prince of Persia Immortal Edition (Nintendo Switch 2) $22.99 + Free Shipping for Prime members",
+      "url": "https://slickdeals.net/f/20579238-the-rogue-prince-of-persia-immortal-edition-nintendo-switch-2-22-99-free-shipping-for-prime-members?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4809,10 +4817,6 @@
       "hex-evolve-duffel-bag-kef"
     ],
     "slickdeals": [
-      "20573214",
-      "20567868",
-      "20566497",
-      "20548875",
       "20576676",
       "20562705",
       "20576685",
@@ -5408,7 +5412,11 @@
       "20579196",
       "20579190",
       "20579187",
-      "20579184"
+      "20579184",
+      "20576385",
+      "20579250",
+      "20579247",
+      "20579238"
     ],
     "woot": [
       "forums.woot.com-topic-2755769",
