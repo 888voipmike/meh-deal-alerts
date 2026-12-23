@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20533854",
-      "sent": 1797382009,
-      "seq": "toy-21b9bb7833ba382a",
-      "site": "slickdeals",
-      "title": "Toddler Halloween Crewneck Graphic T-Shirts: Spider-Man, Bluey, Mickey & Minnie from $2.10 & More",
-      "url": "https://slickdeals.net/f/20533854-toddler-halloween-crewneck-graphic-t-shirt-disney-marvel-bluey-hello-kitty-more-2-07?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20527344",
-      "sent": 1797382931,
-      "seq": "toy-bea859f980153fc0",
-      "site": "slickdeals",
-      "title": "151-Pc LEGO Star Wars Clone Shock Trooper Mech Building Set (75448) $9.60",
-      "url": "https://slickdeals.net/f/20527344-151-pieces-lego-star-wars-clone-shock-trooper-mech-75448-9-59-free-s-h-w-prime-or-25?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20524980",
       "sent": 1797383549,
       "seq": "toy-3d3d2ff99afdfb20",
@@ -4545,7 +4529,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797986750,
+  "last_expiry_check": 1797988006,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4866,9 +4850,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20564136",
-      "20574354",
-      "20574351",
       "20574348",
       "20574345",
       "20574342",
@@ -5465,7 +5446,10 @@
       "20576292",
       "20576289",
       "20542590",
-      "20573628"
+      "20573628",
+      "20576307",
+      "20576304",
+      "20576301"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
