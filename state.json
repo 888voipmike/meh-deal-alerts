@@ -3739,14 +3739,6 @@
       "url": "https://slickdeals.net/f/20576028-21-wm-cash-lego-botanicals-hibiscus-building-set-10372-660-pieces-56?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20576034",
-      "sent": 1797984010,
-      "seq": "toy-2b2d074a0ea0d6a7",
-      "site": "slickdeals",
-      "title": "[+$21 WM Cash] LEGO Icons The Lord of the Rings: Sauron's Helmet 11373 $70",
-      "url": "https://slickdeals.net/f/20576034-21-wm-cash-lego-icons-the-lord-of-the-rings-sauron-s-helmet-11373-70?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20576043",
       "sent": 1797984134,
       "seq": "toy-3e85767b888930e2",
@@ -4481,7 +4473,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798059323,
+  "last_expiry_check": 1798060527,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4825,7 +4817,6 @@
       "thule-topio-40l-hiking-backpack-ige"
     ],
     "slickdeals": [
-      "20578503",
       "20567883",
       "20565453",
       "20578524",
@@ -5424,7 +5415,8 @@
       "20580432",
       "20580420",
       "20580447",
-      "20580438"
+      "20580438",
+      "20580453"
     ],
     "woot": [
       "forums.woot.com-topic-2756472",
