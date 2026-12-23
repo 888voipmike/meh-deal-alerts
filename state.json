@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20541099",
-      "sent": 1797452131,
-      "seq": "toy-fb4f2089f2498e1c",
-      "site": "slickdeals",
-      "title": "Star Wars The Mandalorian and Grogu Holiday Grogu Christmas Sweater 8\" Soft Plush Doll Collectible Stuffed Dolls $5.99",
-      "url": "https://slickdeals.net/f/20541099-star-wars-the-mandalorian-and-grogu-holiday-grogu-christmas-sweater-8-soft-plush-doll-collectible-stuffed-dolls-5-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20541327",
-      "sent": 1797452378,
-      "seq": "toy-ac2e2607592020ba",
-      "site": "slickdeals",
-      "title": "Final Fantasy VII: Remake Intergrade (Nintendo Switch 2) $19.95 + Free Pickup",
-      "url": "https://slickdeals.net/f/20541327-final-fantasy-vii-remake-intergrade-nintendo-switch-2-19-93-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20541138",
-      "sent": 1797453048,
-      "seq": "toy-13a6cf74ffd39808",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Shoretrooper Action Figure (Target Exclusive) $16.19",
-      "url": "https://slickdeals.net/f/20541138-star-wars-the-black-series-shoretrooper-action-figure-target-exclusive-16-19?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20544840",
       "sent": 1797455742,
       "seq": "toy-22f0b052680bd2f5",
@@ -4489,7 +4465,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798056872,
+  "last_expiry_check": 1798058087,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4832,8 +4808,6 @@
       "2-pack-illure-rechargeable-vapor-jetflame-3"
     ],
     "slickdeals": [
-      "20578359",
-      "20578356",
       "20578353",
       "20578392",
       "20578389",
@@ -5431,7 +5405,9 @@
       "20580276",
       "20552259",
       "20578383",
-      "20580285"
+      "20580285",
+      "20576913",
+      "20580288"
     ],
     "woot": [
       "forums.woot.com-topic-2756474",
