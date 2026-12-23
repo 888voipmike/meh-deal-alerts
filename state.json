@@ -4538,6 +4538,14 @@
       "site": "slickdeals",
       "title": "Walmart has LEGO building sets on sale with additional Walmart Cash - from $7.82",
       "url": "https://slickdeals.net/f/20576967-walmart-has-lego-building-sets-on-sale-with-additional-walmart-cash-from-7-82?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20577015",
+      "sent": 1798001205,
+      "seq": "toy-da5ad5216ea80c0e",
+      "site": "slickdeals",
+      "title": "LEGO Nike Air Force 1 Sneaker Building Kit w/ Exclusive Minifigure (White) $70.97 + Free Shipping",
+      "url": "https://slickdeals.net/f/20577015-lego-nike-air-force-1-sneaker-building-kit-w-exclusive-minifigure-white-70-97-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4866,8 +4874,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20566329",
-      "20575152",
       "20575158",
       "20572137",
       "20553159",
@@ -5465,7 +5471,9 @@
       "20560032",
       "20571432",
       "20577012",
-      "20577009"
+      "20577009",
+      "20574048",
+      "20577015"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
