@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20540895",
-      "sent": 1797446599,
-      "seq": "toy-b73a1e111cf7e327",
-      "site": "slickdeals",
-      "title": "Cronos: The New Dawn (Nintendo Switch 2) - $21 @ Walmart",
-      "url": "https://slickdeals.net/f/20540895-cronos-the-new-dawn-nintendo-switch-2-21-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20544222",
-      "sent": 1797446846,
-      "seq": "toy-695e334646c91285",
-      "site": "slickdeals",
-      "title": "LEGO - Star Wars Grogu (Mandalorian Apprentice) - 75446 $81",
-      "url": "https://slickdeals.net/f/20544222-lego-star-wars-grogu-mandalorian-apprentice-75446-81?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20544282",
       "sent": 1797447871,
       "seq": "toy-1442b476efa58c28",
@@ -4442,7 +4426,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798050501,
+  "last_expiry_check": 1798051720,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4779,14 +4763,10 @@
       "3-pack-wiz-13-wifi-led-light-strip-starter-kit-yre",
       "laegendary-legend-1-10-scale-4x4-offroad-rc-monster-truck-qyh",
       "parsecs-3-in-1-rechargeable-cordless-tire-inflator-vacuum-and-blower-dam",
-      "latoua-mille-obsidian-element-led-face-neck-mask-duo-wmf"
+      "latoua-mille-obsidian-element-led-face-neck-mask-duo-wmf",
+      "star-patrol-rechargeable-4000l-flashlight-platinum-edition-nur"
     ],
     "slickdeals": [
-      "20577246",
-      "20577243",
-      "20577240",
-      "20577228",
-      "20577225",
       "20577222",
       "20577219",
       "20577318",
@@ -5381,7 +5361,12 @@
       "20579889",
       "20579886",
       "20554557",
-      "20579895"
+      "20579895",
+      "20559282",
+      "20579910",
+      "20579907",
+      "20579904",
+      "20579901"
     ],
     "woot": [
       "forums.woot.com-topic-2756481",
