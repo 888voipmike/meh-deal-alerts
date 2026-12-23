@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20544501",
-      "sent": 1797450451,
-      "seq": "toy-5f0cfa8d4e07b8f8",
-      "site": "slickdeals",
-      "title": "LEGO Pok\u00e9mon SMART Play: Charizard vs. Jolteon Ultimate Battle 72167 $96",
-      "url": "https://slickdeals.net/f/20544501-lego-pok-mon-smart-play-charizard-vs-jolteon-ultimate-battle-72167-96?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20529054",
-      "sent": 1797450823,
-      "seq": "toy-112899953f7cd268",
-      "site": "slickdeals",
-      "title": "791-Pc LEGO Art LOVE Building Set (31214) $45 + Free S&H",
-      "url": "https://slickdeals.net/f/20529054-walmart-lego-art-love-building-set-31214-791-pieces-ages-18-44-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20544558",
       "sent": 1797451072,
       "seq": "toy-e48c539ab4caf4da",
@@ -4498,7 +4482,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798054331,
+  "last_expiry_check": 1798055643,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4841,8 +4825,6 @@
       "2-pack-illure-rechargeable-vapor-jetflame-3"
     ],
     "slickdeals": [
-      "20578263",
-      "20578257",
       "20578254",
       "20574426",
       "20578272",
@@ -5440,7 +5422,9 @@
       "20580180",
       "20580177",
       "20580192",
-      "20580189"
+      "20580189",
+      "20570391",
+      "20580198"
     ],
     "woot": [
       "forums.woot.com-topic-2756480",
