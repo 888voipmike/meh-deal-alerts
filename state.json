@@ -4330,6 +4330,22 @@
       "site": "slickdeals",
       "title": "LEGO Star Wars: The Mandalorian and Grogu The Razor Crest Starship - 75447, 930 Pcs $120",
       "url": "https://slickdeals.net/f/20566725-lego-star-wars-the-mandalorian-and-grogu-the-razor-crest-starship-75447-930-pcs-120?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20580831",
+      "sent": 1798067247,
+      "seq": "toy-48478bcad93cc04c",
+      "site": "slickdeals",
+      "title": "$59.99 | KINGDOM HEARTS Collection [I\u2013III] Amazon Exclusive Edition (Nintendo Switch 2) at Amazon",
+      "url": "https://slickdeals.net/f/20580831-59-99-kingdom-hearts-collection-i-iii-amazon-exclusive-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20580822",
+      "sent": 1798067248,
+      "seq": "toy-db62e92c1b35ba5d",
+      "site": "slickdeals",
+      "title": "Pokemon 30th Anniversary Booster Bundle New Sealed $69",
+      "url": "https://slickdeals.net/f/20580822-pokemon-30th-anniversary-booster-bundle-new-sealed-69?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4684,12 +4700,6 @@
       "bulbhead-horsepower-waterproof-power-scrubber-deluxe-cbl"
     ],
     "slickdeals": [
-      "20578803",
-      "20575446",
-      "20578839",
-      "20575581",
-      "20513496",
-      "20577786",
       "20578845",
       "20578842",
       "20575731",
@@ -5283,10 +5293,15 @@
       "20576451",
       "20580798",
       "20578815",
-      "20580807"
+      "20580807",
+      "20578131",
+      "20580831",
+      "20580822",
+      "20580819",
+      "20580816",
+      "20580810"
     ],
     "woot": [
-      "forums.woot.com-topic-2756470",
       "forums.woot.com-topic-2756469",
       "forums.woot.com-topic-2756468",
       "forums.woot.com-topic-2756467",
@@ -5885,7 +5900,8 @@
       "forums.woot.com-topic-2762418",
       "forums.woot.com-topic-2762420",
       "forums.woot.com-topic-2762422",
-      "forums.woot.com-topic-2762421"
+      "forums.woot.com-topic-2762421",
+      "forums.woot.com-topic-2762424"
     ]
   }
 }
