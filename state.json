@@ -1,31 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20544558",
-      "sent": 1797451072,
-      "seq": "toy-e48c539ab4caf4da",
-      "site": "slickdeals",
-      "title": "LEGO Pok\u00e9mon SMART Play: Mewtwo\u2019s Lab Break - 72163 $56",
-      "url": "https://slickdeals.net/f/20544558-lego-pok-mon-smart-play-mewtwo-s-lab-break-72163-56?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20544564",
-      "sent": 1797451197,
-      "seq": "toy-cff35901c9cbf223",
-      "site": "slickdeals",
-      "title": "STAR WARS: Galactic Racer (PCDD/Steam) Deluxe $45.79 | Standard $31.39",
-      "url": "https://slickdeals.net/f/20544564-star-wars-galactic-racer-pcdd-steam-deluxe-45-79-standard-31-39?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "forums.woot.com-topic-2748028",
-      "offer_url": "https://home.woot.com/offers/avengers-endgame-woven-tapestry-blanket-5",
-      "sent": 1797451759,
-      "seq": "toy-edc9bd2a1c5dfaa8",
-      "site": "woot",
-      "title": "Avengers Endgame Woven Tapestry Blanket",
-      "url": "https://forums.woot.com/t/avengers-endgame-woven-tapestry-blanket/2748028"
-    },
-    {
       "id": "20541099",
       "sent": 1797452131,
       "seq": "toy-fb4f2089f2498e1c",
@@ -4506,7 +4481,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798055643,
+  "last_expiry_check": 1798056872,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4849,8 +4824,6 @@
       "2-pack-illure-rechargeable-vapor-jetflame-3"
     ],
     "slickdeals": [
-      "20578320",
-      "20578314",
       "20578335",
       "20578332",
       "20578338",
@@ -5448,7 +5421,9 @@
       "20580240",
       "20580246",
       "20577771",
-      "20566653"
+      "20566653",
+      "20550915",
+      "20580249"
     ],
     "woot": [
       "forums.woot.com-topic-2756474",
