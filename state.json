@@ -618,14 +618,6 @@
       "url": "https://slickdeals.net/f/20547003-6-5-star-wars-grogu-action-figure-the-mandalorian-grogu-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20546997",
-      "sent": 1797495160,
-      "seq": "toy-5bbaf9749bba19b6",
-      "site": "slickdeals",
-      "title": "The Super Mario Galaxy Movie: Gateway Galaxy Diorama Playset $6.49 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20546997-the-super-mario-galaxy-movie-gateway-galaxy-diorama-playset-6-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20544885",
       "sent": 1797495285,
       "seq": "toy-30efa7e4323ca759",
@@ -4425,7 +4417,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798027039,
+  "last_expiry_check": 1798028258,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4749,9 +4741,6 @@
       "bibb-home-thermal-sherpa-flannel-jacquard-blanket-med"
     ],
     "slickdeals": [
-      "20575695",
-      "20575731",
-      "20575728",
       "20575725",
       "20575722",
       "20575719",
@@ -5348,7 +5337,10 @@
       "20578224",
       "20577804",
       "20577630",
-      "20578233"
+      "20578233",
+      "20578248",
+      "20578239",
+      "20578236"
     ],
     "woot": [
       "forums.woot.com-topic-2755706",
