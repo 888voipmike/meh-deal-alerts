@@ -4490,6 +4490,14 @@
       "site": "slickdeals",
       "title": "The Talos Principle: Deluxe Edition (Nintendo Switch Digital) $2.49",
       "url": "https://slickdeals.net/f/20579283-the-talos-principle-deluxe-edition-nintendo-switch-digital-2-49?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20579319",
+      "sent": 1798045024,
+      "seq": "toy-1503c6d377aff063",
+      "site": "slickdeals",
+      "title": "$43.49 FS PRIME WOOT  Mario Kart 8 Deluxe  (SWITCH)",
+      "url": "https://slickdeals.net/f/20579319-43-49-fs-prime-woot-mario-kart-8-deluxe-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4836,7 +4844,6 @@
       "parsecs-3-in-1-rechargeable-cordless-tire-inflator-vacuum-and-blower-dam"
     ],
     "slickdeals": [
-      "20576700",
       "20576697",
       "20576694",
       "20576688",
@@ -5435,7 +5442,8 @@
       "20579310",
       "20579307",
       "20579298",
-      "20579295"
+      "20579295",
+      "20579319"
     ],
     "woot": [
       "forums.woot.com-topic-2755765",
