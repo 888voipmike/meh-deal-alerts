@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20533746",
-      "sent": 1797396535,
-      "seq": "toy-449fbe97f3287b6d",
-      "site": "slickdeals",
-      "title": "Star Wars Men's Mandalorian Graphic Cosplay Tee and Beanie Set $4.15",
-      "url": "https://slickdeals.net/f/20533746-star-wars-men-s-and-big-men-s-mandalorian-graphic-cosplay-tee-and-beanie-set-2-piece-4-14?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20540754",
       "sent": 1797401533,
       "seq": "toy-8aac6f36bfa277f4",
@@ -4553,7 +4545,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798000488,
+  "last_expiry_check": 1798001699,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4874,7 +4866,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20572137",
       "20553159",
       "20575200",
       "20575191",
@@ -5473,7 +5464,8 @@
       "20577009",
       "20574048",
       "20577015",
-      "20574330"
+      "20574330",
+      "20577021"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
