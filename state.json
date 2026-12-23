@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20542092",
-      "sent": 1797427102,
-      "seq": "toy-1bc786e18ac2eb2f",
-      "site": "slickdeals",
-      "title": "$8.99: LEGO Cherry Blossoms Building Toys (430 Pieces, 40725) at Amazon",
-      "url": "https://slickdeals.net/f/20542092-8-99-lego-cherry-blossoms-building-toys-430-pieces-40725-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542200",
       "sent": 1797427989,
       "seq": "toy-3df0bc7101d23ea8",
@@ -4433,7 +4425,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798030727,
+  "last_expiry_check": 1798031961,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4757,9 +4749,6 @@
       "bibb-home-thermal-sherpa-flannel-jacquard-blanket-med"
     ],
     "slickdeals": [
-      "20575923",
-      "20575920",
-      "20575917",
       "20575914",
       "20575908",
       "20575905",
@@ -5356,7 +5345,10 @@
       "20546295",
       "20578407",
       "20578404",
-      "20578401"
+      "20578401",
+      "20577342",
+      "20578413",
+      "20578410"
     ],
     "woot": [
       "forums.woot.com-topic-2755706",
