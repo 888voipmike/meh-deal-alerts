@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20543592",
-      "sent": 1797440923,
-      "seq": "toy-3dfc9c083aacb716",
-      "site": "slickdeals",
-      "title": "$3.29: Lego DC Super-Villains Deluxe Edition @ Loaded",
-      "url": "https://slickdeals.net/f/20543592-3-29-lego-dc-super-villains-deluxe-edition-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20541144",
-      "sent": 1797441653,
-      "seq": "toy-106abb22935c7573",
-      "site": "slickdeals",
-      "title": "ARCADE CLASSICS Atari Star Wars Ultra Series Free Standing Electric Game $439.98",
-      "url": "https://slickdeals.net/f/20541144-arcade-classics-atari-star-wars-ultra-series-free-standing-electric-game-439-98?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20543673",
       "sent": 1797442395,
       "seq": "toy-c384a8b841cfd3a5",
@@ -4292,14 +4276,6 @@
       "url": "https://slickdeals.net/f/20577405-mcfarlane-toys-dc-multiverse-batman-batman-of-bethlehem-7-action-figure-10-99-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20578407",
-      "sent": 1798031713,
-      "seq": "toy-0b58ac9f531c6f54",
-      "site": "slickdeals",
-      "title": "Metroid Prime 4: Beyond (Nintendo Switch) $30 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20578407-metroid-prime-4-beyond-nintendo-switch-30-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20578428",
       "sent": 1798032591,
       "seq": "toy-f6457839515ad125",
@@ -4498,14 +4474,6 @@
       "site": "slickdeals",
       "title": "$43.49 FS PRIME WOOT  Mario Kart 8 Deluxe  (SWITCH)",
       "url": "https://slickdeals.net/f/20579319-43-49-fs-prime-woot-mario-kart-8-deluxe-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20546883",
-      "sent": 1798046500,
-      "seq": "toy-a2c58bfb7241c966",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Let's Explore Scavenger Hunt, Indoor & Outdoor Game Set | 80 Double-Sided Cards - $7.91",
-      "url": "https://slickdeals.net/f/20546883-melissa-doug-let-s-explore-scavenger-hunt-indoor-outdoor-game-set-80-double-sided-cards-7-91?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4513,7 +4481,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798045521,
+  "last_expiry_check": 1798046748,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4852,9 +4820,6 @@
       "parsecs-3-in-1-rechargeable-cordless-tire-inflator-vacuum-and-blower-dam"
     ],
     "slickdeals": [
-      "20566155",
-      "20568855",
-      "20564667",
       "20576856",
       "20576847",
       "20576844",
@@ -5451,7 +5416,10 @@
       "20579442",
       "20579439",
       "20546883",
-      "20579451"
+      "20579451",
+      "20575437",
+      "20572161",
+      "20579466"
     ],
     "woot": [
       "forums.woot.com-topic-2755765",
