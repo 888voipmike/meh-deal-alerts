@@ -2187,14 +2187,6 @@
       "url": "https://slickdeals.net/f/20562465-boys-long-sleeve-top-and-pant-pajama-set-2pc-avengers-doomsday-minecraft-sonic-monster-jam-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20562444",
-      "sent": 1797747815,
-      "seq": "toy-ea2b31aa1e2291ba",
-      "site": "slickdeals",
-      "title": "Save up to 50% on select LEGO building sets and figures Bestbuy.com",
-      "url": "https://slickdeals.net/f/20562444-save-up-to-50-on-select-lego-building-sets-and-figures-bestbuy-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562435",
       "sent": 1797747815,
       "seq": "toy-ff2b2c4203aef4b9",
@@ -4426,14 +4418,6 @@
       "site": "slickdeals",
       "title": "LEGO - Icons The Simpsons: Krusty Burger 10352 $210",
       "url": "https://slickdeals.net/f/20578056-lego-icons-the-simpsons-krusty-burger-10352-210?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562444",
-      "sent": 1798026914,
-      "seq": "toy-ea2b31aa1e2291ba",
-      "site": "slickdeals",
-      "title": "Save up to 50% on select LEGO building sets and figures Bestbuy.com",
-      "url": "https://slickdeals.net/f/20562444-save-up-to-50-on-select-lego-building-sets-and-figures-bestbuy-com?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4441,7 +4425,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798025791,
+  "last_expiry_check": 1798027039,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4765,9 +4749,6 @@
       "bibb-home-thermal-sherpa-flannel-jacquard-blanket-med"
     ],
     "slickdeals": [
-      "20570481",
-      "20575671",
-      "20575668",
       "20575665",
       "20575662",
       "20575659",
@@ -5364,7 +5345,10 @@
       "20578191",
       "20578188",
       "20577429",
-      "20562444"
+      "20562444",
+      "20578209",
+      "20578206",
+      "20578200"
     ],
     "woot": [
       "forums.woot.com-topic-2755706",
