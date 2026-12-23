@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20524980",
-      "sent": 1797383549,
-      "seq": "toy-3d3d2ff99afdfb20",
-      "site": "slickdeals",
-      "title": "PAW Patrol: The Dino Movie Megasaurus 18\" Dino Vehicle w/ 2.5-Ft Inflatable Dinosaur & Rocky Figure: $37.49 + Free Shipp",
-      "url": "https://slickdeals.net/f/20524980-paw-patrol-the-dino-movie-megasaurus-18-dino-vehicle-w-2-5-ft-inflatable-dinosaur-rocky-figure-37-49-free-shipping-42-off?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20539587",
-      "sent": 1797383673,
-      "seq": "toy-15389791c26d61bb",
-      "site": "slickdeals",
-      "title": "Melissa & Doug 2-Pack Magnetic Wooden Puzzle Game Set (Fishing & Bug Catching) $15.29 + Free Shipping w/ Prime or on $35",
-      "url": "https://slickdeals.net/f/20539587-melissa-doug-2-pack-magnetic-wooden-puzzle-game-set-fishing-bug-catching-15-29-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20522892",
       "sent": 1797384950,
       "seq": "toy-7a6c175b90a14c10",
@@ -4529,7 +4513,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797988006,
+  "last_expiry_check": 1797989312,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4850,8 +4834,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20567331",
-      "20574411",
       "20574408",
       "20574405",
       "20574402",
@@ -5449,7 +5431,9 @@
       "20576367",
       "20576373",
       "20576379",
-      "20576376"
+      "20576376",
+      "20563575",
+      "20574399"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
