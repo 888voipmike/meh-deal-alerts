@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20541153",
-      "sent": 1797436933,
-      "seq": "toy-54639faa39cfad6f",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Ewok (Valentine\u2019s Day Edition) Action Figure $10.19",
-      "url": "https://slickdeals.net/f/20541153-star-wars-the-black-series-ewok-valentine-s-day-edition-action-figure-10-19?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20543193",
       "sent": 1797437428,
       "seq": "toy-9727bc87b891396e",
@@ -4481,7 +4473,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798040604,
+  "last_expiry_check": 1798041836,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4806,10 +4798,6 @@
       "thule-chasm-70l-duffel-bag-ymu"
     ],
     "slickdeals": [
-      "20576535",
-      "20543298",
-      "20544738",
-      "20574333",
       "20573955",
       "20570127",
       "20576586",
@@ -5405,7 +5393,11 @@
       "20579067",
       "20564661",
       "20578029",
-      "20569170"
+      "20569170",
+      "20578170",
+      "20579094",
+      "20579091",
+      "20579088"
     ],
     "woot": [
       "forums.woot.com-topic-2755769",
