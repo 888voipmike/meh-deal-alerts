@@ -4450,6 +4450,14 @@
       "site": "slickdeals",
       "title": "[+$18 WM Cash] LEGO Botanicals Artificial Wildflower Bouquet - 10313 $48",
       "url": "https://slickdeals.net/f/20576052-18-wm-cash-lego-botanicals-artificial-wildflower-bouquet-10313-48?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20576094",
+      "sent": 1797984994,
+      "seq": "toy-7f07545a7f4a5e12",
+      "site": "slickdeals",
+      "title": "[+$9 WM Cash] LEGO Harry Potter Cornish Pixie 76461 $24",
+      "url": "https://slickdeals.net/f/20576094-9-wm-cash-lego-harry-potter-cornish-pixie-76461-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4778,10 +4786,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20574078",
-      "20574072",
-      "20574069",
-      "20572047",
       "20574087",
       "20574084",
       "20574096",
@@ -5377,7 +5381,11 @@
       "20576061",
       "20576058",
       "20576055",
-      "20576052"
+      "20576052",
+      "20573058",
+      "20576094",
+      "20576091",
+      "20576088"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
