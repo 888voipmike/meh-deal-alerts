@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20522892",
-      "sent": 1797384950,
-      "seq": "toy-7a6c175b90a14c10",
-      "site": "slickdeals",
-      "title": "$24.99* | Final Fantasy Tactics: The Ivalice Chronicles (Nintendo Switch) at Amazon",
-      "url": "https://slickdeals.net/f/20522892-24-99-final-fantasy-tactics-the-ivalice-chronicles-nintendo-switch-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20539719",
-      "sent": 1797384950,
-      "seq": "toy-6b32a072c5bbd2ca",
-      "site": "slickdeals",
-      "title": "Spider-Man: Brand New Day - 4K + Digital $28.99 Amazon.com",
-      "url": "https://slickdeals.net/f/20539719-spider-man-brand-new-day-4k-digital-28-99-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20513733",
-      "sent": 1797385384,
-      "seq": "toy-97b9d36aee86fcbd",
-      "site": "slickdeals",
-      "title": "LEGO Creator 3 in 1 Floral Decor Perfume Bottle 31383 $24",
-      "url": "https://slickdeals.net/f/20513733-lego-creator-3-in-1-floral-decor-perfume-bottle-31383-24?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20534799",
       "sent": 1797386731,
       "seq": "toy-d4767f5ea6d23cef",
@@ -4521,7 +4497,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1797989312,
+  "last_expiry_check": 1797990529,
   "meh": {
     "last_change_utc": "2026-12-22T05:05:03+00:00",
     "last_key": "2-Pack: New Era Men's Full Zip Hoodies 2 for $24.99|https://meh.com/deals/2-pack-new-era-men-s-full-zip-hoodies-mjv?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-new-era-men-s-full-zip-hoodies-mjv",
@@ -4842,10 +4818,6 @@
       "usa-toyz-cityscape-light-up-world-globe-qbl"
     ],
     "slickdeals": [
-      "20569059",
-      "20537970",
-      "20574486",
-      "20574480",
       "20572398",
       "20574492",
       "20574489",
@@ -5441,7 +5413,11 @@
       "20576412",
       "20570478",
       "20570346",
-      "20576421"
+      "20576421",
+      "20570094",
+      "20576445",
+      "20576442",
+      "20576439"
     ],
     "woot": [
       "forums.woot.com-topic-2755450",
