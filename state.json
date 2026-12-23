@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20543322",
-      "sent": 1797438679,
-      "seq": "toy-8a7a86d80a1cd4ab",
-      "site": "slickdeals",
-      "title": "eShop: Astroneer (Nintendo Switch Digital) $2.99",
-      "url": "https://slickdeals.net/f/20543322-eshop-astroneer-nintendo-switch-digital-2-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20543592",
       "sent": 1797440923,
       "seq": "toy-3dfc9c083aacb716",
@@ -4490,6 +4482,14 @@
       "site": "slickdeals",
       "title": "New Super Lucky's Tale  (Nintendo Switch Digital) $2.99",
       "url": "https://slickdeals.net/f/20579274-new-super-lucky-s-tale-nintendo-switch-digital-2-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20579283",
+      "sent": 1798044312,
+      "seq": "toy-5497f7e3a3650c82",
+      "site": "slickdeals",
+      "title": "The Talos Principle: Deluxe Edition (Nintendo Switch Digital) $2.49",
+      "url": "https://slickdeals.net/f/20579283-the-talos-principle-deluxe-edition-nintendo-switch-digital-2-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4497,7 +4497,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798043059,
+  "last_expiry_check": 1798044313,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4825,9 +4825,6 @@
       "hex-evolve-duffel-bag-kef"
     ],
     "slickdeals": [
-      "20544105",
-      "20576739",
-      "20576736",
       "20576733",
       "20576730",
       "20576727",
@@ -5424,7 +5421,10 @@
       "20579259",
       "20570550",
       "20579274",
-      "20579271"
+      "20579271",
+      "20579283",
+      "20579280",
+      "20579277"
     ],
     "woot": [
       "forums.woot.com-topic-2755769",
