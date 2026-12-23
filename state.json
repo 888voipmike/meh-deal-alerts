@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20544840",
-      "sent": 1797455742,
-      "seq": "toy-22f0b052680bd2f5",
-      "site": "slickdeals",
-      "title": "Spyro Reignited Trilogy, Activision, Nintendo Switch [Physical] - $17.97",
-      "url": "https://slickdeals.net/f/20544840-spyro-reignited-trilogy-activision-nintendo-switch-physical-17-97?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20544873",
-      "sent": 1797456114,
-      "seq": "toy-5b99b3953efae9df",
-      "site": "slickdeals",
-      "title": "Bluey's Happy Snaps - Nintendo Switch/Switch 2, PS5, Xbox Series X - $19.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20544873-bluey-s-happy-snaps-nintendo-switch-switch-2-ps5-xbox-series-x-19-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20544885",
-      "sent": 1797456363,
-      "seq": "toy-30efa7e4323ca759",
-      "site": "slickdeals",
-      "title": "eShop: LEGO CITY Undercover (Nintendo Switch Digital Download) $4.49",
-      "url": "https://slickdeals.net/f/20544885-eshop-lego-city-undercover-nintendo-switch-digital-download-4-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20544897",
-      "sent": 1797456945,
-      "seq": "toy-91f4709f6dcd80ca",
-      "site": "slickdeals",
-      "title": "86-Piece LEGO City F1 Driver with McLaren Race Car Toy - 60442 - $7.79",
-      "url": "https://slickdeals.net/f/20544897-86-piece-lego-city-f1-driver-with-mclaren-race-car-toy-60442-7-79?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20528700",
       "sent": 1797459418,
       "seq": "toy-f2deb3c65c308d54",
@@ -4235,14 +4203,6 @@
       "url": "https://slickdeals.net/f/20579184-death-s-door-nintendo-switch-digital-3-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20579238",
-      "sent": 1798043814,
-      "seq": "toy-c260cf27bd559320",
-      "site": "slickdeals",
-      "title": "The Rogue Prince of Persia Immortal Edition (Nintendo Switch 2) $22.99 + Free Shipping for Prime members",
-      "url": "https://slickdeals.net/f/20579238-the-rogue-prince-of-persia-immortal-edition-nintendo-switch-2-22-99-free-shipping-for-prime-members?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20579274",
       "sent": 1798044187,
       "seq": "toy-5c061d89b3d04d4d",
@@ -4436,14 +4396,6 @@
       "url": "https://slickdeals.net/f/20580216-mcfarlane-toys-7-marvel-rocket-raccoon-1-6th-scale-collectible-with-scene-rocket-raccoon-a-chasing-tale-1-24-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20580210",
-      "sent": 1798056249,
-      "seq": "toy-4acfd58ce1a05508",
-      "site": "slickdeals",
-      "title": "LEGO 10300 Back to the Future Time Machine $108.56",
-      "url": "https://slickdeals.net/f/20580210-lego-10300-back-to-the-future-time-machine-108-56?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20568669",
       "sent": 1798057838,
       "seq": "toy-24371d4325279bab",
@@ -4481,7 +4433,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798060527,
+  "last_expiry_check": 1798061797,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4826,7 +4778,6 @@
       "3-pack-hakol-10-led-motion-sensor-stick-on-light-bars-mxh"
     ],
     "slickdeals": [
-      "20578563",
       "20578560",
       "20578542",
       "20578587",
@@ -5425,7 +5376,8 @@
       "20577228",
       "20550369",
       "20580510",
-      "20580507"
+      "20580507",
+      "20580504"
     ],
     "woot": [
       "forums.woot.com-topic-2756470",
