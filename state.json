@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20542260",
-      "sent": 1797429138,
-      "seq": "toy-cc57b056bf8d130f",
-      "site": "slickdeals",
-      "title": "$18.32: Star Wars Unlimited Secrets of Power Prerelease Box w/ 6 Booster Packs & 2 Promo Cards at Amazon",
-      "url": "https://slickdeals.net/f/20542260-18-32-star-wars-unlimited-secrets-of-power-prerelease-box-w-6-booster-packs-2-promo-cards-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20542446",
       "sent": 1797430605,
       "seq": "toy-b749418fef141a47",
@@ -4433,7 +4425,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798033214,
+  "last_expiry_check": 1798034445,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4757,8 +4749,6 @@
       "bibb-home-thermal-sherpa-flannel-jacquard-blanket-med"
     ],
     "slickdeals": [
-      "20576058",
-      "20576055",
       "20576052",
       "20573058",
       "20576094",
@@ -5356,7 +5346,9 @@
       "20577792",
       "20578599",
       "20578596",
-      "20578593"
+      "20578593",
+      "20578605",
+      "20578602"
     ],
     "woot": [
       "forums.woot.com-topic-2755706",
