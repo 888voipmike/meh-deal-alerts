@@ -4498,6 +4498,14 @@
       "site": "slickdeals",
       "title": "$43.49 FS PRIME WOOT  Mario Kart 8 Deluxe  (SWITCH)",
       "url": "https://slickdeals.net/f/20579319-43-49-fs-prime-woot-mario-kart-8-deluxe-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20546883",
+      "sent": 1798046500,
+      "seq": "toy-a2c58bfb7241c966",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Let's Explore Scavenger Hunt, Indoor & Outdoor Game Set | 80 Double-Sided Cards - $7.91",
+      "url": "https://slickdeals.net/f/20546883-melissa-doug-let-s-explore-scavenger-hunt-indoor-outdoor-game-set-80-double-sided-cards-7-91?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4844,8 +4852,6 @@
       "parsecs-3-in-1-rechargeable-cordless-tire-inflator-vacuum-and-blower-dam"
     ],
     "slickdeals": [
-      "20556525",
-      "20542683",
       "20566155",
       "20568855",
       "20564667",
@@ -5443,7 +5449,9 @@
       "20579421",
       "20579445",
       "20579442",
-      "20579439"
+      "20579439",
+      "20546883",
+      "20579451"
     ],
     "woot": [
       "forums.woot.com-topic-2755765",
