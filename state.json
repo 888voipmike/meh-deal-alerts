@@ -3731,14 +3731,6 @@
       "url": "https://slickdeals.net/f/20576070-19-50-wm-cash-lego-minecraft-wither-battle-21590-494-pcs-52?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20576061",
-      "sent": 1797984870,
-      "seq": "toy-9613ca7c7f336a23",
-      "site": "slickdeals",
-      "title": "[+$33 WM Cash] LEGO Icons Tranquil Garden Building Set 10315, 1,363 Pcs $90",
-      "url": "https://slickdeals.net/f/20576061-33-wm-cash-lego-icons-tranquil-garden-building-set-10315-1-363-pcs-90?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20576052",
       "sent": 1797984870,
       "seq": "toy-8c33b4ccb2f6b0fe",
@@ -3803,14 +3795,6 @@
       "url": "https://slickdeals.net/f/20576148-18-wm-cash-lego-botanicals-dark-flower-arrangement-11513-562-pcs-60?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20576142",
-      "sent": 1797986128,
-      "seq": "toy-510a0003b430ea27",
-      "site": "slickdeals",
-      "title": "[+$24 WM Cash] LEGO Botanicals Woodland Mushrooms, 806 Pcs, 11505 $80",
-      "url": "https://slickdeals.net/f/20576142-24-wm-cash-lego-botanicals-woodland-mushrooms-806-pcs-11505-80?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20546658",
       "sent": 1797986252,
       "seq": "toy-150ee4a47e607411",
@@ -3825,14 +3809,6 @@
       "site": "slickdeals",
       "title": "[+$19.50 WM Cash] LEGO Disney Lilo & Stitch Angel, 43257, 784 Pcs $52",
       "url": "https://slickdeals.net/f/20576196-19-50-wm-cash-lego-disney-lilo-stitch-angel-43257-784-pcs-52?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20576202",
-      "sent": 1797986501,
-      "seq": "toy-94bd778cb277c8c3",
-      "site": "slickdeals",
-      "title": "[+$15 WM Cash] LEGO Creator 3 in 1 Sea Animals: Beautiful Dolphins 31385 $40",
-      "url": "https://slickdeals.net/f/20576202-15-wm-cash-lego-creator-3-in-1-sea-animals-beautiful-dolphins-31385-40?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20576217",
@@ -4433,7 +4409,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798061797,
+  "last_expiry_check": 1798063011,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4778,8 +4754,6 @@
       "3-pack-hakol-10-led-motion-sensor-stick-on-light-bars-mxh"
     ],
     "slickdeals": [
-      "20565444",
-      "20578623",
       "20578620",
       "20578617",
       "20578614",
@@ -5377,7 +5351,9 @@
       "20580564",
       "20580561",
       "20573778",
-      "20580567"
+      "20580567",
+      "20578461",
+      "20580579"
     ],
     "woot": [
       "forums.woot.com-topic-2756470",
