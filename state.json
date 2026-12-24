@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20544885",
-      "sent": 1797495285,
-      "seq": "toy-30efa7e4323ca759",
-      "site": "slickdeals",
-      "title": "LEGO: City Undercover (Nintendo Switch Digital Download) $4.50",
-      "url": "https://slickdeals.net/f/20544885-eshop-lego-city-undercover-nintendo-switch-digital-download-4-49?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20538132",
-      "sent": 1797496458,
-      "seq": "toy-60b4cec0bee0eede",
-      "site": "slickdeals",
-      "title": "LEGO: The Hobbit (PCDD/Steam Key) $1.70",
-      "url": "https://slickdeals.net/f/20538132-lego-the-hobbit-pc-steam-1-69?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20544840",
-      "sent": 1797496458,
-      "seq": "toy-22f0b052680bd2f5",
-      "site": "slickdeals",
-      "title": "Spyro Reignited Trilogy, Activision, Nintendo Switch [Physical] - $17.97",
-      "url": "https://slickdeals.net/f/20544840-spyro-reignited-trilogy-activision-nintendo-switch-physical-17-97?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20547084",
-      "sent": 1797496458,
-      "seq": "toy-2ba541b444f44251",
-      "site": "slickdeals",
-      "title": "Marvel Oversized Supersoft Plush Throw Blanket by The Big One - $13.49",
-      "url": "https://slickdeals.net/f/20547084-marvel-oversized-supersoft-plush-throw-blanket-by-the-big-one-13-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547264",
       "sent": 1797503308,
       "seq": "toy-5ee3c77e344974c8",
@@ -4305,7 +4273,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798100004,
+  "last_expiry_check": 1798101317,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4656,8 +4624,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-btb"
     ],
     "slickdeals": [
-      "20580540",
-      "20580531",
       "20580528",
       "20580525",
       "20580522",
@@ -5255,7 +5221,9 @@
       "20582520",
       "20582535",
       "20582532",
-      "20582529"
+      "20582529",
+      "20582541",
+      "20582538"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
