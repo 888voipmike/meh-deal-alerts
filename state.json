@@ -1,54 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20546877",
-      "sent": 1797491305,
-      "seq": "toy-977131c65fb09f70",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Blockables Town Connectable Wooden Building Blocks | 73 Pcs - $17.04",
-      "url": "https://slickdeals.net/f/20546877-melissa-doug-blockables-town-connectable-wooden-building-blocks-73-pcs-17-04?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20546865",
-      "sent": 1797491305,
-      "seq": "toy-18d3ef303e450524",
-      "site": "slickdeals",
-      "title": "Melissa & Doug School Time Classroom Play Set | 150+ Pieces - $16.43",
-      "url": "https://slickdeals.net/f/20546865-melissa-doug-school-time-classroom-play-set-150-pieces-16-43?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20546859",
-      "sent": 1797491305,
-      "seq": "toy-ae48aa4a3f0169a8",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Band-in-a-Box Clap! Clang! Tap! - 10-Piece Musical Instrument Set - $13.19",
-      "url": "https://slickdeals.net/f/20546859-melissa-doug-band-in-a-box-clap-clang-tap-10-piece-musical-instrument-set-13-19?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20546853",
-      "sent": 1797491305,
-      "seq": "toy-30af8e1d5d1c039e",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Star Diner Restaurant Pretend Play Set | 41 Pieces - $16.25",
-      "url": "https://slickdeals.net/f/20546853-melissa-doug-star-diner-restaurant-pretend-play-set-41-pieces-16-25?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20546847",
-      "sent": 1797491305,
-      "seq": "toy-b0b5f9a09a414202",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Pretend Play Set | 41 Pieces, Wooden Pizza Countertop and Oven - $23.68",
-      "url": "https://slickdeals.net/f/20546847-melissa-doug-top-bake-wooden-pizza-counter-pretend-play-set-41-pieces-wooden-pizza-countertop-and-oven-23-68?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20546892",
-      "sent": 1797491430,
-      "seq": "toy-fa0ebddcd9a4a0d1",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Blockables\u2122 Safari Snap and Play, Mix and Match Connectable Wooden Building Blocks Play Set Toy for Presc",
-      "url": "https://slickdeals.net/f/20546892-melissa-doug-blockables-safari-snap-and-play-mix-and-match-connectable-wooden-building-blocks-play-set-toy-for-preschool-7-55?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20546982",
       "sent": 1797494611,
       "seq": "toy-8af0b064e3f1e7bb",
@@ -4329,7 +4281,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798096097,
+  "last_expiry_check": 1798097396,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4680,8 +4632,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-btb"
     ],
     "slickdeals": [
-      "20566242",
-      "20573739",
       "20566395",
       "20578035",
       "20580354",
@@ -5279,7 +5229,9 @@
       "20582340",
       "20582355",
       "20582352",
-      "20582349"
+      "20582349",
+      "20579895",
+      "20582358"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
