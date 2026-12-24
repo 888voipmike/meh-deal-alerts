@@ -4329,7 +4329,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798074450,
+  "last_expiry_check": 1798075709,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4676,9 +4676,6 @@
       "bulbhead-horsepower-waterproof-power-scrubber-deluxe-cbl"
     ],
     "slickdeals": [
-      "20564703",
-      "20547912",
-      "20579316",
       "20579313",
       "20579310",
       "20579307",
@@ -5275,7 +5272,10 @@
       "20581260",
       "20538504",
       "20561016",
-      "20581269"
+      "20581269",
+      "20579277",
+      "20581275",
+      "20581272"
     ],
     "woot": [
       "forums.woot.com-topic-2756468",
