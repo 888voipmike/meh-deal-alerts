@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20545920",
-      "sent": 1797523734,
-      "seq": "toy-081d80f3771234e4",
-      "site": "slickdeals",
-      "title": "301-Piece LEGO Minecraft First Night Adventure Building Set $27.95 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20545920-301-piece-lego-minecraft-first-night-adventure-building-set-27-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20548884",
       "sent": 1797524740,
       "seq": "toy-2148faa3b77bb9bb",
@@ -4297,7 +4289,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798128084,
+  "last_expiry_check": 1798129317,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4650,10 +4642,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20581893",
-      "20574876",
-      "20579655",
-      "20578866",
       "20581902",
       "20581899",
       "20581896",
@@ -5249,7 +5237,11 @@
       "20583906",
       "20581875",
       "20579811",
-      "20583909"
+      "20583909",
+      "20571675",
+      "20561868",
+      "20583933",
+      "20583930"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
