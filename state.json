@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20550891",
-      "sent": 1797547734,
-      "seq": "toy-fa60ce1e1903cef9",
-      "site": "slickdeals",
-      "title": "Teenage Mutant Ninja Turtles: The Last Ronin II--Re-Evolution Hardcover 12.51 $12.51",
-      "url": "https://slickdeals.net/f/20550891-teenage-mutant-ninja-turtles-the-last-ronin-ii-re-evolution-hardcover-12-51-12-51?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20550903",
-      "sent": 1797547983,
-      "seq": "toy-56c1f2b7458bc9bf",
-      "site": "slickdeals",
-      "title": "Marvel Spider-man, Avengers, Guardians of the Galaxy, and More! - 3D Look and Find Activity Book! Hardcover $6.49",
-      "url": "https://slickdeals.net/f/20550903-marvel-spider-man-avengers-guardians-of-the-galaxy-and-more-3d-look-and-find-activity-book-hardcover-6-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20551212",
       "sent": 1797552914,
       "seq": "toy-62ce2bcb94e1afae",
@@ -1128,14 +1112,6 @@
       "site": "slickdeals",
       "title": "Marsupilami 2: Salsa Palombia - Nintendo Switch $29.99 + Free S&H w/ Prime or $35+",
       "url": "https://slickdeals.net/f/20562327-marsupilami-2-salsa-palombia-nintendo-switch-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562378",
-      "sent": 1797746636,
-      "seq": "toy-4080d87bb10929f8",
-      "site": "slickdeals",
-      "title": "LEGO - Botanicals Cosmos Flowers 11514 $7.49",
-      "url": "https://slickdeals.net/f/20562378-lego-botanicals-cosmos-flowers-11514-7-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20562465",
@@ -4143,9 +4119,9 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
-  "last_expiry_check": 1798151579,
+  "last_expiry_check": 1798152824,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
