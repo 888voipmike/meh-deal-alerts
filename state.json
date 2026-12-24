@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20550636",
-      "sent": 1797543862,
-      "seq": "toy-a496c9756cb89950",
-      "site": "slickdeals",
-      "title": "$10 | 13-Item Beatdown Brigade Bundle: Teenage Mutant Ninja Turtles: Splintered Fate, Astral Ascent, Double Dragon Gaide",
-      "url": "https://slickdeals.net/f/20550636-10-13-item-beatdown-brigade-bundle-teenage-mutant-ninja-turtles-splintered-fate-astral-ascent-double-dragon-gaiden-more-pc-games?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20539302",
       "sent": 1797545282,
       "seq": "toy-d2758390902cfcd4",
@@ -4161,7 +4153,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798147820,
+  "last_expiry_check": 1798149040,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4515,7 +4507,6 @@
       "3-pack-tailor-vintage-upf-50-sun-shirts-peh"
     ],
     "slickdeals": [
-      "20583192",
       "20583189",
       "20583186",
       "20583183",
@@ -5114,7 +5105,8 @@
       "20585229",
       "20585223",
       "20585244",
-      "20585235"
+      "20585235",
+      "20585250"
     ],
     "woot": [
       "forums.woot.com-topic-2756996",
