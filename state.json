@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20539302",
-      "sent": 1797545282,
-      "seq": "toy-d2758390902cfcd4",
-      "site": "slickdeals",
-      "title": "LUNAR Remastered Collection (Nintendo Switch) $37.40",
-      "url": "https://slickdeals.net/f/20539302-lunar-remastered-collection-nintendo-switch-37-40-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20550759",
-      "sent": 1797545282,
-      "seq": "toy-280f7f7c6eef9df0",
-      "site": "slickdeals",
-      "title": "STAR WARS Battlefront II: Celebration Edition (PC Game) $3.99",
-      "url": "https://slickdeals.net/f/20550759-star-wars-battlefront-ii-celebration-edition-pc-game-3-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20550891",
       "sent": 1797547734,
       "seq": "toy-fa60ce1e1903cef9",
@@ -4153,7 +4137,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798149040,
+  "last_expiry_check": 1798150256,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4507,7 +4491,6 @@
       "3-pack-tailor-vintage-upf-50-sun-shirts-peh"
     ],
     "slickdeals": [
-      "20571261",
       "20583225",
       "20583219",
       "20583213",
@@ -5106,7 +5089,8 @@
       "20585274",
       "20585271",
       "20585280",
-      "20585289"
+      "20585289",
+      "20585292"
     ],
     "woot": [
       "forums.woot.com-topic-2756996",
