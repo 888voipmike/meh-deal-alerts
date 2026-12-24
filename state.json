@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20548884",
-      "sent": 1797524740,
-      "seq": "toy-2148faa3b77bb9bb",
-      "site": "slickdeals",
-      "title": "Minecraft: Java & Bedrock Edition (Windows Store PC Game) $13",
-      "url": "https://slickdeals.net/f/20548884-minecraft-java-bedrock-edition-windows-store-pc-game-13?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20548971",
       "sent": 1797525874,
       "seq": "toy-efc34b0561826a70",
@@ -4289,7 +4281,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798129317,
+  "last_expiry_check": 1798130565,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4642,8 +4634,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20582025",
-      "20582022",
       "20582019",
       "20582016",
       "20582013",
@@ -5241,7 +5231,9 @@
       "20579823",
       "20570532",
       "20584029",
-      "20584026"
+      "20584026",
+      "20584053",
+      "20584035"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
