@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20550117",
-      "sent": 1797538649,
-      "seq": "toy-b6e3446c81d93edf",
-      "site": "slickdeals",
-      "title": "LEGO Batman: Legacy of the Dark Knight (PC Digital Download) $32.69",
-      "url": "https://slickdeals.net/f/20550117-lego-batman-legacy-of-the-dark-knight-pc-digital-download-32-69?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20550060",
-      "sent": 1797538650,
-      "seq": "toy-415368ad3768e57f",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Frozen Treats Wooden Ice Cream Play Food Set (24-Piece) $10.49",
-      "url": "https://slickdeals.net/f/20550060-melissa-doug-frozen-treats-wooden-ice-cream-play-food-set-24-piece-10-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547333",
       "sent": 1797542578,
       "seq": "toy-e2ed68efe27822ab",
@@ -4201,7 +4185,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798142806,
+  "last_expiry_check": 1798144109,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4555,10 +4539,6 @@
       "3-pack-tailor-vintage-upf-50-sun-shirts-peh"
     ],
     "slickdeals": [
-      "20582958",
-      "20582955",
-      "20582952",
-      "20582949",
       "20582970",
       "20582967",
       "20582961",
@@ -5154,7 +5134,11 @@
       "20579937",
       "20580240",
       "20580075",
-      "20582007"
+      "20582007",
+      "20585022",
+      "20585019",
+      "20585016",
+      "20585013"
     ],
     "woot": [
       "forums.woot.com-topic-2756996",
