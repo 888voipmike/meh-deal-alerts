@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20546772",
-      "sent": 1797489236,
-      "seq": "toy-9a9c261d5eabe387",
-      "site": "slickdeals",
-      "title": "Melissa & Doug PAW Patrol Water WOW! Reusable Activity Pads 3-Pack - $10.91",
-      "url": "https://slickdeals.net/f/20546772-melissa-doug-paw-patrol-water-wow-reusable-activity-pads-3-pack-10-91?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20546841",
       "sent": 1797490766,
       "seq": "toy-ab411228bba2c5b1",
@@ -4329,7 +4321,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798093659,
+  "last_expiry_check": 1798094866,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4680,8 +4672,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-btb"
     ],
     "slickdeals": [
-      "20580249",
-      "20518662",
       "20580258",
       "20580255",
       "20572689",
@@ -5279,7 +5269,9 @@
       "20582241",
       "20582238",
       "20577873",
-      "20582253"
+      "20582253",
+      "20569251",
+      "20582259"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
