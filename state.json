@@ -4297,7 +4297,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798122975,
+  "last_expiry_check": 1798124248,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4650,9 +4650,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20573946",
-      "20581530",
-      "20578548",
       "20579058",
       "20581572",
       "20581569",
@@ -5249,7 +5246,10 @@
       "20581479",
       "20581062",
       "20583570",
-      "20583567"
+      "20583567",
+      "20581002",
+      "20566332",
+      "20572347"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
