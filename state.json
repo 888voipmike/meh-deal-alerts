@@ -4250,6 +4250,14 @@
       "site": "slickdeals",
       "title": "Nintendo Switch 2 Kirby and the Forgotten Land + Star Crossed World",
       "url": "https://slickdeals.net/f/20584305-nintendo-switch-2-kirby-and-the-forgotten-land-star-crossed-world?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20573949",
+      "sent": 1798135430,
+      "seq": "toy-e9cf10c8863c3a03",
+      "site": "slickdeals",
+      "title": "Minecraft (PS5 / PS4 Digital Download) $14.99",
+      "url": "https://slickdeals.net/f/20573949-minecraft-ps5-ps4-digital-download-14-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4257,7 +4265,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798134229,
+  "last_expiry_check": 1798135431,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4610,9 +4618,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20582349",
-      "20579895",
-      "20582358",
       "20580021",
       "20582370",
       "20582367",
@@ -5209,7 +5214,10 @@
       "20584347",
       "20584350",
       "20584296",
-      "20584353"
+      "20584353",
+      "20578590",
+      "20573949",
+      "20584359"
     ],
     "woot": [
       "forums.woot.com-topic-2757000",
