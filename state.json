@@ -1,54 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20546625",
-      "sent": 1797536094,
-      "seq": "toy-de7900c935902936",
-      "site": "slickdeals",
-      "title": "$6.99: LEGO Fortnite Tomatohead Building Toy (210 Pcs, 77079) at Best Buy",
-      "url": "https://slickdeals.net/f/20546625-6-99-lego-fortnite-tomatohead-building-toy-210-pcs-77079-at-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20549880",
-      "sent": 1797536094,
-      "seq": "toy-093368ecd6e7b775",
-      "site": "slickdeals",
-      "title": "$2.49 | Blasphemous (Nintendo Switch Digital Download)",
-      "url": "https://slickdeals.net/f/20549880-2-49-blasphemous-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20549853",
-      "sent": 1797536094,
-      "seq": "toy-57376e3aaf4b7f20",
-      "site": "slickdeals",
-      "title": "$2.99 | Tomb Raider I-III Remastered Starring Lara Croft (Nintendo Switch 2 Digital Download)",
-      "url": "https://slickdeals.net/f/20549853-2-99-tomb-raider-i-iii-remastered-starring-lara-croft-nintendo-switch-2-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20549838",
-      "sent": 1797536094,
-      "seq": "toy-285855b2efff393b",
-      "site": "slickdeals",
-      "title": "$14.99 | Blue Prince (Nintendo Switch 2 Digital Download)",
-      "url": "https://slickdeals.net/f/20549838-14-99-blue-prince-nintendo-switch-2-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20549886",
-      "sent": 1797536218,
-      "seq": "toy-4441fa25dd9ed369",
-      "site": "slickdeals",
-      "title": "$11.99 | The Tomb Raider & Soul Reaver Remastered Bundle (Nintendo Switch Digital Download)",
-      "url": "https://slickdeals.net/f/20549886-11-99-the-tomb-raider-soul-reaver-remastered-bundle-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20549928",
-      "sent": 1797536715,
-      "seq": "toy-70eac49beb475d55",
-      "site": "slickdeals",
-      "title": "$3.99 | Rift of the NecroDancer (Nintendo Switch Digital Download)",
-      "url": "https://slickdeals.net/f/20549928-3-99-rift-of-the-necrodancer-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20543229",
       "sent": 1797537629,
       "seq": "toy-671ede3bf2e1d21a",
@@ -4233,7 +4185,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798140374,
+  "last_expiry_check": 1798141598,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4586,7 +4538,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20582685",
       "20582682",
       "20582727",
       "20582724",
@@ -5185,7 +5136,8 @@
       "20584710",
       "20582397",
       "20584716",
-      "20584713"
+      "20584713",
+      "20584719"
     ],
     "woot": [
       "forums.woot.com-topic-2756996",
