@@ -4314,6 +4314,14 @@
       "site": "slickdeals",
       "title": "$2.59: Batman: Arkham Knight Premium Edition @ Loaded",
       "url": "https://slickdeals.net/f/20579883-2-59-batman-arkham-knight-premium-edition-loaded?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20579577",
+      "sent": 1798095723,
+      "seq": "toy-b6adbb240750f20a",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Top & Bake Pizza Counter Play Set (9465) $14.70 + Free S&H",
+      "url": "https://slickdeals.net/f/20579577-melissa-doug-top-bake-pizza-counter-play-set-14-72-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4672,9 +4680,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-btb"
     ],
     "slickdeals": [
-      "20568372",
-      "20570247",
-      "20580276",
       "20552259",
       "20578383",
       "20580285",
@@ -5271,7 +5276,10 @@
       "20582271",
       "20582268",
       "20582265",
-      "20582292"
+      "20582292",
+      "20579577",
+      "20571735",
+      "20582295"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
