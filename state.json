@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20546526",
-      "sent": 1797486237,
-      "seq": "toy-56b1af4b856ca613",
-      "site": "slickdeals",
-      "title": "Costco Members via Nintendo: Nintendo Switch 2 Console System",
-      "url": "https://slickdeals.net/f/20546526-costco-members-via-nintendo-nintendo-switch-2-console-system?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20546658",
       "sent": 1797487536,
       "seq": "toy-150ee4a47e607411",
@@ -4276,14 +4268,6 @@
       "url": "https://slickdeals.net/f/20560887-sonic-the-hedgehog-boys-cosplay-cap-or-jurassic-park-camo-cap-3-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "lego-friends-heartlake-city-music-talent-show-building-kit-gup",
-      "sent": 1798077019,
-      "seq": "toy-06904ffe93e983ea",
-      "site": "sidedeal",
-      "title": "Lego Friends Heartlake City Music Talent Show Building Kit",
-      "url": "https://sidedeal.com/deals/lego-friends-heartlake-city-music-talent-show-building-kit-gup"
-    },
-    {
       "id": "20581470",
       "sent": 1798079550,
       "seq": "toy-70f6c5e869abadd6",
@@ -4345,7 +4329,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798089934,
+  "last_expiry_check": 1798091138,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4695,9 +4679,6 @@
       "2-or-4-pack-rockport-martini-theme-mens-crew-sock-ogo"
     ],
     "slickdeals": [
-      "20580111",
-      "20580108",
-      "20569674",
       "20562798",
       "20580120",
       "20580117",
@@ -5294,7 +5275,10 @@
       "20582028",
       "20582061",
       "20582055",
-      "20582064"
+      "20582064",
+      "20579862",
+      "20579805",
+      "20582067"
     ],
     "woot": [
       "forums.woot.com-topic-2756468",
