@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20545857",
-      "sent": 1797473520,
-      "seq": "toy-cad27282fa84b554",
-      "site": "slickdeals",
-      "title": "Mattel Minecraft Minecart Mayhem RC Vehicle w/ Steve $21.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20545857-mattel-minecraft-minecart-mayhem-rc-vehicle-w-steve-21-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20545887",
-      "sent": 1797473644,
-      "seq": "toy-ffbfe2468c9fb74f",
-      "site": "slickdeals",
-      "title": "34-Piece MAGNA-TILES microMAGS Advent Calendar Magnetic Construction Set $19.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20545887-34-piece-magna-tiles-micromags-advent-calendar-magnetic-construction-set-19-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20545920",
-      "sent": 1797474014,
-      "seq": "toy-081d80f3771234e4",
-      "site": "slickdeals",
-      "title": "301-Piece LEGO Minecraft First Night Adventure Building Set $27.95 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20545920-301-piece-lego-minecraft-first-night-adventure-building-set-27-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20540754",
       "sent": 1797476070,
       "seq": "toy-8aac6f36bfa277f4",
@@ -4322,6 +4298,14 @@
       "site": "sidedeal",
       "title": "Lego Friends Heartlake City Music Talent Show Building Kit",
       "url": "https://sidedeal.com/deals/lego-friends-heartlake-city-music-talent-show-building-kit-gup"
+    },
+    {
+      "id": "20581470",
+      "sent": 1798079550,
+      "seq": "toy-70f6c5e869abadd6",
+      "site": "slickdeals",
+      "title": "[Prime] Marsupilami 2: Salsa Palombia (Nintendo Switch) $18 + Free Shipping",
+      "url": "https://slickdeals.net/f/20581470-prime-marsupilami-2-salsa-palombia-nintendo-switch-18-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4329,7 +4313,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798078296,
+  "last_expiry_check": 1798079550,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4677,8 +4661,6 @@
       "lego-friends-heartlake-city-music-talent-show-building-kit-gup"
     ],
     "slickdeals": [
-      "20579541",
-      "20579538",
       "20579547",
       "20579544",
       "20573436",
@@ -5276,7 +5258,9 @@
       "20574105",
       "20581461",
       "20581458",
-      "20581455"
+      "20581455",
+      "20569596",
+      "20581470"
     ],
     "woot": [
       "forums.woot.com-topic-2756468",
