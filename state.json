@@ -4114,12 +4114,20 @@
       "site": "slickdeals",
       "title": "Mattel Jurassic World Hammond Collection Allosaurus Dinosaur Action Figure w/ Glass Eyes & Wired Tail $39 + Free Shippin",
       "url": "https://slickdeals.net/f/20585328-mattel-jurassic-world-hammond-collection-allosaurus-dinosaur-action-figure-w-glass-eyes-wired-tail-39-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20585421",
+      "sent": 1798153285,
+      "seq": "toy-dc3bbf61a69087d9",
+      "site": "slickdeals",
+      "title": "Super Smash Bros. Ultimate - Nintendo Switch $47.95",
+      "url": "https://slickdeals.net/f/20585421-super-smash-bros-ultimate-nintendo-switch-47-95?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
   "last_expiry_check": 1798152824,
   "meh": {
@@ -4475,11 +4483,6 @@
       "3-pack-tailor-vintage-upf-50-sun-shirts-peh"
     ],
     "slickdeals": [
-      "20583300",
-      "20557779",
-      "20572569",
-      "20548863",
-      "20583318",
       "20583315",
       "20583312",
       "20583309",
@@ -5074,23 +5077,14 @@
       "20585373",
       "20585379",
       "20585394",
-      "20585406"
+      "20585406",
+      "20585421",
+      "20585418",
+      "20585415",
+      "20585412",
+      "20585409"
     ],
     "woot": [
-      "forums.woot.com-topic-2756995",
-      "forums.woot.com-topic-2756994",
-      "forums.woot.com-topic-2756993",
-      "forums.woot.com-topic-2757043",
-      "forums.woot.com-topic-2757975",
-      "forums.woot.com-topic-2757974",
-      "forums.woot.com-topic-2757973",
-      "forums.woot.com-topic-2757972",
-      "forums.woot.com-topic-2757971",
-      "forums.woot.com-topic-2757970",
-      "forums.woot.com-topic-2757969",
-      "forums.woot.com-topic-2757968",
-      "forums.woot.com-topic-2757967",
-      "forums.woot.com-topic-2757966",
       "forums.woot.com-topic-2757965",
       "forums.woot.com-topic-2757964",
       "forums.woot.com-topic-2757963",
@@ -5676,7 +5670,21 @@
       "forums.woot.com-topic-2763623",
       "forums.woot.com-topic-2763626",
       "forums.woot.com-topic-2763625",
-      "forums.woot.com-topic-2763633"
+      "forums.woot.com-topic-2763633",
+      "forums.woot.com-topic-2763647",
+      "forums.woot.com-topic-2763646",
+      "forums.woot.com-topic-2763645",
+      "forums.woot.com-topic-2763644",
+      "forums.woot.com-topic-2763643",
+      "forums.woot.com-topic-2763642",
+      "forums.woot.com-topic-2763641",
+      "forums.woot.com-topic-2763640",
+      "forums.woot.com-topic-2763639",
+      "forums.woot.com-topic-2763638",
+      "forums.woot.com-topic-2763637",
+      "forums.woot.com-topic-2763636",
+      "forums.woot.com-topic-2763635",
+      "forums.woot.com-topic-2763634"
     ]
   }
 }
