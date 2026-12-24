@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20540754",
-      "sent": 1797476070,
-      "seq": "toy-8aac6f36bfa277f4",
-      "site": "slickdeals",
-      "title": "Save 20% on select Minecraft LEGO building sets Bestbuy.com",
-      "url": "https://slickdeals.net/f/20540754-save-20-on-select-minecraft-lego-building-sets-bestbuy-com?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20534913",
       "sent": 1797481155,
       "seq": "toy-9d2f53e7b25a2099",
@@ -4321,7 +4313,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798080825,
+  "last_expiry_check": 1798082098,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4669,9 +4661,6 @@
       "lego-friends-heartlake-city-music-talent-show-building-kit-gup"
     ],
     "slickdeals": [
-      "20577555",
-      "20579706",
-      "20579703",
       "20579694",
       "20573691",
       "20579709",
@@ -5268,7 +5257,10 @@
       "20581593",
       "20581605",
       "20581599",
-      "20581608"
+      "20581608",
+      "20577912",
+      "20581614",
+      "20581611"
     ],
     "woot": [
       "forums.woot.com-topic-2756468",
