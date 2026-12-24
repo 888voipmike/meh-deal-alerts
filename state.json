@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20547624",
-      "sent": 1797511284,
-      "seq": "toy-de33082f40930dfe",
-      "site": "slickdeals",
-      "title": "Kids Dinosaur Wrist Walkie Talkies 2-Pack, 1000FT Range $10.99",
-      "url": "https://slickdeals.net/f/20547624-kids-dinosaur-wrist-walkie-talkies-2-pack-1000ft-range-10-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20534346",
       "sent": 1797511793,
       "seq": "toy-b8fb6fc0d21a28e4",
@@ -4273,7 +4265,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798115273,
+  "last_expiry_check": 1798116560,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4624,13 +4616,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-btb"
     ],
     "slickdeals": [
-      "20581137",
-      "20581122",
-      "20581113",
-      "20581110",
-      "20546427",
-      "20574426",
-      "20581146",
       "20581155",
       "20581152",
       "20581149",
@@ -5223,7 +5208,14 @@
       "20583138",
       "20583147",
       "20583144",
-      "20583141"
+      "20583141",
+      "20579094",
+      "20580726",
+      "20583162",
+      "20583159",
+      "20583156",
+      "20583153",
+      "20583150"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
