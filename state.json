@@ -4354,14 +4354,6 @@
       "site": "slickdeals",
       "title": "Spongebob Squarepants: Battle for Bikini Bottom Rehydrated (Nintendo Switch) $17.97 + Free Shipping w/ Walmart+ or on $3",
       "url": "https://slickdeals.net/f/20578632-spongebob-squarepants-battle-for-bikini-bottom-rehydrated-nintendo-switch-17-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20581077",
-      "sent": 1798071504,
-      "seq": "toy-ac270a0cbd1f9bec",
-      "site": "slickdeals",
-      "title": "LEGO Speed Champions BMW M3 (E30)  358 Pieces, $20.24",
-      "url": "https://slickdeals.net/f/20581077-lego-speed-champions-bmw-m3-e30-358-pieces-20-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4369,7 +4361,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798070601,
+  "last_expiry_check": 1798071875,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4716,10 +4708,6 @@
       "bulbhead-horsepower-waterproof-power-scrubber-deluxe-cbl"
     ],
     "slickdeals": [
-      "20566086",
-      "20555736",
-      "20550585",
-      "20579124",
       "20579121",
       "20579118",
       "20579115",
@@ -5315,7 +5303,11 @@
       "20581077",
       "20581080",
       "20572983",
-      "20572338"
+      "20572338",
+      "20548689",
+      "20574684",
+      "20578593",
+      "20555250"
     ],
     "woot": [
       "forums.woot.com-topic-2756468",
