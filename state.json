@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20547903",
-      "sent": 1797515583,
-      "seq": "toy-561325cb3276ad0c",
-      "site": "slickdeals",
-      "title": "LEGO - Pok\u00e9mon SMART Play: Jigglypuff Concert 72159 - $11.99 + Free S/H",
-      "url": "https://slickdeals.net/f/20547903-lego-pok-mon-smart-play-jigglypuff-concert-72159-11-99-free-s-h?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20547879",
-      "sent": 1797515583,
-      "seq": "toy-de6f45f7c70ce89e",
-      "site": "slickdeals",
-      "title": "LEGO - Fortnite Tomatohead Building Toy 77079 - $6.99",
-      "url": "https://slickdeals.net/f/20547879-lego-fortnite-tomatohead-building-toy-77079-6-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547939",
       "sent": 1797515707,
       "seq": "toy-e267580f729ebeda",
@@ -3251,14 +3235,6 @@
       "url": "https://slickdeals.net/f/20563470-star-wars-zero-company-xbox-series-x-39-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20575884",
-      "sent": 1797982396,
-      "seq": "toy-9120327110aa22a0",
-      "site": "slickdeals",
-      "title": "LEGO Icons Back to The Future Time Machine Building Set + $60 WM Cash $170",
-      "url": "https://slickdeals.net/f/20575884-lego-icons-back-to-the-future-time-machine-building-set-60-wm-cash-170?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20575962",
       "sent": 1797983019,
       "seq": "toy-e0fadc744a4590d4",
@@ -4345,7 +4321,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798119128,
+  "last_expiry_check": 1798120408,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4698,7 +4674,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20581395",
       "20581392",
       "20545917",
       "20579031",
@@ -5297,7 +5272,8 @@
       "20571582",
       "20583435",
       "20583432",
-      "20583429"
+      "20583429",
+      "20583444"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
