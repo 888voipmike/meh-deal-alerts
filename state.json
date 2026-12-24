@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20545824",
-      "sent": 1797472628,
-      "seq": "toy-f4aa2f239e33c267",
-      "site": "slickdeals",
-      "title": "LEGO Disney Moana Kakamora 43293 | Building Toys $25",
-      "url": "https://slickdeals.net/f/20545824-lego-disney-moana-kakamora-43293-building-toys-25?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20545857",
       "sent": 1797473520,
       "seq": "toy-cad27282fa84b554",
@@ -3923,14 +3915,6 @@
       "url": "https://slickdeals.net/f/20578632-spongebob-squarepants-battle-for-bikini-bottom-rehydrated-nintendo-switch-17-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20578638",
-      "sent": 1798035315,
-      "seq": "toy-6faef85d7ddc8fb3",
-      "site": "slickdeals",
-      "title": "65-Pc LEGO City Police Motorcycle Chase Building Toy (60455) $5 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20578638-65-pc-lego-city-police-motorcycle-chase-building-toy-60455-5-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20561079",
       "sent": 1798036286,
       "seq": "toy-e26fd002d93efcdc",
@@ -4345,7 +4329,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798077019,
+  "last_expiry_check": 1798078296,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4693,8 +4677,6 @@
       "lego-friends-heartlake-city-music-talent-show-building-kit-gup"
     ],
     "slickdeals": [
-      "20573955",
-      "20565645",
       "20565825",
       "20551866",
       "20576421",
@@ -5292,7 +5274,9 @@
       "20581383",
       "20568633",
       "20581389",
-      "20581386"
+      "20581386",
+      "20581395",
+      "20581392"
     ],
     "woot": [
       "forums.woot.com-topic-2756468",
