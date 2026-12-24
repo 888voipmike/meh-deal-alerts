@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20548512",
-      "sent": 1797521947,
-      "seq": "toy-cd9fe0ea2fc25be7",
-      "site": "slickdeals",
-      "title": "1230-Pc LEGO Fortnite KIT Mech Building Set (77081) $87.95 + Free Shipping",
-      "url": "https://slickdeals.net/f/20548512-1230-pc-lego-fortnite-kit-mech-building-set-77081-87-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20548701",
       "sent": 1797523238,
       "seq": "toy-057100d205c0097a",
@@ -4305,7 +4297,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798125546,
+  "last_expiry_check": 1798126857,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4658,8 +4650,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20581731",
-      "20581740",
       "20581734",
       "20579142",
       "20575530",
@@ -5257,7 +5247,9 @@
       "20544702",
       "20583747",
       "20583744",
-      "20583741"
+      "20583741",
+      "20576694",
+      "20583750"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
