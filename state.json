@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20549397",
-      "sent": 1797530980,
-      "seq": "toy-f828cb37bae86e2f",
-      "site": "slickdeals",
-      "title": "Minecraft Dungeons for PC (Digital Download): Standard Edition $9.99, Ultimate Edition w/ All 6 DLCs, 2 Player Skins & C",
-      "url": "https://slickdeals.net/f/20549397-minecraft-dungeons-for-pc-digital-download-standard-edition-9-99-ultimate-edition-w-all-6-dlcs-2-player-skins-chicken-pet-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20549361",
-      "sent": 1797530980,
-      "seq": "toy-e33b96dffe622f2b",
-      "site": "slickdeals",
-      "title": "Minecraft Dungeons II (PC Digital Download): Standard Edition $20.09, Deluxe Edition w/ DLC 1 & 2, 4 Hero Skins, Soul Ca",
-      "url": "https://slickdeals.net/f/20549361-minecraft-dungeons-ii-pc-digital-download-standard-edition-20-09-deluxe-edition-w-dlc-1-2-4-hero-skins-soul-cape-blub-pet-33-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20549430",
-      "sent": 1797531229,
-      "seq": "toy-d8ea8a46fe76ad35",
-      "site": "slickdeals",
-      "title": "Steam Winter Sale (Total War: WARHAMMER III $5.99, Against the Storm $2.99, Two Point Hospital $2.99, Marvel's Midnight ",
-      "url": "https://slickdeals.net/f/20549430-steam-winter-sale-total-war-warhammer-iii-5-99-against-the-storm-2-99-two-point-hospital-2-99-marvel-s-midnight-suns-5-99-more?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20549424",
-      "sent": 1797531229,
-      "seq": "toy-27c28836a4020e08",
-      "site": "slickdeals",
-      "title": "Minecraft Legends (PC Digital Download): Standard Edition $15.99, Deluxe Edition w/ Deluxe Skin Pack DLC $19.99",
-      "url": "https://slickdeals.net/f/20549424-minecraft-legends-pc-digital-download-standard-edition-15-99-deluxe-edition-w-deluxe-skin-pack-dlc-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20549541",
       "sent": 1797532273,
       "seq": "toy-bd420c3470f627a7",
@@ -4266,6 +4234,14 @@
       "site": "slickdeals",
       "title": "Nerf Minecraft Pillager's Crossbow Dart Blaster w/ 6 N1 Darts $7.50 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20584386-nerf-minecraft-pillager-s-crossbow-dart-blaster-w-6-n1-darts-7-50-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20580108",
+      "sent": 1798136651,
+      "seq": "toy-276d7690abc21ed2",
+      "site": "slickdeals",
+      "title": "McFarlane Toys - Marvel Deadpool 1:6th Scale Collectible with Scene & Comic (Deadpool #1) 10.7\" Figure - Chase in EVERY ",
+      "url": "https://slickdeals.net/f/20580108-mcfarlane-toys-marvel-deadpool-1-6th-scale-collectible-with-scene-comic-deadpool-1-10-7-figure-chase-in-every-shipment-24-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4273,7 +4249,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798135431,
+  "last_expiry_check": 1798136652,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4626,10 +4602,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20582421",
-      "20582445",
-      "20576487",
-      "20573394",
       "20582457",
       "20582454",
       "20579274",
@@ -5225,7 +5197,11 @@
       "20584419",
       "20584416",
       "20584431",
-      "20584428"
+      "20584428",
+      "20569695",
+      "20580108",
+      "20579859",
+      "20584434"
     ],
     "woot": [
       "forums.woot.com-topic-2757000",
