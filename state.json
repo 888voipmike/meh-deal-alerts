@@ -3915,14 +3915,6 @@
       "url": "https://slickdeals.net/f/20577405-mcfarlane-toys-dc-multiverse-batman-batman-of-bethlehem-7-action-figure-10-99-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20578428",
-      "sent": 1798032591,
-      "seq": "toy-f6457839515ad125",
-      "site": "slickdeals",
-      "title": "Bluey's Quest for The Gold Pen (Nintendo Switch) $19.93 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20578428-bluey-s-quest-for-the-gold-pen-nintendo-switch-19-93-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20578032",
       "sent": 1798033823,
       "seq": "toy-6f9f53d904d45f15",
@@ -4188,28 +4180,12 @@
       "url": "https://slickdeals.net/f/20574300-nerf-netflix-one-piece-going-merry-blaster-5-99-w-prime-or-red-card-s-h?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20580054",
-      "sent": 1798053706,
-      "seq": "toy-f46ec0a48e838a3d",
-      "site": "slickdeals",
-      "title": "Hot Wheels - Monster Trucks Tiger Shark Climber RC Vehicle - $16.50",
-      "url": "https://slickdeals.net/f/20580054-hot-wheels-monster-trucks-tiger-shark-climber-rc-vehicle-16-50?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20580039",
       "sent": 1798053706,
       "seq": "toy-52a234080c4d6fd5",
       "site": "slickdeals",
       "title": "Hot Wheels - Mario Wheelie Motocross RC - $16.50",
       "url": "https://slickdeals.net/f/20580039-hot-wheels-mario-wheelie-motocross-rc-16-50?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20580027",
-      "sent": 1798053706,
-      "seq": "toy-e022a492de94653e",
-      "site": "slickdeals",
-      "title": "Mattel - Hot Wheels Racing Formula 1 Sprint Race Circuit - Collectibles - Multicolor - $12.90",
-      "url": "https://slickdeals.net/f/20580027-mattel-hot-wheels-racing-formula-1-sprint-race-circuit-collectibles-multicolor-12-90?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20580024",
@@ -4377,7 +4353,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798071875,
+  "last_expiry_check": 1798073166,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4724,8 +4700,6 @@
       "bulbhead-horsepower-waterproof-power-scrubber-deluxe-cbl"
     ],
     "slickdeals": [
-      "20566488",
-      "20572791",
       "20576487",
       "20579235",
       "20579232",
@@ -5323,7 +5297,9 @@
       "20581161",
       "20581173",
       "20581170",
-      "20581167"
+      "20581167",
+      "20548143",
+      "20581176"
     ],
     "woot": [
       "forums.woot.com-topic-2756468",
