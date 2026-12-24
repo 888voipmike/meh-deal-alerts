@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20548701",
-      "sent": 1797523238,
-      "seq": "toy-057100d205c0097a",
-      "site": "slickdeals",
-      "title": "LEGO Horizon Adventures (PC Game) $9.19",
-      "url": "https://slickdeals.net/f/20548701-lego-horizon-adventures-pc-game-9-19?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20545920",
       "sent": 1797523734,
       "seq": "toy-081d80f3771234e4",
@@ -4297,7 +4289,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798126857,
+  "last_expiry_check": 1798128084,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4650,9 +4642,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20579652",
-      "20581833",
-      "20581830",
       "20581827",
       "20581821",
       "20581812",
@@ -5249,7 +5238,10 @@
       "20583795",
       "20583813",
       "20583825",
-      "20583819"
+      "20583819",
+      "20579580",
+      "20570355",
+      "20583828"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
