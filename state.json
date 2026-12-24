@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20548971",
-      "sent": 1797525874,
-      "seq": "toy-efc34b0561826a70",
-      "site": "slickdeals",
-      "title": "[Best Buy App] LEGO Icons The Lord of the Rings: Sauron's Helmet Building Set (11373) $41.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20548971-best-buy-app-lego-icons-the-lord-of-the-rings-sauron-s-helmet-building-set-11373-41-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548977",
-      "sent": 1797526014,
-      "seq": "toy-5fa772c4bd4b4ac1",
-      "site": "slickdeals",
-      "title": "Get $3 Walmart Cash with LEGO City Fries Food Truck 60488 building toy - $15.99 + $3.00 Walmart cash",
-      "url": "https://slickdeals.net/f/20548977-get-3-walmart-cash-with-lego-city-fries-food-truck-60488-building-toy-15-99-3-00-walmart-cash?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20549106",
       "sent": 1797527430,
       "seq": "toy-5b9da918cc9aeadc",
@@ -4281,7 +4265,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798130565,
+  "last_expiry_check": 1798131788,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4634,13 +4618,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20582148",
-      "20582142",
-      "20582139",
-      "20582136",
-      "20582133",
-      "20580156",
-      "20582169",
       "20582166",
       "20582160",
       "20582157",
@@ -5233,7 +5210,14 @@
       "20561916",
       "20584152",
       "20584149",
-      "20584146"
+      "20584146",
+      "20571111",
+      "20558556",
+      "20568759",
+      "20584161",
+      "20584158",
+      "20584155",
+      "20584143"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
