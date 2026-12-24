@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20546658",
-      "sent": 1797487536,
-      "seq": "toy-150ee4a47e607411",
-      "site": "slickdeals",
-      "title": "LEGO - Fortnite KIT Building Toy for Kids 77081 $87.95",
-      "url": "https://slickdeals.net/f/20546658-lego-fortnite-kit-building-toy-for-kids-77081-87-95?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20546625",
-      "sent": 1797487537,
-      "seq": "toy-de7900c935902936",
-      "site": "slickdeals",
-      "title": "LEGO - Fortnite Tomatohead Building Toy 77079 $6.99",
-      "url": "https://slickdeals.net/f/20546625-lego-fortnite-tomatohead-building-toy-77079-6-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20546772",
       "sent": 1797489236,
       "seq": "toy-9a9c261d5eabe387",
@@ -4329,7 +4313,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798091138,
+  "last_expiry_check": 1798092449,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4680,9 +4664,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-btb"
     ],
     "slickdeals": [
-      "20580192",
-      "20580189",
-      "20570391",
       "20580198",
       "20574693",
       "20570079",
@@ -5279,7 +5260,10 @@
       "20582169",
       "20582166",
       "20582160",
-      "20582157"
+      "20582157",
+      "20582181",
+      "20582175",
+      "20582172"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
