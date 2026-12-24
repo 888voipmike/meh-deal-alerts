@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20547333",
-      "sent": 1797542578,
-      "seq": "toy-e2ed68efe27822ab",
-      "site": "slickdeals",
-      "title": "210-pc LEGO Fortnite Tomatohead (77079) $7",
-      "url": "https://slickdeals.net/f/20547333-6-99-lego-fortnite-tomatohead-building-toy-210-pcs-77079-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20550477",
-      "sent": 1797542578,
-      "seq": "toy-e1a40e2cc4f4675d",
-      "site": "slickdeals",
-      "title": "STAR WARS: Galactic Racer (Steam PCDD) - $28.49 @ Loaded",
-      "url": "https://slickdeals.net/f/20550477-star-wars-galactic-racer-steam-pcdd-28-49-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20550636",
       "sent": 1797543862,
       "seq": "toy-a496c9756cb89950",
@@ -4012,14 +3996,6 @@
       "url": "https://slickdeals.net/f/20583267-final-fantasy-vii-remake-intergrade-nintendo-switch-2-game-key-card-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20583258",
-      "sent": 1798118383,
-      "seq": "toy-af180844368d0df6",
-      "site": "slickdeals",
-      "title": "Bluey's Quest for The Gold Pen (Nintendo Switch) $19.93 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20583258-bluey-s-quest-for-the-gold-pen-nintendo-switch-19-93-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20583306",
       "sent": 1798118631,
       "seq": "toy-640e524df8367595",
@@ -4177,7 +4153,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798146614,
+  "last_expiry_check": 1798147820,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4531,7 +4507,6 @@
       "3-pack-tailor-vintage-upf-50-sun-shirts-peh"
     ],
     "slickdeals": [
-      "20583135",
       "20583132",
       "20583138",
       "20583147",
@@ -5130,7 +5105,8 @@
       "20585166",
       "20585175",
       "20585190",
-      "20575878"
+      "20575878",
+      "20585196"
     ],
     "woot": [
       "forums.woot.com-topic-2756996",
