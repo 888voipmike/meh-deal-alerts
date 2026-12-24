@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20549106",
-      "sent": 1797527430,
-      "seq": "toy-5b9da918cc9aeadc",
-      "site": "slickdeals",
-      "title": "Minecraft: Java & Bedrock for PC (Digital Download): Standard $22.49, Ultimate w/ 1,000 Minecoins $37.49 & More",
-      "url": "https://slickdeals.net/f/20549106-minecraft-java-bedrock-for-pc-digital-download-standard-22-49-ultimate-w-1-000-minecoins-37-49-more?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20549238",
       "sent": 1797529036,
       "seq": "toy-32edb063ae0866cb",
@@ -4265,7 +4257,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798131788,
+  "last_expiry_check": 1798133008,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4618,8 +4610,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20577873",
-      "20582253",
       "20569251",
       "20582259",
       "20553567",
@@ -5217,7 +5207,9 @@
       "20581848",
       "20584236",
       "20552676",
-      "20584239"
+      "20584239",
+      "20571579",
+      "20584248"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
