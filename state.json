@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20546982",
-      "sent": 1797494611,
-      "seq": "toy-8af0b064e3f1e7bb",
-      "site": "slickdeals",
-      "title": "LEGO Pok\u00e9mon SMART Play: Charizard vs. Jolteon Ultimate",
-      "url": "https://slickdeals.net/f/20546982-lego-pok-mon-smart-play-charizard-vs-jolteon-ultimate?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20543322",
-      "sent": 1797495160,
-      "seq": "toy-8a7a86d80a1cd4ab",
-      "site": "slickdeals",
-      "title": "Astroneer (Nintendo Switch Digital Download) $3",
-      "url": "https://slickdeals.net/f/20543322-eshop-astroneer-nintendo-switch-digital-2-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20547003",
-      "sent": 1797495160,
-      "seq": "toy-c132fef323253f3d",
-      "site": "slickdeals",
-      "title": "6.5\" Star Wars Grogu Action Figure (The Mandalorian & Grogu) $8.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20547003-6-5-star-wars-grogu-action-figure-the-mandalorian-grogu-8-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20544885",
       "sent": 1797495285,
       "seq": "toy-30efa7e4323ca759",
@@ -4298,6 +4274,14 @@
       "site": "slickdeals",
       "title": "New Super Lucky's Tale (Nintendo Switch Digital Download) $3",
       "url": "https://slickdeals.net/f/20579274-new-super-lucky-s-tale-nintendo-switch-digital-2-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20582472",
+      "sent": 1798100003,
+      "seq": "toy-73ac48c84757ff07",
+      "site": "slickdeals",
+      "title": "Minecraft Boys' 2-Piece Long Sleeve Pajama Set (Green) $7.99 + Free Shipping w/ Walmart+ or on $35+",
+      "url": "https://slickdeals.net/f/20582472-minecraft-boys-2-piece-long-sleeve-pajama-set-green-7-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4305,7 +4289,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798098701,
+  "last_expiry_check": 1798100004,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4656,7 +4640,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-btb"
     ],
     "slickdeals": [
-      "20574141",
       "20545005",
       "20569068",
       "20566941",
@@ -5255,7 +5238,8 @@
       "20582463",
       "20582460",
       "20582469",
-      "20582466"
+      "20582466",
+      "20582472"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
