@@ -4185,7 +4185,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798144109,
+  "last_expiry_check": 1798145318,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4539,9 +4539,6 @@
       "3-pack-tailor-vintage-upf-50-sun-shirts-peh"
     ],
     "slickdeals": [
-      "20583009",
-      "20574177",
-      "20583063",
       "20583060",
       "20583057",
       "20583045",
@@ -5138,7 +5135,10 @@
       "20585025",
       "20585061",
       "20582538",
-      "20585070"
+      "20585070",
+      "20582418",
+      "20573670",
+      "20585079"
     ],
     "woot": [
       "forums.woot.com-topic-2756996",
