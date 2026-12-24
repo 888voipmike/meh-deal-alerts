@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20547939",
-      "sent": 1797515707,
-      "seq": "toy-e267580f729ebeda",
-      "site": "slickdeals",
-      "title": "LEGO - Creator 3 in 1 Fierce Dinosaur Kids Toy 31379 $15.95 + Free Shipping",
-      "url": "https://slickdeals.net/f/20547939-lego-creator-3-in-1-fierce-dinosaur-kids-toy-31379-15-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20547969",
-      "sent": 1797515954,
-      "seq": "toy-6233ed436b26bdff",
-      "site": "slickdeals",
-      "title": "268-Piece LEGO Creator 3 in 1 Retro Gaming Console 31380 $15.99 + Free Shipping w/Prime or on $35+",
-      "url": "https://slickdeals.net/f/20547969-268-piece-lego-creator-3-in-1-retro-gaming-console-31380-15-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548059",
-      "sent": 1797516848,
-      "seq": "toy-2308163496ecdf3c",
-      "site": "slickdeals",
-      "title": "ivoler 4-Pack Tempered Glass Screen Protector Designed for Nintendo Switch 2 2025 with [Alignment Frame] Screen Protecto",
-      "url": "https://slickdeals.net/f/20548059-ivoler-4-pack-tempered-glass-screen-protector-designed-for-nintendo-switch-2-2025-with-alignment-frame-screen-protector-for-switch-2-7-9-7-98?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20548512",
       "sent": 1797521947,
       "seq": "toy-cd9fe0ea2fc25be7",
@@ -4321,7 +4297,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798120408,
+  "last_expiry_check": 1798121693,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4674,9 +4650,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20551131",
-      "20581434",
-      "20581431",
       "20578746",
       "20579325",
       "20560743",
@@ -5273,7 +5246,10 @@
       "20583471",
       "20583468",
       "20564319",
-      "20554986"
+      "20554986",
+      "20583486",
+      "20583480",
+      "20583474"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
