@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20543229",
-      "sent": 1797537629,
-      "seq": "toy-671ede3bf2e1d21a",
-      "site": "slickdeals",
-      "title": "Arcade Classics Atari Star Wars Ultra Series Arcade Cabinet w/ 17\" LCD Screen $399 + Free S&H",
-      "url": "https://slickdeals.net/f/20543229-arcade-classics-atari-star-wars-ultra-series-arcade-cabinet-w-17-lcd-screen-399-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20550117",
       "sent": 1797538649,
       "seq": "toy-b6e3446c81d93edf",
@@ -4201,7 +4193,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798141598,
+  "last_expiry_check": 1798142806,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4555,13 +4547,6 @@
       "3-pack-tailor-vintage-upf-50-sun-shirts-peh"
     ],
     "slickdeals": [
-      "20582763",
-      "20582760",
-      "20582757",
-      "20582754",
-      "20582751",
-      "20582748",
-      "20580798",
       "20582796",
       "20582799",
       "20582811",
@@ -5154,7 +5139,14 @@
       "20584842",
       "20584839",
       "20584836",
-      "20582775"
+      "20582775",
+      "20582784",
+      "20582724",
+      "20582667",
+      "20582622",
+      "20582778",
+      "20584854",
+      "20584851"
     ],
     "woot": [
       "forums.woot.com-topic-2756996",
