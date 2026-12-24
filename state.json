@@ -4122,6 +4122,14 @@
       "site": "slickdeals",
       "title": "Super Smash Bros. Ultimate - Nintendo Switch $47.95",
       "url": "https://slickdeals.net/f/20585421-super-smash-bros-ultimate-nintendo-switch-47-95?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20583171",
+      "sent": 1798153655,
+      "seq": "toy-e9e74f0ec798b708",
+      "site": "slickdeals",
+      "title": "DRAGON QUEST I & II HD-2D Remake (Nintendo Switch) $34.95",
+      "url": "https://slickdeals.net/f/20583171-dragon-quest-i-ii-hd-2d-remake-nintendo-switch-33-21-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4483,8 +4491,6 @@
       "3-pack-tailor-vintage-upf-50-sun-shirts-peh"
     ],
     "slickdeals": [
-      "20583312",
-      "20583309",
       "20579313",
       "20581272",
       "20583336",
@@ -5082,7 +5088,9 @@
       "20585415",
       "20585412",
       "20585409",
-      "20585427"
+      "20585427",
+      "20583171",
+      "20585430"
     ],
     "woot": [
       "forums.woot.com-topic-2757965",
