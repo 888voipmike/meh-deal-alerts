@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20534346",
-      "sent": 1797511793,
-      "seq": "toy-b8fb6fc0d21a28e4",
-      "site": "slickdeals",
-      "title": "PowerA Nintendo Switch Enhanced Wired Controller (Sonic Boost or Mario) - $14.99 or Less @ Best Buy",
-      "url": "https://slickdeals.net/f/20534346-powera-nintendo-switch-enhanced-wired-controller-sonic-boost-or-mario-14-99-or-less-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20547903",
       "sent": 1797515583,
       "seq": "toy-561325cb3276ad0c",
@@ -767,14 +759,6 @@
       "site": "slickdeals",
       "title": "$6.29 | Bell Spider-Man Child Bike Accessories at Amazon",
       "url": "https://slickdeals.net/f/20553954-6-29-bell-spider-man-child-bike-accessories-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20554101",
-      "sent": 1797600806,
-      "seq": "toy-2bb781ca7c00f3a4",
-      "site": "slickdeals",
-      "title": "$37.19 | Melissa & Doug First Play Children\u2019s Jungle Wooden Activity Table for Toddlers at Amazon",
-      "url": "https://slickdeals.net/f/20554101-37-19-melissa-doug-first-play-children-s-jungle-wooden-activity-table-for-toddlers-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20554152",
@@ -4297,7 +4281,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798116560,
+  "last_expiry_check": 1798117860,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4648,8 +4632,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-btb"
     ],
     "slickdeals": [
-      "20559150",
-      "20581242",
       "20581239",
       "20581236",
       "20581254",
@@ -5247,7 +5229,9 @@
       "20583243",
       "20581197",
       "20572605",
-      "20583246"
+      "20583246",
+      "20557530",
+      "20583255"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
