@@ -4321,7 +4321,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798087300,
+  "last_expiry_check": 1798088613,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4671,12 +4671,6 @@
       "2-or-4-pack-rockport-martini-theme-mens-crew-sock-ogo"
     ],
     "slickdeals": [
-      "20579943",
-      "20579937",
-      "20579955",
-      "20579949",
-      "20569143",
-      "20579964",
       "20579991",
       "20579988",
       "20579976",
@@ -5270,7 +5264,13 @@
       "20581881",
       "20581890",
       "20581887",
-      "20581893"
+      "20581893",
+      "20574876",
+      "20579655",
+      "20578866",
+      "20581902",
+      "20581899",
+      "20581896"
     ],
     "woot": [
       "forums.woot.com-topic-2756468",
