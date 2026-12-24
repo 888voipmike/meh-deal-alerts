@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20549541",
-      "sent": 1797532273,
-      "seq": "toy-bd420c3470f627a7",
-      "site": "slickdeals",
-      "title": "270-pc LEGO Speed Champions Lightning McQueen (77255)  $22.39 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20549541-270-pc-lego-speed-champions-lightning-mcqueen-77255-22-39-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547297",
       "sent": 1797534820,
       "seq": "toy-dd2263814e9e49a4",
@@ -4249,7 +4241,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798136652,
+  "last_expiry_check": 1798137861,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4602,10 +4594,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20582517",
-      "20582514",
-      "20582526",
-      "20582523",
       "20582520",
       "20582535",
       "20582532",
@@ -5201,7 +5189,11 @@
       "20577843",
       "20584506",
       "20584503",
-      "20584497"
+      "20584497",
+      "20568912",
+      "20568333",
+      "20566512",
+      "20584515"
     ],
     "woot": [
       "forums.woot.com-topic-2757000",
