@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20545356",
-      "sent": 1797465336,
-      "seq": "toy-af9efc5348f85e7f",
-      "site": "slickdeals",
-      "title": "$0.89: The LEGO Movie 2 Videogame @ Loaded",
-      "url": "https://slickdeals.net/f/20545356-0-89-the-lego-movie-2-videogame-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20545536",
       "sent": 1797468463,
       "seq": "toy-31ae1f3f0655b5e4",
@@ -4353,7 +4345,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798069307,
+  "last_expiry_check": 1798070601,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4700,8 +4692,6 @@
       "bulbhead-horsepower-waterproof-power-scrubber-deluxe-cbl"
     ],
     "slickdeals": [
-      "20579010",
-      "20578995",
       "20579046",
       "20579043",
       "20579040",
@@ -5299,7 +5289,9 @@
       "20559240",
       "20577396",
       "20581026",
-      "20581023"
+      "20581023",
+      "20581032",
+      "20581029"
     ],
     "woot": [
       "forums.woot.com-topic-2756468",
