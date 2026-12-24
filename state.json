@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20534913",
-      "sent": 1797481155,
-      "seq": "toy-9d2f53e7b25a2099",
-      "site": "slickdeals",
-      "title": "McFarlane Toys - DC Multiverse Battle Damaged Catwoman (Batman Returns) 6.9\" Action Figure $19.99",
-      "url": "https://slickdeals.net/f/20534913-mcfarlane-toys-dc-multiverse-battle-damaged-catwoman-batman-returns-6-9-action-figure-19-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20546526",
       "sent": 1797486237,
       "seq": "toy-56b1af4b856ca613",
@@ -4321,7 +4313,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798084690,
+  "last_expiry_check": 1798085992,
   "meh": {
     "last_change_utc": "2026-12-23T05:04:49+00:00",
     "last_key": "2-Pack: Force1 Tornado+ LED Stunt Car 2 for $19.99|https://meh.com/deals/2-pack-force1-tornado-led-stunt-car-khu?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-force1-tornado-led-stunt-car-khu",
@@ -4669,10 +4661,6 @@
       "lego-friends-heartlake-city-music-talent-show-building-kit-gup"
     ],
     "slickdeals": [
-      "20577150",
-      "20579883",
-      "20579880",
-      "20579877",
       "20579874",
       "20577273",
       "20579889",
@@ -5268,7 +5256,11 @@
       "20579844",
       "20581782",
       "20570580",
-      "20581791"
+      "20581791",
+      "20581809",
+      "20581806",
+      "20581803",
+      "20581800"
     ],
     "woot": [
       "forums.woot.com-topic-2756468",
