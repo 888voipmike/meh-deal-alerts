@@ -4289,7 +4289,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798105064,
+  "last_expiry_check": 1798106286,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4640,7 +4640,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-btb"
     ],
     "slickdeals": [
-      "20580810",
       "20577969",
       "20580837",
       "20577285",
@@ -5239,7 +5238,8 @@
       "20582811",
       "20582808",
       "20582805",
-      "20582802"
+      "20582802",
+      "20582814"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
