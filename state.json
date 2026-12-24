@@ -4322,6 +4322,14 @@
       "site": "slickdeals",
       "title": "Hell is Us (Nintendo Switch 2) - $30 @ Amazon",
       "url": "https://slickdeals.net/f/20581977-hell-is-us-nintendo-switch-2-30-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20581986",
+      "sent": 1798089933,
+      "seq": "toy-62ef696342c4969a",
+      "site": "slickdeals",
+      "title": "Bluey's Happy Snaps: Deluxe Edition Amazon Exclusive (Nintendo Switch 2) - $19.99 @ Amazon",
+      "url": "https://slickdeals.net/f/20581986-bluey-s-happy-snaps-deluxe-edition-amazon-exclusive-nintendo-switch-2-19-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4329,7 +4337,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798088613,
+  "last_expiry_check": 1798089934,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4679,9 +4687,6 @@
       "2-or-4-pack-rockport-martini-theme-mens-crew-sock-ogo"
     ],
     "slickdeals": [
-      "20580066",
-      "20580063",
-      "20580060",
       "20580057",
       "20580054",
       "20580051",
@@ -5278,7 +5283,10 @@
       "20570301",
       "20579781",
       "20581974",
-      "20581977"
+      "20581977",
+      "20551845",
+      "20579886",
+      "20581986"
     ],
     "woot": [
       "forums.woot.com-topic-2756468",
