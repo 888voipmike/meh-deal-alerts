@@ -4154,6 +4154,14 @@
       "site": "woot",
       "title": "16\" Roblox Adopt Me Backpack",
       "url": "https://forums.woot.com/t/16-roblox-adopt-me-backpack/2763665"
+    },
+    {
+      "id": "20583384",
+      "sent": 1798155855,
+      "seq": "toy-ffe48c7c974aad4f",
+      "site": "slickdeals",
+      "title": "Spider-Man 9-Movie Collection (2002-2026) (4K Digital Films; MA) $49.99 via Various Digital Retailers",
+      "url": "https://slickdeals.net/f/20583384-spider-man-9-movie-collection-2002-2026-4k-digital-films-ma-49-99-via-various-digital-retailers?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4515,9 +4523,6 @@
       "3-pack-tailor-vintage-upf-50-sun-shirts-peh"
     ],
     "slickdeals": [
-      "20583381",
-      "20583378",
-      "20583372",
       "20583369",
       "20583366",
       "20583363",
@@ -5114,7 +5119,10 @@
       "20581455",
       "20585496",
       "20585493",
-      "20585481"
+      "20585481",
+      "20583384",
+      "20585502",
+      "20585499"
     ],
     "woot": [
       "forums.woot.com-topic-2758644",
