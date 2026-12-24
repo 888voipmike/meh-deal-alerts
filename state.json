@@ -4282,6 +4282,14 @@
       "site": "slickdeals",
       "title": "$24.99: NBA 2K27 - Nintendo Switch 2 at Amazon",
       "url": "https://slickdeals.net/f/20552289-24-99-nba-2k27-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20583246",
+      "sent": 1798117734,
+      "seq": "toy-c489031042e5230f",
+      "site": "slickdeals",
+      "title": "$44.99* | CRKD Nitro Deck+ Handheld Pro Controller for Nintendo Switch (Black or White) at Amazon",
+      "url": "https://slickdeals.net/f/20583246-44-99-crkd-nitro-deck-handheld-pro-controller-for-nintendo-switch-black-or-white-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4640,9 +4648,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-btb"
     ],
     "slickdeals": [
-      "20579196",
-      "20564928",
-      "20574738",
       "20559150",
       "20581242",
       "20581239",
@@ -5239,7 +5244,10 @@
       "20583231",
       "20583228",
       "20552289",
-      "20583243"
+      "20583243",
+      "20581197",
+      "20572605",
+      "20583246"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
