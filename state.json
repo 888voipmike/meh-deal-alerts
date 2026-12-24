@@ -257,14 +257,6 @@
       "url": "https://slickdeals.net/f/20550636-10-13-item-beatdown-brigade-bundle-teenage-mutant-ninja-turtles-splintered-fate-astral-ascent-double-dragon-gaiden-more-pc-games?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20550621",
-      "sent": 1797543862,
-      "seq": "toy-f0ea3a66616da979",
-      "site": "slickdeals",
-      "title": "$1.99: LEGO The Incredibles @ Steam",
-      "url": "https://slickdeals.net/f/20550621-1-99-lego-the-incredibles-steam?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20539302",
       "sent": 1797545282,
       "seq": "toy-d2758390902cfcd4",
@@ -543,14 +535,6 @@
       "site": "slickdeals",
       "title": "Star Wars Battlefront II: Celebration Edition (PC Digital Download) $4",
       "url": "https://slickdeals.net/f/20550759-star-wars-battlefront-ii-celebration-edition-pc-game-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20550621",
-      "sent": 1797581384,
-      "seq": "toy-f0ea3a66616da979",
-      "site": "slickdeals",
-      "title": "$1.99: LEGO The Incredibles @ Steam",
-      "url": "https://slickdeals.net/f/20550621-1-99-lego-the-incredibles-steam?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20549397",
@@ -4330,6 +4314,14 @@
       "site": "slickdeals",
       "title": "Unravel Two (Nintendo Switch) $14.97 + Free Shipping w/ Walmart+ or on $35+",
       "url": "https://slickdeals.net/f/20583330-unravel-two-nintendo-switch-14-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20583348",
+      "sent": 1798119128,
+      "seq": "toy-eaee2b1743b93f1d",
+      "site": "slickdeals",
+      "title": "Persona 3 Reload: Launch Edition (Nintendo Switch 2) $24.49 + Free Shipping w/ Walmart+ or on $35+",
+      "url": "https://slickdeals.net/f/20583348-persona-3-reload-launch-edition-nintendo-switch-2-24-49-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4337,7 +4329,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798117860,
+  "last_expiry_check": 1798119128,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4689,8 +4681,6 @@
       "cuisinart-pure-indulgence-frozen-yogurt-sorbet-and-ice-cream-maker-ixz"
     ],
     "slickdeals": [
-      "20560887",
-      "20576619",
       "20562039",
       "20556129",
       "20581329",
@@ -5288,7 +5278,9 @@
       "20583324",
       "20583345",
       "20583342",
-      "20583339"
+      "20583339",
+      "20561487",
+      "20583348"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
