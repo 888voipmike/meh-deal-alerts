@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20547336",
-      "sent": 1797505547,
-      "seq": "toy-66ff30bb4bd98cfa",
-      "site": "slickdeals",
-      "title": "61-Piece LEGO City Rides Construction Loader (60483) $6.59 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20547336-61-piece-lego-city-rides-construction-loader-60483-6-59-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20547333",
-      "sent": 1797505547,
-      "seq": "toy-e2ed68efe27822ab",
-      "site": "slickdeals",
-      "title": "$6.99: LEGO Fortnite Tomatohead Building Toy (210 Pcs, 77079) at Amazon",
-      "url": "https://slickdeals.net/f/20547333-6-99-lego-fortnite-tomatohead-building-toy-210-pcs-77079-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20547324",
-      "sent": 1797505547,
-      "seq": "toy-020a133ca154d853",
-      "site": "slickdeals",
-      "title": "Temirana: The Lucky Princess and The Tragic Knights (Nintendo Switch) $40 + Free Shipping",
-      "url": "https://slickdeals.net/f/20547324-temirana-the-lucky-princess-and-the-tragic-knights-nintendo-switch-40-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20547372",
-      "sent": 1797506166,
-      "seq": "toy-72c71ab7a3bfe8a1",
-      "site": "slickdeals",
-      "title": "283-Pc LEGO Creator 3 in 1 Fierce Dinosaur Building Toy (31379) $15.95 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20547372-283-pc-lego-creator-3-in-1-fierce-dinosaur-building-toy-31379-15-95-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20547624",
       "sent": 1797511284,
       "seq": "toy-de33082f40930dfe",
@@ -4289,7 +4257,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798110117,
+  "last_expiry_check": 1798111401,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4640,9 +4608,6 @@
       "3-pack-puma-men-s-bandon-quarter-zip-pullovers-btb"
     ],
     "slickdeals": [
-      "20580936",
-      "20580999",
-      "20580996",
       "20580993",
       "20580987",
       "20580981",
@@ -5239,7 +5204,10 @@
       "20582958",
       "20582955",
       "20582952",
-      "20582949"
+      "20582949",
+      "20582970",
+      "20582967",
+      "20582961"
     ],
     "woot": [
       "forums.woot.com-topic-2757003",
