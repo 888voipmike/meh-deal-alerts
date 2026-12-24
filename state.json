@@ -4138,14 +4138,6 @@
       "site": "slickdeals",
       "title": "LEGO Worlds (Nintendo Switch) $17.95",
       "url": "https://slickdeals.net/f/20583309-lego-worlds-nintendo-switch-17-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20555853",
-      "sent": 1798153902,
-      "seq": "toy-44ab0e03a96fe997",
-      "site": "slickdeals",
-      "title": "$29.99* | Castlevania: Belmont's Curse (Nintendo Switch) at Amazon",
-      "url": "https://slickdeals.net/f/20555853-29-99-castlevania-belmont-s-curse-nintendo-switch-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4153,7 +4145,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798152824,
+  "last_expiry_check": 1798154025,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4507,7 +4499,6 @@
       "3-pack-tailor-vintage-upf-50-sun-shirts-peh"
     ],
     "slickdeals": [
-      "20583336",
       "20583333",
       "20583330",
       "20583327",
@@ -5106,7 +5097,8 @@
       "20583171",
       "20585430",
       "20583309",
-      "20555853"
+      "20555853",
+      "20581272"
     ],
     "woot": [
       "forums.woot.com-topic-2757965",
