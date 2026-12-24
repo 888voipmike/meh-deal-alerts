@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20549238",
-      "sent": 1797529036,
-      "seq": "toy-32edb063ae0866cb",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Happy Hens Push to Pop Wooden Puzzle w/ Magnetic Pieces $6.71 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20549238-melissa-doug-happy-hens-push-to-pop-wooden-puzzle-w-magnetic-pieces-6-71-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20549397",
       "sent": 1797530980,
       "seq": "toy-f828cb37bae86e2f",
@@ -4265,7 +4257,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798133008,
+  "last_expiry_check": 1798134229,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4618,9 +4610,6 @@
       "baoveri-dy-156-sonic-electric-toothbrush-with-6-brush-heads-qtz"
     ],
     "slickdeals": [
-      "20556552",
-      "20582325",
-      "20582319",
       "20582316",
       "20582313",
       "20582310",
@@ -5217,7 +5206,10 @@
       "20584302",
       "20584299",
       "20578236",
-      "20584311"
+      "20584311",
+      "20582301",
+      "20584317",
+      "20584314"
     ],
     "woot": [
       "forums.woot.com-topic-2757000",
