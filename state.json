@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20554332",
-      "sent": 1797602686,
-      "seq": "toy-1b8206493d174645",
-      "site": "slickdeals",
-      "title": "Sonic The Hedgehog 3 4K 4K UHD + Blu Ray + Digital $16.26 Amazon.com",
-      "url": "https://slickdeals.net/f/20554332-sonic-the-hedgehog-3-4k-4k-uhd-blu-ray-digital-16-26-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20554305",
-      "sent": 1797602686,
-      "seq": "toy-eaecb03627830c5b",
-      "site": "slickdeals",
-      "title": "$18.98 | Ridley's Games: Star Wars Millenium Falcon 1000pc Collector Puzzle & Trivia at Amazon",
-      "url": "https://slickdeals.net/f/20554305-18-98-ridley-s-games-star-wars-millenium-falcon-1000pc-collector-puzzle-trivia-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20554272",
-      "sent": 1797602687,
-      "seq": "toy-1b959b8165700c5a",
-      "site": "slickdeals",
-      "title": "$17.49* | Hot Wheels Racing: Sprint Circuit Course Track Set w/ 3x 1:64 Scale Formula 1 at Amazon",
-      "url": "https://slickdeals.net/f/20554272-17-49-hot-wheels-racing-sprint-circuit-course-track-set-w-3x-1-64-scale-formula-1-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20554419",
       "sent": 1797603921,
       "seq": "toy-46af06bf0b954554",
@@ -3893,7 +3869,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798206964,
+  "last_expiry_check": 1798208221,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
