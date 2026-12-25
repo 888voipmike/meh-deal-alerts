@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20551749",
-      "sent": 1797564448,
-      "seq": "toy-f618b73811fdf405",
-      "site": "slickdeals",
-      "title": "$19.99: Hasbro Games Junior Collection (Amazon Exclusive) - Nintendo Switch 2 at Amazon",
-      "url": "https://slickdeals.net/f/20551749-19-99-hasbro-games-junior-collection-amazon-exclusive-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548977",
-      "sent": 1797565561,
-      "seq": "toy-5fa772c4bd4b4ac1",
-      "site": "slickdeals",
-      "title": "Get $3 Walmart Cash with LEGO City Fries Food Truck 60488 building toy - $15.99 + $3.00 Walmart cash",
-      "url": "https://slickdeals.net/f/20548977-get-3-walmart-cash-with-lego-city-fries-food-truck-60488-building-toy-15-99-3-00-walmart-cash?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20533815",
       "sent": 1797568805,
       "seq": "toy-b9dd5534e721eeb6",
@@ -4115,7 +4099,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798169162,
+  "last_expiry_check": 1798170461,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4471,9 +4455,6 @@
       "groovz-go-essential-true-wireless-earbuds-pet"
     ],
     "slickdeals": [
-      "20583891",
-      "20583888",
-      "20583879",
       "20560539",
       "20583897",
       "20579913",
@@ -5070,7 +5051,10 @@
       "20571279",
       "20571201",
       "20586015",
-      "20586018"
+      "20586018",
+      "20574906",
+      "20574330",
+      "20586027"
     ],
     "woot": [
       "forums.woot.com-topic-2758643",
