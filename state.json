@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20552670",
-      "sent": 1797577989,
-      "seq": "toy-58701802a510cf53",
-      "site": "slickdeals",
-      "title": "Dragon Quest VII Reimagined (PS5, Xbox, Nintendo Switch 2) $34.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20552670-dragon-quest-vii-reimagined-ps5-xbox-nintendo-switch-2-34-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20545272",
       "sent": 1797581384,
       "seq": "toy-17be99b82fb9e404",
@@ -4037,7 +4029,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798181933,
+  "last_expiry_check": 1798183184,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
