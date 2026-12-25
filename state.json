@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20552361",
-      "sent": 1797575100,
-      "seq": "toy-80c9da43a547d49e",
-      "site": "slickdeals",
-      "title": "2386 Pcs LEGO Pok\u00e9mon Iconic Trainer Moments Pok\u00e9 Ball (72154) $209.99 at Best Buy",
-      "url": "https://slickdeals.net/f/20552361-2386-pcs-lego-pok-mon-iconic-trainer-moments-pok-ball-72154-209-99-at-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20552430",
-      "sent": 1797575472,
-      "seq": "toy-bcacb2932d633c0e",
-      "site": "slickdeals",
-      "title": "Nintendo Boys' Super Mario Long Sleeve Onesie (Various Sizes & Colors) $24.00 w/ Coupon",
-      "url": "https://slickdeals.net/f/20552430-nintendo-boys-super-mario-long-sleeve-onesie-various-sizes-colors-24-00-w-coupon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20552457",
-      "sent": 1797575720,
-      "seq": "toy-dacab3d2cd57f10c",
-      "site": "slickdeals",
-      "title": "Bluey Fuzzies Cricket Episode Pack w/ 3 Flocked Mini-Figures $7.53 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20552457-bluey-fuzzies-cricket-episode-pack-w-3-flocked-mini-figures-7-53-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20552670",
       "sent": 1797577989,
       "seq": "toy-58701802a510cf53",
@@ -4061,7 +4037,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798179397,
+  "last_expiry_check": 1798180679,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4423,7 +4399,6 @@
       "quirky-trek-2-in-1-backpack-and-duffle"
     ],
     "slickdeals": [
-      "20584293",
       "20584290",
       "20584287",
       "20572470",
@@ -5022,7 +4997,8 @@
       "20582835",
       "20586423",
       "20583720",
-      "20586426"
+      "20586426",
+      "20565279"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
