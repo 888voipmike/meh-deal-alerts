@@ -4141,6 +4141,7 @@
     },
     {
       "id": "forums.woot.com-topic-2763690",
+      "offer_url": "https://sellout.woot.com/offers/16-super-mario-backpack-10",
       "sent": 1798155731,
       "seq": "toy-1ba9d753fe911f8c",
       "site": "woot",
@@ -4149,6 +4150,7 @@
     },
     {
       "id": "forums.woot.com-topic-2763665",
+      "offer_url": "https://sellout.woot.com/offers/16-roblox-adopt-me-backpack-10",
       "sent": 1798155732,
       "seq": "toy-a65aff61d3e0bb57",
       "site": "woot",
@@ -4169,7 +4171,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798155251,
+  "last_expiry_check": 1798156470,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
