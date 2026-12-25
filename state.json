@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20552466",
-      "sent": 1797587772,
-      "seq": "toy-41e1aeebd8391df5",
-      "site": "slickdeals",
-      "title": "LEGO Horizon Adventures (PC) $10, Digital Deluxe Edition $12.50",
-      "url": "https://slickdeals.net/f/20552466-lego-horizon-adventures-pc-10-digital-deluxe-edition-12-50?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20553189",
       "sent": 1797588969,
       "seq": "toy-61dd84fe8b53126a",
@@ -3812,14 +3804,6 @@
       "url": "https://slickdeals.net/f/20585328-mattel-jurassic-world-hammond-collection-allosaurus-dinosaur-action-figure-w-glass-eyes-wired-tail-39-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20585421",
-      "sent": 1798153285,
-      "seq": "toy-dc3bbf61a69087d9",
-      "site": "slickdeals",
-      "title": "Super Smash Bros. Ultimate - Nintendo Switch $47.95",
-      "url": "https://slickdeals.net/f/20585421-super-smash-bros-ultimate-nintendo-switch-47-95?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20583171",
       "sent": 1798153655,
       "seq": "toy-e9e74f0ec798b708",
@@ -4029,7 +4013,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798192010,
+  "last_expiry_check": 1798193286,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4396,8 +4380,6 @@
       "national-tree-company-luxury-waterproof-cooler-bag-mdz"
     ],
     "slickdeals": [
-      "20584749",
-      "20584746",
       "20584725",
       "20584800",
       "20584797",
@@ -4995,7 +4977,9 @@
       "20586849",
       "20586846",
       "20586861",
-      "20586858"
+      "20586858",
+      "20583372",
+      "20586867"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
