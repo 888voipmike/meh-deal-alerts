@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20554419",
-      "sent": 1797603921,
-      "seq": "toy-46af06bf0b954554",
-      "site": "slickdeals",
-      "title": "Marvel Comic's Secret Wars (Secret Wars Kindle edition) (2015-2016)) $5.99",
-      "url": "https://slickdeals.net/f/20554419-marvel-comic-s-secret-wars-secret-wars-kindle-edition-2015-2016-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20554614",
       "sent": 1797605176,
       "seq": "toy-4433271a0a2cab68",
@@ -3885,7 +3877,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798208221,
+  "last_expiry_check": 1798209460,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4253,7 +4245,6 @@
       "3-pack-men-s-heavyweight-fleece-cargo-sweatpants-lti"
     ],
     "slickdeals": [
-      "20585523",
       "20585520",
       "20579226",
       "20585550",
@@ -4852,7 +4843,8 @@
       "20587500",
       "20587497",
       "20587509",
-      "20587512"
+      "20587512",
+      "20587521"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
