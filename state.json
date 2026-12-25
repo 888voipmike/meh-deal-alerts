@@ -3883,7 +3883,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "last_expiry_check": 1798204491,
   "meh": {
