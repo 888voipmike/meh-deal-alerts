@@ -3811,7 +3811,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "last_expiry_check": 1798231079,
   "meh": {
@@ -4180,12 +4180,10 @@
       "national-tree-company-luxury-waterproof-cooler-bag-mdz",
       "3-pack-men-s-heavyweight-fleece-cargo-sweatpants-lti",
       "ecogreen-10000mah-rugged-solar-powerbank",
-      "dermalactives-collagen-enriched-syringe-mwe"
+      "dermalactives-collagen-enriched-syringe-mwe",
+      "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20567946",
-      "20560143",
-      "20586810",
       "20586804",
       "20586801",
       "20586798",
@@ -4782,7 +4780,10 @@
       "20535960",
       "20569194",
       "20587938",
-      "20588883"
+      "20588883",
+      "20586030",
+      "20588889",
+      "20588886"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
