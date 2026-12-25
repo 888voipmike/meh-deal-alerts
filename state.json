@@ -3723,7 +3723,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "last_expiry_check": 1798239821,
   "meh": {
@@ -4096,8 +4096,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20582154",
-      "20580447",
       "20587218",
       "20587212",
       "20587230",
@@ -4695,7 +4693,9 @@
       "20564601",
       "20589297",
       "20589294",
-      "20589291"
+      "20589291",
+      "20578425",
+      "20589306"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
