@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20552991",
-      "sent": 1797583905,
-      "seq": "toy-c087d1331d73c700",
-      "site": "slickdeals",
-      "title": "$119.99 | 930-Piece LEGO Star Wars: The Mandalorian and Grogu - The Razor Crest (75447, 2026) at Amazon",
-      "url": "https://slickdeals.net/f/20552991-119-99-930-piece-lego-star-wars-the-mandalorian-and-grogu-the-razor-crest-75447-2026-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20552988",
-      "sent": 1797583905,
-      "seq": "toy-0caf7912bd459f85",
-      "site": "slickdeals",
-      "title": "$41.99 | 513-Piece LEGO Animal Crossing - Timmy & Tommy's Fun Day Out (77059, 2026) at Amazon",
-      "url": "https://slickdeals.net/f/20552988-41-99-513-piece-lego-animal-crossing-timmy-tommy-s-fun-day-out-77059-2026-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20552982",
-      "sent": 1797583905,
-      "seq": "toy-1e0399c3144eae33",
-      "site": "slickdeals",
-      "title": "$39.95 | 94-Piece LEGO Duplo - Animal Building Game (10472, 2026) at Amazon",
-      "url": "https://slickdeals.net/f/20552982-39-95-94-piece-lego-duplo-animal-building-game-10472-2026-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20552466",
       "sent": 1797587772,
       "seq": "toy-41e1aeebd8391df5",
@@ -4045,7 +4021,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798188224,
+  "last_expiry_check": 1798189496,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
