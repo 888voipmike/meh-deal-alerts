@@ -3766,6 +3766,14 @@
       "site": "slickdeals",
       "title": "Star Wars Zero Company Steam $34.99",
       "url": "https://slickdeals.net/f/20588907-star-wars-zero-company-steam-34-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20588976",
+      "sent": 1798234201,
+      "seq": "toy-fb38901d66a261da",
+      "site": "slickdeals",
+      "title": "Pok\u00e9mon the Movie: Secrets of the Jungle (BD) [Blu-ray] $9.99 Amazon.com",
+      "url": "https://slickdeals.net/f/20588976-pok-mon-the-movie-secrets-of-the-jungle-bd-blu-ray-9-99-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4144,7 +4152,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20586876",
       "20586870",
       "20586912",
       "20586906",
@@ -4743,7 +4750,8 @@
       "20588964",
       "20588958",
       "20588955",
-      "20588952"
+      "20588952",
+      "20588976"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
