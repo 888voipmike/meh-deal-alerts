@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20549361",
-      "sent": 1797573840,
-      "seq": "toy-e33b96dffe622f2b",
-      "site": "slickdeals",
-      "title": "Minecraft Dungeons II (PC Digital Download): Standard Edition $20.09, Deluxe Edition w/ DLC 1 & 2, 4 Hero Skins, Soul Ca",
-      "url": "https://slickdeals.net/f/20549361-minecraft-dungeons-ii-pc-digital-download-standard-edition-20-09-deluxe-edition-w-dlc-1-2-4-hero-skins-soul-cape-blub-pet-33-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20549106",
-      "sent": 1797573840,
-      "seq": "toy-5b9da918cc9aeadc",
-      "site": "slickdeals",
-      "title": "Minecraft: Java & Bedrock (PC Digital Download): Standard $22.49, Ultimate w/ 1,000 Minecoins $37.49 & More",
-      "url": "https://slickdeals.net/f/20549106-minecraft-java-bedrock-pc-digital-download-standard-22-49-ultimate-w-1-000-minecoins-37-49-more?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20552289",
-      "sent": 1797574088,
-      "seq": "toy-419257246224a29e",
-      "site": "slickdeals",
-      "title": "NBA 2K27 - Nintendo Switch 2 $24.99",
-      "url": "https://slickdeals.net/f/20552289-nba-2k27-nintendo-switch-2-24-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20552319",
-      "sent": 1797574336,
-      "seq": "toy-a26865d12349c2f3",
-      "site": "slickdeals",
-      "title": "Tamashii Nations Marvel Wolverine Gamerverse S.H.Figuarts Action Figure $85.50 + Free Shipping",
-      "url": "https://slickdeals.net/f/20552319-tamashii-nations-marvel-wolverine-gamerverse-s-h-figuarts-action-figure-85-50-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20552361",
       "sent": 1797575100,
       "seq": "toy-80c9da43a547d49e",
@@ -4071,6 +4039,7 @@
     },
     {
       "id": "forums.woot.com-topic-2764928",
+      "offer_url": "https://home.woot.com/offers/us-army-camouflage-walkie-talkie-set-16",
       "sent": 1798178652,
       "seq": "toy-52316d29bd69db9a",
       "site": "woot",
@@ -4079,6 +4048,7 @@
     },
     {
       "id": "forums.woot.com-topic-2764923",
+      "offer_url": "https://home.woot.com/offers/led-light-up-realistic-dinosaur-57",
       "sent": 1798178652,
       "seq": "toy-bffdf297a64fc722",
       "site": "woot",
@@ -4091,7 +4061,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798178120,
+  "last_expiry_check": 1798179397,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
