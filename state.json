@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20551290",
-      "sent": 1797554153,
-      "seq": "toy-73fbcf5ddeed2ed9",
-      "site": "slickdeals",
-      "title": "Star Wars Zero Company (Steam) 30% off. $34.99",
-      "url": "https://slickdeals.net/f/20551290-star-wars-zero-company-steam-30-off-34-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20513643",
-      "sent": 1797554402,
-      "seq": "toy-a0c05d9e1bb70796",
-      "site": "slickdeals",
-      "title": "LEGO Creator 3 in 1 Turtle with a Water Lily Flower 31377 $6.94",
-      "url": "https://slickdeals.net/f/20513643-lego-creator-3-in-1-turtle-with-a-water-lily-flower-31377-6-94?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20551350",
       "sent": 1797555860,
       "seq": "toy-de120a78265258d5",
@@ -4163,7 +4147,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798158898,
+  "last_expiry_check": 1798160206,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
