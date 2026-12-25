@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20554152",
-      "sent": 1797601422,
-      "seq": "toy-6173e4504a0d6ae1",
-      "site": "slickdeals",
-      "title": "[NEW] $7.19 | Nerf Netflix One Piece Going Merry Blaster at Amazon",
-      "url": "https://slickdeals.net/f/20554152-new-7-19-nerf-netflix-one-piece-going-merry-blaster-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20554143",
-      "sent": 1797601422,
-      "seq": "toy-cfee76eb39d37c39",
-      "site": "slickdeals",
-      "title": "$14.39* | 25-pc Melissa & Doug Super Smile Dentist Play Set at Amazon",
-      "url": "https://slickdeals.net/f/20554143-14-39-25-pc-melissa-doug-super-smile-dentist-play-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20554332",
       "sent": 1797602686,
       "seq": "toy-1b8206493d174645",
@@ -3901,7 +3885,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798205708,
+  "last_expiry_check": 1798206964,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4269,8 +4253,6 @@
       "3-pack-men-s-heavyweight-fleece-cargo-sweatpants-lti"
     ],
     "slickdeals": [
-      "20585421",
-      "20585418",
       "20585415",
       "20585412",
       "20585409",
@@ -4868,7 +4850,9 @@
       "20587371",
       "20587368",
       "20555712",
-      "20587377"
+      "20587377",
+      "20576379",
+      "20587380"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
