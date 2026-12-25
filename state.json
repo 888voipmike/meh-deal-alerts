@@ -3851,7 +3851,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
   "last_expiry_check": 1798226175,
   "meh": {
@@ -4223,8 +4223,6 @@
       "dermalactives-collagen-enriched-syringe-mwe"
     ],
     "slickdeals": [
-      "20586627",
-      "20572683",
       "20583828",
       "20586630",
       "20567730",
@@ -4822,7 +4820,9 @@
       "20586360",
       "20572092",
       "20569602",
-      "20588736"
+      "20588736",
+      "20580066",
+      "20588739"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
