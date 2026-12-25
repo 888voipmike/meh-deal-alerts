@@ -3830,6 +3830,14 @@
       "site": "slickdeals",
       "title": "$13* | 26-Piece MAGNA-TILES microMAGS Travel Magnetic Construction Set at Amazon",
       "url": "https://slickdeals.net/f/20587701-13-26-piece-magna-tiles-micromags-travel-magnetic-construction-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20587890",
+      "sent": 1798213335,
+      "seq": "toy-ff2da2ccb953810d",
+      "site": "slickdeals",
+      "title": "$3 FS PRIME WOOT BLUEY Kids Colgate Toothpaste 4.6 oz tube",
+      "url": "https://slickdeals.net/f/20587890-3-fs-prime-woot-bluey-kids-colgate-toothpaste-4-6-oz-tube?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3837,7 +3845,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798212056,
+  "last_expiry_check": 1798213336,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4206,11 +4214,6 @@
       "ecogreen-10000mah-rugged-solar-powerbank"
     ],
     "slickdeals": [
-      "20525862",
-      "20553234",
-      "20585919",
-      "20556690",
-      "20513148",
       "20527806",
       "20585940",
       "20585937",
@@ -4805,7 +4808,12 @@
       "20577333",
       "20587878",
       "20587875",
-      "20587869"
+      "20587869",
+      "20587899",
+      "20587896",
+      "20587893",
+      "20587890",
+      "20587887"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
