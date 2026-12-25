@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20551350",
-      "sent": 1797555860,
-      "seq": "toy-de120a78265258d5",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Water Wow! 4-Pen Pack w/ Sprayer & Tether Cap $6.59 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20551350-melissa-doug-water-wow-4-pen-pack-w-sprayer-tether-cap-6-59-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20548884",
       "sent": 1797557683,
       "seq": "toy-2148faa3b77bb9bb",
@@ -4155,7 +4147,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798160206,
+  "last_expiry_check": 1798161517,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4510,8 +4502,6 @@
       "adidas-men-s-3-stripe-full-zip-puffer-jacket-mdu"
     ],
     "slickdeals": [
-      "20571180",
-      "20580540",
       "20537748",
       "20581479",
       "20581062",
@@ -5109,7 +5099,9 @@
       "20580507",
       "20585700",
       "20585697",
-      "20585694"
+      "20585694",
+      "20557407",
+      "20585709"
     ],
     "woot": [
       "forums.woot.com-topic-2758644",
