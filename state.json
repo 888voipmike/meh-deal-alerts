@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20557086",
-      "sent": 1797635103,
-      "seq": "toy-3ba988559d1f371b",
-      "site": "slickdeals",
-      "title": "Sonic The Hedgehog - Blu-ray + DVD + Digital - $7 $6.99",
-      "url": "https://slickdeals.net/f/20557086-sonic-the-hedgehog-blu-ray-dvd-digital-7-6-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20533458",
       "sent": 1797636378,
       "seq": "toy-2a76932b4c269ab4",
@@ -506,14 +498,6 @@
       "url": "https://slickdeals.net/f/20562465-boys-long-sleeve-top-and-pant-pajama-set-2pc-avengers-doomsday-minecraft-sonic-monster-jam-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20562435",
-      "sent": 1797747815,
-      "seq": "toy-ff2b2c4203aef4b9",
-      "site": "slickdeals",
-      "title": "LEGO - Creator 3 in 1 Retro Telephone Kids Building Toy, 31174 $14.99",
-      "url": "https://slickdeals.net/f/20562435-lego-creator-3-in-1-retro-telephone-kids-building-toy-31174-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562429",
       "sent": 1797747815,
       "seq": "toy-037c545ebb966820",
@@ -792,14 +776,6 @@
       "site": "slickdeals",
       "title": "513-Piece LEGO Animal Crossing Timmy & Tommy's Fun Day Out $47.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20543772-513-piece-lego-animal-crossing-timmy-tommy-s-fun-day-out-47-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20563755",
-      "sent": 1797783801,
-      "seq": "toy-5090a989e2b49ff2",
-      "site": "slickdeals",
-      "title": "Garfield Kart 2 - All You Can Drift (Nintendo Switch) - $15.99 @ Best Buy",
-      "url": "https://slickdeals.net/f/20563755-garfield-kart-2-all-you-can-drift-nintendo-switch-15-99-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20543220",
@@ -1743,14 +1719,6 @@
       "site": "slickdeals",
       "title": "Boys Character Holiday Hoodie and Joggers, 2-Piece Set Spider-Man, Grinch, Monster Jam, Minecraft $9.49",
       "url": "https://slickdeals.net/f/20570643-boys-character-holiday-hoodie-and-joggers-2-piece-set-spider-man-grinch-monster-jam-minecraft-9-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562813",
-      "sent": 1797898708,
-      "seq": "toy-9eab7a8a86735fec",
-      "site": "slickdeals",
-      "title": "LEGO DC Batman: Batman Forever Batmobile Building Toy 76304 IN-STORE $69.99",
-      "url": "https://slickdeals.net/f/20562813-lego-dc-batman-batman-forever-batmobile-building-toy-76304-in-store-69-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20562744",
@@ -3723,9 +3691,9 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
-  "last_expiry_check": 1798239821,
+  "last_expiry_check": 1798241070,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4096,8 +4064,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20587218",
-      "20587212",
       "20587230",
       "20587227",
       "20587233",
@@ -4695,7 +4661,9 @@
       "20589294",
       "20589291",
       "20578425",
-      "20589306"
+      "20589306",
+      "20567205",
+      "20589312"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
