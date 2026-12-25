@@ -3276,14 +3276,6 @@
       "url": "https://slickdeals.net/f/20582874-marvel-mixmashers-iron-spider-5-deluxe-mix-and-match-action-figure-10-89-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20582958",
-      "sent": 1798111154,
-      "seq": "toy-61f6b83e2e964efb",
-      "site": "slickdeals",
-      "title": "49-Piece LEGO NINJAGO Nya vs. Mutation Monster Spinner $6.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20582958-49-piece-lego-ninjago-nya-vs-mutation-monster-spinner-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20582988",
       "sent": 1798112573,
       "seq": "toy-8b03b9598e12b218",
@@ -3853,7 +3845,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798224870,
+  "last_expiry_check": 1798226175,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4223,8 +4215,6 @@
       "dermalactives-collagen-enriched-syringe-mwe"
     ],
     "slickdeals": [
-      "20586558",
-      "20586552",
       "20586543",
       "20586591",
       "20586588",
@@ -4822,7 +4812,9 @@
       "20561865",
       "20588655",
       "20588652",
-      "20588649"
+      "20588649",
+      "20586366",
+      "20588658"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
