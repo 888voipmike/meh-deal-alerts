@@ -3845,7 +3845,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798227386,
+  "last_expiry_check": 1798228609,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4215,7 +4215,6 @@
       "dermalactives-collagen-enriched-syringe-mwe"
     ],
     "slickdeals": [
-      "20582664",
       "20581638",
       "20563536",
       "20586690",
@@ -4814,7 +4813,8 @@
       "20588781",
       "20585217",
       "20556375",
-      "20588790"
+      "20588790",
+      "20588793"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
