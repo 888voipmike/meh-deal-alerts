@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20549424",
-      "sent": 1797560746,
-      "seq": "toy-27c28836a4020e08",
-      "site": "slickdeals",
-      "title": "Minecraft Legends (PC Digital Download): Standard Edition $15.99, Deluxe Edition w/ Deluxe Skin Pack DLC $19.99",
-      "url": "https://slickdeals.net/f/20549424-minecraft-legends-pc-digital-download-standard-edition-15-99-deluxe-edition-w-deluxe-skin-pack-dlc-19-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20551611",
-      "sent": 1797561370,
-      "seq": "toy-6633d7415c23dee3",
-      "site": "slickdeals",
-      "title": "$19.99: Sesame Street - Amazon Exclusive with Stickers - Nintendo Switch at Amazon",
-      "url": "https://slickdeals.net/f/20551611-19-99-sesame-street-amazon-exclusive-with-stickers-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20531532",
       "sent": 1797561865,
       "seq": "toy-3469484cc6bb1fcd",
@@ -4131,7 +4115,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798165359,
+  "last_expiry_check": 1798166582,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
