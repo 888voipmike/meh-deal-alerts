@@ -3853,7 +3853,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798214613,
+  "last_expiry_check": 1798215909,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4222,7 +4222,6 @@
       "ecogreen-10000mah-rugged-solar-powerbank"
     ],
     "slickdeals": [
-      "20580117",
       "20577906",
       "20583891",
       "20586030",
@@ -4821,7 +4820,8 @@
       "20583366",
       "20588031",
       "20581014",
-      "20580327"
+      "20580327",
+      "20588043"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
