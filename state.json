@@ -2435,14 +2435,6 @@
       "url": "https://slickdeals.net/f/20576070-19-50-wm-cash-lego-minecraft-wither-battle-21590-494-pcs-52?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20576094",
-      "sent": 1797984994,
-      "seq": "toy-7f07545a7f4a5e12",
-      "site": "slickdeals",
-      "title": "[+$9 WM Cash] LEGO Harry Potter Cornish Pixie 76461 $24",
-      "url": "https://slickdeals.net/f/20576094-9-wm-cash-lego-harry-potter-cornish-pixie-76461-24?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20576103",
       "sent": 1797985118,
       "seq": "toy-f48e528e42217a56",
@@ -3885,7 +3877,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798222338,
+  "last_expiry_check": 1798223596,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4255,10 +4247,6 @@
       "dermalactives-collagen-enriched-syringe-mwe"
     ],
     "slickdeals": [
-      "20583720",
-      "20586426",
-      "20565279",
-      "20582817",
       "20586429",
       "20586432",
       "20586441",
@@ -4854,7 +4842,11 @@
       "20588472",
       "20586408",
       "20588487",
-      "20588493"
+      "20588493",
+      "20584938",
+      "20588502",
+      "20588499",
+      "20588496"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
