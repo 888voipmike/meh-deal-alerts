@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20554734",
-      "sent": 1797606436,
-      "seq": "toy-a8701867ce11be33",
-      "site": "slickdeals",
-      "title": "LEGO - Mario Kart \u2013 Luigi & Mach 8 Building Set 72050 $144",
-      "url": "https://slickdeals.net/f/20554734-lego-mario-kart-luigi-mach-8-building-set-72050-144?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20554827",
-      "sent": 1797606808,
-      "seq": "toy-125b313281200b93",
-      "site": "slickdeals",
-      "title": "LEGO Technic 2 Fast 2 Furious Nissan Skyline GT-R (R34) Car - 42210 $112",
-      "url": "https://slickdeals.net/f/20554827-lego-technic-2-fast-2-furious-nissan-skyline-gt-r-r34-car-42210-112?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20556408",
       "sent": 1797625020,
       "seq": "toy-888881dfb9bfd695",
@@ -3853,7 +3837,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798210756,
+  "last_expiry_check": 1798212056,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4222,9 +4206,6 @@
       "ecogreen-10000mah-rugged-solar-powerbank"
     ],
     "slickdeals": [
-      "20585763",
-      "20585760",
-      "20585772",
       "20585781",
       "20585778",
       "20585775",
@@ -4821,7 +4802,10 @@
       "20587713",
       "20587710",
       "20587707",
-      "20587731"
+      "20587731",
+      "20587746",
+      "20587737",
+      "20587734"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
