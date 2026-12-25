@@ -3893,7 +3893,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798202030,
+  "last_expiry_check": 1798203262,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4261,7 +4261,6 @@
       "3-pack-men-s-heavyweight-fleece-cargo-sweatpants-lti"
     ],
     "slickdeals": [
-      "20582124",
       "20555094",
       "20585232",
       "20585229",
@@ -4860,7 +4859,8 @@
       "20584029",
       "20587194",
       "20585211",
-      "20577768"
+      "20577768",
+      "20587209"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
