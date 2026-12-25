@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20533458",
-      "sent": 1797636378,
-      "seq": "toy-2a76932b4c269ab4",
-      "site": "slickdeals",
-      "title": "Target/Amazon: LEGO Art LOVE Collectible Building Set, Home Decor Gift Idea 31214 $44.99",
-      "url": "https://slickdeals.net/f/20533458-target-amazon-lego-art-love-collectible-building-set-home-decor-gift-idea-31214-44-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20553267",
       "sent": 1797638374,
       "seq": "toy-9de1d0ee3d0ca911",
@@ -640,14 +632,6 @@
       "site": "slickdeals",
       "title": "Dog Man: Bark in Action (Amazon Exclusive Skins) - Nintendo Switch $29.99 + Free S&H w/ Prime or $35+",
       "url": "https://slickdeals.net/f/20562783-dog-man-bark-in-action-amazon-exclusive-skins-nintendo-switch-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562813",
-      "sent": 1797756800,
-      "seq": "toy-9eab7a8a86735fec",
-      "site": "slickdeals",
-      "title": "LEGO DC Batman: Batman Forever Batmobile Building Toy 76304 IN-STORE $69.99",
-      "url": "https://slickdeals.net/f/20562813-lego-dc-batman-batman-forever-batmobile-building-toy-76304-in-store-69-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20562801",
@@ -3672,14 +3656,6 @@
       "url": "https://slickdeals.net/f/20588907-star-wars-zero-company-steam-34-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20588976",
-      "sent": 1798234201,
-      "seq": "toy-fb38901d66a261da",
-      "site": "slickdeals",
-      "title": "Pok\u00e9mon the Movie: Secrets of the Jungle (BD) [Blu-ray] $9.99 Amazon.com",
-      "url": "https://slickdeals.net/f/20588976-pok-mon-the-movie-secrets-of-the-jungle-bd-blu-ray-9-99-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20589090",
       "sent": 1798236940,
       "seq": "toy-4ccc810960632971",
@@ -3701,7 +3677,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798241070,
+  "last_expiry_check": 1798242311,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4072,7 +4048,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20587308",
       "20580606",
       "20587317",
       "20587311",
@@ -4671,7 +4646,8 @@
       "20589357",
       "20589354",
       "20574762",
-      "20589360"
+      "20589360",
+      "20574291"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
