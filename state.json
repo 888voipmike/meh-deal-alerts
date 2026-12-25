@@ -4107,7 +4107,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798171745,
+  "last_expiry_check": 1798173023,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4465,7 +4465,6 @@
       "anova-precision-cooker-mini-sous-vide-ytm"
     ],
     "slickdeals": [
-      "20583984",
       "20583981",
       "20583978",
       "20583972",
@@ -5064,7 +5063,8 @@
       "20586087",
       "20586084",
       "20559900",
-      "20586105"
+      "20586105",
+      "20586129"
     ],
     "woot": [
       "forums.woot.com-topic-2758643",
