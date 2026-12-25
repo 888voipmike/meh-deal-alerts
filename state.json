@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20553189",
-      "sent": 1797588969,
-      "seq": "toy-61dd84fe8b53126a",
-      "site": "slickdeals",
-      "title": "161 Pcs LEGO Friends Heartlake City Bunny Hotel (42679) $9.49 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20553189-161-pcs-lego-friends-heartlake-city-bunny-hotel-42679-9-49-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20553222",
-      "sent": 1797589584,
-      "seq": "toy-184ff6cb093c1ffd",
-      "site": "slickdeals",
-      "title": "643-Pc LEGO Star Wars Venator-Class Attack Cruiser Building Set (75441) $64 + Free Shipping",
-      "url": "https://slickdeals.net/f/20553222-643-pc-lego-star-wars-venator-class-attack-cruiser-building-set-75441-64-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20553261",
       "sent": 1797590558,
       "seq": "toy-0ea399aa3b865be5",
@@ -4013,7 +3997,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798193286,
+  "last_expiry_check": 1798194567,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4380,7 +4364,6 @@
       "national-tree-company-luxury-waterproof-cooler-bag-mdz"
     ],
     "slickdeals": [
-      "20584851",
       "20581254",
       "20581635",
       "20581512",
@@ -4979,7 +4962,8 @@
       "20586921",
       "20586918",
       "20586927",
-      "20586924"
+      "20586924",
+      "20586933"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
