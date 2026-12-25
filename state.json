@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20548884",
-      "sent": 1797557683,
-      "seq": "toy-2148faa3b77bb9bb",
-      "site": "slickdeals",
-      "title": "Minecraft: Java & Bedrock Edition (Windows Store PC Game) $13",
-      "url": "https://slickdeals.net/f/20548884-minecraft-java-bedrock-edition-windows-store-pc-game-13?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20551458",
-      "sent": 1797557932,
-      "seq": "toy-5b5fc1babbb50854",
-      "site": "slickdeals",
-      "title": "Pok\u00e9mon TCG: Mega Evolution Delta Reign Elite Trainer Box",
-      "url": "https://slickdeals.net/f/20551458-pok-mon-tcg-mega-evolution-delta-reign-elite-trainer-box?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20551470",
       "sent": 1797558055,
       "seq": "toy-bfce28a69c275c6c",
@@ -4147,7 +4131,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798161517,
+  "last_expiry_check": 1798162839,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4502,7 +4486,6 @@
       "adidas-men-s-3-stripe-full-zip-puffer-jacket-mdu"
     ],
     "slickdeals": [
-      "20583615",
       "20583612",
       "20583609",
       "20583594",
@@ -5101,7 +5084,8 @@
       "20585748",
       "20585745",
       "20585754",
-      "20585751"
+      "20585751",
+      "20583618"
     ],
     "woot": [
       "forums.woot.com-topic-2758644",
