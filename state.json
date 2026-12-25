@@ -2395,14 +2395,6 @@
       "url": "https://slickdeals.net/f/20575023-12-oz-thermos-funtainer-water-bottle-w-straw-teenage-mutant-ninja-turtles-9-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20551470",
-      "sent": 1797968896,
-      "seq": "toy-bfce28a69c275c6c",
-      "site": "slickdeals",
-      "title": "Delta Reign Mega Evolution Pokemon Booster Box",
-      "url": "https://slickdeals.net/f/20551470-delta-reign-mega-evolution-pokemon-booster-box?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20575143",
       "sent": 1797970374,
       "seq": "toy-b046c63f5a3f4565",
@@ -3878,14 +3870,22 @@
       "site": "slickdeals",
       "title": "379-Piece LEGO Creator Fierce Shark w/ a Treasure Chest Building Toy (31381) $27.95 + Free Shipping w/ Walmart+ or on $3",
       "url": "https://slickdeals.net/f/20587260-379-piece-lego-creator-fierce-shark-w-a-treasure-chest-building-toy-31381-27-95-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20587332",
+      "sent": 1798205707,
+      "seq": "toy-9c6427a72004c491",
+      "site": "slickdeals",
+      "title": "Marvel Cosmic Invasion (Nintendo Switch) $24.88 + Free Shipping w/ Prime or on orders over $35",
+      "url": "https://slickdeals.net/f/20587332-marvel-cosmic-invasion-nintendo-switch-24-88-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
-  "last_expiry_check": 1798204491,
+  "last_expiry_check": 1798205708,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4253,10 +4253,6 @@
       "3-pack-men-s-heavyweight-fleece-cargo-sweatpants-lti"
     ],
     "slickdeals": [
-      "20585328",
-      "20573052",
-      "20585331",
-      "20571420",
       "20562627",
       "20585334",
       "20582628",
@@ -4852,7 +4848,11 @@
       "20587308",
       "20580606",
       "20587317",
-      "20587311"
+      "20587311",
+      "20587332",
+      "20587329",
+      "20587326",
+      "20587323"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
