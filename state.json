@@ -4022,6 +4022,14 @@
       "site": "woot",
       "title": "LED Light Up Realistic Dinosaur",
       "url": "https://forums.woot.com/t/led-light-up-realistic-dinosaur/2764923"
+    },
+    {
+      "id": "20586516",
+      "sent": 1798185081,
+      "seq": "toy-83497ebe3cd38bbe",
+      "site": "slickdeals",
+      "title": "Minecraft Java & Bedrock Edition Windows [Digital Code] $21.99 + $2 off w/ promo code DWF2276, limited offer = $19.99",
+      "url": "https://slickdeals.net/f/20586516-minecraft-java-bedrock-edition-windows-digital-code-21-99-2-off-w-promo-code-dwf2276-limited-offer-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4396,8 +4404,6 @@
       "national-tree-company-luxury-waterproof-cooler-bag-mdz"
     ],
     "slickdeals": [
-      "20573949",
-      "20584359",
       "20535468",
       "20582349",
       "20558553",
@@ -4995,7 +5001,9 @@
       "20577156",
       "20577216",
       "20586513",
-      "20586510"
+      "20586510",
+      "20558478",
+      "20586516"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
