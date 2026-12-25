@@ -2259,22 +2259,6 @@
       "url": "https://slickdeals.net/f/20551290-star-wars-zero-company-steam-30-off-34-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20574846",
-      "sent": 1797966340,
-      "seq": "toy-b23830ef2ae2dac6",
-      "site": "slickdeals",
-      "title": "256GB Samsung P9 Express microSD Express Card for Nintendo Switch 2 - $47.89 @ Amazon",
-      "url": "https://slickdeals.net/f/20574846-256gb-samsung-p9-express-microsd-express-card-for-nintendo-switch-2-47-89-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20575023",
-      "sent": 1797968771,
-      "seq": "toy-9e796285f738de84",
-      "site": "slickdeals",
-      "title": "12-Oz THERMOS Funtainer Water Bottle w/ Straw (Teenage Mutant Ninja Turtles) $9.99 + Free Shipping w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20575023-12-oz-thermos-funtainer-water-bottle-w-straw-teenage-mutant-ninja-turtles-9-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20575143",
       "sent": 1797970374,
       "seq": "toy-b046c63f5a3f4565",
@@ -3829,7 +3813,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798229837,
+  "last_expiry_check": 1798231079,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4199,8 +4183,6 @@
       "dermalactives-collagen-enriched-syringe-mwe"
     ],
     "slickdeals": [
-      "20586768",
-      "20586765",
       "20586774",
       "20586771",
       "20586777",
@@ -4798,7 +4780,9 @@
       "20586744",
       "20588856",
       "20504799",
-      "20588868"
+      "20588868",
+      "20568417",
+      "20577750"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
