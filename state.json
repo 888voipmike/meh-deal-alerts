@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20551713",
-      "sent": 1797563831,
-      "seq": "toy-431ca57ff043e9a0",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Cheery Lane Wooden Vehicle & Figures Pretend Play Set | 3 Wooden Toy Vehicles, 3 Posable Toy Figures, Spi",
-      "url": "https://slickdeals.net/f/20551713-melissa-doug-cheery-lane-wooden-vehicle-figures-pretend-play-set-3-wooden-toy-vehicles-3-posable-toy-figures-spinning-wheels-ages-2-and-up-11-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20551749",
       "sent": 1797564448,
       "seq": "toy-f618b73811fdf405",
@@ -4115,7 +4107,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798167876,
+  "last_expiry_check": 1798169162,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4471,9 +4463,6 @@
       "groovz-go-essential-true-wireless-earbuds-pet"
     ],
     "slickdeals": [
-      "20581752",
-      "20583792",
-      "20583789",
       "20580000",
       "20583801",
       "20583795",
@@ -5070,7 +5059,10 @@
       "20585955",
       "20585949",
       "20571408",
-      "20585958"
+      "20585958",
+      "20582406",
+      "20576676",
+      "20585961"
     ],
     "woot": [
       "forums.woot.com-topic-2758643",
