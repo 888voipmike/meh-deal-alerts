@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20553966",
-      "sent": 1797598936,
-      "seq": "toy-cfacf2419316a41c",
-      "site": "slickdeals",
-      "title": "$39.99 | 542-Piece LEGO Creator: 3 in 1 - Beautiful Dolphins (31385, 2026) at Amazon",
-      "url": "https://slickdeals.net/f/20553966-39-99-542-piece-lego-creator-3-in-1-beautiful-dolphins-31385-2026-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20553954",
-      "sent": 1797598936,
-      "seq": "toy-4111af9f7ad39968",
-      "site": "slickdeals",
-      "title": "$6.29 | Bell Spider-Man Child Bike Accessories at Amazon",
-      "url": "https://slickdeals.net/f/20553954-6-29-bell-spider-man-child-bike-accessories-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20554152",
       "sent": 1797601422,
       "seq": "toy-6173e4504a0d6ae1",
@@ -3588,14 +3572,6 @@
       "url": "https://slickdeals.net/f/20573949-minecraft-ps5-ps4-digital-download-14-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20584386",
-      "sent": 1798136028,
-      "seq": "toy-2ad926f5928f2158",
-      "site": "slickdeals",
-      "title": "Nerf Minecraft Pillager's Crossbow Dart Blaster w/ 6 N1 Darts $7.50 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20584386-nerf-minecraft-pillager-s-crossbow-dart-blaster-w-6-n1-darts-7-50-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20580108",
       "sent": 1798136651,
       "seq": "toy-276d7690abc21ed2",
@@ -3880,14 +3856,6 @@
       "url": "https://slickdeals.net/f/20586945-69-99-hyperx-cloud-flight-2-wireless-gaming-headset-for-pc-ps5-ps4-nintendo-switch-mac-mobile-and-bluetooth-black?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20587017",
-      "sent": 1798197701,
-      "seq": "toy-0c047447a06c285a",
-      "site": "slickdeals",
-      "title": "$7.35 | Razer Console Skin Scratch Resistant 3M Wrap for Nintendo Switch 2 (Geometric Mercury) at Amazon",
-      "url": "https://slickdeals.net/f/20587017-7-35-razer-console-skin-scratch-resistant-3m-wrap-for-nintendo-switch-2-geometric-mercury-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20587245",
       "sent": 1798204118,
       "seq": "toy-72e01633e9759a2c",
@@ -3902,6 +3870,14 @@
       "site": "slickdeals",
       "title": "201-Pc LEGO Speed Champions F1 Academy Race Car Building Set (77258) $19.59 + Free Shipping w/ Walmart+ or on $35+",
       "url": "https://slickdeals.net/f/20587248-201-pc-lego-speed-champions-f1-academy-race-car-building-set-77258-19-59-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20587260",
+      "sent": 1798204490,
+      "seq": "toy-770f9ccb1e9cac9d",
+      "site": "slickdeals",
+      "title": "379-Piece LEGO Creator Fierce Shark w/ a Treasure Chest Building Toy (31381) $27.95 + Free Shipping w/ Walmart+ or on $3",
+      "url": "https://slickdeals.net/f/20587260-379-piece-lego-creator-fierce-shark-w-a-treasure-chest-building-toy-31381-27-95-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3909,7 +3885,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798203262,
+  "last_expiry_check": 1798204491,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4277,10 +4253,6 @@
       "3-pack-men-s-heavyweight-fleece-cargo-sweatpants-lti"
     ],
     "slickdeals": [
-      "20585262",
-      "20585259",
-      "20585256",
-      "20566485",
       "20585274",
       "20585271",
       "20585280",
@@ -4876,7 +4848,11 @@
       "20587245",
       "20587248",
       "20572068",
-      "20587251"
+      "20587251",
+      "20580141",
+      "20587263",
+      "20587260",
+      "20587257"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
