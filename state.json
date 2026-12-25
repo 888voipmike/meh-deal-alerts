@@ -3838,12 +3838,20 @@
       "site": "slickdeals",
       "title": "Monopoly Star Wars Heroes vs. Villains (Nintendo Switch Physical) $14.99",
       "url": "https://slickdeals.net/f/20588631-monopoly-star-wars-heroes-vs-villains-nintendo-switch-physical-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20569602",
+      "sent": 1798227015,
+      "seq": "toy-31c52af23ed8a366",
+      "site": "slickdeals",
+      "title": "Super Mario Bros. Men's Relaxed Graphic Hoodie, High Five Bros, Red - $13.04",
+      "url": "https://slickdeals.net/f/20569602-super-mario-bros-men-s-relaxed-graphic-hoodie-high-five-bros-red-13-04?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
   "last_expiry_check": 1798226175,
   "meh": {
@@ -4215,10 +4223,6 @@
       "dermalactives-collagen-enriched-syringe-mwe"
     ],
     "slickdeals": [
-      "20584437",
-      "20586621",
-      "20586618",
-      "20586615",
       "20586627",
       "20572683",
       "20583828",
@@ -4814,7 +4818,11 @@
       "20588724",
       "20588721",
       "20588718",
-      "20588733"
+      "20588733",
+      "20586360",
+      "20572092",
+      "20569602",
+      "20588736"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
