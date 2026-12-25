@@ -1185,14 +1185,6 @@
       "url": "https://slickdeals.net/f/20564613-lego-dc-batman-bruce-wayne-and-the-batsuit-30726-3-49?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20566647",
-      "sent": 1797844347,
-      "seq": "toy-73055b0c9e8c2e5e",
-      "site": "slickdeals",
-      "title": "1000-Count LEGO Ideas Vending Machine Jigsaw Puzzle $5.50, Italian Riviera $6  + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20566647-1000-count-lego-ideas-vending-machine-jigsaw-puzzle-5-50-italian-riviera-6-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20566683",
       "sent": 1797845064,
       "seq": "toy-aeed2a198db4e055",
@@ -3806,6 +3798,14 @@
       "site": "slickdeals",
       "title": "Super Mario Bros. Men's Relaxed Graphic Hoodie, High Five Bros, Red - $13.04",
       "url": "https://slickdeals.net/f/20569602-super-mario-bros-men-s-relaxed-graphic-hoodie-high-five-bros-red-13-04?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20588907",
+      "sent": 1798232329,
+      "seq": "toy-da695f40fa68ca84",
+      "site": "slickdeals",
+      "title": "Star Wars Zero Company Steam $34.99",
+      "url": "https://slickdeals.net/f/20588907-star-wars-zero-company-steam-34-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3813,7 +3813,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798231079,
+  "last_expiry_check": 1798232330,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4184,7 +4184,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20586825",
       "20586822",
       "20586840",
       "20586837",
@@ -4783,7 +4782,8 @@
       "20585361",
       "20588901",
       "20556207",
-      "20580009"
+      "20580009",
+      "20588907"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
