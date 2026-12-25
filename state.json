@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20551470",
-      "sent": 1797558055,
-      "seq": "toy-bfce28a69c275c6c",
-      "site": "slickdeals",
-      "title": "Delta Reign Mega Evolution Pokemon Booster Box",
-      "url": "https://slickdeals.net/f/20551470-delta-reign-mega-evolution-pokemon-booster-box?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20551485",
-      "sent": 1797558905,
-      "seq": "toy-b32429df60b8d4ca",
-      "site": "slickdeals",
-      "title": "513 Pieces LEGO Animal Crossing Timmy & Tommy's Fun Day Out (77059) $44.99 + Free S&H at Amazon",
-      "url": "https://slickdeals.net/f/20551485-513-pieces-lego-animal-crossing-timmy-tommy-s-fun-day-out-77059-44-99-free-s-h-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20549424",
       "sent": 1797560746,
       "seq": "toy-27c28836a4020e08",
@@ -4124,6 +4108,14 @@
       "site": "slickdeals",
       "title": "$15.49: Star Wars Jedi: Survivor Standard Edition - PlayStation 5 at Best Buy",
       "url": "https://slickdeals.net/f/20585679-15-49-star-wars-jedi-survivor-standard-edition-playstation-5-at-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20585793",
+      "sent": 1798164153,
+      "seq": "toy-39655dd377c1b279",
+      "site": "slickdeals",
+      "title": "Star Wars Outlaws (Xbox Series X) $13.35 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20585793-star-wars-outlaws-xbox-series-x-13-35-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4131,7 +4123,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798162839,
+  "last_expiry_check": 1798164154,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4486,7 +4478,6 @@
       "adidas-men-s-3-stripe-full-zip-puffer-jacket-mdu"
     ],
     "slickdeals": [
-      "20583630",
       "20569014",
       "20579514",
       "20583636",
@@ -5085,7 +5076,8 @@
       "20585781",
       "20585778",
       "20585775",
-      "20582421"
+      "20582421",
+      "20585793"
     ],
     "woot": [
       "forums.woot.com-topic-2758644",
