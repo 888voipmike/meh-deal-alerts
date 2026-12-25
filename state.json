@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20556801",
-      "sent": 1797631339,
-      "seq": "toy-2fe7e1c6db051ae8",
-      "site": "slickdeals",
-      "title": "9-Piece Star Wars Micro Galaxy Squadron AT-AT Walker & Figures Playset $37.69 + Free Shipping",
-      "url": "https://slickdeals.net/f/20556801-9-piece-star-wars-micro-galaxy-squadron-at-at-walker-figures-playset-37-69-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20557086",
       "sent": 1797635103,
       "seq": "toy-3ba988559d1f371b",
@@ -706,14 +698,6 @@
       "url": "https://slickdeals.net/f/20562975-52-piece-lego-ninjago-lloyd-vs-earth-monster-spinner-toy-set-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20562972",
-      "sent": 1797764850,
-      "seq": "toy-8749d4be6d6ff3a1",
-      "site": "slickdeals",
-      "title": "Hyrule Warriors: Age of Imprisonment - Nintendo Switch 2 $34.99 @Target",
-      "url": "https://slickdeals.net/f/20562972-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-34-99-target?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562984",
       "sent": 1797764974,
       "seq": "toy-a42cdce8935218be",
@@ -896,14 +880,6 @@
       "site": "slickdeals",
       "title": "$32.54 | 810-Pc LEGO Technic Fast & Furious Toyota Supra MK4 Building Kit at Amazon",
       "url": "https://slickdeals.net/f/20564490-32-54-810-pc-lego-technic-fast-furious-toyota-supra-mk4-building-kit-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20564553",
-      "sent": 1797797893,
-      "seq": "toy-5e3dff45db74626e",
-      "site": "slickdeals",
-      "title": "Hyrule Warriors: Age of Imprisonment - Nintendo Switch 2",
-      "url": "https://slickdeals.net/f/20564553-hyrule-warriors-age-of-imprisonment-nintendo-switch-2?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20554827",
@@ -3773,7 +3749,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798236077,
+  "last_expiry_check": 1798237313,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4144,8 +4120,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20587017",
-      "20581557",
       "20561481",
       "20587023",
       "20577438",
@@ -4743,7 +4717,9 @@
       "20550846",
       "20589108",
       "20589105",
-      "20589102"
+      "20589102",
+      "20589117",
+      "20589114"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
