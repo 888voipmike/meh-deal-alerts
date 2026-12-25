@@ -4140,6 +4140,14 @@
       "site": "slickdeals",
       "title": "LEGO - Star Wars Venator-Class Attack Cruiser 75441 $64",
       "url": "https://slickdeals.net/f/20566683-lego-star-wars-venator-class-attack-cruiser-75441-64?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20585679",
+      "sent": 1798160902,
+      "seq": "toy-6c2f42ae7cbeaee3",
+      "site": "slickdeals",
+      "title": "$15.49: Star Wars Jedi: Survivor Standard Edition - PlayStation 5 at Best Buy",
+      "url": "https://slickdeals.net/f/20585679-15-49-star-wars-jedi-survivor-standard-edition-playstation-5-at-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4502,9 +4510,6 @@
       "adidas-men-s-3-stripe-full-zip-puffer-jacket-mdu"
     ],
     "slickdeals": [
-      "20563104",
-      "20575461",
-      "20583519",
       "20583522",
       "20491995",
       "20583540",
@@ -5101,7 +5106,10 @@
       "20574411",
       "20574375",
       "20566455",
-      "20585664"
+      "20585664",
+      "20585679",
+      "20585673",
+      "20585670"
     ],
     "woot": [
       "forums.woot.com-topic-2758644",
