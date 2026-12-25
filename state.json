@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20549397",
-      "sent": 1797582641,
-      "seq": "toy-f828cb37bae86e2f",
-      "site": "slickdeals",
-      "title": "Minecraft Dungeons (PC Digital Download): Standard Edition $9.99, Ultimate Edition w/ All 6 DLCs, 2 Player Skins & Chick",
-      "url": "https://slickdeals.net/f/20549397-minecraft-dungeons-pc-digital-download-standard-edition-9-99-ultimate-edition-w-all-6-dlcs-2-player-skins-chicken-pet-19-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20552889",
-      "sent": 1797582641,
-      "seq": "toy-f251f3d93b3ac58a",
-      "site": "slickdeals",
-      "title": "Raidou: Remastered \u2013 The Mystery of the Soulless Army Launch Edition (Nintendo Switch or PlayStation 5) $19.99 + Free Sh",
-      "url": "https://slickdeals.net/f/20552889-raidou-remastered-the-mystery-of-the-soulless-army-launch-edition-nintendo-switch-or-playstation-5-19-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20552901",
-      "sent": 1797582765,
-      "seq": "toy-faf432a91c355c02",
-      "site": "slickdeals",
-      "title": "Persona 5 Royal Standard Edition (Nintendo Switch) $23.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20552901-persona-5-royal-standard-edition-nintendo-switch-23-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20552949",
-      "sent": 1797583262,
-      "seq": "toy-19cac38d3c2012ca",
-      "site": "slickdeals",
-      "title": "LEGO DUPLO Town Discovery Forest with Wild Animals 10480 $47.99",
-      "url": "https://slickdeals.net/f/20552949-lego-duplo-town-discovery-forest-with-wild-animals-10480-47-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20552991",
       "sent": 1797583905,
       "seq": "toy-c087d1331d73c700",
@@ -4062,6 +4030,14 @@
       "site": "slickdeals",
       "title": "Hot Wheels Mario Kart 1:64 Scale Die-Cast Vehicles 4-Pack $19 + Free Shipping w/ Walmart+ or on $35+",
       "url": "https://slickdeals.net/f/20586618-hot-wheels-mario-kart-1-64-scale-die-cast-vehicles-4-pack-19-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20579283",
+      "sent": 1798188223,
+      "seq": "toy-5497f7e3a3650c82",
+      "site": "slickdeals",
+      "title": "The Talos Principle: Deluxe Edition (Nintendo Switch Digital Download) $2.50",
+      "url": "https://slickdeals.net/f/20579283-the-talos-principle-deluxe-edition-nintendo-switch-digital-2-49?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -4069,7 +4045,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798186969,
+  "last_expiry_check": 1798188224,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4436,8 +4412,6 @@
       "national-tree-company-luxury-waterproof-cooler-bag-mdz"
     ],
     "slickdeals": [
-      "20584566",
-      "20584563",
       "20584560",
       "20584557",
       "20584554",
@@ -5035,7 +5009,9 @@
       "20586645",
       "20586642",
       "20586639",
-      "20586648"
+      "20586648",
+      "20579283",
+      "20586651"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
