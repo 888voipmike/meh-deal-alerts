@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20552166",
-      "sent": 1797572937,
-      "seq": "toy-acba29c22266feec",
-      "site": "slickdeals",
-      "title": "$19.99: Cat in the Hat: Rainy Day Mayhem (Amazon Exclusive sticker sheet) - Nintendo Switch at Amazon",
-      "url": "https://slickdeals.net/f/20552166-19-99-cat-in-the-hat-rainy-day-mayhem-amazon-exclusive-sticker-sheet-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20549361",
       "sent": 1797573840,
       "seq": "toy-e33b96dffe622f2b",
@@ -4083,7 +4075,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798176851,
+  "last_expiry_check": 1798178120,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4444,7 +4436,6 @@
       "2-pack-hugsmart-3-in-1-squeaky-hide-seek-plush-dog-toys-happy-circus-gld"
     ],
     "slickdeals": [
-      "20584152",
       "20584149",
       "20584146",
       "20571111",
@@ -5043,7 +5034,8 @@
       "20586267",
       "20586264",
       "20586282",
-      "20583468"
+      "20583468",
+      "20586288"
     ],
     "woot": [
       "forums.woot.com-topic-2758643",
