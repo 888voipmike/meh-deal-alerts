@@ -3444,14 +3444,6 @@
       "url": "https://slickdeals.net/f/20584611-limited-edition-echo-dot-marvel-doctor-doom-bundle-bundle-includes-echo-dot-newest-model-graphite-and-limited-edition-marvel-doctor-doom-stand-with-hooded-cape-99-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20584626",
-      "sent": 1798139751,
-      "seq": "toy-6412a7bbe79c46fe",
-      "site": "slickdeals",
-      "title": "Select Best Buy Locations - Mega Construx - Pok\u00e9mon Evergreen Poke Ball - Styles May Vary - $3",
-      "url": "https://slickdeals.net/f/20584626-select-best-buy-locations-mega-construx-pok-mon-evergreen-poke-ball-styles-may-vary-3?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20584749",
       "sent": 1798142183,
       "seq": "toy-a9723f282c6e8cf4",
@@ -3853,7 +3845,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798226175,
+  "last_expiry_check": 1798227386,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4223,7 +4215,6 @@
       "dermalactives-collagen-enriched-syringe-mwe"
     ],
     "slickdeals": [
-      "20583828",
       "20586630",
       "20567730",
       "20583381",
@@ -4822,7 +4813,8 @@
       "20569602",
       "20588736",
       "20580066",
-      "20588739"
+      "20588739",
+      "20588745"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
