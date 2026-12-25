@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20531532",
-      "sent": 1797561865,
-      "seq": "toy-3469484cc6bb1fcd",
-      "site": "slickdeals",
-      "title": "Tonies Kids' Toniebox Lite Starter Set Screen-Free Audio Player (Gray) $47.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20531532-tonies-kids-toniebox-lite-starter-set-screen-free-audio-player-gray-47-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20551713",
       "sent": 1797563831,
       "seq": "toy-431ca57ff043e9a0",
@@ -4115,7 +4107,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798166582,
+  "last_expiry_check": 1798167876,
   "meh": {
     "last_change_utc": "2026-12-24T05:01:26+00:00",
     "last_key": "8-Pack: Prepared Hero Fire Spray 8 for $29.99|https://meh.com/deals/8-pack-prepared-hero-fire-spray-svz?utm_source=deals&utm_medium=rss&utm_campaign=8-pack-prepared-hero-fire-spray-svz",
@@ -4471,7 +4463,6 @@
       "groovz-go-essential-true-wireless-earbuds-pet"
     ],
     "slickdeals": [
-      "20583744",
       "20583741",
       "20576694",
       "20583750",
@@ -5070,7 +5061,8 @@
       "20525862",
       "20553234",
       "20585919",
-      "20556690"
+      "20556690",
+      "20513148"
     ],
     "woot": [
       "forums.woot.com-topic-2758643",
