@@ -4037,7 +4037,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798184440,
+  "last_expiry_check": 1798185700,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4404,11 +4404,6 @@
       "national-tree-company-luxury-waterproof-cooler-bag-mdz"
     ],
     "slickdeals": [
-      "20572494",
-      "20573094",
-      "20574459",
-      "20584392",
-      "20584389",
       "20584386",
       "20584371",
       "20584365",
@@ -5003,7 +4998,12 @@
       "20586516",
       "20581752",
       "20586525",
-      "20586522"
+      "20586522",
+      "20586540",
+      "20586537",
+      "20586534",
+      "20586531",
+      "20586528"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
