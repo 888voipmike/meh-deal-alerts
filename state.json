@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20523687",
-      "sent": 1797591770,
-      "seq": "toy-0fa7b6ed5cb21a7f",
-      "site": "slickdeals",
-      "title": "PicassoTiles Race Track Magnetic Tiles for Kids with 4 Racing Cars \u2013 150PCS STEM Construction Building Blocks Educationa",
-      "url": "https://slickdeals.net/f/20523687-picassotiles-race-track-magnetic-tiles-for-kids-with-4-racing-cars-150pcs-stem-construction-building-blocks-educational-toy-set-69-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20553558",
       "sent": 1797593988,
       "seq": "toy-553bc5a29ecfa9e2",
@@ -1711,14 +1703,6 @@
       "site": "slickdeals",
       "title": "Lego Jurassic World (PC Digital Download) $1.29",
       "url": "https://slickdeals.net/f/20568258-lego-jurassic-world-pc-digital-download-1-29?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20568348",
-      "sent": 1797871348,
-      "seq": "toy-427a7c17a7908dcb",
-      "site": "slickdeals",
-      "title": "$19.97 Marvel's Spider-Man: Miles Morales - PlayStation 5",
-      "url": "https://slickdeals.net/f/20568348-19-97-marvel-s-spider-man-miles-morales-playstation-5?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20568381",
@@ -3974,14 +3958,6 @@
       "site": "slickdeals",
       "title": "$69.99 HyperX Cloud Flight 2 Wireless Gaming Headset for PC, PS5, PS4, Nintendo Switch, Mac, Mobile, and Bluetooth - Bla",
       "url": "https://slickdeals.net/f/20586945-69-99-hyperx-cloud-flight-2-wireless-gaming-headset-for-pc-ps5-ps4-nintendo-switch-mac-mobile-and-bluetooth-black?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20568348",
-      "sent": 1798196461,
-      "seq": "toy-427a7c17a7908dcb",
-      "site": "slickdeals",
-      "title": "$19.97 Marvel's Spider-Man: Miles Morales - PlayStation 5",
-      "url": "https://slickdeals.net/f/20568348-19-97-marvel-s-spider-man-miles-morales-playstation-5?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3989,7 +3965,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798195839,
+  "last_expiry_check": 1798197080,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4357,8 +4333,6 @@
       "3-pack-men-s-heavyweight-fleece-cargo-sweatpants-lti"
     ],
     "slickdeals": [
-      "20584929",
-      "20584902",
       "20584899",
       "20584890",
       "20581152",
@@ -4956,7 +4930,9 @@
       "20586984",
       "20586981",
       "20586990",
-      "20586996"
+      "20586996",
+      "20587002",
+      "20586999"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
