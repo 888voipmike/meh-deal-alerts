@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20554734",
-      "sent": 1797629070,
-      "seq": "toy-a8701867ce11be33",
-      "site": "slickdeals",
-      "title": "LEGO - Mario Kart \u2013 Luigi & Mach 8 Building Set 72050 $144",
-      "url": "https://slickdeals.net/f/20554734-lego-mario-kart-luigi-mach-8-building-set-72050-144?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20556801",
       "sent": 1797631339,
       "seq": "toy-2fe7e1c6db051ae8",
@@ -3781,7 +3773,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798233576,
+  "last_expiry_check": 1798234823,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4152,8 +4144,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20586927",
-      "20586924",
       "20586933",
       "20586942",
       "20586936",
@@ -4751,7 +4741,9 @@
       "20577924",
       "20586906",
       "20585334",
-      "20560332"
+      "20560332",
+      "20586828",
+      "20586018"
     ],
     "woot": [
       "forums.woot.com-topic-2758696",
