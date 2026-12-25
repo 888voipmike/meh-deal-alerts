@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20553261",
-      "sent": 1797590558,
-      "seq": "toy-0ea399aa3b865be5",
-      "site": "slickdeals",
-      "title": "747-Piece LEGO Marvel The Fantastic Four H.E.R.B.I.E. Building Set (76339) $44.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20553261-747-piece-lego-marvel-the-fantastic-four-h-e-r-b-i-e-building-set-76339-44-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20553267",
-      "sent": 1797590681,
-      "seq": "toy-9de1d0ee3d0ca911",
-      "site": "slickdeals",
-      "title": "577-Piece LEGO One Piece Tony Tony Chopper Building Set $39.97 + Free Shipping",
-      "url": "https://slickdeals.net/f/20553267-577-piece-lego-one-piece-tony-tony-chopper-building-set-39-97-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20553288",
-      "sent": 1797590804,
-      "seq": "toy-b99b114291f98e7c",
-      "site": "slickdeals",
-      "title": "133-Piece LEGO Botanicals Daisies Building Set (11508) $9.89 + Free Shipping",
-      "url": "https://slickdeals.net/f/20553288-133-piece-lego-botanicals-daisies-building-set-11508-9-89-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20523687",
       "sent": 1797591770,
       "seq": "toy-0fa7b6ed5cb21a7f",
@@ -4005,7 +3981,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798194567,
+  "last_expiry_check": 1798195839,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4369,7 +4345,8 @@
       "thule-crossover-2-30-wheeled-duffel-bag",
       "tucci-italy-amico-rolling-duffel-bag-xgp",
       "2-pack-titan-pet-paw-cleaning-bottle-brush-3",
-      "national-tree-company-luxury-waterproof-cooler-bag-mdz"
+      "national-tree-company-luxury-waterproof-cooler-bag-mdz",
+      "3-pack-men-s-heavyweight-fleece-cargo-sweatpants-lti"
     ],
     "slickdeals": [
       "20574285",
