@@ -3725,7 +3725,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798238569,
+  "last_expiry_check": 1798239821,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4096,8 +4096,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20587149",
-      "20587137",
       "20587176",
       "20587173",
       "20587167",
@@ -4695,7 +4693,9 @@
       "20589237",
       "20589249",
       "20589243",
-      "20589240"
+      "20589240",
+      "20587158",
+      "20589255"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
