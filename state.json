@@ -2234,14 +2234,6 @@
       "url": "https://slickdeals.net/f/20577405-mcfarlane-toys-dc-multiverse-batman-batman-of-bethlehem-7-action-figure-10-99-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20578032",
-      "sent": 1798033823,
-      "seq": "toy-6f9f53d904d45f15",
-      "site": "slickdeals",
-      "title": "LEGO - Art LOVE Collectible 31214 $40",
-      "url": "https://slickdeals.net/f/20578032-lego-art-love-collectible-31214-40?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20572443",
       "sent": 1798035065,
       "seq": "toy-fd615aad2a6a74d3",
@@ -2561,14 +2553,6 @@
       "site": "slickdeals",
       "title": "eShop: Sonic Racing: CrossWorlds - Nintendo Switch 2 Edition (Digital) $19.99",
       "url": "https://slickdeals.net/f/20569068-eshop-sonic-racing-crossworlds-nintendo-switch-2-edition-digital-19-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20578032",
-      "sent": 1798064867,
-      "seq": "toy-6f9f53d904d45f15",
-      "site": "slickdeals",
-      "title": "791-Pc LEGO Art LOVE Building Set (31214) $40 + Free S&H",
-      "url": "https://slickdeals.net/f/20578032-lego-art-love-collectible-31214-40?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "20566725",
@@ -3500,7 +3484,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798295379,
+  "last_expiry_check": 1798296627,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3874,7 +3858,6 @@
       "northern-lights-company-7-5-foot-illuminated-christmas-tree"
     ],
     "slickdeals": [
-      "20589276",
       "20570538",
       "20589282",
       "20589279",
@@ -4473,7 +4456,8 @@
       "20591313",
       "20574765",
       "20591328",
-      "20591325"
+      "20591325",
+      "20591331"
     ],
     "woot": [
       "forums.woot.com-topic-2759479",
