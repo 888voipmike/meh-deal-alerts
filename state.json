@@ -3477,14 +3477,6 @@
       "site": "slickdeals",
       "title": "Star Wars Power Crystal Lightsaber $24.00",
       "url": "https://slickdeals.net/f/20591583-star-wars-power-crystal-lightsaber-24-00?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "forums.woot.com-topic-2766068",
-      "sent": 1798300916,
-      "seq": "toy-fe3995067d30d7af",
-      "site": "woot",
-      "title": "Nintendo Switch Pro Controller - The Legend of Zelda: Tears of the Kingdom Edition (Open Box)",
-      "url": "https://forums.woot.com/t/nintendo-switch-pro-controller-the-legend-of-zelda-tears-of-the-kingdom-edition-open-box/2766068"
     }
   ],
   "health": {
@@ -3492,7 +3484,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798300328,
+  "last_expiry_check": 1798301536,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3867,9 +3859,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20589570",
-      "20589567",
-      "20589564",
       "20579565",
       "20589585",
       "20577537",
@@ -4466,7 +4455,10 @@
       "20565600",
       "20586264",
       "20573313",
-      "20591610"
+      "20591610",
+      "20589222",
+      "20591616",
+      "20591613"
     ],
     "woot": [
       "forums.woot.com-topic-2759531",
