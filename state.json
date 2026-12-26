@@ -3469,6 +3469,14 @@
       "site": "slickdeals",
       "title": "$19.99: Red Dead Redemption - Nintendo Switch",
       "url": "https://slickdeals.net/f/20591502-19-99-red-dead-redemption-nintendo-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20591583",
+      "sent": 1798300791,
+      "seq": "toy-ad34533ee2708847",
+      "site": "slickdeals",
+      "title": "Star Wars Power Crystal Lightsaber $24.00",
+      "url": "https://slickdeals.net/f/20591583-star-wars-power-crystal-lightsaber-24-00?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3851,13 +3859,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20570211",
-      "20589543",
-      "20589540",
-      "20589546",
-      "20589549",
-      "20589555",
-      "20589558",
       "20577087",
       "20589579",
       "20589576",
@@ -4450,7 +4451,14 @@
       "20591556",
       "20570757",
       "20577096",
-      "20591571"
+      "20591571",
+      "20563950",
+      "20591595",
+      "20591586",
+      "20591583",
+      "20591580",
+      "20591577",
+      "20591574"
     ],
     "woot": [
       "forums.woot.com-topic-2759479",
