@@ -3537,7 +3537,7 @@
   ],
   "health": {
     "sidedeal": "ok",
-    "slickdeals": "error: HTTP Error 503: Service Unavailable",
+    "slickdeals": "ok",
     "woot": "ok"
   },
   "last_expiry_check": 1798287984,
@@ -3914,8 +3914,6 @@
       "northern-lights-company-7-5-foot-illuminated-christmas-tree"
     ],
     "slickdeals": [
-      "20589024",
-      "20585505",
       "20587917",
       "20587911",
       "20589030",
@@ -4513,7 +4511,9 @@
       "20590974",
       "20589441",
       "20572467",
-      "20590980"
+      "20590980",
+      "20590995",
+      "20590983"
     ],
     "woot": [
       "forums.woot.com-topic-2759479",
