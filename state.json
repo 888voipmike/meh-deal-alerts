@@ -3557,22 +3557,6 @@
       "site": "slickdeals",
       "title": "Pre-Order: Hyrule Warriors: Age of Calamity - Definitive Edition (Nintendo Switch 2) - $59.88 @ Walmart",
       "url": "https://slickdeals.net/f/20575344-pre-order-hyrule-warriors-age-of-calamity-definitive-edition-nintendo-switch-2-59-88-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "forums.woot.com-topic-2764977",
-      "sent": 1798260454,
-      "seq": "toy-a4f1baefeb4101cd",
-      "site": "woot",
-      "title": "Star Wars Baby Yoda Glasses w-Pouch",
-      "url": "https://forums.woot.com/t/star-wars-baby-yoda-glasses-w-pouch/2764977"
-    },
-    {
-      "id": "forums.woot.com-topic-2764970",
-      "sent": 1798260454,
-      "seq": "toy-20407beb7ab67988",
-      "site": "woot",
-      "title": "BATMAN Ski Goggles for Boys",
-      "url": "https://forums.woot.com/t/batman-ski-goggles-for-boys/2764970"
     }
   ],
   "health": {
@@ -3580,7 +3564,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798259484,
+  "last_expiry_check": 1798260702,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
