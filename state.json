@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20557875",
-      "sent": 1797644054,
-      "seq": "toy-171137b4c3b1f1fa",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Match & Push Spinning Tops Toy $9.17 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20557875-melissa-doug-match-push-spinning-tops-toy-9-17-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20557881",
-      "sent": 1797644178,
-      "seq": "toy-f06bd9c242c95b18",
-      "site": "slickdeals",
-      "title": "LEGO - DUPLO Hopsy\u2019s Castle Game 10450 $22.5",
-      "url": "https://slickdeals.net/f/20557881-lego-duplo-hopsy-s-castle-game-10450-22-5?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20557902",
-      "sent": 1797644675,
-      "seq": "toy-101829a5256f9820",
-      "site": "slickdeals",
-      "title": "LEGO - Friends Heartlake City Bunny Hotel 42679 $9.49",
-      "url": "https://slickdeals.net/f/20557902-lego-friends-heartlake-city-bunny-hotel-42679-9-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20553579",
       "sent": 1797645356,
       "seq": "toy-016596368f0d131c",
@@ -3645,7 +3621,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798248449,
+  "last_expiry_check": 1798249677,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4016,8 +3992,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20587578",
-      "20578116",
       "20571147",
       "20568960",
       "20587590",
@@ -4615,7 +4589,9 @@
       "20589588",
       "20568837",
       "20558178",
-      "20589591"
+      "20589591",
+      "20589597",
+      "20589594"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
