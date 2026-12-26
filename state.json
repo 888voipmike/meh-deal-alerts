@@ -3452,7 +3452,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798314338,
+  "last_expiry_check": 1798315562,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3827,8 +3827,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20581548",
-      "20587821",
       "20560968",
       "20590149",
       "20590146",
@@ -4426,7 +4424,9 @@
       "20592135",
       "20592129",
       "20566566",
-      "20586732"
+      "20586732",
+      "20592144",
+      "20592141"
     ],
     "woot": [
       "forums.woot.com-topic-2759531",
