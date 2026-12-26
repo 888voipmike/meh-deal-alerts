@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20554680",
-      "sent": 1797652008,
-      "seq": "toy-760a0b425cef3cf7",
-      "site": "slickdeals",
-      "title": "BUMBLEBEE / TRANSFORMERS - 2-MOVIE COLLECTION [4K UHD] $15.99 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20554680-bumblebee-transformers-2-movie-collection-4k-uhd-15-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20556105",
       "sent": 1797659165,
       "seq": "toy-358aefaa9b6c0d49",
@@ -3564,7 +3556,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798255839,
+  "last_expiry_check": 1798257055,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -3935,7 +3927,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20585958",
       "20587962",
       "20587959",
       "20570892",
@@ -4534,7 +4525,8 @@
       "20587923",
       "20565108",
       "20589918",
-      "20589921"
+      "20589921",
+      "20586462"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
