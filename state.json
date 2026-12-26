@@ -3421,6 +3421,14 @@
       "site": "slickdeals",
       "title": "12-Oz THERMOS FUNTAINER Water Bottle (Bluey) $12.79",
       "url": "https://slickdeals.net/f/20592633-12-oz-thermos-funtainer-water-bottle-bluey-12-79?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20592678",
+      "sent": 1798327673,
+      "seq": "toy-176e86a196155bd8",
+      "site": "slickdeals",
+      "title": "Hallmark Nintendo Super Mario Toad Christmas Ornament (Super Mario Toad) $5.49",
+      "url": "https://slickdeals.net/f/20592678-hallmark-nintendo-super-mario-toad-christmas-ornament-super-mario-toad-5-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3803,9 +3811,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20590644",
-      "20588733",
-      "20590647",
       "20590650",
       "20590659",
       "20590656",
@@ -4402,7 +4407,10 @@
       "20592666",
       "20592663",
       "20592660",
-      "20592657"
+      "20592657",
+      "20592684",
+      "20592681",
+      "20592678"
     ],
     "woot": [
       "forums.woot.com-topic-2759533",
