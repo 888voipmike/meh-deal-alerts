@@ -3437,6 +3437,22 @@
       "site": "slickdeals",
       "title": "LEGO Star Wars: The Mandalorian and Grogu The Razor Crest Starship - 75447, 930 Pcs $120",
       "url": "https://slickdeals.net/f/20566725-lego-star-wars-the-mandalorian-and-grogu-the-razor-crest-starship-75447-930-pcs-120?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20592351",
+      "sent": 1798319370,
+      "seq": "toy-c26651990c4a480e",
+      "site": "slickdeals",
+      "title": "ROGUE ONE: A STAR WARS STORY [4K UHD] $21.18 Amazon.com",
+      "url": "https://slickdeals.net/f/20592351-rogue-one-a-star-wars-story-4k-uhd-21-18-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20592348",
+      "sent": 1798319370,
+      "seq": "toy-431b82a6cc7bab01",
+      "site": "slickdeals",
+      "title": "Nintendo Switch Ticket to Ride Deluxe Edition",
+      "url": "https://slickdeals.net/f/20592348-nintendo-switch-ticket-to-ride-deluxe-edition?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3444,7 +3460,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798318074,
+  "last_expiry_check": 1798319371,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3819,8 +3835,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20590332",
-      "20590329",
       "20560812",
       "20588358",
       "20590386",
@@ -4418,7 +4432,9 @@
       "20592336",
       "20563596",
       "20568357",
-      "20590218"
+      "20590218",
+      "20592351",
+      "20592348"
     ],
     "woot": [
       "forums.woot.com-topic-2759531",
