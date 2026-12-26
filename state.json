@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20550636",
-      "sent": 1797646921,
-      "seq": "toy-a496c9756cb89950",
-      "site": "slickdeals",
-      "title": "$10 | 13-Item Beatdown Brigade Bundle: Teenage Mutant Ninja Turtles: Splintered Fate, Astral Ascent, Double Dragon Gaide",
-      "url": "https://slickdeals.net/f/20550636-10-13-item-beatdown-brigade-bundle-teenage-mutant-ninja-turtles-splintered-fate-astral-ascent-double-dragon-gaiden-more-pc-games?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20558115",
       "sent": 1797649204,
       "seq": "toy-0d8946ae45e21d47",
@@ -3604,7 +3596,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798250908,
+  "last_expiry_check": 1798252150,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -3975,9 +3967,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20587692",
-      "20587689",
-      "20587686",
       "20587704",
       "20587701",
       "20585571",
@@ -4574,7 +4563,10 @@
       "20589693",
       "20589702",
       "20589708",
-      "20589705"
+      "20589705",
+      "20587683",
+      "20589717",
+      "20589714"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
