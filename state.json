@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20559006",
-      "sent": 1797667156,
-      "seq": "toy-c3374931ca80ddfa",
-      "site": "slickdeals",
-      "title": "Hela: Harmony Edition - (Nintendo Switch 2) $29.99 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20559006-hela-harmony-edition-nintendo-switch-2-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20559183",
       "sent": 1797670746,
       "seq": "toy-2c197c91f66ff26c",
@@ -3580,7 +3572,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798271824,
+  "last_expiry_check": 1798273064,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3954,8 +3946,6 @@
       "northern-lights-company-7-5-foot-illuminated-christmas-tree"
     ],
     "slickdeals": [
-      "20588697",
-      "20588691",
       "20588685",
       "20588682",
       "20588679",
@@ -4553,7 +4543,9 @@
       "20590602",
       "20590599",
       "20590608",
-      "20590611"
+      "20590611",
+      "20590620",
+      "20590617"
     ],
     "woot": [
       "forums.woot.com-topic-2759479",
