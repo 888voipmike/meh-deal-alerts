@@ -1,23 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20553579",
-      "sent": 1797645356,
-      "seq": "toy-016596368f0d131c",
-      "site": "slickdeals",
-      "title": "5\" The Super Mario Galaxy Movie Bowser Jr. Action Figure Series 1 w/ Paint Brush $5.85",
-      "url": "https://slickdeals.net/f/20553579-5-the-super-mario-galaxy-movie-bowser-jr-action-figure-series-1-w-paint-brush-5-84-free-shipping-w-circle-card-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "forums.woot.com-topic-2755787",
-      "offer_url": "https://sellout.woot.com/offers/marvel-mystery-air-tool-oil-6",
-      "sent": 1797645731,
-      "seq": "toy-81473ff8c5b6afb4",
-      "site": "woot",
-      "title": "Marvel Mystery Air Tool Oil",
-      "url": "https://forums.woot.com/t/marvel-mystery-air-tool-oil/2755787"
-    },
-    {
       "id": "20550636",
       "sent": 1797646921,
       "seq": "toy-a496c9756cb89950",
@@ -3621,7 +3604,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798249677,
+  "last_expiry_check": 1798250908,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -3992,7 +3975,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20587644",
       "20587641",
       "20587638",
       "20587635",
@@ -4591,7 +4573,8 @@
       "20589639",
       "20585316",
       "20589654",
-      "20589648"
+      "20589648",
+      "20589657"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
