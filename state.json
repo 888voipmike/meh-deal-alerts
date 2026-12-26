@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20556105",
-      "sent": 1797659165,
-      "seq": "toy-358aefaa9b6c0d49",
-      "site": "slickdeals",
-      "title": "Pokemon Pikachu Plush with Scarf and Hat - 24-Inch Large Plush with Unique Accessories - $25",
-      "url": "https://slickdeals.net/f/20556105-pokemon-pikachu-plush-with-scarf-and-hat-24-inch-large-plush-with-unique-accessories-25?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20558604",
-      "sent": 1797659165,
-      "seq": "toy-75b7c674b3d1fc21",
-      "site": "slickdeals",
-      "title": "The Legend of Zelda: Ocarina of Time (Nintendo Switch 2) - $59.97 @ Amazon",
-      "url": "https://slickdeals.net/f/20558604-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-59-97-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20497176",
       "sent": 1797664708,
       "seq": "toy-6a554df33e1930d9",
@@ -3572,7 +3556,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798263136,
+  "last_expiry_check": 1798264361,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3942,12 +3926,10 @@
       "dermalactives-collagen-enriched-syringe-mwe",
       "trophyskin-minimd-microdermabrasion-fyq",
       "laview-4mp-2k-wi-fi-360-degree-ptz-bulb-security-camera-fem",
-      "4-pack-la-view-f1-indoor-wi-fi-security-camera-refurbished-kap"
+      "4-pack-la-view-f1-indoor-wi-fi-security-camera-refurbished-kap",
+      "northern-lights-company-7-5-foot-illuminated-christmas-tree"
     ],
     "slickdeals": [
-      "20588217",
-      "20588214",
-      "20588211",
       "20579901",
       "20575788",
       "20586165",
@@ -4544,7 +4526,10 @@
       "20573538",
       "20590173",
       "20590182",
-      "20590179"
+      "20590179",
+      "20588223",
+      "20590191",
+      "20590188"
     ],
     "woot": [
       "forums.woot.com-topic-2758707",
