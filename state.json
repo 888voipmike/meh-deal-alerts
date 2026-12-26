@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20550903",
-      "sent": 1797699789,
-      "seq": "toy-56c1f2b7458bc9bf",
-      "site": "slickdeals",
-      "title": "Marvel Spider-man, Avengers, Guardians of the Galaxy, and More! - 3D Look and Find Activity Book! Hardcover $6.49",
-      "url": "https://slickdeals.net/f/20550903-marvel-spider-man-avengers-guardians-of-the-galaxy-and-more-3d-look-and-find-activity-book-hardcover-6-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20560287",
-      "sent": 1797700282,
-      "seq": "toy-e331b40aab05f127",
-      "site": "slickdeals",
-      "title": "Disney Afternoon Collection (Nintendo Switch 2) $32.28 + Free Shipping",
-      "url": "https://slickdeals.net/f/20560287-disney-afternoon-collection-nintendo-switch-2-32-28-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20557536",
       "sent": 1797704809,
       "seq": "toy-4795f7b5362df56f",
@@ -3476,7 +3460,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798303993,
+  "last_expiry_check": 1798305226,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3851,7 +3835,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20589687",
       "20589684",
       "20589693",
       "20589702",
@@ -4450,7 +4433,8 @@
       "20591760",
       "20579589",
       "20576958",
-      "20591775"
+      "20591775",
+      "20574816"
     ],
     "woot": [
       "forums.woot.com-topic-2759531",
