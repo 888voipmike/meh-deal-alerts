@@ -3453,6 +3453,14 @@
       "site": "slickdeals",
       "title": "Star Wars Zero Company Steam $34.99",
       "url": "https://slickdeals.net/f/20588907-star-wars-zero-company-steam-34-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20566725",
+      "sent": 1798316149,
+      "seq": "toy-3201a8c1c1961dd4",
+      "site": "slickdeals",
+      "title": "LEGO Star Wars: The Mandalorian and Grogu The Razor Crest Starship - 75447, 930 Pcs $120",
+      "url": "https://slickdeals.net/f/20566725-lego-star-wars-the-mandalorian-and-grogu-the-razor-crest-starship-75447-930-pcs-120?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3835,7 +3843,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20590143",
       "20590140",
       "20590134",
       "20590167",
@@ -4434,7 +4441,8 @@
       "20592141",
       "20579262",
       "20588907",
-      "20592165"
+      "20592165",
+      "20566725"
     ],
     "woot": [
       "forums.woot.com-topic-2759531",
