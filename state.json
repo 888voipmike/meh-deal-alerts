@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20497176",
-      "sent": 1797664708,
-      "seq": "toy-6a554df33e1930d9",
-      "site": "slickdeals",
-      "title": "607-Pc LEGO Minecraft Evoker Village Attack (21596) $71.95 + Free S&H",
-      "url": "https://slickdeals.net/f/20497176-607-pcs-lego-minecraft-evoker-village-attack-21596-71-99-free-s-h-at-target?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20558988",
       "sent": 1797666784,
       "seq": "toy-af087a08a9be27b1",
@@ -3580,7 +3572,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798269309,
+  "last_expiry_check": 1798270563,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
