@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20558115",
-      "sent": 1797649204,
-      "seq": "toy-0d8946ae45e21d47",
-      "site": "slickdeals",
-      "title": "691 Pcs LEGO NINJAGO X-1 Ninja Charger 15th Anniversary (71867) $71.95 + Free S&H at Amazon",
-      "url": "https://slickdeals.net/f/20558115-691-pcs-lego-ninjago-x-1-ninja-charger-15th-anniversary-71867-71-95-free-s-h-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20558178",
       "sent": 1797650417,
       "seq": "toy-cbe835607007e723",
@@ -3604,7 +3596,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798253386,
+  "last_expiry_check": 1798254605,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -3975,8 +3967,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20587824",
-      "20585835",
       "20587845",
       "20587842",
       "20587839",
@@ -4574,7 +4564,9 @@
       "20589837",
       "20579499",
       "20577375",
-      "20589840"
+      "20589840",
+      "20578398",
+      "20589846"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
