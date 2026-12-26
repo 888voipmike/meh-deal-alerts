@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20557758",
-      "sent": 1797643293,
-      "seq": "toy-e5fcc442c2922bd7",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Jedi Master Sol 6\" The Acolyte Action Figure $11.89 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20557758-star-wars-the-black-series-jedi-master-sol-6-the-acolyte-action-figure-11-89-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20557875",
       "sent": 1797644054,
       "seq": "toy-171137b4c3b1f1fa",
@@ -3637,7 +3629,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798247247,
+  "last_expiry_check": 1798248449,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4008,7 +4000,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20561406",
       "20587575",
       "20587572",
       "20587554",
@@ -4607,7 +4598,8 @@
       "20589546",
       "20589549",
       "20589555",
-      "20589558"
+      "20589558",
+      "20577087"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
