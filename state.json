@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20551938",
-      "sent": 1797640443,
-      "seq": "toy-d5a6776846351693",
-      "site": "slickdeals",
-      "title": "Nintendo Switch 2 Pro Controller (Sam's Club membership required)",
-      "url": "https://slickdeals.net/f/20551938-nintendo-switch-2-pro-controller-sam-s-club-membership-required?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20557758",
       "sent": 1797643293,
       "seq": "toy-e5fcc442c2922bd7",
@@ -2275,14 +2267,6 @@
       "url": "https://slickdeals.net/f/20576148-18-wm-cash-lego-botanicals-dark-flower-arrangement-11513-562-pcs-60?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20546658",
-      "sent": 1797986252,
-      "seq": "toy-150ee4a47e607411",
-      "site": "slickdeals",
-      "title": "$87.95: LEGO Fortnite KIT Building Toy for Kids (1230 Pcs, 77081) at Best Buy",
-      "url": "https://slickdeals.net/f/20546658-87-95-lego-fortnite-kit-building-toy-for-kids-1230-pcs-77081-at-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20576196",
       "sent": 1797986376,
       "seq": "toy-fac6afdea7cadc33",
@@ -2666,14 +2650,6 @@
       "site": "woot",
       "title": "Transformers Transformers Studio Series The Matrix",
       "url": "https://forums.woot.com/t/transformers-transformers-studio-series-the-matrix/2762203"
-    },
-    {
-      "id": "20546658",
-      "sent": 1798050003,
-      "seq": "toy-150ee4a47e607411",
-      "site": "slickdeals",
-      "title": "$87.95: LEGO Fortnite KIT Building Toy for Kids (1230 Pcs, 77081) at Best Buy",
-      "url": "https://slickdeals.net/f/20546658-87-95-lego-fortnite-kit-building-toy-for-kids-1230-pcs-77081-at-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20579883",
@@ -3645,7 +3621,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798244762,
+  "last_expiry_check": 1798246009,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
