@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20545356",
-      "sent": 1797671909,
-      "seq": "toy-af9efc5348f85e7f",
-      "site": "slickdeals",
-      "title": "$0.89: The LEGO Movie 2 Videogame @ Loaded",
-      "url": "https://slickdeals.net/f/20545356-0-89-the-lego-movie-2-videogame-loaded?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20549397",
       "sent": 1797674486,
       "seq": "toy-f828cb37bae86e2f",
@@ -1792,14 +1784,6 @@
       "url": "https://slickdeals.net/f/20573538-nintendo-switch-32gb-monster-hunter-rise-deluxe-edition-console-bundle-319-40-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20573568",
-      "sent": 1797950672,
-      "seq": "toy-f80378b18127eced",
-      "site": "slickdeals",
-      "title": "STAR WARS The Black Series Clone Commander Cody, Revenge of the Sith Premium Electronic Roleplay Helmet",
-      "url": "https://slickdeals.net/f/20573568-star-wars-the-black-series-clone-commander-cody-revenge-of-the-sith-premium-electronic-roleplay-helmet?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20573649",
       "sent": 1797951570,
       "seq": "toy-a2dcc37fd1b1eb82",
@@ -3463,14 +3447,6 @@
       "url": "https://slickdeals.net/f/20577411-ultra-pro-charmander-playmat-for-pok-mon-9-49-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20573568",
-      "sent": 1798247123,
-      "seq": "toy-f80378b18127eced",
-      "site": "slickdeals",
-      "title": "STAR WARS The Black Series Clone Commander Cody, Revenge of the Sith Premium Electronic Roleplay Helmet",
-      "url": "https://slickdeals.net/f/20573568-star-wars-the-black-series-clone-commander-cody-revenge-of-the-sith-premium-electronic-roleplay-helmet?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20589531",
       "sent": 1798247247,
       "seq": "toy-a1d7561eec20f70f",
@@ -3564,7 +3540,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798275557,
+  "last_expiry_check": 1798276800,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3938,9 +3914,6 @@
       "northern-lights-company-7-5-foot-illuminated-christmas-tree"
     ],
     "slickdeals": [
-      "20570604",
-      "20564943",
-      "20586735",
       "20586744",
       "20588856",
       "20504799",
@@ -4537,7 +4510,10 @@
       "20574993",
       "20590758",
       "20590755",
-      "20590752"
+      "20590752",
+      "20590767",
+      "20590764",
+      "20590761"
     ],
     "woot": [
       "forums.woot.com-topic-2759479",
