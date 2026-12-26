@@ -3445,6 +3445,14 @@
       "site": "slickdeals",
       "title": "Marvel's Spider-Man: Miles Morales (PC Digital Download) $15.49",
       "url": "https://slickdeals.net/f/20578716-marvel-s-spider-man-miles-morales-pc-digital-download-15-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20588907",
+      "sent": 1798316024,
+      "seq": "toy-da695f40fa68ca84",
+      "site": "slickdeals",
+      "title": "Star Wars Zero Company Steam $34.99",
+      "url": "https://slickdeals.net/f/20588907-star-wars-zero-company-steam-34-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3827,9 +3835,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20560968",
-      "20590149",
-      "20590146",
       "20590143",
       "20590140",
       "20590134",
@@ -4426,7 +4431,10 @@
       "20566566",
       "20586732",
       "20592144",
-      "20592141"
+      "20592141",
+      "20579262",
+      "20588907",
+      "20592165"
     ],
     "woot": [
       "forums.woot.com-topic-2759531",
