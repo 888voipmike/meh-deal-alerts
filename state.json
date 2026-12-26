@@ -1,36 +1,12 @@
 {
   "alerts": [
     {
-      "id": "20553267",
-      "sent": 1797638374,
-      "seq": "toy-9de1d0ee3d0ca911",
-      "site": "slickdeals",
-      "title": "577-Piece LEGO One Piece Tony Tony Chopper Building Set $39.97 + Free Shipping",
-      "url": "https://slickdeals.net/f/20553267-577-piece-lego-one-piece-tony-tony-chopper-building-set-39-97-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20553693",
-      "sent": 1797638374,
-      "seq": "toy-d3b9935116d3742b",
-      "site": "slickdeals",
-      "title": "135 Pcs LEGO Marvel Miles Morales Mech vs. Spider-Man 2099 (76337) $8.99 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20553693-135-pcs-lego-marvel-miles-morales-mech-vs-spider-man-2099-76337-8-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20552430",
       "sent": 1797639043,
       "seq": "toy-bcacb2932d633c0e",
       "site": "slickdeals",
       "title": "Nintendo Boys' Super Mario Long Sleeve Onesie (Various Sizes & Colors) $24.00 w/ Coupon",
       "url": "https://slickdeals.net/f/20552430-nintendo-boys-super-mario-long-sleeve-onesie-various-sizes-colors-24-00-w-coupon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20557527",
-      "sent": 1797639292,
-      "seq": "toy-8d000846f1d8b9b9",
-      "site": "slickdeals",
-      "title": "Igloo Star Wars Grogu 9-Can Insulated Square Lunch Cooler Bag $25.19 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20557527-igloo-star-wars-grogu-9-can-insulated-square-lunch-cooler-bag-25-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20557536",
@@ -3670,14 +3646,6 @@
       "site": "slickdeals",
       "title": "Pokemon TCG: 30th Celebration Booster Bundle $59.95",
       "url": "https://slickdeals.net/f/20589360-pokemon-tcg-30th-celebration-booster-bundle-59-95?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20557527",
-      "sent": 1798242915,
-      "seq": "toy-8d000846f1d8b9b9",
-      "site": "slickdeals",
-      "title": "Igloo Star Wars Grogu 9-Can Insulated Square Lunch Cooler Bag $25.19 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20557527-igloo-star-wars-grogu-9-can-insulated-square-lunch-cooler-bag-25-19-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3685,7 +3653,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798242311,
+  "last_expiry_check": 1798243534,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
@@ -4056,8 +4024,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20587350",
-      "20587344",
       "20587341",
       "20587335",
       "20587362",
@@ -4655,7 +4621,9 @@
       "20557527",
       "20589375",
       "20585748",
-      "20589393"
+      "20589393",
+      "20584692",
+      "20589396"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
