@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20561139",
-      "sent": 1797716329,
-      "seq": "toy-4b774ae0307d68b1",
-      "site": "slickdeals",
-      "title": "$10.50 | Star Wars Jedi: Survivor (Standard Edition, EA App / Origin PC Online Game Code) at Amazon",
-      "url": "https://slickdeals.net/f/20561139-10-50-star-wars-jedi-survivor-standard-edition-ea-app-origin-pc-online-game-code-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20561187",
       "sent": 1797717372,
       "seq": "toy-9895d5b75aaf08f6",
@@ -3444,7 +3436,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798320672,
+  "last_expiry_check": 1798321988,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3819,10 +3811,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20590458",
-      "20590455",
-      "20586591",
-      "20590464",
       "20590461",
       "20590473",
       "20590470",
@@ -4418,7 +4406,11 @@
       "20582352",
       "20562240",
       "20592453",
-      "20592444"
+      "20592444",
+      "20575410",
+      "20592465",
+      "20592462",
+      "20592456"
     ],
     "woot": [
       "forums.woot.com-topic-2759531",
