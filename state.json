@@ -3549,6 +3549,14 @@
       "site": "slickdeals",
       "title": "Final Fantasy VII Rebirth (Nintendo Switch 2) - $24.88",
       "url": "https://slickdeals.net/f/20564616-final-fantasy-vii-rebirth-nintendo-switch-2-24-88?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20575344",
+      "sent": 1798257532,
+      "seq": "toy-7617c724938e7859",
+      "site": "slickdeals",
+      "title": "Pre-Order: Hyrule Warriors: Age of Calamity - Definitive Edition (Nintendo Switch 2) - $59.88 @ Walmart",
+      "url": "https://slickdeals.net/f/20575344-pre-order-hyrule-warriors-age-of-calamity-definitive-edition-nintendo-switch-2-59-88-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3927,9 +3935,6 @@
       "trophyskin-minimd-microdermabrasion-fyq"
     ],
     "slickdeals": [
-      "20587962",
-      "20587959",
-      "20570892",
       "20587965",
       "20573418",
       "20580846",
@@ -4526,7 +4531,10 @@
       "20565108",
       "20589918",
       "20589921",
-      "20586462"
+      "20586462",
+      "20586312",
+      "20586912",
+      "20575344"
     ],
     "woot": [
       "forums.woot.com-topic-2758694",
