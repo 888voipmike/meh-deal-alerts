@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20552100",
-      "sent": 1797689074,
-      "seq": "toy-b99386ece7ac91bc",
-      "site": "slickdeals",
-      "title": "GUND Official PAW Patrol Marshall in Signature Firefighter Uniform Plush Toy,  6\" (Styles May Vary) $6.32",
-      "url": "https://slickdeals.net/f/20552100-gund-official-paw-patrol-marshall-in-signature-firefighter-uniform-plush-toy-6-styles-may-vary-6-32?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20559840",
       "sent": 1797692341,
       "seq": "toy-07ea33b92bb58707",
@@ -3375,14 +3367,6 @@
       "url": "https://slickdeals.net/f/20589090-christmas-battery-operated-holiday-lighting-projector-lights-radiant-beams-blow-mold-hanging-bluey-with-santa-hat-11-48?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20589360",
-      "sent": 1798242063,
-      "seq": "toy-0089f1ecd9897320",
-      "site": "slickdeals",
-      "title": "Pokemon TCG: 30th Celebration Booster Bundle $59.95",
-      "url": "https://slickdeals.net/f/20589360-pokemon-tcg-30th-celebration-booster-bundle-59-95?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20577411",
       "sent": 1798245885,
       "seq": "toy-0c9c28bcfd11b45a",
@@ -3508,7 +3492,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798292872,
+  "last_expiry_check": 1798294137,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
