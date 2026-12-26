@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20560863",
-      "sent": 1797708532,
-      "seq": "toy-06d9aa0ed2022ce1",
-      "site": "slickdeals",
-      "title": "LEGO Icons Ferrari F2004 & Michael Schumacher 11375",
-      "url": "https://slickdeals.net/f/20560863-lego-icons-ferrari-f2004-michael-schumacher-11375?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20560887",
-      "sent": 1797708781,
-      "seq": "toy-72c0c9753db8a279",
-      "site": "slickdeals",
-      "title": "Sonic the Hedgehog Boys Cosplay Cap or Jurassic Park Camo Cap - $3.99",
-      "url": "https://slickdeals.net/f/20560887-sonic-the-hedgehog-boys-cosplay-cap-or-jurassic-park-camo-cap-3-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20560893",
-      "sent": 1797708905,
-      "seq": "toy-82858484c1eabf13",
-      "site": "slickdeals",
-      "title": "Boys Baseball Hat (Spiderman or Toy Story) - $3.99",
-      "url": "https://slickdeals.net/f/20560893-boys-baseball-hat-spiderman-or-toy-story-3-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20561079",
       "sent": 1797715035,
       "seq": "toy-e26fd002d93efcdc",
@@ -3461,6 +3437,14 @@
       "site": "slickdeals",
       "title": "$3.49 | The Messenger (Nintendo Switch Digital Download)",
       "url": "https://slickdeals.net/f/20592096-3-49-the-messenger-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20578716",
+      "sent": 1798314338,
+      "seq": "toy-34dcb1c43a3849b2",
+      "site": "slickdeals",
+      "title": "Marvel's Spider-Man: Miles Morales (PC Digital Download) $15.49",
+      "url": "https://slickdeals.net/f/20578716-marvel-s-spider-man-miles-morales-pc-digital-download-15-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3468,7 +3452,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798313016,
+  "last_expiry_check": 1798314338,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3843,8 +3827,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20590089",
-      "20590086",
       "20588103",
       "20564376",
       "20590098",
@@ -4442,7 +4424,9 @@
       "20592087",
       "20592084",
       "20592096",
-      "20592093"
+      "20592093",
+      "20578716",
+      "20575644"
     ],
     "woot": [
       "forums.woot.com-topic-2759531",
