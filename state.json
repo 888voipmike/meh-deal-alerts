@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20558178",
-      "sent": 1797650417,
-      "seq": "toy-cbe835607007e723",
-      "site": "slickdeals",
-      "title": "Melissa & Doug GO Tots Town House Tumble Double-Sided Wooden Playset $20.96 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20558178-melissa-doug-go-tots-town-house-tumble-double-sided-wooden-playset-20-96-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20553261",
-      "sent": 1797650541,
-      "seq": "toy-0ea399aa3b865be5",
-      "site": "slickdeals",
-      "title": "747-Pc LEGO Marvel The Fantastic Four H.E.R.B.I.E. Building Set (76339) $45 + Free S&H",
-      "url": "https://slickdeals.net/f/20553261-747-piece-lego-marvel-the-fantastic-four-h-e-r-b-i-e-building-set-76339-44-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20558241",
-      "sent": 1797650790,
-      "seq": "toy-66bf832c0eb38b57",
-      "site": "slickdeals",
-      "title": "$17.97 WALMART DreamWorks Dragons: Legends of the Nine Realms - Nintendo Switch",
-      "url": "https://slickdeals.net/f/20558241-17-97-walmart-dreamworks-dragons-legends-of-the-nine-realms-nintendo-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20558247",
-      "sent": 1797650914,
-      "seq": "toy-959db2684ff05fda",
-      "site": "slickdeals",
-      "title": "BJ's Club Members: Splatoon Raiders (Nintendo Switch 2) $40 + Free Pickup on $50+",
-      "url": "https://slickdeals.net/f/20558247-bj-s-club-members-splatoon-raiders-nintendo-switch-2-40-free-pickup-on-50?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20554680",
       "sent": 1797652008,
       "seq": "toy-760a0b425cef3cf7",
@@ -3596,7 +3564,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798254605,
+  "last_expiry_check": 1798255839,
   "meh": {
     "last_change_utc": "2026-12-25T05:00:24+00:00",
     "last_key": "6 or 8-pack: Zuke's Dog Treats $24|https://meh.com/deals/6-or-8-pack-zuke-s-dog-treats-ybm?utm_source=deals&utm_medium=rss&utm_campaign=6-or-8-pack-zuke-s-dog-treats-ybm",
