@@ -3453,6 +3453,14 @@
       "site": "slickdeals",
       "title": "[+$9 WM Cash] LEGO ONE PIECE Dr. Hiriluk's Hideout 75641 $24",
       "url": "https://slickdeals.net/f/20576103-9-wm-cash-lego-one-piece-dr-hiriluk-s-hideout-75641-24?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20592096",
+      "sent": 1798314214,
+      "seq": "toy-7ff4e951d1c078ac",
+      "site": "slickdeals",
+      "title": "$3.49 | The Messenger (Nintendo Switch Digital Download)",
+      "url": "https://slickdeals.net/f/20592096-3-49-the-messenger-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3835,8 +3843,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20590083",
-      "20586699",
       "20590089",
       "20590086",
       "20588103",
@@ -4434,7 +4440,9 @@
       "20592078",
       "20592081",
       "20592087",
-      "20592084"
+      "20592084",
+      "20592096",
+      "20592093"
     ],
     "woot": [
       "forums.woot.com-topic-2759531",
