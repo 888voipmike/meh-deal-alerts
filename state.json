@@ -3437,6 +3437,14 @@
       "site": "slickdeals",
       "title": "LEGO Technic 42242 Mercedes-Benz Unimog U 5023 with Crane $103.99",
       "url": "https://slickdeals.net/f/20592687-lego-technic-42242-mercedes-benz-unimog-u-5023-with-crane-103-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20592696",
+      "sent": 1798328046,
+      "seq": "toy-155203eed9b4b856",
+      "site": "slickdeals",
+      "title": "Marvel's Guardians of the Galaxy (PCDD/Steam) $9",
+      "url": "https://slickdeals.net/f/20592696-marvel-s-guardians-of-the-galaxy-pcdd-steam-9?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3819,8 +3827,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20590686",
-      "20590683",
       "20590680",
       "20590677",
       "20590674",
@@ -4418,7 +4424,9 @@
       "20566791",
       "20592687",
       "20580732",
-      "20592690"
+      "20592690",
+      "20578140",
+      "20592696"
     ],
     "woot": [
       "forums.woot.com-topic-2759533",
