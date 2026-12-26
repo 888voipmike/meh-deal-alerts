@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20559663",
-      "sent": 1797687260,
-      "seq": "toy-4ed84cfe06e484d9",
-      "site": "slickdeals",
-      "title": "Tara Toys Minecraft Design A Vinyl\u2122 Toy Figure with Washable Markers, 5-Pieces Creeper $4.53",
-      "url": "https://slickdeals.net/f/20559663-tara-toys-minecraft-design-a-vinyl-toy-figure-with-washable-markers-5-pieces-creeper-4-53?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20538564",
-      "sent": 1797687383,
-      "seq": "toy-1bf3e3738264888e",
-      "site": "slickdeals",
-      "title": "$29.99* | High on Life 2 (Nintendo Switch 2, Game-Key Card) at Amazon",
-      "url": "https://slickdeals.net/f/20538564-29-99-high-on-life-2-nintendo-switch-2-game-key-card-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20559690",
-      "sent": 1797687506,
-      "seq": "toy-4c749fb84cb0fd6c",
-      "site": "slickdeals",
-      "title": "DCU: Batman: Gotham Knight/DCU Batman Year One Blu Ray $12.99 Amazon.com",
-      "url": "https://slickdeals.net/f/20559690-dcu-batman-gotham-knight-dcu-batman-year-one-blu-ray-12-99-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20552100",
       "sent": 1797689074,
       "seq": "toy-b99386ece7ac91bc",
@@ -3524,7 +3500,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798291634,
+  "last_expiry_check": 1798292872,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3898,7 +3874,6 @@
       "northern-lights-company-7-5-foot-illuminated-christmas-tree"
     ],
     "slickdeals": [
-      "20589114",
       "20557227",
       "20578488",
       "20589150",
@@ -4497,7 +4472,8 @@
       "20588280",
       "20579787",
       "20577981",
-      "20576769"
+      "20576769",
+      "20591121"
     ],
     "woot": [
       "forums.woot.com-topic-2759479",
