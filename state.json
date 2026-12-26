@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20559450",
-      "sent": 1797682368,
-      "seq": "toy-ca263523efd464b8",
-      "site": "slickdeals",
-      "title": "Raidou Remastered: The Mystery of the Soulless Army (Nintendo Switch) $20 + Free Shipping",
-      "url": "https://slickdeals.net/f/20559450-raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-20-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20529897",
       "sent": 1797684632,
       "seq": "toy-e6ada525926dcd10",
@@ -3548,7 +3540,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798286742,
+  "last_expiry_check": 1798287984,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3922,7 +3914,6 @@
       "northern-lights-company-7-5-foot-illuminated-christmas-tree"
     ],
     "slickdeals": [
-      "20580528",
       "20589024",
       "20585505",
       "20587917",
@@ -4521,7 +4512,8 @@
       "20576040",
       "20590974",
       "20589441",
-      "20572467"
+      "20572467",
+      "20590980"
     ],
     "woot": [
       "forums.woot.com-topic-2759479",
