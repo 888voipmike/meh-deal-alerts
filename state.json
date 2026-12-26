@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20559840",
-      "sent": 1797692341,
-      "seq": "toy-07ea33b92bb58707",
-      "site": "slickdeals",
-      "title": "LEGO Fortnite Tomatohead 77079 | Building Toys for Boys & Girls, Ages 10+, Gaming Display for Bedroom, 210 pieces, Fortn",
-      "url": "https://slickdeals.net/f/20559840-lego-fortnite-tomatohead-77079-building-toys-for-boys-girls-ages-10-gaming-display-for-bedroom-210-pieces-fortnite-gift-for-kids?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20559939",
       "sent": 1797693683,
       "seq": "toy-579adadf89f50a14",
@@ -3484,7 +3476,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798296627,
+  "last_expiry_check": 1798297866,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3858,7 +3850,6 @@
       "northern-lights-company-7-5-foot-illuminated-christmas-tree"
     ],
     "slickdeals": [
-      "20589339",
       "20589336",
       "20589351",
       "20589345",
@@ -4457,7 +4448,8 @@
       "20580204",
       "20572020",
       "20591403",
-      "20591406"
+      "20591406",
+      "20591415"
     ],
     "woot": [
       "forums.woot.com-topic-2759479",
