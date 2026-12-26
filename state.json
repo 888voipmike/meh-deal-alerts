@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20549397",
-      "sent": 1797674486,
-      "seq": "toy-f828cb37bae86e2f",
-      "site": "slickdeals",
-      "title": "Minecraft Dungeons (PC Digital): Ultimate Edition $20, Standard $10",
-      "url": "https://slickdeals.net/f/20549397-minecraft-dungeons-pc-digital-download-standard-edition-9-99-ultimate-edition-w-all-6-dlcs-2-player-skins-chicken-pet-19-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20559450",
       "sent": 1797682368,
       "seq": "toy-ca263523efd464b8",
@@ -3548,7 +3540,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798279282,
+  "last_expiry_check": 1798280512,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3922,8 +3914,6 @@
       "northern-lights-company-7-5-foot-illuminated-christmas-tree"
     ],
     "slickdeals": [
-      "20572416",
-      "20585346",
       "20588940",
       "20588925",
       "20584539",
@@ -4521,7 +4511,9 @@
       "20588496",
       "20590842",
       "20578905",
-      "20590854"
+      "20590854",
+      "20573382",
+      "20590857"
     ],
     "woot": [
       "forums.woot.com-topic-2759479",
