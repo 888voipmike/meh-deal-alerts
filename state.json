@@ -3557,6 +3557,14 @@
       "site": "slickdeals",
       "title": "DEERC - Brushless RC Car for Adults 46+MPH, 1/14 4WD Off-Road Remote Control Monster Truck $169.99",
       "url": "https://slickdeals.net/f/20590311-deerc-brushless-rc-car-for-adults-46-mph-1-14-4wd-off-road-remote-control-monster-truck-169-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20590473",
+      "sent": 1798268063,
+      "seq": "toy-2a89520b0963c40a",
+      "site": "slickdeals",
+      "title": "itty bittys\u00ae Marvel Ms. Marvel or Star Wars: Ahsoka Sabine Wren Plush $4.99",
+      "url": "https://slickdeals.net/f/20590473-itty-bittys-marvel-ms-marvel-or-star-wars-ahsoka-sabine-wren-plush-4-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3564,7 +3572,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798266819,
+  "last_expiry_check": 1798268064,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3938,8 +3946,6 @@
       "northern-lights-company-7-5-foot-illuminated-christmas-tree"
     ],
     "slickdeals": [
-      "20588499",
-      "20588496",
       "20586414",
       "20564055",
       "20574852",
@@ -4537,7 +4543,9 @@
       "20590455",
       "20586591",
       "20590464",
-      "20590461"
+      "20590461",
+      "20590473",
+      "20590470"
     ],
     "woot": [
       "forums.woot.com-topic-2759479",
