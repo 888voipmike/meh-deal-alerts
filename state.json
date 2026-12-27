@@ -3189,6 +3189,14 @@
       "site": "slickdeals",
       "title": "LEGO Botanicals Cosmos Flowers 11514 $7.89",
       "url": "https://slickdeals.net/f/20596644-lego-botanicals-cosmos-flowers-11514-7-89?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20593029",
+      "sent": 1798415871,
+      "seq": "toy-63096a14bf7a74d3",
+      "site": "slickdeals",
+      "title": "Hallmark Keepsake Star Wars Ornament (in a Galaxy Far, Far Away ) $14.99",
+      "url": "https://slickdeals.net/f/20593029-hallmark-keepsake-star-wars-ornament-in-a-galaxy-far-far-away-14-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3575,8 +3583,6 @@
       "thule-enroute-21l-backpack"
     ],
     "slickdeals": [
-      "20594547",
-      "20594544",
       "20594550",
       "20594556",
       "20585886",
@@ -4174,7 +4180,9 @@
       "20569647",
       "20579955",
       "20596659",
-      "20584104"
+      "20584104",
+      "20593029",
+      "20596677"
     ],
     "woot": [
       "forums.woot.com-topic-2760133",
