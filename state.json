@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20564280",
-      "sent": 1797794031,
-      "seq": "toy-f1c7a8b49e676531",
-      "site": "slickdeals",
-      "title": "Darkest Dungeon (Nintendo Switch Digital Download) $3.74",
-      "url": "https://slickdeals.net/f/20564280-darkest-dungeon-nintendo-switch-digital-download-3-74?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20564268",
-      "sent": 1797794031,
-      "seq": "toy-3a8f1551fd7fdc3b",
-      "site": "slickdeals",
-      "title": "Stray (Nintendo Switch / Switch 2 Digital) - $14.99",
-      "url": "https://slickdeals.net/f/20564268-stray-nintendo-switch-switch-2-digital-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562327",
       "sent": 1797795815,
       "seq": "toy-cdf4cd96d5c39180",
@@ -1464,14 +1448,6 @@
       "site": "slickdeals",
       "title": "151-Pc LEGO Star Wars Clone Shock Trooper Mech Building Set (75448) $9.59 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20576400-151-pc-lego-star-wars-clone-shock-trooper-mech-building-set-75448-9-59-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562657",
-      "sent": 1797991104,
-      "seq": "toy-f3bfb0d20e0491f4",
-      "site": "slickdeals",
-      "title": "LEGO Icons Wreath-Making Kit and Holiday Garland 10340: Christmas $59.99",
-      "url": "https://slickdeals.net/f/20562657-lego-icons-wreath-making-kit-and-holiday-garland-10340-christmas-59-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20576520",
@@ -3292,7 +3268,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798398203,
+  "last_expiry_check": 1798399440,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3670,9 +3646,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-10"
     ],
     "slickdeals": [
-      "20583366",
-      "20593731",
-      "20593728",
       "20593752",
       "20580765",
       "20576088",
@@ -4269,7 +4242,10 @@
       "20595822",
       "20572581",
       "20567136",
-      "20595828"
+      "20595828",
+      "20591979",
+      "20595834",
+      "20595831"
     ],
     "woot": [
       "forums.woot.com-topic-2760134",
