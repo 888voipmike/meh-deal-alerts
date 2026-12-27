@@ -3277,6 +3277,14 @@
       "site": "slickdeals",
       "title": "LEGO Star Wars Grogu (Mandalorian Apprentice) - 75446 $81",
       "url": "https://slickdeals.net/f/20595684-lego-star-wars-grogu-mandalorian-apprentice-75446-81?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20595801",
+      "sent": 1798398576,
+      "seq": "toy-a6088ef5aedd9fe3",
+      "site": "slickdeals",
+      "title": "Marvel\u2019s Guardians of the Galaxy (PCDD/Fanatical) $7.79",
+      "url": "https://slickdeals.net/f/20595801-marvel-s-guardians-of-the-galaxy-pcdd-fanatical-7-79?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3662,9 +3670,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-10"
     ],
     "slickdeals": [
-      "20593659",
-      "20593704",
-      "20593698",
       "20593695",
       "20593692",
       "20593716",
@@ -4261,7 +4266,10 @@
       "20595780",
       "20595777",
       "20593353",
-      "20593050"
+      "20593050",
+      "20595801",
+      "20595798",
+      "20595789"
     ],
     "woot": [
       "forums.woot.com-topic-2760134",
