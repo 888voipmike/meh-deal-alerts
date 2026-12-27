@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20563419",
-      "sent": 1797777628,
-      "seq": "toy-b95a002bdb6a924b",
-      "site": "slickdeals",
-      "title": "LEGO Christmas Table Decoration Building Toy, 433 Pcs 40743 $20",
-      "url": "https://slickdeals.net/f/20563419-lego-christmas-table-decoration-building-toy-433-pcs-40743-20?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20563470",
       "sent": 1797778826,
       "seq": "toy-06940fe444690d8c",
@@ -3340,7 +3332,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798381684,
+  "last_expiry_check": 1798382985,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3717,11 +3709,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20593143",
-      "20593140",
-      "20593134",
-      "20593164",
-      "20585673",
       "20593173",
       "20593170",
       "20593167",
@@ -4316,7 +4303,12 @@
       "20595075",
       "20595081",
       "20595093",
-      "20575440"
+      "20575440",
+      "20595114",
+      "20595111",
+      "20595108",
+      "20595105",
+      "20595102"
     ],
     "woot": [
       "forums.woot.com-topic-2759934",
