@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20543772",
-      "sent": 1797782601,
-      "seq": "toy-b931b96a12a8a731",
-      "site": "slickdeals",
-      "title": "513-Piece LEGO Animal Crossing Timmy & Tommy's Fun Day Out $47.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20543772-513-piece-lego-animal-crossing-timmy-tommy-s-fun-day-out-47-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20543220",
       "sent": 1797783926,
       "seq": "toy-685bcea69c6ea202",
@@ -3300,7 +3292,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798386879,
+  "last_expiry_check": 1798388166,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3677,7 +3669,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20593374",
       "20593371",
       "20580996",
       "20582685",
@@ -4276,7 +4267,8 @@
       "20569509",
       "20593389",
       "20595363",
-      "20595360"
+      "20595360",
+      "20595369"
     ],
     "woot": [
       "forums.woot.com-topic-2759934",
