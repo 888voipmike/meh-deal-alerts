@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20559450",
-      "sent": 1797730546,
-      "seq": "toy-ca263523efd464b8",
-      "site": "slickdeals",
-      "title": "Raidou Remastered: The Mystery of the Soulless Army (Nintendo Switch) $20",
-      "url": "https://slickdeals.net/f/20559450-raidou-remastered-the-mystery-of-the-soulless-army-nintendo-switch-20-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20541279",
       "sent": 1797733155,
       "seq": "toy-6c7a32b498678518",
@@ -3420,7 +3412,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798334439,
+  "last_expiry_check": 1798335658,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3795,8 +3787,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20590884",
-      "20573940",
       "20590896",
       "20586543",
       "20576472",
@@ -4394,7 +4384,9 @@
       "20567550",
       "20592966",
       "20592963",
-      "20592960"
+      "20592960",
+      "20585289",
+      "20592969"
     ],
     "woot": [
       "forums.woot.com-topic-2759533",
