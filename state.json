@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20564802",
-      "sent": 1797803680,
-      "seq": "toy-dc9d60f0a3997c9b",
-      "site": "slickdeals",
-      "title": "LEGO - Animal Crossing Timmy & Tommy\u2019s Fun Day Out 77059 $41.99",
-      "url": "https://slickdeals.net/f/20564802-lego-animal-crossing-timmy-tommy-s-fun-day-out-77059-41-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20564796",
-      "sent": 1797803680,
-      "seq": "toy-2426787d798263dd",
-      "site": "slickdeals",
-      "title": "LEGO - NINJAGO Lloyd vs. Earth Monster Spinner 71850 $6.99",
-      "url": "https://slickdeals.net/f/20564796-lego-ninjago-lloyd-vs-earth-monster-spinner-71850-6-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20565702",
       "sent": 1797824197,
       "seq": "toy-06782ade15d2abe4",
@@ -1176,14 +1160,6 @@
       "site": "slickdeals",
       "title": "Toddler Girls Long-Sleeve Rash Guard and Bikini Swimsuit Set, 3-Piece (Hello Kitty,  Little Mermaid, Bluey, and more) - ",
       "url": "https://slickdeals.net/f/20575134-toddler-girls-long-sleeve-rash-guard-and-bikini-swimsuit-set-3-piece-hello-kitty-little-mermaid-bluey-and-more-from-5-33?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20575254",
-      "sent": 1797972452,
-      "seq": "toy-63dd5dfbd85be338",
-      "site": "slickdeals",
-      "title": "Hot Wheels City Shark Chomp Beach Playset - $8.99",
-      "url": "https://slickdeals.net/f/20575254-hot-wheels-city-shark-chomp-beach-playset-8-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20545536",
@@ -2791,14 +2767,6 @@
       "url": "https://slickdeals.net/f/20566725-lego-star-wars-the-mandalorian-and-grogu-the-razor-crest-starship-75447-930-pcs-120?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20592351",
-      "sent": 1798319370,
-      "seq": "toy-c26651990c4a480e",
-      "site": "slickdeals",
-      "title": "ROGUE ONE: A STAR WARS STORY [4K UHD] $21.18 Amazon.com",
-      "url": "https://slickdeals.net/f/20592351-rogue-one-a-star-wars-story-4k-uhd-21-18-amazon-com?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20592348",
       "sent": 1798319370,
       "seq": "toy-431b82a6cc7bab01",
@@ -3180,7 +3148,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798408298,
+  "last_expiry_check": 1798409599,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3559,8 +3527,6 @@
       "thule-enroute-21l-backpack"
     ],
     "slickdeals": [
-      "20585928",
-      "20594313",
       "20594310",
       "20594307",
       "20572389",
@@ -4158,7 +4124,9 @@
       "20596416",
       "20596422",
       "20596425",
-      "20596431"
+      "20596431",
+      "20596440",
+      "20596434"
     ],
     "woot": [
       "forums.woot.com-topic-2760134",
