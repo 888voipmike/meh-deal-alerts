@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20546847",
-      "sent": 1797724429,
-      "seq": "toy-b0b5f9a09a414202",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Pretend Play Set | 41 Pieces, Wooden Pizza Countertop and Oven - $23.68",
-      "url": "https://slickdeals.net/f/20546847-melissa-doug-top-bake-wooden-pizza-counter-pretend-play-set-41-pieces-wooden-pizza-countertop-and-oven-23-68?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20534766",
       "sent": 1797725181,
       "seq": "toy-5be029c34f9891d0",
@@ -3460,7 +3452,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798328295,
+  "last_expiry_check": 1798329522,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3835,7 +3827,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20590740",
       "20590737",
       "20590734",
       "20590731",
@@ -4434,7 +4425,8 @@
       "20585766",
       "20590554",
       "20592750",
-      "20592747"
+      "20592747",
+      "20592756"
     ],
     "woot": [
       "forums.woot.com-topic-2759533",
