@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20541279",
-      "sent": 1797733155,
-      "seq": "toy-6c7a32b498678518",
-      "site": "slickdeals",
-      "title": "National Geographic Light-Up Dinosaur Terrarium Kit w/ Real Plants & Gemstones $21",
-      "url": "https://slickdeals.net/f/20541279-national-geographic-light-up-dinosaur-terrarium-kit-21-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20561844",
-      "sent": 1797733280,
-      "seq": "toy-b52a1e016275063c",
-      "site": "slickdeals",
-      "title": "Sonic the Hedgehog Kids' 10\" Patches Mini Backpack, Blue $6.99, Jurassic $7.99",
-      "url": "https://slickdeals.net/f/20561844-sonic-the-hedgehog-kids-10-patches-mini-backpack-blue-6-99-jurassic-7-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20561874",
       "sent": 1797734254,
       "seq": "toy-1f6abe843c58c8c2",
@@ -3444,7 +3428,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798336902,
+  "last_expiry_check": 1798338151,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3819,9 +3803,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20572245",
-      "20591076",
-      "20571216",
       "20562501",
       "20588280",
       "20579787",
@@ -4418,15 +4399,12 @@
       "20593056",
       "20572563",
       "20593071",
-      "20593068"
+      "20593068",
+      "20593080",
+      "20593077",
+      "20593074"
     ],
     "woot": [
-      "forums.woot.com-topic-2759533",
-      "forums.woot.com-topic-2759535",
-      "forums.woot.com-topic-2759536",
-      "forums.woot.com-topic-2759539",
-      "forums.woot.com-topic-2759540",
-      "forums.woot.com-topic-2759541",
       "forums.woot.com-topic-2759566",
       "forums.woot.com-topic-2759565",
       "forums.woot.com-topic-2759564",
@@ -5020,7 +4998,13 @@
       "forums.woot.com-topic-2766048",
       "forums.woot.com-topic-2766047",
       "forums.woot.com-topic-2766046",
-      "forums.woot.com-topic-2766085"
+      "forums.woot.com-topic-2766085",
+      "forums.woot.com-topic-2766092",
+      "forums.woot.com-topic-2766091",
+      "forums.woot.com-topic-2766090",
+      "forums.woot.com-topic-2766089",
+      "forums.woot.com-topic-2766088",
+      "forums.woot.com-topic-2766087"
     ]
   }
 }
