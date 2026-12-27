@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20561910",
-      "sent": 1797734626,
-      "seq": "toy-b84a098826206ee7",
-      "site": "slickdeals",
-      "title": "$2.59: Minecraft Legends PC @ Loaded",
-      "url": "https://slickdeals.net/f/20561910-2-59-minecraft-legends-pc-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562132",
       "sent": 1797740341,
       "seq": "toy-d1b3309577928e63",
@@ -3460,7 +3452,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798339377,
+  "last_expiry_check": 1798340618,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3835,7 +3827,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20591214",
       "20591208",
       "20554875",
       "20591238",
@@ -4434,7 +4425,8 @@
       "20593176",
       "20593188",
       "20583060",
-      "20593191"
+      "20593191",
+      "20589255"
     ],
     "woot": [
       "forums.woot.com-topic-2759566",
