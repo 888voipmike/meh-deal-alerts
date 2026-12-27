@@ -3165,6 +3165,14 @@
       "site": "slickdeals",
       "title": "$15.99* | 281-Pc LEGO Birthday Numbers Building Set at Amazon",
       "url": "https://slickdeals.net/f/20596518-15-99-281-pc-lego-birthday-numbers-building-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20596581",
+      "sent": 1798412547,
+      "seq": "toy-bf0b3e59e581ace0",
+      "site": "slickdeals",
+      "title": "$15.99 | McFarlane Toys-DC Multiverse Batman (Challengers of the Unknown) 7in Action Figure at Amazon",
+      "url": "https://slickdeals.net/f/20596581-15-99-mcfarlane-toys-dc-multiverse-batman-challengers-of-the-unknown-7in-action-figure-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3551,11 +3559,6 @@
       "thule-enroute-21l-backpack"
     ],
     "slickdeals": [
-      "20594427",
-      "20594436",
-      "20577876",
-      "20594439",
-      "20575893",
       "20594457",
       "20594454",
       "20594451",
@@ -4150,10 +4153,14 @@
       "20596569",
       "20596566",
       "20592387",
-      "20576193"
+      "20576193",
+      "20593806",
+      "20595291",
+      "20596581",
+      "20596578",
+      "20596575"
     ],
     "woot": [
-      "forums.woot.com-topic-2760134",
       "forums.woot.com-topic-2760133",
       "forums.woot.com-topic-2760132",
       "forums.woot.com-topic-2760131",
@@ -4752,7 +4759,8 @@
       "forums.woot.com-topic-2766663",
       "forums.woot.com-topic-2766662",
       "forums.woot.com-topic-2766661",
-      "forums.woot.com-topic-2766660"
+      "forums.woot.com-topic-2766660",
+      "forums.woot.com-topic-2766695"
     ]
   }
 }
