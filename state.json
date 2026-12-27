@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20563995",
-      "sent": 1797788061,
-      "seq": "toy-b9313f1f9e50b1b9",
-      "site": "slickdeals",
-      "title": "9\" Super Mario Movie Yoshi Egg Playset w/ Yoshi & Exclusive Fire Mario Figures $9.99 + Free Store Pickup at Target or Fr",
-      "url": "https://slickdeals.net/f/20563995-9-super-mario-movie-yoshi-egg-playset-w-yoshi-exclusive-fire-mario-figures-9-99-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20553618",
       "sent": 1797791462,
       "seq": "toy-0253fb7e60c40474",
@@ -3292,7 +3284,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798391923,
+  "last_expiry_check": 1798393165,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3669,7 +3661,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20593512",
       "20593506",
       "20580564",
       "20593530",
@@ -4268,7 +4259,8 @@
       "20595621",
       "20566011",
       "20595630",
-      "20581608"
+      "20581608",
+      "20595639"
     ],
     "woot": [
       "forums.woot.com-topic-2759934",
