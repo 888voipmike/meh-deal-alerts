@@ -3148,7 +3148,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798409599,
+  "last_expiry_check": 1798410799,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3527,9 +3527,6 @@
       "thule-enroute-21l-backpack"
     ],
     "slickdeals": [
-      "20594349",
-      "20594346",
-      "20594358",
       "20594355",
       "20594352",
       "20589492",
@@ -4126,7 +4123,10 @@
       "20584128",
       "20596494",
       "20596491",
-      "20596488"
+      "20596488",
+      "20594337",
+      "20596503",
+      "20596500"
     ],
     "woot": [
       "forums.woot.com-topic-2760134",
