@@ -3485,6 +3485,14 @@
       "site": "slickdeals",
       "title": "Baby Boys' Sweatshirt and Joggers 2-Piece Set, Light Grey Heather: Monster Jam or Snoopy $5.72+",
       "url": "https://slickdeals.net/f/20593650-baby-boys-sweatshirt-and-joggers-2-piece-set-light-grey-heather-monster-jam-or-snoopy-5-72?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20593653",
+      "sent": 1798349951,
+      "seq": "toy-b8836950433d641c",
+      "site": "slickdeals",
+      "title": "Military Only: Final Fantasy Resonance, Halo Campaign Evolved, Pokemon Legends Z-A & More $20 + FS on $49+",
+      "url": "https://slickdeals.net/f/20593653-military-only-final-fantasy-resonance-halo-campaign-evolved-pokemon-legends-z-a-more-20-fs-on-49?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3492,7 +3500,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798348638,
+  "last_expiry_check": 1798349952,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3869,7 +3877,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20572518",
       "20591733",
       "20591727",
       "20579130",
@@ -4468,7 +4475,8 @@
       "20593635",
       "20591655",
       "20593650",
-      "20593647"
+      "20593647",
+      "20593653"
     ],
     "woot": [
       "forums.woot.com-topic-2759559",
