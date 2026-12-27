@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562327",
-      "sent": 1797795815,
-      "seq": "toy-cdf4cd96d5c39180",
-      "site": "slickdeals",
-      "title": "Marsupilami 2: Salsa Palombia - Nintendo Switch $29.99 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20562327-marsupilami-2-salsa-palombia-nintendo-switch-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20526642",
       "sent": 1797796601,
       "seq": "toy-8e82809ba61bb2e2",
@@ -2679,14 +2671,6 @@
       "url": "https://slickdeals.net/f/20588544-lego-city-rides-construction-loader-60483-6-59-free-shipping-for-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20588631",
-      "sent": 1798225900,
-      "seq": "toy-f48dc035739bf146",
-      "site": "slickdeals",
-      "title": "Monopoly Star Wars Heroes vs. Villains (Nintendo Switch Physical) $14.99",
-      "url": "https://slickdeals.net/f/20588631-monopoly-star-wars-heroes-vs-villains-nintendo-switch-physical-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20569602",
       "sent": 1798227015,
       "seq": "toy-31c52af23ed8a366",
@@ -3268,7 +3252,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798399440,
+  "last_expiry_check": 1798400700,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3646,11 +3630,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-10"
     ],
     "slickdeals": [
-      "20593758",
-      "20593755",
-      "20593839",
-      "20593836",
-      "20593833",
       "20593842",
       "20593845",
       "20569584",
@@ -4245,7 +4224,12 @@
       "20595870",
       "20565477",
       "20595885",
-      "20595882"
+      "20595882",
+      "20592084",
+      "20595897",
+      "20595894",
+      "20595891",
+      "20595888"
     ],
     "woot": [
       "forums.woot.com-topic-2760134",
