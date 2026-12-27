@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20553618",
-      "sent": 1797791462,
-      "seq": "toy-0253fb7e60c40474",
-      "site": "slickdeals",
-      "title": "$25.48* | Transformers 7-Movie Collection (Blu-Ray) at Amazon",
-      "url": "https://slickdeals.net/f/20553618-25-48-transformers-7-movie-collection-blu-ray-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20564280",
       "sent": 1797794031,
       "seq": "toy-f1c7a8b49e676531",
@@ -3292,7 +3284,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798395691,
+  "last_expiry_check": 1798396947,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3670,7 +3662,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-10"
     ],
     "slickdeals": [
-      "20593632",
       "20593629",
       "20593635",
       "20591655",
@@ -4269,7 +4260,8 @@
       "20593338",
       "20595747",
       "20595744",
-      "20595741"
+      "20595741",
+      "20595750"
     ],
     "woot": [
       "forums.woot.com-topic-2760134",
