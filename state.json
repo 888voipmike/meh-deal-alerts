@@ -3332,7 +3332,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798384294,
+  "last_expiry_check": 1798385605,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3709,9 +3709,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20580633",
-      "20593269",
-      "20593266",
       "20576340",
       "20593281",
       "20593278",
@@ -4308,7 +4305,10 @@
       "20588739",
       "20595231",
       "20595228",
-      "20595225"
+      "20595225",
+      "20588925",
+      "20588568",
+      "20595243"
     ],
     "woot": [
       "forums.woot.com-topic-2759934",
