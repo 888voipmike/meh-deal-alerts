@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562801",
-      "sent": 1797756800,
-      "seq": "toy-c8264f795945cdb4",
-      "site": "slickdeals",
-      "title": "LEGO ONE PIECE Battle at Drum Castle 75645 $87.99",
-      "url": "https://slickdeals.net/f/20562801-lego-one-piece-battle-at-drum-castle-75645-87-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562792",
-      "sent": 1797756801,
-      "seq": "toy-084cc7f1ff7a4660",
-      "site": "slickdeals",
-      "title": "LEGO Wicked Glinda & Elphaba Bookends 75691 $77.99",
-      "url": "https://slickdeals.net/f/20562792-lego-wicked-glinda-elphaba-bookends-75691-77-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20503749",
       "sent": 1797762126,
       "seq": "toy-a50f66d15c7ffb75",
@@ -3356,7 +3340,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798361020,
+  "last_expiry_check": 1798362335,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3733,10 +3717,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20590368",
-      "20592390",
-      "20592387",
-      "20582085",
       "20568060",
       "20592411",
       "20592408",
@@ -4332,7 +4312,11 @@
       "20594286",
       "20594304",
       "20594301",
-      "20594298"
+      "20594298",
+      "20585928",
+      "20594313",
+      "20594310",
+      "20594307"
     ],
     "woot": [
       "forums.woot.com-topic-2759934",
