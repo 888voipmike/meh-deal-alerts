@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20503749",
-      "sent": 1797762126,
-      "seq": "toy-a50f66d15c7ffb75",
-      "site": "slickdeals",
-      "title": "Disney Marvel Spider-Man Toddler Clogs (4 Colors) $7",
-      "url": "https://slickdeals.net/f/20503749-disney-marvel-spider-man-kids-clogs-various-colors-sizes-11-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20562975",
       "sent": 1797764850,
       "seq": "toy-fdad1d13b161a682",
@@ -3348,7 +3340,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798366180,
+  "last_expiry_check": 1798367477,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
