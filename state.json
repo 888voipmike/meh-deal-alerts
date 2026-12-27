@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562465",
-      "sent": 1797801084,
-      "seq": "toy-1fe6e5a45bcb57d6",
-      "site": "slickdeals",
-      "title": "Boys Long Sleeve Top and Pant Pajama Set, 2PC: Avengers Doomsday, Minecraft, Sonic, Monster Jam $5.99",
-      "url": "https://slickdeals.net/f/20562465-boys-long-sleeve-top-and-pant-pajama-set-2pc-avengers-doomsday-minecraft-sonic-monster-jam-5-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20564802",
       "sent": 1797803680,
       "seq": "toy-dc9d60f0a3997c9b",
@@ -494,14 +486,6 @@
       "site": "slickdeals",
       "title": "Sam's Club: 65-Piece LEGO DUPLO Brick Box Building Set $13.91 + Free S/H on $50+ for Plus Members",
       "url": "https://slickdeals.net/f/20545134-sam-s-club-65-piece-lego-duplo-brick-box-building-set-13-91-free-s-h-on-50-for-plus-members?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20568669",
-      "sent": 1797875407,
-      "seq": "toy-24371d4325279bab",
-      "site": "slickdeals",
-      "title": "NERF Elite 2.0 Tetrad QS 4 Toy Blaster $5.99 & More + Free Store Pickup at Target or FS $35+",
-      "url": "https://slickdeals.net/f/20568669-nerf-elite-2-0-tetrad-qs-4-toy-blaster-5-99-more-free-store-pickup-at-target-or-fs-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20568942",
@@ -1817,14 +1801,6 @@
       "site": "slickdeals",
       "title": "McFarlane Toys - 7\" Marvel Rocket Raccoon 1:6th Scale Collectible with Scene (Rocket Raccoon: A Chasing Tale #1) - $24.9",
       "url": "https://slickdeals.net/f/20580216-mcfarlane-toys-7-marvel-rocket-raccoon-1-6th-scale-collectible-with-scene-rocket-raccoon-a-chasing-tale-1-24-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20568669",
-      "sent": 1798057838,
-      "seq": "toy-24371d4325279bab",
-      "site": "slickdeals",
-      "title": "50% Off Select Toys: 5-Pk Monster Jam Minis $5.25, NERF Elite 2.0 Tetrad QS 4 $6 & Many More + Free Pickup",
-      "url": "https://slickdeals.net/f/20568669-nerf-elite-2-0-tetrad-qs-4-toy-blaster-5-99-more-free-store-pickup-at-target-or-fs-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "20575344",
@@ -3196,7 +3172,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798405758,
+  "last_expiry_check": 1798406982,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
