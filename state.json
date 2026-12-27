@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20532228",
-      "sent": 1797750403,
-      "seq": "toy-8c915723d6823b09",
-      "site": "slickdeals",
-      "title": "Vecukty 1:18 High Speed All Terrain RC Car Up to 32+MPH w/ 4WD Off-Road Monster Truck and 2 Batteries $39.99",
-      "url": "https://slickdeals.net/f/20532228-vecukty-1-18-high-speed-all-terrain-rc-car-up-to-32-mph-w-4wd-off-road-monster-truck-and-2-batteries-39-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20562681",
       "sent": 1797754192,
       "seq": "toy-5319a20ebb9f35d1",
@@ -3492,7 +3484,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798354829,
+  "last_expiry_check": 1798356060,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3869,7 +3861,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20592072",
       "20592069",
       "20577423",
       "20592075",
@@ -4468,7 +4459,8 @@
       "20594025",
       "20594034",
       "20594031",
-      "20594037"
+      "20594037",
+      "20594040"
     ],
     "woot": [
       "forums.woot.com-topic-2759934",
