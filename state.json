@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20543220",
-      "sent": 1797783926,
-      "seq": "toy-685bcea69c6ea202",
-      "site": "slickdeals",
-      "title": "No Sleep For Kaname Date - From AI: THE SOMNIUM FILES - Nintendo Switch 2 [Game Key Card]",
-      "url": "https://slickdeals.net/f/20543220-no-sleep-for-kaname-date-from-ai-the-somnium-files-nintendo-switch-2-game-key-card?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20563776",
-      "sent": 1797783926,
-      "seq": "toy-6daaf17c094db4c9",
-      "site": "slickdeals",
-      "title": "Sam's Club Members: Paw Patrol Marshall 12V Fire Truck Ride-On $67.91 + Free S/H On orders $50+ for Plus Members",
-      "url": "https://slickdeals.net/f/20563776-sam-s-club-members-paw-patrol-marshall-12v-fire-truck-ride-on-67-91-free-s-h-on-orders-50-for-plus-members?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20563995",
       "sent": 1797788061,
       "seq": "toy-b9313f1f9e50b1b9",
@@ -3290,9 +3274,9 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "ok"
+    "woot": "error: HTTP Error 429: Too Many Requests"
   },
-  "last_expiry_check": 1798388166,
+  "last_expiry_check": 1798389423,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3669,7 +3653,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20593446",
       "20593443",
       "20593440",
       "20593425",
@@ -4268,7 +4251,8 @@
       "20595438",
       "20595444",
       "20595441",
-      "20595459"
+      "20595459",
+      "20595462"
     ],
     "woot": [
       "forums.woot.com-topic-2759934",
