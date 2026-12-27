@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562465",
-      "sent": 1797747815,
-      "seq": "toy-1fe6e5a45bcb57d6",
-      "site": "slickdeals",
-      "title": "Boys Long Sleeve Top and Pant Pajama Set, 2PC: Avengers Doomsday, Minecraft, Sonic, Monster Jam $5.99",
-      "url": "https://slickdeals.net/f/20562465-boys-long-sleeve-top-and-pant-pajama-set-2pc-avengers-doomsday-minecraft-sonic-monster-jam-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562429",
-      "sent": 1797747815,
-      "seq": "toy-037c545ebb966820",
-      "site": "slickdeals",
-      "title": "LEGO Speed Champions Disney Pixar Cars Lightning McQueen Building Set (77255) $22.36 + Free Shipping w/ Walmart+ or on $",
-      "url": "https://slickdeals.net/f/20562429-lego-speed-champions-disney-pixar-cars-lightning-mcqueen-building-set-77255-22-36-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20532228",
       "sent": 1797750403,
       "seq": "toy-8c915723d6823b09",
@@ -3508,7 +3492,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798352387,
+  "last_expiry_check": 1798353617,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3885,8 +3869,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20591949",
-      "20586678",
       "20582643",
       "20586333",
       "20591964",
@@ -4484,7 +4466,9 @@
       "20593905",
       "20593914",
       "20593911",
-      "20593920"
+      "20593920",
+      "20586609",
+      "20593923"
     ],
     "woot": [
       "forums.woot.com-topic-2759934",
