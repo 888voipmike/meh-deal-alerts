@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20563578",
-      "sent": 1797781160,
-      "seq": "toy-30cf262aac1ddf8f",
-      "site": "slickdeals",
-      "title": "Star Wars: Zero Company (PlayStation 5) - $39.99",
-      "url": "https://slickdeals.net/f/20563578-star-wars-zero-company-playstation-5-39-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20563557",
-      "sent": 1797781160,
-      "seq": "toy-55de4a79650fa22e",
-      "site": "slickdeals",
-      "title": "Pok\u00e9mon Legends: Z-A (Nintendo Switch) - $29.99 @ Amazon",
-      "url": "https://slickdeals.net/f/20563557-pok-mon-legends-z-a-nintendo-switch-29-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20563644",
-      "sent": 1797781783,
-      "seq": "toy-6335bde66d816a31",
-      "site": "slickdeals",
-      "title": "Nintendo eShop: LEGO Bricktales $3; Viewfinder $6.24; The Pathless $8; Stray $15 & More (Switch 1 / 2 Digital Games)",
-      "url": "https://slickdeals.net/f/20563644-nintendo-eshop-lego-bricktales-3-viewfinder-6-24-the-pathless-8-stray-15-more-switch-1-2-digital-games?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20543772",
       "sent": 1797782601,
       "seq": "toy-b931b96a12a8a731",
@@ -662,14 +638,6 @@
       "site": "slickdeals",
       "title": "NERF Elite 2.0 Tetrad QS 4 Toy Blaster $5.99 & More + Free Store Pickup at Target or FS $35+",
       "url": "https://slickdeals.net/f/20568669-nerf-elite-2-0-tetrad-qs-4-toy-blaster-5-99-more-free-store-pickup-at-target-or-fs-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20568822",
-      "sent": 1797877367,
-      "seq": "toy-3a95d5a6fd2a3bb9",
-      "site": "slickdeals",
-      "title": "2-Pack MLDKA Kids T-Rex Dinosaur Wrist Walkie Talkies (Various) $9.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20568822-2-pack-mldka-kids-t-rex-dinosaur-wrist-walkie-talkies-various-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20568942",
@@ -3332,7 +3300,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798385605,
+  "last_expiry_check": 1798386879,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3709,7 +3677,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20563113",
       "20593317",
       "20593341",
       "20593338",
@@ -4308,7 +4275,8 @@
       "20595297",
       "20592543",
       "20579355",
-      "20595312"
+      "20595312",
+      "20595315"
     ],
     "woot": [
       "forums.woot.com-topic-2759934",
