@@ -1530,14 +1530,6 @@
       "url": "https://slickdeals.net/f/20578056-lego-icons-the-simpsons-krusty-burger-10352-210?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20577405",
-      "sent": 1798031339,
-      "seq": "toy-26f613a0291b8a0c",
-      "site": "slickdeals",
-      "title": "McFarlane Toys - DC Multiverse Batman (Batman of Bethlehem) 7\" Action Figure - $10.99 @ Best Buy",
-      "url": "https://slickdeals.net/f/20577405-mcfarlane-toys-dc-multiverse-batman-batman-of-bethlehem-7-action-figure-10-99-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20572443",
       "sent": 1798035065,
       "seq": "toy-fd615aad2a6a74d3",
@@ -1929,14 +1921,6 @@
       "site": "slickdeals",
       "title": "Sonic the Hedgehog Boys Cosplay Cap or Jurassic Park Camo Cap - $3.99",
       "url": "https://slickdeals.net/f/20560887-sonic-the-hedgehog-boys-cosplay-cap-or-jurassic-park-camo-cap-3-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20581470",
-      "sent": 1798079550,
-      "seq": "toy-70f6c5e869abadd6",
-      "site": "slickdeals",
-      "title": "[Prime] Marsupilami 2: Salsa Palombia (Nintendo Switch) $18 + Free Shipping",
-      "url": "https://slickdeals.net/f/20581470-prime-marsupilami-2-salsa-palombia-nintendo-switch-18-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20577168",
@@ -3212,7 +3196,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798404485,
+  "last_expiry_check": 1798405758,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3591,7 +3575,6 @@
       "thule-enroute-21l-backpack"
     ],
     "slickdeals": [
-      "20594163",
       "20569077",
       "20586252",
       "20594184",
@@ -4190,7 +4173,8 @@
       "20596215",
       "20574342",
       "20571162",
-      "20596224"
+      "20596224",
+      "20596227"
     ],
     "woot": [
       "forums.woot.com-topic-2760134",
