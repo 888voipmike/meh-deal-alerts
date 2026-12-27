@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562975",
-      "sent": 1797764850,
-      "seq": "toy-fdad1d13b161a682",
-      "site": "slickdeals",
-      "title": "52-Piece LEGO NINJAGO Lloyd vs. Earth Monster Spinner Toy Set  $6.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20562975-52-piece-lego-ninjago-lloyd-vs-earth-monster-spinner-toy-set-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562984",
-      "sent": 1797764974,
-      "seq": "toy-a42cdce8935218be",
-      "site": "slickdeals",
-      "title": "Pok\u00e9mon Legends: Z-A - Nintendo Switch $29.99 @Target",
-      "url": "https://slickdeals.net/f/20562984-pok-mon-legends-z-a-nintendo-switch-29-99-target?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562981",
-      "sent": 1797764975,
-      "seq": "toy-29889cae219e5086",
-      "site": "slickdeals",
-      "title": "344-Piece LEGO Minecraft: Buildable Figures - Chicken Jockey (21582, 2026)  $23.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20562981-344-piece-lego-minecraft-buildable-figures-chicken-jockey-21582-2026-23-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20563044",
       "sent": 1797767526,
       "seq": "toy-52b105023387cf24",
@@ -3348,7 +3324,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798368765,
+  "last_expiry_check": 1798370062,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3725,7 +3701,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20592681",
       "20592678",
       "20582772",
       "20567838",
@@ -4324,7 +4299,8 @@
       "20594598",
       "20594595",
       "20594592",
-      "20594589"
+      "20594589",
+      "20594604"
     ],
     "woot": [
       "forums.woot.com-topic-2759934",
