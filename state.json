@@ -3421,6 +3421,22 @@
       "site": "slickdeals",
       "title": "Kroger (in store only YMMV) - Mattel Hot Wheels 20-Car Pack $6.60",
       "url": "https://slickdeals.net/f/20593053-kroger-in-store-only-ymmv-mattel-hot-wheels-20-car-pack-6-60?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20593113",
+      "sent": 1798339004,
+      "seq": "toy-975e6246884f9a76",
+      "site": "slickdeals",
+      "title": "The Game of Life, Super Mario Edition",
+      "url": "https://slickdeals.net/f/20593113-the-game-of-life-super-mario-edition?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20593110",
+      "sent": 1798339004,
+      "seq": "toy-fa77112268fde3d3",
+      "site": "slickdeals",
+      "title": "$14.24: Funko Pop! Rides Deluxe Star Wars The Mandalorian with Grogu in Imperial Remnant AT-RT",
+      "url": "https://slickdeals.net/f/20593110-14-24-funko-pop-rides-deluxe-star-wars-the-mandalorian-with-grogu-in-imperial-remnant-at-rt?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3803,8 +3819,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20591121",
-      "20568582",
       "20575074",
       "20579532",
       "20576559",
@@ -4402,7 +4416,9 @@
       "20593095",
       "20593086",
       "20593083",
-      "20593101"
+      "20593101",
+      "20593113",
+      "20593110"
     ],
     "woot": [
       "forums.woot.com-topic-2759566",
