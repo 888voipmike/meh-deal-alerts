@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20526642",
-      "sent": 1797796601,
-      "seq": "toy-8e82809ba61bb2e2",
-      "site": "slickdeals",
-      "title": "Pok\u00e9mon the Series: XY Kalos Quest Complete Season (DVD) $17.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20526642-pok-mon-the-series-xy-kalos-quest-complete-season-dvd-17-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20564490",
-      "sent": 1797796602,
-      "seq": "toy-96a9d2dc938bca05",
-      "site": "slickdeals",
-      "title": "$32.54 | 810-Pc LEGO Technic Fast & Furious Toyota Supra MK4 Building Kit at Amazon",
-      "url": "https://slickdeals.net/f/20564490-32-54-810-pc-lego-technic-fast-furious-toyota-supra-mk4-building-kit-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20554827",
       "sent": 1797798017,
       "seq": "toy-125b313281200b93",
@@ -2115,14 +2099,6 @@
       "url": "https://slickdeals.net/f/20580258-hades-6-24-hades-ii-18-nintendo-steam-digital-downloads?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20582733",
-      "sent": 1798104815,
-      "seq": "toy-93c999afc8e041c3",
-      "site": "slickdeals",
-      "title": "Up to 40% Off: LEGO Sale at Target",
-      "url": "https://slickdeals.net/f/20582733-up-to-40-off-lego-sale-at-target?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20582820",
       "sent": 1798106808,
       "seq": "toy-565740b62696cfd9",
@@ -3095,14 +3071,6 @@
       "url": "https://slickdeals.net/f/20571360-boys-ribbed-knit-beanie-and-gloves-set-2-piece-one-size-minecraft-or-sonic-4-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20593563",
-      "sent": 1798348391,
-      "seq": "toy-3eecf24840986042",
-      "site": "slickdeals",
-      "title": "168 Pieces LEGO Snowman Ornaments (40812) $8.22 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20593563-168-pieces-lego-snowman-ornaments-40812-8-22-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20593626",
       "sent": 1798349084,
       "seq": "toy-eb39efed462e38a5",
@@ -3276,7 +3244,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798400700,
+  "last_expiry_check": 1798401959,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3654,8 +3622,6 @@
       "2-pack-temp-tations-travel-glass-bottles-with-lids-10"
     ],
     "slickdeals": [
-      "20593938",
-      "20593932",
       "20593950",
       "20593956",
       "20593953",
@@ -4253,7 +4219,9 @@
       "20595972",
       "20595969",
       "20595966",
-      "20595978"
+      "20595978",
+      "20595984",
+      "20595981"
     ],
     "woot": [
       "forums.woot.com-topic-2760134",
