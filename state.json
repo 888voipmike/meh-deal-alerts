@@ -345,14 +345,6 @@
       "url": "https://slickdeals.net/f/20564268-stray-nintendo-switch-switch-2-digital-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20564412",
-      "sent": 1797795691,
-      "seq": "toy-fe1f7cc8e9b4cf8f",
-      "site": "slickdeals",
-      "title": "$12.59* | Hasbro Gaming The Game of Life: Super Mario Edition Board Game at Amazon",
-      "url": "https://slickdeals.net/f/20564412-12-59-hasbro-gaming-the-game-of-life-super-mario-edition-board-game-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562327",
       "sent": 1797795815,
       "seq": "toy-cdf4cd96d5c39180",
@@ -630,14 +622,6 @@
       "site": "slickdeals",
       "title": "LEGO Technic 1966 Ford GT40 MKII Race Car 42223, 793 Pcs $60",
       "url": "https://slickdeals.net/f/20566698-lego-technic-1966-ford-gt40-mkii-race-car-42223-793-pcs-60?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20564412",
-      "sent": 1797846275,
-      "seq": "toy-fe1f7cc8e9b4cf8f",
-      "site": "slickdeals",
-      "title": "Hasbro Gaming The Game of Life: Super Mario Edition Board Game $12.60",
-      "url": "https://slickdeals.net/f/20564412-12-59-hasbro-gaming-the-game-of-life-super-mario-edition-board-game-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "20566725",
@@ -1712,14 +1696,6 @@
       "site": "slickdeals",
       "title": "Star Wars Zero Company (Xbox Series X) $39.99 + Free Shipping",
       "url": "https://slickdeals.net/f/20563470-star-wars-zero-company-xbox-series-x-39-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20576022",
-      "sent": 1797983637,
-      "seq": "toy-d9b7b2787ea0837a",
-      "site": "slickdeals",
-      "title": "[+$9 WM Cash] LEGO Creator 3 in 1 Cute Animals: Playful Puppy Dog 31382, 336 Pieces $24",
-      "url": "https://slickdeals.net/f/20576022-9-wm-cash-lego-creator-3-in-1-cute-animals-playful-puppy-dog-31382-336-pieces-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20575998",
@@ -3460,7 +3436,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798340618,
+  "last_expiry_check": 1798341862,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3835,7 +3811,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20591271",
       "20591268",
       "20591295",
       "20565483",
@@ -4434,7 +4409,8 @@
       "20584689",
       "20567403",
       "20582160",
-      "20588721"
+      "20588721",
+      "20593233"
     ],
     "woot": [
       "forums.woot.com-topic-2759566",
