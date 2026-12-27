@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562132",
-      "sent": 1797740341,
-      "seq": "toy-d1b3309577928e63",
-      "site": "slickdeals",
-      "title": "Melissa & Doug PAW Patrol Dino Adventure Water WOW! Role Play Set (15-Piece) $10.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20562132-melissa-doug-paw-patrol-dino-adventure-water-wow-role-play-set-15-piece-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562327",
       "sent": 1797745590,
       "seq": "toy-cdf4cd96d5c39180",
@@ -3445,6 +3437,14 @@
       "site": "slickdeals",
       "title": "LEGO Speed Champions Disney Pixar Cars Lightning McQueen Building Set (77255) $22.36 + Free Shipping w/ Walmart+ or on $",
       "url": "https://slickdeals.net/f/20562429-lego-speed-champions-disney-pixar-cars-lightning-mcqueen-building-set-77255-22-36-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20570553",
+      "sent": 1798346101,
+      "seq": "toy-7d4da9a2f8a18f3e",
+      "site": "slickdeals",
+      "title": "$3.19: Teenage Mutant Ninja Turtles: Shredder's Revenge - Ultimate Edition @ Loaded",
+      "url": "https://slickdeals.net/f/20570553-3-19-teenage-mutant-ninja-turtles-shredder-s-revenge-ultimate-edition-loaded?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3452,7 +3452,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798344355,
+  "last_expiry_check": 1798346102,
   "meh": {
     "last_change_utc": "2026-12-26T05:01:34+00:00",
     "last_key": "2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope 2 for $19.99|https://meh.com/deals/2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-spectrum-optics-easymicro-60x-120x-led-lighted-zoom-microscope-dku",
@@ -3827,17 +3827,6 @@
       "cuisinart-double-flip-belgian-waffle-maker-eww"
     ],
     "slickdeals": [
-      "20586846",
-      "20591481",
-      "20591478",
-      "20591475",
-      "20591463",
-      "20591499",
-      "20591496",
-      "20591493",
-      "20591490",
-      "20578908",
-      "20591529",
       "20591526",
       "20591523",
       "20591514",
@@ -4426,7 +4415,18 @@
       "20593410",
       "20593407",
       "20593416",
-      "20593413"
+      "20593413",
+      "20565045",
+      "20570553",
+      "20567850",
+      "20565360",
+      "20593449",
+      "20593446",
+      "20593443",
+      "20593440",
+      "20593425",
+      "20593422",
+      "20593419"
     ],
     "woot": [
       "forums.woot.com-topic-2759566",
