@@ -3274,7 +3274,7 @@
   "health": {
     "sidedeal": "ok",
     "slickdeals": "ok",
-    "woot": "error: HTTP Error 429: Too Many Requests"
+    "woot": "ok"
   },
   "last_expiry_check": 1798389423,
   "meh": {
@@ -3653,7 +3653,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20593443",
       "20593440",
       "20593425",
       "20593422",
@@ -4252,7 +4251,8 @@
       "20595444",
       "20595441",
       "20595459",
-      "20595462"
+      "20595462",
+      "20593446"
     ],
     "woot": [
       "forums.woot.com-topic-2759934",
