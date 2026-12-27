@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20563326",
-      "sent": 1797776168,
-      "seq": "toy-83cb94d93feccb06",
-      "site": "slickdeals",
-      "title": "[AC] Bendy and the Dark Revival - Nintendo Switch $20.72 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20563326-ac-bendy-and-the-dark-revival-nintendo-switch-20-72-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20563419",
       "sent": 1797777628,
       "seq": "toy-b95a002bdb6a924b",
@@ -3332,7 +3324,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798380373,
+  "last_expiry_check": 1798381684,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
