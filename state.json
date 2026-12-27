@@ -3445,6 +3445,30 @@
       "site": "slickdeals",
       "title": "$3.19: Teenage Mutant Ninja Turtles: Shredder's Revenge - Ultimate Edition @ Loaded",
       "url": "https://slickdeals.net/f/20570553-3-19-teenage-mutant-ninja-turtles-shredder-s-revenge-ultimate-edition-loaded?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20582367",
+      "sent": 1798348391,
+      "seq": "toy-5756265711a1e621",
+      "site": "slickdeals",
+      "title": "Pok\u00e9mon: Adventures in the Orange Islands - The Complete Collection (DVD) $9.96 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20582367-pok-mon-adventures-in-the-orange-islands-the-complete-collection-dvd-9-96-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20571360",
+      "sent": 1798348391,
+      "seq": "toy-dd3ebaa0cbedfe36",
+      "site": "slickdeals",
+      "title": "Boys Ribbed Knit Beanie and Gloves Set, 2 Piece, One Size (Minecraft or Sonic) - $4.99",
+      "url": "https://slickdeals.net/f/20571360-boys-ribbed-knit-beanie-and-gloves-set-2-piece-one-size-minecraft-or-sonic-4-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20593563",
+      "sent": 1798348391,
+      "seq": "toy-3eecf24840986042",
+      "site": "slickdeals",
+      "title": "168 Pieces LEGO Snowman Ornaments (40812) $8.22 + Free S&H w/ Prime or $35+",
+      "url": "https://slickdeals.net/f/20593563-168-pieces-lego-snowman-ornaments-40812-8-22-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3829,10 +3853,6 @@
       "fanttik-s300-x9-cross-75psi-tire-sup-paddle-board-inflator-with-deflation-pne"
     ],
     "slickdeals": [
-      "20589540",
-      "20591640",
-      "20591622",
-      "20591619",
       "20591643",
       "20591655",
       "20591649",
@@ -4428,7 +4448,11 @@
       "20593560",
       "20593557",
       "20593554",
-      "20593551"
+      "20593551",
+      "20582367",
+      "20571360",
+      "20593566",
+      "20593563"
     ],
     "woot": [
       "forums.woot.com-topic-2759566",
