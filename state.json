@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20553594",
-      "sent": 1797886098,
-      "seq": "toy-9b558d265f692577",
-      "site": "slickdeals",
-      "title": "20-Count Nerf N Series N1 Darts $1.81 + Free Shipping w/ Circle Card or on $35+",
-      "url": "https://slickdeals.net/f/20553594-20-count-nerf-n-series-n1-darts-1-81-free-shipping-w-circle-card-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20567028",
-      "sent": 1797886222,
-      "seq": "toy-27aacad2348bc872",
-      "site": "slickdeals",
-      "title": "124-Pc LEGO Creator 3 in 1 Turtle w/ a Water Lily Flower (31377) $7 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20567028-124-pc-lego-creator-3-in-1-turtle-w-a-water-lily-flower-31377-7-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20569860",
       "sent": 1797887333,
       "seq": "toy-a5bc6f91a70052ef",
@@ -2448,14 +2432,6 @@
       "url": "https://slickdeals.net/f/20596524-5-hallmark-minecraft-christmas-ornament-creeper-funko-pop-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20596518",
-      "sent": 1798411237,
-      "seq": "toy-0f8f4c0849311919",
-      "site": "slickdeals",
-      "title": "$15.99* | 281-Pc LEGO Birthday Numbers Building Set at Amazon",
-      "url": "https://slickdeals.net/f/20596518-15-99-281-pc-lego-birthday-numbers-building-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20596581",
       "sent": 1798412547,
       "seq": "toy-bf0b3e59e581ace0",
@@ -2744,14 +2720,6 @@
       "url": "https://slickdeals.net/f/20600367-23-99-lego-speed-champions-ken-block-s-65-ford-mustang-hoonicorn-v1-77262?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20600742",
-      "sent": 1798491179,
-      "seq": "toy-1af3ffe25632dae7",
-      "site": "slickdeals",
-      "title": "Spider-Man: Brand New Day (UHD) Amazon $5.99 to buy or $1.99 to rent",
-      "url": "https://slickdeals.net/f/20600742-spider-man-brand-new-day-uhd-amazon-5-99-to-buy-or-1-99-to-rent?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20600757",
       "sent": 1798491426,
       "seq": "toy-97c65ca05bab3af4",
@@ -2773,7 +2741,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798490767,
+  "last_expiry_check": 1798492041,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3157,8 +3125,6 @@
       "cozy-gear-2-piece-fleece-lounge-sets-2-styles-jwx"
     ],
     "slickdeals": [
-      "20598627",
-      "20598630",
       "20596296",
       "20596236",
       "20598636",
@@ -3756,7 +3722,9 @@
       "20600775",
       "20600772",
       "20600769",
-      "20568261"
+      "20568261",
+      "20569728",
+      "20600784"
     ],
     "woot": [
       "forums.woot.com-topic-2760528",
