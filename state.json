@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20566863",
-      "sent": 1797849948,
-      "seq": "toy-565aa09afc0b6c1f",
-      "site": "slickdeals",
-      "title": "2842-Pc LEGO Editions FIFA World Cup Official Trophy Building Set $112.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20566863-2842-pc-lego-editions-fifa-world-cup-official-trophy-building-set-112-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20566854",
-      "sent": 1797849948,
-      "seq": "toy-c5fdfe37ccf553df",
-      "site": "slickdeals",
-      "title": "736-Pc. LEGO Chinese Festivals Prosperity Carp Leaping Building Kit  $47.95 + Free Shipping",
-      "url": "https://slickdeals.net/f/20566854-736-pc-lego-chinese-festivals-prosperity-carp-leaping-building-kit-47-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20566851",
-      "sent": 1797849948,
-      "seq": "toy-94dfb0112f6d9f4d",
-      "site": "slickdeals",
-      "title": "$5.70: Melissa & Doug Seek & Find Sticker Pad, Animals, 400+ Stickers, 14 Scenes to Color",
-      "url": "https://slickdeals.net/f/20566851-5-70-melissa-doug-seek-find-sticker-pad-animals-400-stickers-14-scenes-to-color?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20566884",
       "sent": 1797850321,
       "seq": "toy-b30e4ad7179183a5",
@@ -3093,7 +3069,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798453799,
+  "last_expiry_check": 1798455011,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3474,7 +3450,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20596353",
       "20596350",
       "20596347",
       "20596341",
@@ -4073,7 +4048,8 @@
       "20598480",
       "20598489",
       "20598486",
-      "20594112"
+      "20594112",
+      "20598492"
     ],
     "woot": [
       "forums.woot.com-topic-2760501",
