@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20567028",
-      "sent": 1797854866,
-      "seq": "toy-27aacad2348bc872",
-      "site": "slickdeals",
-      "title": "124-Pc LEGO Creator 3 in 1 Turtle w/ a Water Lily Flower (31377) $7 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20567028-124-pc-lego-creator-3-in-1-turtle-w-a-water-lily-flower-31377-7-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20567013",
-      "sent": 1797854866,
-      "seq": "toy-12ff80baeaf6b56b",
-      "site": "slickdeals",
-      "title": "274-Pc LEGO Botanicals Mini Orchid Building Set (10343) $24 + Free Shipping",
-      "url": "https://slickdeals.net/f/20567013-274-pc-lego-botanicals-mini-orchid-building-set-10343-24-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20567070",
       "sent": 1797856103,
       "seq": "toy-ce42e929bc20d5e2",
@@ -3061,7 +3045,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798458650,
+  "last_expiry_check": 1798459867,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3442,7 +3426,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20584128",
       "20596494",
       "20596491",
       "20596488",
@@ -4041,7 +4024,8 @@
       "20598627",
       "20598630",
       "20596296",
-      "20596236"
+      "20596236",
+      "20598636"
     ],
     "woot": [
       "forums.woot.com-topic-2760501",
