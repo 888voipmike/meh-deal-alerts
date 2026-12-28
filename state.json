@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20567208",
-      "sent": 1797858014,
-      "seq": "toy-86d8522c74ef0225",
-      "site": "slickdeals",
-      "title": "$6.99, FS Prime,  Amazon Essentials Men's vests, Marvel, Happy Mickey, or Star Wars, lim sizes, Woot",
-      "url": "https://slickdeals.net/f/20567208-6-99-fs-prime-amazon-essentials-men-s-vests-marvel-happy-mickey-or-star-wars-lim-sizes-woot?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20567304",
       "sent": 1797859252,
       "seq": "toy-9ba43ab1a287d0fa",
@@ -3053,7 +3045,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798462287,
+  "last_expiry_check": 1798463509,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3434,11 +3426,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20596653",
-      "20596647",
-      "20596644",
-      "20596632",
-      "20569647",
       "20579955",
       "20596659",
       "20584104",
@@ -4033,7 +4020,12 @@
       "20598783",
       "20598798",
       "20598795",
-      "20598792"
+      "20598792",
+      "20598828",
+      "20598825",
+      "20598822",
+      "20598819",
+      "20598801"
     ],
     "woot": [
       "forums.woot.com-topic-2760501",
