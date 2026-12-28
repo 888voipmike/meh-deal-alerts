@@ -3127,14 +3127,6 @@
       "url": "https://slickdeals.net/f/20596071-crkd-nitro-deck-handheld-pro-controller-for-nintendo-switch-renegade-raider-fortnite-edition-34-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20596140",
-      "sent": 1798403869,
-      "seq": "toy-fc883ea49fdf7d4d",
-      "site": "slickdeals",
-      "title": "$19.99 AMAZON Puyo Puyo Tetris 2S - Nintendo Switch 2",
-      "url": "https://slickdeals.net/f/20596140-19-99-amazon-puyo-puyo-tetris-2s-nintendo-switch-2?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20596422",
       "sent": 1798409226,
       "seq": "toy-8f66c500399f51df",
@@ -3204,7 +3196,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798417299,
+  "last_expiry_check": 1798418581,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3583,8 +3575,6 @@
       "thule-enroute-21l-backpack"
     ],
     "slickdeals": [
-      "20594679",
-      "20594667",
       "20594664",
       "20594661",
       "20594658",
@@ -4182,7 +4172,9 @@
       "20594637",
       "20596782",
       "20596779",
-      "20596773"
+      "20596773",
+      "20596791",
+      "20596788"
     ],
     "woot": [
       "forums.woot.com-topic-2760133",
