@@ -1,54 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20569248",
-      "sent": 1797881178,
-      "seq": "toy-d59a83d842d0ebd5",
-      "site": "slickdeals",
-      "title": "eShop: Loop Hero (Nintendo Switch Digital Download) $2.49",
-      "url": "https://slickdeals.net/f/20569248-eshop-loop-hero-nintendo-switch-digital-download-2-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20569284",
-      "sent": 1797881427,
-      "seq": "toy-f82bf9551483ea7f",
-      "site": "slickdeals",
-      "title": "eShop: Octopath Traveler 0 (Nintendo Switch 2 Digital Download) Deluxe $29.99 / Standard $24.99",
-      "url": "https://slickdeals.net/f/20569284-eshop-octopath-traveler-0-nintendo-switch-2-digital-download-deluxe-29-99-standard-24-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20569299",
-      "sent": 1797881552,
-      "seq": "toy-1c35d06f4132752b",
-      "site": "slickdeals",
-      "title": "eShop: Carrion (Nintendo Switch Digital Download) $2.99",
-      "url": "https://slickdeals.net/f/20569299-eshop-carrion-nintendo-switch-digital-download-2-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20562741",
-      "sent": 1797881676,
-      "seq": "toy-94b8d3d2e82dc468",
-      "site": "slickdeals",
-      "title": "60-Pc LEGO Storage Brick Square w/ Santa Recruitment Bag Building Set (Red) $7.80 + Free Pickup",
-      "url": "https://slickdeals.net/f/20562741-lego-storage-brick-square-with-santa-recruitment-bag-red-7-79?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20569311",
-      "sent": 1797881676,
-      "seq": "toy-828d1df8d16b6256",
-      "site": "slickdeals",
-      "title": "Lovers in a Dangerous Spacetime (Nintendo Switch Digital Download) $7.49",
-      "url": "https://slickdeals.net/f/20569311-lovers-in-a-dangerous-spacetime-nintendo-switch-digital-download-7-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20569398",
-      "sent": 1797882288,
-      "seq": "toy-0d8f548c06866305",
-      "site": "slickdeals",
-      "title": "Crash Bandicoot 4: It's About Time (Nintendo Switch Digital Download) $13.19",
-      "url": "https://slickdeals.net/f/20569398-crash-bandicoot-4-it-s-about-time-nintendo-switch-digital-download-13-19?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20569443",
       "sent": 1797882412,
       "seq": "toy-9c50b477256b0245",
@@ -2048,14 +2000,6 @@
       "url": "https://slickdeals.net/f/20575344-pre-order-hyrule-warriors-age-of-calamity-definitive-edition-nintendo-switch-2-59-88-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20573538",
-      "sent": 1798264113,
-      "seq": "toy-77ac68f04fdf195d",
-      "site": "slickdeals",
-      "title": "Nintendo Switch 32GB Monster Hunter Rise Deluxe Edition Console Bundle $319.40 + Free Shipping",
-      "url": "https://slickdeals.net/f/20573538-nintendo-switch-32gb-monster-hunter-rise-deluxe-edition-console-bundle-319-40-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20590311",
       "sent": 1798265318,
       "seq": "toy-9602d88fc679e146",
@@ -2856,14 +2800,6 @@
       "url": "https://slickdeals.net/f/20600304-24-59-jurassic-world-dolores-deluxe-puppetronic-interactive-dinosaur-toy?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20575494",
-      "sent": 1798485248,
-      "seq": "toy-64fdb89ccfa22350",
-      "site": "slickdeals",
-      "title": "Bestbuy: KINGDOM HEARTS Collection [I\u2013III] - Nintendo Switch 2 $59.99",
-      "url": "https://slickdeals.net/f/20575494-bestbuy-kingdom-hearts-collection-i-iii-nintendo-switch-2-59-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20600367",
       "sent": 1798485371,
       "seq": "toy-d0f09edb39aa2110",
@@ -2877,7 +2813,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798485865,
+  "last_expiry_check": 1798487095,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3862,7 +3798,6 @@
       "20600442"
     ],
     "woot": [
-      "forums.woot.com-topic-2760524",
       "forums.woot.com-topic-2760527",
       "forums.woot.com-topic-2760526",
       "forums.woot.com-topic-2760525",
@@ -4461,7 +4396,8 @@
       "forums.woot.com-topic-2767564",
       "forums.woot.com-topic-2767566",
       "forums.woot.com-topic-2767565",
-      "forums.woot.com-topic-2767567"
+      "forums.woot.com-topic-2767567",
+      "forums.woot.com-topic-2767568"
     ]
   }
 }
