@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20566884",
-      "sent": 1797850321,
-      "seq": "toy-b30e4ad7179183a5",
-      "site": "slickdeals",
-      "title": "171-Pc LEGO Botanicals Cosmos Flowers Building Set (11514) $7.82 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20566884-171-pc-lego-botanicals-cosmos-flowers-building-set-11514-7-82-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20566893",
-      "sent": 1797850570,
-      "seq": "toy-bc7b2b661241518c",
-      "site": "slickdeals",
-      "title": "$6: LEGO\u00ae Botanicals Purple Flower Arrangement Puzzle (1001 pcs), 30.38 x 22.39 inches, with Poster at Amazon",
-      "url": "https://slickdeals.net/f/20566893-6-lego-botanicals-purple-flower-arrangement-puzzle-1001-pcs-30-38-x-22-39-inches-with-poster-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20567028",
       "sent": 1797854866,
       "seq": "toy-27aacad2348bc872",
@@ -3069,7 +3053,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798455011,
+  "last_expiry_check": 1798456223,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3450,8 +3434,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20596365",
-      "20579316",
       "20584650",
       "20596377",
       "20596389",
@@ -4049,7 +4031,9 @@
       "20598498",
       "20591274",
       "20598513",
-      "20598510"
+      "20598510",
+      "20598519",
+      "20598516"
     ],
     "woot": [
       "forums.woot.com-topic-2760501",
