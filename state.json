@@ -2320,14 +2320,6 @@
       "url": "https://slickdeals.net/f/20592633-12-oz-thermos-funtainer-water-bottle-bluey-12-79?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20592678",
-      "sent": 1798327673,
-      "seq": "toy-176e86a196155bd8",
-      "site": "slickdeals",
-      "title": "Hallmark Nintendo Super Mario Toad Christmas Ornament (Super Mario Toad) $5.49",
-      "url": "https://slickdeals.net/f/20592678-hallmark-nintendo-super-mario-toad-christmas-ornament-super-mario-toad-5-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20592687",
       "sent": 1798327797,
       "seq": "toy-d761292885865a8c",
@@ -2965,7 +2957,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798482169,
+  "last_expiry_check": 1798483396,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3347,9 +3339,6 @@
       "xming-mini-projector-q1se-with-stand-dbq"
     ],
     "slickdeals": [
-      "20598009",
-      "20598006",
-      "20598003",
       "20598000",
       "20598051",
       "20598048",
@@ -3946,7 +3935,10 @@
       "20600208",
       "20600205",
       "20600202",
-      "20600211"
+      "20600211",
+      "20600229",
+      "20600226",
+      "20600223"
     ],
     "woot": [
       "forums.woot.com-topic-2760507",
