@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20568018",
-      "sent": 1797867783,
-      "seq": "toy-f250b302494f6a78",
-      "site": "slickdeals",
-      "title": "71-pc LEGO City Rides Police Truck (60481) $6.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20568018-71-pc-lego-city-rides-police-truck-60481-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20568213",
       "sent": 1797870012,
       "seq": "toy-1800e5349dd9d1c8",
@@ -2981,7 +2973,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798472205,
+  "last_expiry_check": 1798473483,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3362,13 +3354,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20587650",
-      "20574489",
-      "20581518",
-      "20590785",
-      "20597400",
-      "20597397",
-      "20597391",
       "20595198",
       "20593494",
       "20590311",
@@ -3961,7 +3946,14 @@
       "20599491",
       "20585988",
       "20599503",
-      "20599500"
+      "20599500",
+      "20597379",
+      "20572188",
+      "20599524",
+      "20599521",
+      "20599518",
+      "20599515",
+      "20599506"
     ],
     "woot": [
       "forums.woot.com-topic-2760498",
