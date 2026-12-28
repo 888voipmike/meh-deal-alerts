@@ -2910,6 +2910,14 @@
       "site": "slickdeals",
       "title": "$24.59: Jurassic World Dolores Deluxe Puppetronic Interactive Dinosaur Toy",
       "url": "https://slickdeals.net/f/20600304-24-59-jurassic-world-dolores-deluxe-puppetronic-interactive-dinosaur-toy?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20575494",
+      "sent": 1798485248,
+      "seq": "toy-64fdb89ccfa22350",
+      "site": "slickdeals",
+      "title": "Bestbuy: KINGDOM HEARTS Collection [I\u2013III] - Nintendo Switch 2 $59.99",
+      "url": "https://slickdeals.net/f/20575494-bestbuy-kingdom-hearts-collection-i-iii-nintendo-switch-2-59-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3300,8 +3308,6 @@
       "aukey-magfusion-z-3-in-1-qi2-foldable-magnetic-charging-station-tnq"
     ],
     "slickdeals": [
-      "20589864",
-      "20586183",
       "20598144",
       "20598141",
       "20598183",
@@ -3899,7 +3905,9 @@
       "20569746",
       "20600334",
       "20600346",
-      "20600343"
+      "20600343",
+      "20595921",
+      "20575494"
     ],
     "woot": [
       "forums.woot.com-topic-2760507",
