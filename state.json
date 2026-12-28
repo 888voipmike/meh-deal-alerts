@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20567586",
-      "sent": 1797863755,
-      "seq": "toy-4588af334d2aa891",
-      "site": "slickdeals",
-      "title": "$8.99 | Marvel's Guardians of the Galaxy PS4 & PS5 (PS4/PS5 Digital Download) at Playstation Store",
-      "url": "https://slickdeals.net/f/20567586-8-99-marvel-s-guardians-of-the-galaxy-ps4-ps5-ps4-ps5-digital-download-at-playstation-store?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20567637",
-      "sent": 1797864004,
-      "seq": "toy-28778e3b9587bb8d",
-      "site": "slickdeals",
-      "title": "Super7 Teenage Mutant Ninja Turtles Reaction+ Wave 01 - Raphael Action Figure - $14.40 + MORE",
-      "url": "https://slickdeals.net/f/20567637-super7-teenage-mutant-ninja-turtles-reaction-wave-01-raphael-action-figure-14-40-more?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20567643",
-      "sent": 1797864128,
-      "seq": "toy-719465097bda285c",
-      "site": "slickdeals",
-      "title": "Tamagotchi Nano x Star Wars - Grogu (Blue) - $15.46 @ Amazon",
-      "url": "https://slickdeals.net/f/20567643-tamagotchi-nano-x-star-wars-grogu-blue-15-46-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20567763",
       "sent": 1797864981,
       "seq": "toy-ac11cfe2ed3ef72b",
@@ -3014,6 +2990,14 @@
       "site": "slickdeals",
       "title": "Yakuza 0: Director\u2019s Cut (Nintendo Switch 2 Game-Key Card) $24.03 + Free Shipping w/ Prime or on orders over $35",
       "url": "https://slickdeals.net/f/20599029-yakuza-0-director-s-cut-nintendo-switch-2-game-key-card-24-03-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20599194",
+      "sent": 1798469708,
+      "seq": "toy-93d4644930acb935",
+      "site": "slickdeals",
+      "title": "Mattel Brick Shop Toyota Supra MKIV '94 Construction Game | Hot Wheels Elite, 10+",
+      "url": "https://slickdeals.net/f/20599194-mattel-brick-shop-toyota-supra-mkiv-94-construction-game-hot-wheels-elite-10?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3021,7 +3005,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798468487,
+  "last_expiry_check": 1798469708,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3402,12 +3386,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20596953",
-      "20570760",
-      "20596977",
-      "20596968",
-      "20596965",
-      "20596962",
       "20596989",
       "20594685",
       "20596992",
@@ -4001,7 +3979,13 @@
       "20599173",
       "20593410",
       "20599182",
-      "20599179"
+      "20599179",
+      "20573553",
+      "20596950",
+      "20599194",
+      "20599191",
+      "20599188",
+      "20599185"
     ],
     "woot": [
       "forums.woot.com-topic-2760499",
