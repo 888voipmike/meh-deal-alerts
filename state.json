@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20568381",
-      "sent": 1797871720,
-      "seq": "toy-94c51802cbce2479",
-      "site": "slickdeals",
-      "title": "eShop: DREDGE (NIntendo Switch Digital Download) Deluxe $10.79 / Standard $9.99",
-      "url": "https://slickdeals.net/f/20568381-eshop-dredge-nintendo-switch-digital-download-deluxe-10-79-standard-9-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562687",
       "sent": 1797873636,
       "seq": "toy-689a1b9ece1d8ac5",
@@ -2512,14 +2504,6 @@
       "url": "https://slickdeals.net/f/20593650-baby-boys-sweatshirt-and-joggers-2-piece-set-light-grey-heather-monster-jam-or-snoopy-5-72?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20593800",
-      "sent": 1798351640,
-      "seq": "toy-91ba4ed063ce6839",
-      "site": "slickdeals",
-      "title": "Call of Duty: Modern Warfare 4 Standard Edition - Nintendo Switch 2 $44.99",
-      "url": "https://slickdeals.net/f/20593800-call-of-duty-modern-warfare-4-standard-edition-nintendo-switch-2-44-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20593908",
       "sent": 1798353243,
       "seq": "toy-465e2e75ce8a4ef7",
@@ -2973,7 +2957,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798475970,
+  "last_expiry_check": 1798477216,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3355,8 +3339,6 @@
       "xming-mini-projector-q1se-with-stand-dbq"
     ],
     "slickdeals": [
-      "20597616",
-      "20597613",
       "20597610",
       "20597601",
       "20597598",
@@ -3954,7 +3936,9 @@
       "20599797",
       "20599809",
       "20599806",
-      "20599803"
+      "20599803",
+      "20599815",
+      "20599812"
     ],
     "woot": [
       "forums.woot.com-topic-2760496",
