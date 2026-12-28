@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20558247",
-      "sent": 1797827014,
-      "seq": "toy-959db2684ff05fda",
-      "site": "slickdeals",
-      "title": "BJ's Club Members: Splatoon Raiders (Nintendo Switch 2) $40 + Free Pickup on $50+",
-      "url": "https://slickdeals.net/f/20558247-bj-s-club-members-splatoon-raiders-nintendo-switch-2-40-free-pickup-on-50?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20565888",
       "sent": 1797829110,
       "seq": "toy-f25f178a4db6be80",
@@ -3252,7 +3244,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798431145,
+  "last_expiry_check": 1798432455,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3631,7 +3623,6 @@
       "thule-enroute-21l-backpack"
     ],
     "slickdeals": [
-      "20595243",
       "20586273",
       "20591658",
       "20591241",
@@ -4230,7 +4221,8 @@
       "20597424",
       "20597421",
       "20597418",
-      "20597427"
+      "20597427",
+      "20597433"
     ],
     "woot": [
       "forums.woot.com-topic-2760133",
