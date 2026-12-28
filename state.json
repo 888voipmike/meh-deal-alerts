@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20567835",
-      "sent": 1797866180,
-      "seq": "toy-974dc4ce7a4e427d",
-      "site": "slickdeals",
-      "title": "Trails in the Sky 1st Chapter (Nintendo Switch / Switch 2 Digital Download) $29.99",
-      "url": "https://slickdeals.net/f/20567835-trails-in-the-sky-1st-chapter-nintendo-switch-switch-2-digital-download-29-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20568018",
       "sent": 1797867783,
       "seq": "toy-f250b302494f6a78",
@@ -2989,7 +2981,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798470951,
+  "last_expiry_check": 1798472205,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3370,12 +3362,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20597214",
-      "20597211",
-      "20597205",
-      "20597202",
-      "20597238",
-      "20597235",
       "20597229",
       "20587350",
       "20582988",
@@ -3969,7 +3955,13 @@
       "20555910",
       "20599407",
       "20599404",
-      "20592957"
+      "20592957",
+      "20588424",
+      "20587008",
+      "20599422",
+      "20599416",
+      "20599413",
+      "20599410"
     ],
     "woot": [
       "forums.woot.com-topic-2760499",
