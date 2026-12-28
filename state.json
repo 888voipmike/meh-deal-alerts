@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562792",
-      "sent": 1797831673,
-      "seq": "toy-084cc7f1ff7a4660",
-      "site": "slickdeals",
-      "title": "LEGO Wicked Glinda & Elphaba Bookends 75691 $77.99",
-      "url": "https://slickdeals.net/f/20562792-lego-wicked-glinda-elphaba-bookends-75691-77-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "forums.woot.com-topic-2758645",
       "offer_url": "https://home.woot.com/offers/3-set-dinosaur-excavation-tool-kit",
       "sent": 1797832894,
@@ -3228,7 +3220,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798436187,
+  "last_expiry_check": 1798437493,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3609,7 +3601,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20595387",
       "20595384",
       "20595414",
       "20595417",
@@ -4208,7 +4199,8 @@
       "20583741",
       "20588679",
       "20595396",
-      "20597565"
+      "20597565",
+      "20597589"
     ],
     "woot": [
       "forums.woot.com-topic-2760133",
