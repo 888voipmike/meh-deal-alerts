@@ -1,77 +1,6 @@
 {
   "alerts": [
     {
-      "id": "forums.woot.com-topic-2758645",
-      "offer_url": "https://home.woot.com/offers/3-set-dinosaur-excavation-tool-kit",
-      "sent": 1797832894,
-      "seq": "toy-c11749a5a95d9c64",
-      "site": "woot",
-      "title": "3-Set Dinosaur Excavation Tool Kit",
-      "url": "https://forums.woot.com/t/3-set-dinosaur-excavation-tool-kit/2758645"
-    },
-    {
-      "id": "forums.woot.com-topic-2758644",
-      "offer_url": "https://home.woot.com/offers/10-set-dinosaur-excavation-tool-kit",
-      "sent": 1797832894,
-      "seq": "toy-3cd914bca7bea6b3",
-      "site": "woot",
-      "title": "10-Set Dinosaur Excavation Tool Kit",
-      "url": "https://forums.woot.com/t/10-set-dinosaur-excavation-tool-kit/2758644"
-    },
-    {
-      "id": "forums.woot.com-topic-2758639",
-      "offer_url": "https://home.woot.com/offers/red-2-in-1-dinosaur-cars",
-      "sent": 1797832894,
-      "seq": "toy-1cdabd57825c150c",
-      "site": "woot",
-      "title": "Red 2-in-1 Dinosaur Cars",
-      "url": "https://forums.woot.com/t/red-2-in-1-dinosaur-cars/2758639"
-    },
-    {
-      "id": "forums.woot.com-topic-2758638",
-      "offer_url": "https://home.woot.com/offers/rechargeable-all-terrain-rc-truck",
-      "sent": 1797832894,
-      "seq": "toy-0f208c3381f967c4",
-      "site": "woot",
-      "title": "Rechargeable All-Terrain RC Truck",
-      "url": "https://forums.woot.com/t/rechargeable-all-terrain-rc-truck/2758638"
-    },
-    {
-      "id": "forums.woot.com-topic-2758637",
-      "offer_url": "https://home.woot.com/offers/green-all-terrain-rc-car",
-      "sent": 1797832895,
-      "seq": "toy-ee05c67fe59942de",
-      "site": "woot",
-      "title": "Green All-Terrain RC Car",
-      "url": "https://forums.woot.com/t/green-all-terrain-rc-car/2758637"
-    },
-    {
-      "id": "forums.woot.com-topic-2758636",
-      "offer_url": "https://home.woot.com/offers/sturdy-all-terrain-rc-truck",
-      "sent": 1797832895,
-      "seq": "toy-ce8f79f92457580f",
-      "site": "woot",
-      "title": "Sturdy All-Terrain RC Truck",
-      "url": "https://forums.woot.com/t/sturdy-all-terrain-rc-truck/2758636"
-    },
-    {
-      "id": "forums.woot.com-topic-2758635",
-      "offer_url": "https://home.woot.com/offers/blue-118-transforming-rc-car",
-      "sent": 1797832895,
-      "seq": "toy-71125c76adacfbb3",
-      "site": "woot",
-      "title": "Blue 1:18 Transforming RC Car",
-      "url": "https://forums.woot.com/t/blue-1-18-transforming-rc-car/2758635"
-    },
-    {
-      "id": "20560893",
-      "sent": 1797833990,
-      "seq": "toy-82858484c1eabf13",
-      "site": "slickdeals",
-      "title": "Boys' Baseball Hat (Avengers, Spiderman, or Disney Pixar Toy Story) $4 + Free Pickup",
-      "url": "https://slickdeals.net/f/20560893-boys-baseball-hat-spiderman-avengers-or-toy-story-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20562768",
       "sent": 1797838856,
       "seq": "toy-66f540c196548320",
@@ -3228,7 +3157,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798437493,
+  "last_expiry_check": 1798438792,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3609,8 +3538,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20595594",
-      "20592660",
       "20590926",
       "20585595",
       "20595606",
@@ -4208,7 +4135,9 @@
       "20572629",
       "20597673",
       "20597679",
-      "20597685"
+      "20597685",
+      "20595228",
+      "20597691"
     ],
     "woot": [
       "forums.woot.com-topic-2760502",
