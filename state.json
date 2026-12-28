@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562672",
-      "sent": 1797861263,
-      "seq": "toy-1a9905209ae30e95",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars The Razor Crest Mini-Build 30728 $3.49",
-      "url": "https://slickdeals.net/f/20562672-lego-star-wars-the-razor-crest-mini-build-30728-3-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20541063",
-      "sent": 1797861637,
-      "seq": "toy-000b81de5cffe544",
-      "site": "slickdeals",
-      "title": "Star Wars The Black Series Rotta the Hutt Action Figure or Star Wars Anakin Evolution 5'' Vehicle and 4 Figure $35.99",
-      "url": "https://slickdeals.net/f/20541063-star-wars-the-black-series-rotta-the-hutt-action-figure-or-star-wars-anakin-evolution-5-vehicle-and-4-figure-35-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20567490",
       "sent": 1797862454,
       "seq": "toy-bcb01e1159190fc3",
@@ -3053,7 +3037,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798466007,
+  "last_expiry_check": 1798467246,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3434,10 +3418,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20596770",
-      "20596767",
-      "20594637",
-      "20596782",
       "20596779",
       "20596773",
       "20596791",
@@ -4033,7 +4013,11 @@
       "20599005",
       "20599002",
       "20583696",
-      "20599008"
+      "20599008",
+      "20572590",
+      "20599023",
+      "20599020",
+      "20599014"
     ],
     "woot": [
       "forums.woot.com-topic-2760501",
