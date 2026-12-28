@@ -1,46 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20569089",
-      "sent": 1797879954,
-      "seq": "toy-d14016aec4c9358d",
-      "site": "slickdeals",
-      "title": "eShop: Kingdom Hearts HD 1.5+2.5 ReMIX (Nintendo Switch 2) $23.99",
-      "url": "https://slickdeals.net/f/20569089-eshop-kingdom-hearts-hd-1-5-2-5-remix-nintendo-switch-2-23-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20569242",
-      "sent": 1797881053,
-      "seq": "toy-931ceb572c427ea3",
-      "site": "slickdeals",
-      "title": "eShop: Enter the Gungeon (Nintendo Switch Digital Download) $2.49",
-      "url": "https://slickdeals.net/f/20569242-eshop-enter-the-gungeon-nintendo-switch-digital-download-2-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20569233",
-      "sent": 1797881054,
-      "seq": "toy-44bb99c87ec71f3b",
-      "site": "slickdeals",
-      "title": "1705 Pcs LEGO ONE PIECE Garp's Marine Battleship Building Toy $143.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20569233-1705-pcs-lego-one-piece-garp-s-marine-battleship-building-toy-143-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20569197",
-      "sent": 1797881054,
-      "seq": "toy-c10829a5c28fa6e2",
-      "site": "slickdeals",
-      "title": "eShop: Final Fantasy VII Rebirth (Nintendo Switch 2) Deluxe $10.49 / Standard $7.49",
-      "url": "https://slickdeals.net/f/20569197-eshop-final-fantasy-vii-rebirth-nintendo-switch-2-deluxe-10-49-standard-7-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20569170",
-      "sent": 1797881054,
-      "seq": "toy-331c783902bc7c9f",
-      "site": "slickdeals",
-      "title": "eShop: Yakuza 0 Director's Cut (Nintendo Switch 2 Digital Download) $19.99",
-      "url": "https://slickdeals.net/f/20569170-eshop-yakuza-0-director-s-cut-nintendo-switch-2-digital-download-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20569248",
       "sent": 1797881178,
       "seq": "toy-d59a83d842d0ebd5",
@@ -2728,14 +2688,6 @@
       "url": "https://slickdeals.net/f/20593053-kroger-in-store-or-store-pickup-ymmv-mattel-hot-wheels-20-car-pack-6-60?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20597622",
-      "sent": 1798437923,
-      "seq": "toy-ca0b0bc5cedcc6e9",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Learn-to-Play 25-Key Wooden Mini Piano Toy w/ Songbook $38.39",
-      "url": "https://slickdeals.net/f/20597622-melissa-doug-learn-to-play-25-key-wooden-mini-piano-toy-w-songbook-38-39?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20597766",
       "sent": 1798441787,
       "seq": "toy-82a3c0fedfcf54a2",
@@ -2872,14 +2824,6 @@
       "url": "https://slickdeals.net/f/20599650-lego-speed-champions-porsche-911-gt3-rs-super-car-77239-21-55?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20597622",
-      "sent": 1798478961,
-      "seq": "toy-ca0b0bc5cedcc6e9",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Learn-to-Play 25-Key Wooden Mini Piano Toy w/ Songbook $38.39",
-      "url": "https://slickdeals.net/f/20597622-melissa-doug-learn-to-play-25-key-wooden-mini-piano-toy-w-songbook-38-39?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20597151",
       "sent": 1798479330,
       "seq": "toy-2cbf0672b28c7757",
@@ -2933,7 +2877,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798484631,
+  "last_expiry_check": 1798485865,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3316,7 +3260,6 @@
       "aukey-magfusion-z-3-in-1-qi2-foldable-magnetic-charging-station-tnq"
     ],
     "slickdeals": [
-      "20598171",
       "20598168",
       "20598165",
       "20598162",
@@ -3915,7 +3858,8 @@
       "20600361",
       "20600376",
       "20581698",
-      "20583126"
+      "20583126",
+      "20600388"
     ],
     "woot": [
       "forums.woot.com-topic-2760507",
