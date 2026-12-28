@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562687",
-      "sent": 1797873636,
-      "seq": "toy-689a1b9ece1d8ac5",
-      "site": "slickdeals",
-      "title": "LEGO Sunflowers Building Toy Set 40524 $8.99",
-      "url": "https://slickdeals.net/f/20562687-lego-sunflowers-building-toy-set-40524-8-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20545134",
       "sent": 1797874260,
       "seq": "toy-f01982b62f66943a",
@@ -2928,14 +2920,6 @@
       "url": "https://slickdeals.net/f/20596926-lego-speed-champions-time-machine-from-back-to-the-future-77256-357-pcs-22-42?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20599587",
-      "sent": 1798474108,
-      "seq": "toy-f5681b3abdc3a695",
-      "site": "slickdeals",
-      "title": "LEGO Snowman Ornaments 40812 $8.29",
-      "url": "https://slickdeals.net/f/20599587-lego-snowman-ornaments-40812-8-29?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20599623",
       "sent": 1798474478,
       "seq": "toy-6441544ef248f218",
@@ -2957,7 +2941,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798477216,
+  "last_expiry_check": 1798478467,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3339,8 +3323,6 @@
       "xming-mini-projector-q1se-with-stand-dbq"
     ],
     "slickdeals": [
-      "20597691",
-      "20568282",
       "20597709",
       "20597706",
       "20597703",
@@ -3938,12 +3920,11 @@
       "20599869",
       "20599890",
       "20599887",
-      "20599884"
+      "20599884",
+      "20584467",
+      "20599893"
     ],
     "woot": [
-      "forums.woot.com-topic-2760515",
-      "forums.woot.com-topic-2760514",
-      "forums.woot.com-topic-2760513",
       "forums.woot.com-topic-2760512",
       "forums.woot.com-topic-2760511",
       "forums.woot.com-topic-2760509",
@@ -4540,7 +4521,10 @@
       "forums.woot.com-topic-2767549",
       "forums.woot.com-topic-2767548",
       "forums.woot.com-topic-2767547",
-      "forums.woot.com-topic-2767546"
+      "forums.woot.com-topic-2767546",
+      "forums.woot.com-topic-2767552",
+      "forums.woot.com-topic-2767551",
+      "forums.woot.com-topic-2767550"
     ]
   }
 }
