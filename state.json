@@ -2934,6 +2934,14 @@
       "site": "slickdeals",
       "title": "LEGO Speed Champions Porsche 911 GT3 RS Super Car 77239 $21.55",
       "url": "https://slickdeals.net/f/20599650-lego-speed-champions-porsche-911-gt3-rs-super-car-77239-21-55?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20597622",
+      "sent": 1798478961,
+      "seq": "toy-ca0b0bc5cedcc6e9",
+      "site": "slickdeals",
+      "title": "Melissa & Doug Learn-to-Play 25-Key Wooden Mini Piano Toy w/ Songbook $38.39",
+      "url": "https://slickdeals.net/f/20597622-melissa-doug-learn-to-play-25-key-wooden-mini-piano-toy-w-songbook-38-39?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3323,8 +3331,6 @@
       "xming-mini-projector-q1se-with-stand-dbq"
     ],
     "slickdeals": [
-      "20597736",
-      "20589918",
       "20575062",
       "20597769",
       "20597766",
@@ -3922,7 +3928,9 @@
       "20599920",
       "20599917",
       "20599914",
-      "20599896"
+      "20599896",
+      "20597622",
+      "20599944"
     ],
     "woot": [
       "forums.woot.com-topic-2760507",
