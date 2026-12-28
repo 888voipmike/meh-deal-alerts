@@ -1,46 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20568942",
-      "sent": 1797878617,
-      "seq": "toy-def8990ea81f8a77",
-      "site": "slickdeals",
-      "title": "Melissa & Doug 17-Piece Wooden Take-Along Tabletop Railroad & Train Set $24.49 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20568942-melissa-doug-17-piece-wooden-take-along-tabletop-railroad-train-set-24-49-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20568969",
-      "sent": 1797878741,
-      "seq": "toy-436b9447dc53a75a",
-      "site": "slickdeals",
-      "title": "Dying Light: Definitive Edition (Nintendo Switch Digital Download) $4.99",
-      "url": "https://slickdeals.net/f/20568969-dying-light-definitive-edition-nintendo-switch-digital-download-4-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20569005",
-      "sent": 1797878990,
-      "seq": "toy-5046db6f5b954d1c",
-      "site": "slickdeals",
-      "title": "Hollow Knight (Nintendo Switch / Switch 2 Digital Download) $7.50",
-      "url": "https://slickdeals.net/f/20569005-hollow-knight-nintendo-switch-switch-2-digital-download-7-50?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20569068",
-      "sent": 1797879830,
-      "seq": "toy-ac12f52a3700590e",
-      "site": "slickdeals",
-      "title": "eShop: Sonic Racing: CrossWorlds - Nintendo Switch 2 Edition (Digital) $19.99",
-      "url": "https://slickdeals.net/f/20569068-eshop-sonic-racing-crossworlds-nintendo-switch-2-edition-digital-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20569044",
-      "sent": 1797879830,
-      "seq": "toy-be63580605e41edb",
-      "site": "slickdeals",
-      "title": "eShop: Pentiment (Nintendo Switch Digital Download) $4.99",
-      "url": "https://slickdeals.net/f/20569044-eshop-pentiment-nintendo-switch-digital-download-4-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20569089",
       "sent": 1797879954,
       "seq": "toy-d14016aec4c9358d",
@@ -2848,14 +2808,6 @@
       "url": "https://slickdeals.net/f/20596581-15-99-mcfarlane-toys-dc-multiverse-batman-challengers-of-the-unknown-7in-action-figure-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
-      "id": "20598972",
-      "sent": 1798466507,
-      "seq": "toy-1c868867530652fb",
-      "site": "slickdeals",
-      "title": "168-Pc LEGO Snowman Ornaments (40812) $8.22 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20598972-168-pc-lego-snowman-ornaments-40812-8-22-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20599008",
       "sent": 1798467001,
       "seq": "toy-aa04de683cdee0e0",
@@ -2965,7 +2917,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798483396,
+  "last_expiry_check": 1798484631,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3348,11 +3300,6 @@
       "aukey-magfusion-z-3-in-1-qi2-foldable-magnetic-charging-station-tnq"
     ],
     "slickdeals": [
-      "20598087",
-      "20598084",
-      "20598081",
-      "20598108",
-      "20598096",
       "20598093",
       "20598123",
       "20598120",
@@ -3947,7 +3894,12 @@
       "20600304",
       "20600301",
       "20600298",
-      "20590572"
+      "20590572",
+      "20597829",
+      "20597091",
+      "20600322",
+      "20600319",
+      "20600316"
     ],
     "woot": [
       "forums.woot.com-topic-2760507",
