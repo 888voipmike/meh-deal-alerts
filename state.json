@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20567304",
-      "sent": 1797859252,
-      "seq": "toy-9ba43ab1a287d0fa",
-      "site": "slickdeals",
-      "title": "$24 Star Wars Power Crystal Lightsaber Toy w/ Lights & Sounds (10 Kyber Crystals)",
-      "url": "https://slickdeals.net/f/20567304-24-star-wars-power-crystal-lightsaber-toy-w-lights-sounds-10-kyber-crystals?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562672",
       "sent": 1797861263,
       "seq": "toy-1a9905209ae30e95",
@@ -3045,7 +3037,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798463509,
+  "last_expiry_check": 1798464741,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
