@@ -2750,6 +2750,14 @@
       "site": "slickdeals",
       "title": "Spider-Man: Brand New Day (UHD) Amazon $5.99 to buy or $1.99 to rent",
       "url": "https://slickdeals.net/f/20600742-spider-man-brand-new-day-uhd-amazon-5-99-to-buy-or-1-99-to-rent?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20600757",
+      "sent": 1798491426,
+      "seq": "toy-97c65ca05bab3af4",
+      "site": "slickdeals",
+      "title": "Star Wars Galactic Racer - Xbox Series X/PS5 $50",
+      "url": "https://slickdeals.net/f/20600757-star-wars-galactic-racer-xbox-series-x-ps5-50?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3141,9 +3149,6 @@
       "cozy-gear-2-piece-fleece-lounge-sets-2-styles-jwx"
     ],
     "slickdeals": [
-      "20598591",
-      "20595684",
-      "20585295",
       "20598618",
       "20598615",
       "20598612",
@@ -3740,7 +3745,10 @@
       "20600727",
       "20600721",
       "20600751",
-      "20600748"
+      "20600748",
+      "20600766",
+      "20600757",
+      "20600754"
     ],
     "woot": [
       "forums.woot.com-topic-2760528",
