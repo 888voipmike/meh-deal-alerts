@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20569602",
-      "sent": 1797883596,
-      "seq": "toy-31c52af23ed8a366",
-      "site": "slickdeals",
-      "title": "Super Mario Bros. Men's Relaxed Graphic Hoodie, High Five Bros, Red - $13.04",
-      "url": "https://slickdeals.net/f/20569602-super-mario-bros-men-s-relaxed-graphic-hoodie-high-five-bros-red-13-04?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20553594",
       "sent": 1797886098,
       "seq": "toy-9b558d265f692577",
@@ -2757,7 +2749,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798488316,
+  "last_expiry_check": 1798489542,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
