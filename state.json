@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20570133",
-      "sent": 1797890464,
-      "seq": "toy-e776f4c53e16d11a",
-      "site": "slickdeals",
-      "title": "$3.89: LEGO Batman Trilogy @ Loaded",
-      "url": "https://slickdeals.net/f/20570133-3-89-lego-batman-trilogy-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562684",
       "sent": 1797893909,
       "seq": "toy-fac6fe6764f962ce",
@@ -2733,7 +2725,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798494466,
+  "last_expiry_check": 1798495666,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3117,10 +3109,6 @@
       "cozy-gear-2-piece-fleece-lounge-sets-2-styles-jwx"
     ],
     "slickdeals": [
-      "20598864",
-      "20598867",
-      "20568153",
-      "20598885",
       "20598900",
       "20598897",
       "20598909",
@@ -3716,7 +3704,11 @@
       "20601009",
       "20601006",
       "20601003",
-      "20601000"
+      "20601000",
+      "20598705",
+      "20597724",
+      "20601024",
+      "20601021"
     ],
     "woot": [
       "forums.woot.com-topic-2760528",
