@@ -2959,14 +2959,6 @@
       "url": "https://slickdeals.net/f/20593650-baby-boys-sweatshirt-and-joggers-2-piece-set-light-grey-heather-monster-jam-or-snoopy-5-72?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20593653",
-      "sent": 1798349951,
-      "seq": "toy-b8836950433d641c",
-      "site": "slickdeals",
-      "title": "Military Only: Final Fantasy Resonance, Halo Campaign Evolved, Pokemon Legends Z-A & More $20 + FS on $49+",
-      "url": "https://slickdeals.net/f/20593653-military-only-final-fantasy-resonance-halo-campaign-evolved-pokemon-legends-z-a-more-20-fs-on-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20593800",
       "sent": 1798351640,
       "seq": "toy-91ba4ed063ce6839",
@@ -3212,7 +3204,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798422354,
+  "last_expiry_check": 1798423642,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
@@ -3591,7 +3583,6 @@
       "thule-enroute-21l-backpack"
     ],
     "slickdeals": [
-      "20594883",
       "20594877",
       "20582304",
       "20594898",
@@ -4190,7 +4181,8 @@
       "20597022",
       "20597013",
       "20597025",
-      "20597028"
+      "20597028",
+      "20597037"
     ],
     "woot": [
       "forums.woot.com-topic-2760133",
