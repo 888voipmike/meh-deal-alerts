@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20565702",
-      "sent": 1797824197,
-      "seq": "toy-06782ade15d2abe4",
-      "site": "slickdeals",
-      "title": "Split Fiction (Nintendo Switch 2) - $29.97 @ Walmart",
-      "url": "https://slickdeals.net/f/20565702-split-fiction-nintendo-switch-2-29-97-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20565759",
       "sent": 1797825544,
       "seq": "toy-7c4fa6be7063a31d",
@@ -3228,7 +3220,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798428623,
+  "last_expiry_check": 1798429824,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
