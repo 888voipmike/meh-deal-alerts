@@ -3197,6 +3197,14 @@
       "site": "slickdeals",
       "title": "LEGO Disney and Pixar WALL-E and EVE 43279, 811 Pcs $56",
       "url": "https://slickdeals.net/f/20596896-lego-disney-and-pixar-wall-e-and-eve-43279-811-pcs-56?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20596926",
+      "sent": 1798420532,
+      "seq": "toy-c1af958300f2379f",
+      "site": "slickdeals",
+      "title": "LEGO Speed Champions Time Machine from Back to the Future 77256, 357 Pcs $22.42",
+      "url": "https://slickdeals.net/f/20596926-lego-speed-champions-time-machine-from-back-to-the-future-77256-357-pcs-22-42?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3583,8 +3591,6 @@
       "thule-enroute-21l-backpack"
     ],
     "slickdeals": [
-      "20594796",
-      "20594793",
       "20592891",
       "20594799",
       "20594805",
@@ -4182,7 +4188,9 @@
       "20596893",
       "20596890",
       "20596887",
-      "20596875"
+      "20596875",
+      "20596926",
+      "20596923"
     ],
     "woot": [
       "forums.woot.com-topic-2760133",
