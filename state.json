@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20567070",
-      "sent": 1797856103,
-      "seq": "toy-ce42e929bc20d5e2",
-      "site": "slickdeals",
-      "title": "Hori Piranha Plant Camera for Nintendo Switch 2 $18.89 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20567070-hori-piranha-plant-camera-for-nintendo-switch-2-18-89-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20567079",
-      "sent": 1797856228,
-      "seq": "toy-e78a6b4072ca50a0",
-      "site": "slickdeals",
-      "title": "$16.91, Sam's Club, Nikko 1:12 Pro Trucks Toyota Gazoo Dakar RC Car Toy",
-      "url": "https://slickdeals.net/f/20567079-16-91-sam-s-club-nikko-1-12-pro-trucks-toyota-gazoo-dakar-rc-car-toy?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20567130",
       "sent": 1797857392,
       "seq": "toy-bae2aa2786bf2c23",
@@ -3053,7 +3037,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798459867,
+  "last_expiry_check": 1798461078,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3434,7 +3418,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20596536",
       "20596533",
       "20596530",
       "20596527",
@@ -4033,7 +4016,8 @@
       "20593245",
       "20598663",
       "20598675",
-      "20598672"
+      "20598672",
+      "20598678"
     ],
     "woot": [
       "forums.woot.com-topic-2760501",
