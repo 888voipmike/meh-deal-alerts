@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20565888",
-      "sent": 1797829110,
-      "seq": "toy-f25f178a4db6be80",
-      "site": "slickdeals",
-      "title": "Costco - Star Wars AT-AT R/C + 2-inch Mini Figures $14.97 in store only YMMV",
-      "url": "https://slickdeals.net/f/20565888-costco-star-wars-at-at-r-c-2-inch-mini-figures-14-97-in-store-only-ymmv?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20550891",
-      "sent": 1797829730,
-      "seq": "toy-fa60ce1e1903cef9",
-      "site": "slickdeals",
-      "title": "Teenage Mutant Ninja Turtles: The Last Ronin II--Re-Evolution Hardcover 12.51 $12.51",
-      "url": "https://slickdeals.net/f/20550891-teenage-mutant-ninja-turtles-the-last-ronin-ii-re-evolution-hardcover-12-51-12-51?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20562792",
       "sent": 1797831673,
       "seq": "toy-084cc7f1ff7a4660",
@@ -3244,7 +3228,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798433674,
+  "last_expiry_check": 1798434884,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3625,8 +3609,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20595330",
-      "20595321",
       "20580747",
       "20580510",
       "20572437",
@@ -4224,7 +4206,9 @@
       "20597493",
       "20597505",
       "20597499",
-      "20597508"
+      "20597508",
+      "20594424",
+      "20572320"
     ],
     "woot": [
       "forums.woot.com-topic-2760133",
