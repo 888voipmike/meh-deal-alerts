@@ -2974,6 +2974,14 @@
       "site": "slickdeals",
       "title": "LEGO Snowman Ornaments 40812 $8.29",
       "url": "https://slickdeals.net/f/20599587-lego-snowman-ornaments-40812-8-29?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20599623",
+      "sent": 1798474478,
+      "seq": "toy-6441544ef248f218",
+      "site": "slickdeals",
+      "title": "LEGO Speed Champions The Fast and The Furious Toyota Supra MK4 77260 $24",
+      "url": "https://slickdeals.net/f/20599623-lego-speed-champions-the-fast-and-the-furious-toyota-supra-mk4-77260-24?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3362,9 +3370,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20597457",
-      "20597454",
-      "20580645",
       "20597463",
       "20594010",
       "20597487",
@@ -3961,7 +3966,10 @@
       "20575650",
       "20599599",
       "20599593",
-      "20599617"
+      "20599617",
+      "20599629",
+      "20599623",
+      "20599620"
     ],
     "woot": [
       "forums.woot.com-topic-2760497",
