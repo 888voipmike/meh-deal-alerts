@@ -3158,6 +3158,14 @@
       "site": "slickdeals",
       "title": "[AC] $13.97* | The Rogue Prince of Persia (Nintendo Switch) at Amazon",
       "url": "https://slickdeals.net/f/20598177-ac-13-97-the-rogue-prince-of-persia-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20598210",
+      "sent": 1798448426,
+      "seq": "toy-e1c880dc5d2b01c3",
+      "site": "slickdeals",
+      "title": "[AC] $10.43* | Jada Star Wars Boba Fett 2017 Ford GT Die-Cast Collectible Car (1:32 Scale) at Amazon",
+      "url": "https://slickdeals.net/f/20598210-ac-10-43-jada-star-wars-boba-fett-2017-ford-gt-die-cast-collectible-car-1-32-scale-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3546,9 +3554,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20596044",
-      "20596035",
-      "20596032",
       "20596029",
       "20587593",
       "20596053",
@@ -4145,7 +4150,10 @@
       "20598192",
       "20598189",
       "20595996",
-      "20598204"
+      "20598204",
+      "20595789",
+      "20598210",
+      "20598207"
     ],
     "woot": [
       "forums.woot.com-topic-2760501",
