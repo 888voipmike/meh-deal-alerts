@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20566626",
-      "sent": 1797843974,
-      "seq": "toy-b149f588fc83a84d",
-      "site": "slickdeals",
-      "title": "[AC] $25.62 | R-TYPE\u0394 HD+ (Nintendo Switch) at Amazon",
-      "url": "https://slickdeals.net/f/20566626-ac-25-62-r-type-hd-nintendo-switch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20566638",
-      "sent": 1797844098,
-      "seq": "toy-bbbdae1a81f9a3c6",
-      "site": "slickdeals",
-      "title": "1000-Piece Just Play LEGO Icons Seasonal Holiday Express Train Jigsaw Puzzle w/ Poster $6 + Free Shipping w/ Prime or on",
-      "url": "https://slickdeals.net/f/20566638-1000-piece-just-play-lego-icons-seasonal-holiday-express-train-jigsaw-puzzle-w-poster-6-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20564613",
       "sent": 1797844222,
       "seq": "toy-36906a8b318058c6",
@@ -3173,7 +3157,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798447697,
+  "last_expiry_check": 1798448921,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3554,9 +3538,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20596056",
-      "20572455",
-      "20596071",
       "20596068",
       "20587635",
       "20596086",
@@ -4153,7 +4134,10 @@
       "20598237",
       "20598234",
       "20598231",
-      "20598228"
+      "20598228",
+      "20598246",
+      "20598243",
+      "20598240"
     ],
     "woot": [
       "forums.woot.com-topic-2760501",
