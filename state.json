@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562768",
-      "sent": 1797838856,
-      "seq": "toy-66f540c196548320",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars SMART Play: Yoda\u2019s Hut and Jedi Training 75422 $39.19",
-      "url": "https://slickdeals.net/f/20562768-lego-star-wars-smart-play-yoda-s-hut-and-jedi-training-75422-39-19?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20566626",
       "sent": 1797843974,
       "seq": "toy-b149f588fc83a84d",
@@ -3165,7 +3157,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798442656,
+  "last_expiry_check": 1798443935,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3546,8 +3538,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20571519",
-      "20591964",
       "20592750",
       "20578608",
       "20595735",
@@ -4145,7 +4135,9 @@
       "20593605",
       "20578545",
       "20597820",
-      "20597829"
+      "20597829",
+      "20595297",
+      "20597835"
     ],
     "woot": [
       "forums.woot.com-topic-2760502",
