@@ -3157,7 +3157,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798438792,
+  "last_expiry_check": 1798440093,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3538,8 +3538,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20595630",
-      "20581608",
       "20595639",
       "20592702",
       "20595645",
@@ -4137,7 +4135,9 @@
       "20597724",
       "20594817",
       "20587290",
-      "20590383"
+      "20590383",
+      "20592804",
+      "20597736"
     ],
     "woot": [
       "forums.woot.com-topic-2760502",
