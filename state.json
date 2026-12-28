@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20567763",
-      "sent": 1797864981,
-      "seq": "toy-ac11cfe2ed3ef72b",
-      "site": "slickdeals",
-      "title": "Trails in The Sky 2nd Chapter Digital Deluxe Edition (Nintendo Switch) $63.99",
-      "url": "https://slickdeals.net/f/20567763-trails-in-the-sky-2nd-chapter-digital-deluxe-edition-nintendo-switch-63-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20567745",
-      "sent": 1797864981,
-      "seq": "toy-dcf8d8bb42f6eb45",
-      "site": "slickdeals",
-      "title": "Divinity: Original Sin 2 (Nintendo Switch / Switch 2 Digital Download) $19.99",
-      "url": "https://slickdeals.net/f/20567745-divinity-original-sin-2-nintendo-switch-switch-2-digital-download-19-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20567700",
-      "sent": 1797864981,
-      "seq": "toy-56fa36e941112f50",
-      "site": "slickdeals",
-      "title": "700-Piece LEGO Star Wars Brick-Built Star Wars Logo Kit $47.99 + Free Shipping",
-      "url": "https://slickdeals.net/f/20567700-700-piece-lego-star-wars-brick-built-star-wars-logo-kit-47-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20567775",
-      "sent": 1797865105,
-      "seq": "toy-e1b051c4ff59e520",
-      "site": "slickdeals",
-      "title": "Metal Slug Attack Reloaded (Nintendo Switch Digital) $4.99",
-      "url": "https://slickdeals.net/f/20567775-metal-slug-attack-reloaded-nintendo-switch-digital-4-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20567835",
       "sent": 1797866180,
       "seq": "toy-974dc4ce7a4e427d",
@@ -3021,7 +2989,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798469708,
+  "last_expiry_check": 1798470951,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3402,9 +3370,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20597073",
-      "20597079",
-      "20597085",
       "20591466",
       "20597094",
       "20597091",
@@ -4001,7 +3966,10 @@
       "20599272",
       "20599269",
       "20591553",
-      "20599290"
+      "20599290",
+      "20599302",
+      "20599299",
+      "20599293"
     ],
     "woot": [
       "forums.woot.com-topic-2760499",
