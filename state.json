@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20566704",
-      "sent": 1797845438,
-      "seq": "toy-2557df3de94f8957",
-      "site": "slickdeals",
-      "title": "Spider-Man: Brand New Day (2026) (4K UHD Digital Film; MA) $9.99 via Amazon/Fandango at Home",
-      "url": "https://slickdeals.net/f/20566704-spider-man-brand-new-day-2026-4k-uhd-digital-film-ma-9-99-via-amazon-fandango-at-home?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20566698",
-      "sent": 1797845438,
-      "seq": "toy-73220b4b18a827dc",
-      "site": "slickdeals",
-      "title": "LEGO Technic 1966 Ford GT40 MKII Race Car 42223, 793 Pcs $60",
-      "url": "https://slickdeals.net/f/20566698-lego-technic-1966-ford-gt40-mkii-race-car-42223-793-pcs-60?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20566725",
-      "sent": 1797846275,
-      "seq": "toy-3201a8c1c1961dd4",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars: The Mandalorian and Grogu The Razor Crest Starship - 75447, 930 Pcs $120",
-      "url": "https://slickdeals.net/f/20566725-lego-star-wars-the-mandalorian-and-grogu-the-razor-crest-starship-75447-930-pcs-120?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20566770",
       "sent": 1797847502,
       "seq": "toy-ff5d2f535ae393a2",
@@ -3141,7 +3117,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798450147,
+  "last_expiry_check": 1798451368,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3522,10 +3498,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20596218",
-      "20596215",
-      "20574342",
-      "20571162",
       "20596224",
       "20596227",
       "20592810",
@@ -4121,7 +4093,11 @@
       "20598372",
       "20573964",
       "20598375",
-      "20598378"
+      "20598378",
+      "20598390",
+      "20598387",
+      "20598384",
+      "20598381"
     ],
     "woot": [
       "forums.woot.com-topic-2760501",
