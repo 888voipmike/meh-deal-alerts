@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20569860",
-      "sent": 1797887333,
-      "seq": "toy-a5bc6f91a70052ef",
-      "site": "slickdeals",
-      "title": "2-Piece Beanie & Gloves Set (The Grinch, Pok\u00e9mon, Sonic, The Mandalorian & More) from $3.99 + Free Shipping w/ Walmart+ ",
-      "url": "https://slickdeals.net/f/20569860-2-piece-beanie-gloves-set-the-grinch-pok-mon-sonic-the-mandalorian-more-from-3-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20570133",
       "sent": 1797890464,
       "seq": "toy-e776f4c53e16d11a",
@@ -1976,14 +1968,6 @@
       "url": "https://slickdeals.net/f/20591166-hela-harmony-edition-nintendo-switch-2-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20591283",
-      "sent": 1798295880,
-      "seq": "toy-0ead325faf1b0251",
-      "site": "slickdeals",
-      "title": "Hallmark Keepsake Nintendo Christmas Ornament (Mario Kart Lakitu) $11.99",
-      "url": "https://slickdeals.net/f/20591283-hallmark-keepsake-nintendo-christmas-ornament-mario-kart-lakitu-11-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20591502",
       "sent": 1798299581,
       "seq": "toy-44788e477758c54f",
@@ -2302,14 +2286,6 @@
       "site": "slickdeals",
       "title": "Target at link: 50% off select Roblox keyboard & mouse pads",
       "url": "https://slickdeals.net/f/20594754-target-at-link-50-off-select-roblox-keyboard-mouse-pads?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20591283",
-      "sent": 1798376266,
-      "seq": "toy-0ead325faf1b0251",
-      "site": "slickdeals",
-      "title": "Hallmark Keepsake Nintendo Christmas Ornament (Mario Kart Lakitu) $12",
-      "url": "https://slickdeals.net/f/20591283-hallmark-keepsake-nintendo-christmas-ornament-mario-kart-lakitu-11-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     },
     {
       "id": "20587512",
@@ -2742,6 +2718,14 @@
       "site": "slickdeals",
       "title": "Hallmark Keepsake My Little Pony Christmas Ornament (Transformers) $9.59",
       "url": "https://slickdeals.net/f/20600814-hallmark-keepsake-my-little-pony-christmas-ornament-transformers-9-59?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20600853",
+      "sent": 1798493253,
+      "seq": "toy-efd49ca08b253d09",
+      "site": "slickdeals",
+      "title": "YMMV PowerA Advantage Wireless Controller for Nintendo Switch 2 - Mario & Yoshi $29.83",
+      "url": "https://slickdeals.net/f/20600853-ymmv-powera-advantage-wireless-controller-for-nintendo-switch-2-mario-yoshi-29-83?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2749,7 +2733,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798492041,
+  "last_expiry_check": 1798493254,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3133,9 +3117,6 @@
       "cozy-gear-2-piece-fleece-lounge-sets-2-styles-jwx"
     ],
     "slickdeals": [
-      "20598708",
-      "20598705",
-      "20598702",
       "20598711",
       "20598717",
       "20598714",
@@ -3732,7 +3713,10 @@
       "20588739",
       "20571951",
       "20600841",
-      "20600835"
+      "20600835",
+      "20600856",
+      "20600853",
+      "20600850"
     ],
     "woot": [
       "forums.woot.com-topic-2760528",
