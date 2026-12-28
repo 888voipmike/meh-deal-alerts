@@ -3229,6 +3229,14 @@
       "site": "slickdeals",
       "title": "LEGO Botanicals Daisies 11508 $9.89",
       "url": "https://slickdeals.net/f/20597364-lego-botanicals-daisies-11508-9-89?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20590311",
+      "sent": 1798431709,
+      "seq": "toy-9602d88fc679e146",
+      "site": "slickdeals",
+      "title": "DEERC - Brushless RC Car for Adults 46+MPH, 1/14 4WD Off-Road Remote Control Monster Truck $135.98",
+      "url": "https://slickdeals.net/f/20590311-deerc-brushless-rc-car-for-adults-46-mph-1-14-4wd-off-road-remote-control-monster-truck-135-98?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -3615,9 +3623,6 @@
       "thule-enroute-21l-backpack"
     ],
     "slickdeals": [
-      "20589240",
-      "20580744",
-      "20595207",
       "20576610",
       "20595219",
       "20565879",
@@ -4214,7 +4219,10 @@
       "20590785",
       "20597400",
       "20597397",
-      "20597391"
+      "20597391",
+      "20595198",
+      "20593494",
+      "20590311"
     ],
     "woot": [
       "forums.woot.com-topic-2760133",
