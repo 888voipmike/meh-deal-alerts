@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20545134",
-      "sent": 1797874260,
-      "seq": "toy-f01982b62f66943a",
-      "site": "slickdeals",
-      "title": "Sam's Club: 65-Piece LEGO DUPLO Brick Box Building Set $13.91 + Free S/H on $50+ for Plus Members",
-      "url": "https://slickdeals.net/f/20545134-sam-s-club-65-piece-lego-duplo-brick-box-building-set-13-91-free-s-h-on-50-for-plus-members?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20568942",
       "sent": 1797878617,
       "seq": "toy-def8990ea81f8a77",
@@ -2973,7 +2965,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798478467,
+  "last_expiry_check": 1798479699,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3355,7 +3347,6 @@
       "xming-mini-projector-q1se-with-stand-dbq"
     ],
     "slickdeals": [
-      "20597796",
       "20593872",
       "20593605",
       "20578545",
@@ -3954,7 +3945,8 @@
       "20599983",
       "20599980",
       "20599977",
-      "20600007"
+      "20600007",
+      "20600010"
     ],
     "woot": [
       "forums.woot.com-topic-2760507",
