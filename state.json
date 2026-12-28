@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20570424",
-      "sent": 1797896010,
-      "seq": "toy-1e349fa2d2657835",
-      "site": "slickdeals",
-      "title": "PicassoTiles Magnetic Tiles, Safari Theme Mini Diamond Series ... &More - $15",
-      "url": "https://slickdeals.net/f/20570424-picassotiles-magnetic-tiles-safari-theme-mini-diamond-series-more-15?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20552094",
-      "sent": 1797896134,
-      "seq": "toy-c52edefcb9d287a0",
-      "site": "slickdeals",
-      "title": "Monster Jam 1:64 Scale Die-Cast Toys (various) (Styles May Vary) $3.88",
-      "url": "https://slickdeals.net/f/20552094-monster-jam-1-64-scale-die-cast-toys-various-styles-may-vary-3-88?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20570553",
       "sent": 1797897230,
       "seq": "toy-7d4da9a2f8a18f3e",
@@ -2733,7 +2717,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798500616,
+  "last_expiry_check": 1798501832,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3118,8 +3102,6 @@
       "milex-sew-easy-handheld-electric-sewing-machine-tgs"
     ],
     "slickdeals": [
-      "20599134",
-      "20599131",
       "20587194",
       "20599140",
       "20560350",
@@ -3717,7 +3699,9 @@
       "20601276",
       "20601273",
       "20601282",
-      "20601279"
+      "20601279",
+      "20601300",
+      "20601297"
     ],
     "woot": [
       "forums.woot.com-topic-2760533",
