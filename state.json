@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20564613",
-      "sent": 1797844222,
-      "seq": "toy-36906a8b318058c6",
-      "site": "slickdeals",
-      "title": "35-Pc LEGO DC Batman: Bruce Wayne and the Batsuit Building Toy $3.50 + Free Pickup",
-      "url": "https://slickdeals.net/f/20564613-lego-dc-batman-bruce-wayne-and-the-batsuit-30726-3-49?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20566683",
-      "sent": 1797845064,
-      "seq": "toy-aeed2a198db4e055",
-      "site": "slickdeals",
-      "title": "LEGO - Star Wars Venator-Class Attack Cruiser 75441 $64",
-      "url": "https://slickdeals.net/f/20566683-lego-star-wars-venator-class-attack-cruiser-75441-64?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20566704",
       "sent": 1797845438,
       "seq": "toy-2557df3de94f8957",
@@ -3157,7 +3141,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798448921,
+  "last_expiry_check": 1798450147,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3538,7 +3522,6 @@
       "ginsu-kiso-utility-knife-original-slicer-combo-set-lkl"
     ],
     "slickdeals": [
-      "20596149",
       "20596146",
       "20593842",
       "20596167",
@@ -4137,7 +4120,8 @@
       "20596116",
       "20598312",
       "20598321",
-      "20598315"
+      "20598315",
+      "20598324"
     ],
     "woot": [
       "forums.woot.com-topic-2760501",
