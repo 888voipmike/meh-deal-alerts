@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20565759",
-      "sent": 1797825544,
-      "seq": "toy-7c4fa6be7063a31d",
-      "site": "slickdeals",
-      "title": "$5 Walmart - Reallly Nice Long Sleeve  Character Christmas PJ's Toddlers size 18m-5T (Bluey, Disney, Spiderman and more)",
-      "url": "https://slickdeals.net/f/20565759-5-walmart-reallly-nice-long-sleeve-character-christmas-pj-s-toddlers-size-18m-5t-bluey-disney-spiderman-and-more-2-piece-sets?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20558247",
       "sent": 1797827014,
       "seq": "toy-959db2684ff05fda",
@@ -3244,7 +3236,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798429824,
+  "last_expiry_check": 1798431145,
   "meh": {
     "last_change_utc": "2026-12-27T05:02:50+00:00",
     "last_key": "Wash N Whips 5-Piece Car Care Set $19.99|https://meh.com/deals/wash-n-whips-5-piece-car-care-set-wic?utm_source=deals&utm_medium=rss&utm_campaign=wash-n-whips-5-piece-car-care-set-wic",
