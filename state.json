@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562684",
-      "sent": 1797893909,
-      "seq": "toy-fac6fe6764f962ce",
-      "site": "slickdeals",
-      "title": "LEGO Technic Mighty Machines Mystery Box Building Toy (1 LEGO Vehicle) $3.50 + Free Pickup",
-      "url": "https://slickdeals.net/f/20562684-lego-technic-mighty-machines-building-toy-42233-3-49?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20570403",
       "sent": 1797894912,
       "seq": "toy-cf9a8c08d4c14475",
@@ -2749,7 +2741,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798498079,
+  "last_expiry_check": 1798499401,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3134,7 +3126,6 @@
       "milex-sew-easy-handheld-electric-sewing-machine-tgs"
     ],
     "slickdeals": [
-      "20599017",
       "20599044",
       "20567553",
       "20599050",
@@ -3733,7 +3724,8 @@
       "20601195",
       "20589636",
       "20582844",
-      "20601201"
+      "20601201",
+      "20601204"
     ],
     "woot": [
       "forums.woot.com-topic-2760533",
