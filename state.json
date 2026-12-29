@@ -1,38 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20554143",
-      "sent": 1797900884,
-      "seq": "toy-cfee76eb39d37c39",
-      "site": "slickdeals",
-      "title": "$14.39* | 25-pc Melissa & Doug Super Smile Dentist Play Set at Amazon",
-      "url": "https://slickdeals.net/f/20554143-14-39-25-pc-melissa-doug-super-smile-dentist-play-set-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20570796",
-      "sent": 1797901132,
-      "seq": "toy-4a7cfc75ab094e34",
-      "site": "slickdeals",
-      "title": "Angry Birds or Super Mario Pajama Set $5.99",
-      "url": "https://slickdeals.net/f/20570796-angry-birds-or-super-mario-pajama-set-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20570808",
-      "sent": 1797901256,
-      "seq": "toy-689e274605f72c3e",
-      "site": "slickdeals",
-      "title": "$5.99: Batman - The Telltale Series @ Steam",
-      "url": "https://slickdeals.net/f/20570808-5-99-batman-the-telltale-series-steam?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20568018",
-      "sent": 1797902108,
-      "seq": "toy-f250b302494f6a78",
-      "site": "slickdeals",
-      "title": "71-pc LEGO City Rides Police Truck (60481) $6.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20568018-71-pc-lego-city-rides-police-truck-60481-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20570877",
       "sent": 1797902355,
       "seq": "toy-398adf5d4e2299d3",
@@ -2685,7 +2653,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798505683,
+  "last_expiry_check": 1798506960,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3070,7 +3038,6 @@
       "milex-sew-easy-handheld-electric-sewing-machine-tgs"
     ],
     "slickdeals": [
-      "20599404",
       "20592957",
       "20588424",
       "20587008",
@@ -3669,7 +3636,8 @@
       "20599050",
       "20601525",
       "20601510",
-      "20599401"
+      "20599401",
+      "20601528"
     ],
     "woot": [
       "forums.woot.com-topic-2760533",
