@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20571171",
-      "sent": 1797904805,
-      "seq": "toy-879543984f0549b8",
-      "site": "slickdeals",
-      "title": "[AC] Marsupilami 2: Salsa Palombia - Nintendo Switch $26.70 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20571171-ac-marsupilami-2-salsa-palombia-nintendo-switch-26-70-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20568213",
       "sent": 1797906220,
       "seq": "toy-1800e5349dd9d1c8",
@@ -2408,14 +2400,6 @@
       "url": "https://slickdeals.net/f/20598210-ac-10-43-jada-star-wars-boba-fett-2017-ford-gt-die-cast-collectible-car-1-32-scale-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20598411",
-      "sent": 1798451971,
-      "seq": "toy-e60d94b1a6638a17",
-      "site": "slickdeals",
-      "title": "Hallmark Nintendo Christmas Ornament (Super Mario Luigi) $5.49 + Free S&H w/ Prime or $35+",
-      "url": "https://slickdeals.net/f/20598411-hallmark-nintendo-christmas-ornament-super-mario-luigi-5-49-free-s-h-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20595684",
       "sent": 1798459008,
       "seq": "toy-3742cc8e99978c4b",
@@ -2645,7 +2629,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798509490,
+  "last_expiry_check": 1798510735,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
