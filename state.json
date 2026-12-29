@@ -2574,6 +2574,14 @@
       "site": "slickdeals",
       "title": "$10.40: Paw Patrol GUND The Dino Movie Rubble 6-Inch Plush Toy",
       "url": "https://slickdeals.net/f/20601999-10-40-paw-patrol-gund-the-dino-movie-rubble-6-inch-plush-toy?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20602164",
+      "sent": 1798519194,
+      "seq": "toy-73bd4b561e4e75ae",
+      "site": "slickdeals",
+      "title": "Oral-B iO Kids Rechargeable Electric Toothbrush $54.99 + $7.99 shipping Spiderman or Stitch Costco.com",
+      "url": "https://slickdeals.net/f/20602164-oral-b-io-kids-rechargeable-electric-toothbrush-54-99-7-99-shipping-spiderman-or-stitch-costco-com?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2581,7 +2589,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798517994,
+  "last_expiry_check": 1798519195,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -2966,8 +2974,6 @@
       "milex-sew-easy-handheld-electric-sewing-machine-tgs"
     ],
     "slickdeals": [
-      "20595312",
-      "20600121",
       "20600118",
       "20600130",
       "20600136",
@@ -3565,7 +3571,9 @@
       "20602146",
       "20602143",
       "20598486",
-      "20602158"
+      "20602158",
+      "20602167",
+      "20602164"
     ],
     "woot": [
       "forums.woot.com-topic-2761836",
