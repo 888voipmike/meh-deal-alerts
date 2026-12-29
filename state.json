@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20572935",
-      "sent": 1797941865,
-      "seq": "toy-7e08d84e05d13f31",
-      "site": "slickdeals",
-      "title": "Girls Ski Gloves Hello Kitty, Super Mario, Snoopy $5.99",
-      "url": "https://slickdeals.net/f/20572935-girls-ski-gloves-hello-kitty-super-mario-snoopy-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20572947",
-      "sent": 1797942433,
-      "seq": "toy-8a494eab7bad125d",
-      "site": "slickdeals",
-      "title": "Boys Ski Gloves Pokemon, Sonic, Mario $5.99",
-      "url": "https://slickdeals.net/f/20572947-boys-ski-gloves-pokemon-sonic-mario-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20573010",
       "sent": 1797943055,
       "seq": "toy-c8b56caac4bbda61",
@@ -2589,7 +2573,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798546034,
+  "last_expiry_check": 1798547283,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
@@ -2977,8 +2961,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20601030",
-      "20601027",
       "20601075",
       "20601078",
       "20601090",
@@ -3576,7 +3558,9 @@
       "20589741",
       "20603160",
       "20603172",
-      "20603175"
+      "20603175",
+      "20577852",
+      "20603181"
     ],
     "woot": [
       "forums.woot.com-topic-2766060",
