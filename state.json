@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562690",
-      "sent": 1797945009,
-      "seq": "toy-bd82fda6d5c00330",
-      "site": "slickdeals",
-      "title": "LEGO Disney Princess Ariel & Flounder's Birthday Music Fun 30720 $3.49",
-      "url": "https://slickdeals.net/f/20562690-lego-disney-princess-ariel-flounder-s-birthday-music-fun-30720-3-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20573151",
-      "sent": 1797946138,
-      "seq": "toy-5984a2f09a68167c",
-      "site": "slickdeals",
-      "title": "PowerA Advantage Wired Controller for Nintendo Switch 2 (Black) $17.90 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20573151-powera-advantage-wired-controller-for-nintendo-switch-2-black-17-90-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20573130",
-      "sent": 1797946138,
-      "seq": "toy-86e7d67cabfcc537",
-      "site": "slickdeals",
-      "title": "PowerA Advantage Wired Controller for Nintendo Switch 2 (Lumectra White) $19.49 + Free Shipping w/ Prime or on orders ov",
-      "url": "https://slickdeals.net/f/20573130-powera-advantage-wired-controller-for-nintendo-switch-2-lumectra-white-19-49-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20573394",
       "sent": 1797948804,
       "seq": "toy-e05e74572e47c65f",
@@ -2589,7 +2565,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798549797,
+  "last_expiry_check": 1798551061,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
@@ -2977,10 +2953,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20597157",
-      "20599074",
-      "20601258",
-      "20601252",
       "20591403",
       "20601267",
       "20601264",
@@ -3576,7 +3548,11 @@
       "20603316",
       "20603331",
       "20603325",
-      "20603322"
+      "20603322",
+      "20573646",
+      "20603340",
+      "20603334",
+      "20603328"
     ],
     "woot": [
       "forums.woot.com-topic-2766060",
