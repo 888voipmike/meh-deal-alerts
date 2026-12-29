@@ -2597,7 +2597,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798524022,
+  "last_expiry_check": 1798525244,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
@@ -2984,13 +2984,6 @@
       "3-pack-raw-nutrition-pre-workout-powder-stim-or-non-stim-mmr"
     ],
     "slickdeals": [
-      "20600418",
-      "20580081",
-      "20575773",
-      "20600424",
-      "20594871",
-      "20594124",
-      "20600439",
       "20600436",
       "20600433",
       "20600442",
@@ -3583,10 +3576,16 @@
       "20602476",
       "20602473",
       "20602470",
-      "20602467"
+      "20602467",
+      "20602503",
+      "20602500",
+      "20602497",
+      "20602494",
+      "20602491",
+      "20602488",
+      "20602485"
     ],
     "woot": [
-      "forums.woot.com-topic-2765702",
       "forums.woot.com-topic-2765701",
       "forums.woot.com-topic-2766075",
       "forums.woot.com-topic-2766074",
@@ -4185,7 +4184,8 @@
       "forums.woot.com-topic-2769135",
       "forums.woot.com-topic-2769134",
       "forums.woot.com-topic-2769133",
-      "forums.woot.com-topic-2769132"
+      "forums.woot.com-topic-2769132",
+      "forums.woot.com-topic-2769162"
     ]
   }
 }
