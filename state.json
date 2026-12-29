@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20573649",
-      "sent": 1797951570,
-      "seq": "toy-a2dcc37fd1b1eb82",
-      "site": "slickdeals",
-      "title": "Costco - LEGO Pok\u00e9mon Arcanine 1190 pcs (72160) $49.97 in store only YMMV",
-      "url": "https://slickdeals.net/f/20573649-costco-lego-pok-mon-arcanine-1190-pcs-72160-49-97-in-store-only-ymmv?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20566800",
-      "sent": 1797951818,
-      "seq": "toy-5061468d2f91d0fd",
-      "site": "slickdeals",
-      "title": "LEGO Editions McLaren F1 Team Oscar Piastri Helmet - 43017, 793 Pieces $51.52",
-      "url": "https://slickdeals.net/f/20566800-lego-editions-mclaren-f1-team-oscar-piastri-helmet-43017-793-pieces-51-52?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20573817",
       "sent": 1797954096,
       "seq": "toy-7aed1d0231b91386",
@@ -2574,6 +2558,14 @@
       "site": "slickdeals",
       "title": "$9.99: Jurassic World Evolution - Deluxe @ Steam (Base $8.99)",
       "url": "https://slickdeals.net/f/20603811-9-99-jurassic-world-evolution-deluxe-steam-base-8-99?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20603841",
+      "sent": 1798557393,
+      "seq": "toy-2dac2e560035ee8a",
+      "site": "slickdeals",
+      "title": "$20 AMAZON Sonic Frontiers - Nintendo Switch",
+      "url": "https://slickdeals.net/f/20603841-20-amazon-sonic-frontiers-nintendo-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2581,7 +2573,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798556120,
+  "last_expiry_check": 1798557394,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
@@ -2969,8 +2961,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20601726",
-      "20601723",
       "20601720",
       "20601729",
       "20574132",
@@ -3568,7 +3558,9 @@
       "20603808",
       "20603829",
       "20603823",
-      "20603838"
+      "20603838",
+      "20603841",
+      "20603835"
     ],
     "woot": [
       "forums.woot.com-topic-2766673",
