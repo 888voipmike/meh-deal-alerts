@@ -2598,6 +2598,14 @@
       "site": "slickdeals",
       "title": "Transformers Studio Series The Movie Matrix of Leadership Interactive Collectible w/ Lights & Sounds $96.89",
       "url": "https://slickdeals.net/f/20602524-transformers-studio-series-the-movie-matrix-of-leadership-interactive-collectible-w-lights-sounds-96-89?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20602683",
+      "sent": 1798531384,
+      "seq": "toy-606504173fb6f678",
+      "site": "slickdeals",
+      "title": "Christmas Battery Operated Holiday Lighting Projector Lights Radiant Beams Blow Mold Hanging Bluey with Santa Hat BBC $5",
+      "url": "https://slickdeals.net/f/20602683-christmas-battery-operated-holiday-lighting-projector-lights-radiant-beams-blow-mold-hanging-bluey-with-santa-hat-bbc-5-74?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2605,7 +2613,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798530166,
+  "last_expiry_check": 1798531386,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
@@ -2993,9 +3001,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20600610",
-      "20600607",
-      "20600604",
       "20600595",
       "20600592",
       "20570301",
@@ -3592,7 +3597,10 @@
       "20594280",
       "20590314",
       "20590887",
-      "20602680"
+      "20602680",
+      "20590308",
+      "20602689",
+      "20602683"
     ],
     "woot": [
       "forums.woot.com-topic-2766070",
