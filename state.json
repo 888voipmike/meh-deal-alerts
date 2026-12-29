@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20570553",
-      "sent": 1797897230,
-      "seq": "toy-7d4da9a2f8a18f3e",
-      "site": "slickdeals",
-      "title": "$3.19: Teenage Mutant Ninja Turtles: Shredder's Revenge - Ultimate Edition @ Loaded",
-      "url": "https://slickdeals.net/f/20570553-3-19-teenage-mutant-ninja-turtles-shredder-s-revenge-ultimate-edition-loaded?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20570598",
-      "sent": 1797897478,
-      "seq": "toy-1f1e8ce002886602",
-      "site": "slickdeals",
-      "title": "Character Pullover Robe Spider-Man, Teenage Mutant Ninja Turtles, Home Alone $7.99",
-      "url": "https://slickdeals.net/f/20570598-character-pullover-robe-spider-man-teenage-mutant-ninja-turtles-home-alone-7-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20561187",
       "sent": 1797898460,
       "seq": "toy-9895d5b75aaf08f6",
@@ -2717,7 +2701,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798501832,
+  "last_expiry_check": 1798503146,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3102,7 +3086,6 @@
       "milex-sew-easy-handheld-electric-sewing-machine-tgs"
     ],
     "slickdeals": [
-      "20599161",
       "20599158",
       "20599155",
       "20599176",
@@ -3701,7 +3684,8 @@
       "20598480",
       "20575668",
       "20598534",
-      "20597865"
+      "20597865",
+      "20587371"
     ],
     "woot": [
       "forums.woot.com-topic-2760533",
