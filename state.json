@@ -2566,6 +2566,14 @@
       "site": "slickdeals",
       "title": "$47.99* | 632-Pc LEGO Technic NASA Artemis Space Launch System Rocket Building Set at Amazon",
       "url": "https://slickdeals.net/f/20603397-47-99-632-pc-lego-technic-nasa-artemis-space-launch-system-rocket-building-set-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20578176",
+      "sent": 1798553338,
+      "seq": "toy-934839cb80fe59ed",
+      "site": "slickdeals",
+      "title": "LEGO - Shrek: Shrek, Donkey & Puss in Boots 72423 $104",
+      "url": "https://slickdeals.net/f/20578176-lego-shrek-shrek-donkey-puss-in-boots-72423-104?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2961,9 +2969,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20601381",
-      "20601396",
-      "20588532",
       "20601405",
       "20601402",
       "20601399",
@@ -3560,7 +3565,10 @@
       "20600271",
       "20603469",
       "20577354",
-      "20603472"
+      "20603472",
+      "20598351",
+      "20578176",
+      "20603478"
     ],
     "woot": [
       "forums.woot.com-topic-2766126",
