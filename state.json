@@ -2590,6 +2590,14 @@
       "site": "slickdeals",
       "title": "LEGO Star Wars Venator-Class Attack Cruiser 75441 $64",
       "url": "https://slickdeals.net/f/20602953-lego-star-wars-venator-class-attack-cruiser-75441-64?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20603001",
+      "sent": 1798539170,
+      "seq": "toy-23f880e134a659a9",
+      "site": "slickdeals",
+      "title": "LEGO Speed Champions McLaren W1 Race Car 77257 $22.35",
+      "url": "https://slickdeals.net/f/20603001-lego-speed-champions-mclaren-w1-race-car-77257-22-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2985,9 +2993,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20593515",
-      "20600889",
-      "20600883",
       "20600877",
       "20600862",
       "20600859",
@@ -3584,7 +3589,10 @@
       "20602968",
       "20602974",
       "20602992",
-      "20602989"
+      "20602989",
+      "20603001",
+      "20602998",
+      "20602995"
     ],
     "woot": [
       "forums.woot.com-topic-2766062",
