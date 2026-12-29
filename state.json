@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20573010",
-      "sent": 1797943055,
-      "seq": "toy-c8b56caac4bbda61",
-      "site": "slickdeals",
-      "title": "$3.73 | Roadwarden (Nintendo Switch Digital Download)",
-      "url": "https://slickdeals.net/f/20573010-3-73-roadwarden-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562690",
       "sent": 1797945009,
       "seq": "toy-bd82fda6d5c00330",
@@ -2581,7 +2573,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798547283,
+  "last_expiry_check": 1798548552,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
@@ -2969,7 +2961,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20601123",
       "20601120",
       "20601111",
       "20596365",
@@ -3568,7 +3559,8 @@
       "20600268",
       "20598672",
       "20589123",
-      "20603214"
+      "20603214",
+      "20603217"
     ],
     "woot": [
       "forums.woot.com-topic-2766060",
