@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20566704",
-      "sent": 1797903731,
-      "seq": "toy-2557df3de94f8957",
-      "site": "slickdeals",
-      "title": "Spider-Man: Brand New Day (2026) (4K UHD Digital Film; MA) $9.99 via Amazon/Fandango at Home",
-      "url": "https://slickdeals.net/f/20566704-spider-man-brand-new-day-2026-4k-uhd-digital-film-ma-9-99-via-amazon-fandango-at-home?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20571171",
       "sent": 1797904805,
       "seq": "toy-879543984f0549b8",
@@ -2645,7 +2637,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798508230,
+  "last_expiry_check": 1798509490,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3030,8 +3022,6 @@
       "milex-sew-easy-handheld-electric-sewing-machine-tgs"
     ],
     "slickdeals": [
-      "20572188",
-      "20599524",
       "20599521",
       "20599518",
       "20599515",
@@ -3629,7 +3619,9 @@
       "20599491",
       "20580879",
       "20601678",
-      "20601681"
+      "20601681",
+      "20580846",
+      "20601687"
     ],
     "woot": [
       "forums.woot.com-topic-2760533",
