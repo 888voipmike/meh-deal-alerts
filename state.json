@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20569089",
-      "sent": 1797915098,
-      "seq": "toy-d14016aec4c9358d",
-      "site": "slickdeals",
-      "title": "eShop: Kingdom Hearts HD 1.5+2.5 ReMIX (Nintendo Switch 2) $23.99",
-      "url": "https://slickdeals.net/f/20569089-eshop-kingdom-hearts-hd-1-5-2-5-remix-nintendo-switch-2-23-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20572296",
       "sent": 1797930467,
       "seq": "toy-3915eca8a8b9886e",
@@ -2589,7 +2581,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798519195,
+  "last_expiry_check": 1798520402,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -2974,8 +2966,6 @@
       "milex-sew-easy-handheld-electric-sewing-machine-tgs"
     ],
     "slickdeals": [
-      "20600160",
-      "20592900",
       "20597943",
       "20600181",
       "20591649",
@@ -3573,7 +3563,9 @@
       "20577372",
       "20602206",
       "20599794",
-      "20602218"
+      "20602218",
+      "20592078",
+      "20590371"
     ],
     "woot": [
       "forums.woot.com-topic-2762182",
