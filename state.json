@@ -1,116 +1,12 @@
 {
   "alerts": [
     {
-      "id": "20592687",
-      "sent": 1798327797,
-      "seq": "toy-d761292885865a8c",
-      "site": "slickdeals",
-      "title": "LEGO Technic 42242 Mercedes-Benz Unimog U 5023 with Crane $103.99",
-      "url": "https://slickdeals.net/f/20592687-lego-technic-42242-mercedes-benz-unimog-u-5023-with-crane-103-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20592705",
-      "sent": 1798328779,
-      "seq": "toy-0b304dd3524d3ae9",
-      "site": "slickdeals",
-      "title": "Hallmark Keepsake Christmas Ornaments: Paw Patrol, Chip and Dale, Lionel Trains & More from $9.99",
-      "url": "https://slickdeals.net/f/20592705-hallmark-keepsake-christmas-ornaments-paw-patrol-chip-and-dale-lionel-trains-more-from-9-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20593038",
-      "sent": 1798337405,
-      "seq": "toy-4e76f1708424990a",
-      "site": "slickdeals",
-      "title": "Hallmark Keepsake Star Wars Christmas Ornament (Jedi Knight Luke Skywalker) $13.49",
-      "url": "https://slickdeals.net/f/20593038-hallmark-keepsake-star-wars-christmas-ornament-jedi-knight-luke-skywalker-13-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20593029",
-      "sent": 1798337405,
-      "seq": "toy-63096a14bf7a74d3",
-      "site": "slickdeals",
-      "title": "Hallmark Keepsake Star Wars Ornament (in a Galaxy Far, Far Away ) $14.99",
-      "url": "https://slickdeals.net/f/20593029-hallmark-keepsake-star-wars-ornament-in-a-galaxy-far-far-away-14-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20593053",
-      "sent": 1798337654,
-      "seq": "toy-bcfc646b9eb0cbe2",
-      "site": "slickdeals",
-      "title": "Kroger (in store only YMMV) - Mattel Hot Wheels 20-Car Pack $6.60",
-      "url": "https://slickdeals.net/f/20593053-kroger-in-store-only-ymmv-mattel-hot-wheels-20-car-pack-6-60?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20593113",
-      "sent": 1798339004,
-      "seq": "toy-975e6246884f9a76",
-      "site": "slickdeals",
-      "title": "The Game of Life, Super Mario Edition",
-      "url": "https://slickdeals.net/f/20593113-the-game-of-life-super-mario-edition?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20593110",
-      "sent": 1798339004,
-      "seq": "toy-fa77112268fde3d3",
-      "site": "slickdeals",
-      "title": "$14.24: Funko Pop! Rides Deluxe Star Wars The Mandalorian with Grogu in Imperial Remnant AT-RT",
-      "url": "https://slickdeals.net/f/20593110-14-24-funko-pop-rides-deluxe-star-wars-the-mandalorian-with-grogu-in-imperial-remnant-at-rt?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20593176",
-      "sent": 1798340244,
-      "seq": "toy-3d96bf9b15b16a2e",
-      "site": "slickdeals",
-      "title": "Melissa & Doug 17-Piece Wooden Take-Along Tabletop Farm Play Set with 4 Vehicles $18.52",
-      "url": "https://slickdeals.net/f/20593176-melissa-doug-17-piece-wooden-take-along-tabletop-farm-play-set-with-4-vehicles-18-52?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20593188",
-      "sent": 1798340369,
-      "seq": "toy-5a90ad7fd2c6626e",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Dominoes Tabletop Game with 28 Colorful Tiles in Wooden Storage Box $13.06",
-      "url": "https://slickdeals.net/f/20593188-melissa-doug-dominoes-tabletop-game-with-28-colorful-tiles-in-wooden-storage-box-13-06?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20593191",
-      "sent": 1798340493,
-      "seq": "toy-493bd91d9c948230",
-      "site": "slickdeals",
-      "title": "Imaginext Jurassic World Trek \u2018N Transform Toy Vehicle Play Set with Dinosaur, Figure & Projectile $15.17",
-      "url": "https://slickdeals.net/f/20593191-imaginext-jurassic-world-trek-n-transform-toy-vehicle-play-set-with-dinosaur-figure-projectile-15-17?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20593215",
-      "sent": 1798341242,
-      "seq": "toy-9105e7d8ccbc1380",
-      "site": "slickdeals",
-      "title": "$5.49: Hallmark Paw Patrol: The Dino Movie Christmas Ornament (Chase)",
-      "url": "https://slickdeals.net/f/20593215-5-49-hallmark-paw-patrol-the-dino-movie-christmas-ornament-chase?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20593254",
-      "sent": 1798342362,
-      "seq": "toy-e8026338cd9cc693",
-      "site": "slickdeals",
-      "title": "Kroger: Lego clearance YMMV REGIONAL Pickup or In-Store Only",
-      "url": "https://slickdeals.net/f/20593254-kroger-lego-clearance-ymmv-regional-pickup-or-in-store-only?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562429",
       "sent": 1798345352,
       "seq": "toy-037c545ebb966820",
       "site": "slickdeals",
       "title": "LEGO Speed Champions Disney Pixar Cars Lightning McQueen Building Set (77255) $22.36 + Free Shipping w/ Walmart+ or on $",
       "url": "https://slickdeals.net/f/20562429-lego-speed-champions-disney-pixar-cars-lightning-mcqueen-building-set-77255-22-36-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20570553",
-      "sent": 1798346101,
-      "seq": "toy-7d4da9a2f8a18f3e",
-      "site": "slickdeals",
-      "title": "$3.19: Teenage Mutant Ninja Turtles: Shredder's Revenge - Ultimate Edition @ Loaded",
-      "url": "https://slickdeals.net/f/20570553-3-19-teenage-mutant-ninja-turtles-shredder-s-revenge-ultimate-edition-loaded?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
       "id": "20582367",
@@ -185,14 +81,6 @@
       "url": "https://slickdeals.net/f/20587512-super-mario-bros-men-s-100-cotton-donkey-kong-graphic-tee-small-3x-large-7-83-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
     },
     {
-      "id": "20592687",
-      "sent": 1798382121,
-      "seq": "toy-d761292885865a8c",
-      "site": "slickdeals",
-      "title": "1189-Pc LEGO Technic Mercedes-Benz Unimog U 5023 w/ Crane Toy Building Set $104 + Free S&H",
-      "url": "https://slickdeals.net/f/20592687-lego-technic-42242-mercedes-benz-unimog-u-5023-with-crane-103-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
       "id": "20595063",
       "sent": 1798382121,
       "seq": "toy-6eb4432dd8040300",
@@ -209,44 +97,12 @@
       "url": "https://slickdeals.net/f/20595144-lego-technic-fast-and-furious-toyota-supra-mk4-810-pcs-42204-32-54?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20595561",
-      "sent": 1798390422,
-      "seq": "toy-63a26fbb22500da5",
-      "site": "slickdeals",
-      "title": "Metaphor: ReFantazio Launch Edition (Nintendo Switch 2) - $29.99 @ Amazon",
-      "url": "https://slickdeals.net/f/20595561-metaphor-refantazio-launch-edition-nintendo-switch-2-29-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20582313",
-      "sent": 1798391678,
-      "seq": "toy-1160acfae19d8b1d",
-      "site": "slickdeals",
-      "title": "Pok\u00e9mon Indigo League: Season 1 (DVD) $9.99 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20582313-pok-mon-indigo-league-season-1-dvd-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20595684",
       "sent": 1798395077,
       "seq": "toy-3742cc8e99978c4b",
       "site": "slickdeals",
       "title": "LEGO Star Wars Grogu (Mandalorian Apprentice) - 75446 $81",
       "url": "https://slickdeals.net/f/20595684-lego-star-wars-grogu-mandalorian-apprentice-75446-81?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20595801",
-      "sent": 1798398576,
-      "seq": "toy-a6088ef5aedd9fe3",
-      "site": "slickdeals",
-      "title": "Marvel\u2019s Guardians of the Galaxy (PCDD/Fanatical) $7.79",
-      "url": "https://slickdeals.net/f/20595801-marvel-s-guardians-of-the-galaxy-pcdd-fanatical-7-79?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20595912",
-      "sent": 1798401096,
-      "seq": "toy-1088ed7a4bca59c6",
-      "site": "slickdeals",
-      "title": "LEGO Creator 3 in 1 Flowers in Watering Can 31149, 420 Pcs",
-      "url": "https://slickdeals.net/f/20595912-lego-creator-3-in-1-flowers-in-watering-can-31149-420-pcs?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20593038",
