@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20571657",
-      "sent": 1797912117,
-      "seq": "toy-e74ebcf8dc1eaae0",
-      "site": "slickdeals",
-      "title": "Star Wars Shatterpoint Jedi Hunters SQUAD PACK - Tabletop Miniatures Game, $23.97 LIMITED TIME DEAL",
-      "url": "https://slickdeals.net/f/20571657-star-wars-shatterpoint-jedi-hunters-squad-pack-tabletop-miniatures-game-23-97-limited-time-deal?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20569089",
       "sent": 1797915098,
       "seq": "toy-d14016aec4c9358d",
@@ -2589,7 +2581,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798516787,
+  "last_expiry_check": 1798517994,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
