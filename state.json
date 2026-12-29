@@ -2566,6 +2566,14 @@
       "site": "slickdeals",
       "title": "AEROQUEST Kids' 1:16 Lamborghini Aventador SVJ RC Car (Green) $23.75 + Free S&H",
       "url": "https://slickdeals.net/f/20455350-aeroquest-kids-1-16-lamborghini-aventador-svj-remote-control-car-green-23-73-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    },
+    {
+      "id": "20603811",
+      "sent": 1798557020,
+      "seq": "toy-0217f717f89be8aa",
+      "site": "slickdeals",
+      "title": "$9.99: Jurassic World Evolution - Deluxe @ Steam (Base $8.99)",
+      "url": "https://slickdeals.net/f/20603811-9-99-jurassic-world-evolution-deluxe-steam-base-8-99?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2961,10 +2969,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20601693",
-      "20601690",
-      "20599515",
-      "20582418",
       "20601711",
       "20601708",
       "20590548",
@@ -3560,7 +3564,11 @@
       "20603790",
       "20603787",
       "20600346",
-      "20593341"
+      "20593341",
+      "20571225",
+      "20603817",
+      "20603811",
+      "20603808"
     ],
     "woot": [
       "forums.woot.com-topic-2766673",
