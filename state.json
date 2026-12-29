@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20567643",
-      "sent": 1797935592,
-      "seq": "toy-719465097bda285c",
-      "site": "slickdeals",
-      "title": "Tamagotchi Nano x Star Wars - Grogu (Blue) - $15.46 @ Amazon",
-      "url": "https://slickdeals.net/f/20567643-tamagotchi-nano-x-star-wars-grogu-blue-15-46-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20572875",
       "sent": 1797940403,
       "seq": "toy-d404b48991bcfbee",
@@ -2605,7 +2597,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798539914,
+  "last_expiry_check": 1798541134,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
