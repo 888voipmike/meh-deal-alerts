@@ -1984,14 +1984,6 @@
       "url": "https://slickdeals.net/f/20593650-baby-boys-sweatshirt-and-joggers-2-piece-set-light-grey-heather-monster-jam-or-snoopy-5-72?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20593908",
-      "sent": 1798353243,
-      "seq": "toy-465e2e75ce8a4ef7",
-      "site": "slickdeals",
-      "title": "Hallmark Christmas Ornament (Nintendo Super Mario Luigi) - $5.49 @ Walmart $5.52",
-      "url": "https://slickdeals.net/f/20593908-hallmark-christmas-ornament-nintendo-super-mario-luigi-5-49-walmart-5-52?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20594460",
       "sent": 1798365687,
       "seq": "toy-6b618b16195bdd69",
@@ -2590,6 +2582,14 @@
       "site": "slickdeals",
       "title": "LEGO Speed Champions McLaren W1 Race Car 77257 $22.35",
       "url": "https://slickdeals.net/f/20603001-lego-speed-champions-mclaren-w1-race-car-77257-22-35?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20603058",
+      "sent": 1798542343,
+      "seq": "toy-03bba53d861e8d7c",
+      "site": "slickdeals",
+      "title": "LEGO Williams Racing FW14B & Nigel Mansell, 799 Pcs, 10353",
+      "url": "https://slickdeals.net/f/20603058-lego-williams-racing-fw14b-nigel-mansell-799-pcs-10353?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2597,7 +2597,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798541134,
+  "last_expiry_check": 1798542344,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
@@ -2985,7 +2985,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20600937",
       "20597967",
       "20599473",
       "20600970",
@@ -3584,7 +3583,8 @@
       "20603037",
       "20603043",
       "20599872",
-      "20603055"
+      "20603055",
+      "20603058"
     ],
     "woot": [
       "forums.woot.com-topic-2766062",
