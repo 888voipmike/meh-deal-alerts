@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20562744",
-      "sent": 1797899679,
-      "seq": "toy-d74b72ea91e19d55",
-      "site": "slickdeals",
-      "title": "LEGO Storage Brick Square with Holiday Cat Recruitment Bag Green $7.79",
-      "url": "https://slickdeals.net/f/20562744-lego-storage-brick-square-with-holiday-cat-recruitment-bag-green-7-79?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20554143",
       "sent": 1797900884,
       "seq": "toy-cfee76eb39d37c39",
@@ -2693,7 +2685,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798504465,
+  "last_expiry_check": 1798505683,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
