@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20571366",
-      "sent": 1797907171,
-      "seq": "toy-258b0aab9b1759cc",
-      "site": "slickdeals",
-      "title": "Boys Ribbed Knit Beanie and Gloves Set, 2 Piece, One Size (Minecraft or Sonic) - $4.99",
-      "url": "https://slickdeals.net/f/20571366-boys-ribbed-knit-beanie-and-gloves-set-2-piece-one-size-minecraft-or-sonic-4-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20571360",
-      "sent": 1797907171,
-      "seq": "toy-dd3ebaa0cbedfe36",
-      "site": "slickdeals",
-      "title": "Boys Ribbed Knit Beanie and Gloves Set, 2 Piece, One Size (Minecraft or Sonic) - $4.99",
-      "url": "https://slickdeals.net/f/20571360-boys-ribbed-knit-beanie-and-gloves-set-2-piece-one-size-minecraft-or-sonic-4-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20571408",
-      "sent": 1797907668,
-      "seq": "toy-a3569b3d154465ca",
-      "site": "slickdeals",
-      "title": "Hori Piranha Plant Camera for Nintendo Switch 2- Officially Licensed by Nintendo - $18.89",
-      "url": "https://slickdeals.net/f/20571408-hori-piranha-plant-camera-for-nintendo-switch-2-officially-licensed-by-nintendo-18-89?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20569233",
       "sent": 1797908379,
       "seq": "toy-44bb99c87ec71f3b",
@@ -2621,7 +2597,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798511954,
+  "last_expiry_check": 1798513163,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3006,8 +2982,6 @@
       "milex-sew-easy-handheld-electric-sewing-machine-tgs"
     ],
     "slickdeals": [
-      "20580921",
-      "20590764",
       "20587980",
       "20599758",
       "20599755",
@@ -3605,7 +3579,9 @@
       "20601825",
       "20601822",
       "20601831",
-      "20601834"
+      "20601834",
+      "20593599",
+      "20601843"
     ],
     "woot": [
       "forums.woot.com-topic-2761721",
