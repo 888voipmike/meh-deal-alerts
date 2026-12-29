@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20572875",
-      "sent": 1797940403,
-      "seq": "toy-d404b48991bcfbee",
-      "site": "slickdeals",
-      "title": "$16.99 Barbie Dreamhouse Adventures - Nintendo Switch",
-      "url": "https://slickdeals.net/f/20572875-16-99-barbie-dreamhouse-adventures-nintendo-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20572935",
       "sent": 1797941865,
       "seq": "toy-7e08d84e05d13f31",
@@ -2597,7 +2589,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798544791,
+  "last_expiry_check": 1798546034,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
@@ -2985,7 +2977,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20598705",
       "20597724",
       "20601024",
       "20601021",
@@ -3584,7 +3575,8 @@
       "20600421",
       "20594322",
       "20600442",
-      "20603139"
+      "20603139",
+      "20603142"
     ],
     "woot": [
       "forums.woot.com-topic-2766062",
