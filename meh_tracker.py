@@ -170,7 +170,17 @@ def save_state(path, state):
         f.write("\n")
 
 
-def check_meh(state):
+def load_settings():
+    defaults = {"mehathon_alerts": True, "toy_alerts": True}
+    try:
+        with open(os.path.join(HERE, "settings.json")) as f:
+            defaults.update(json.load(f))
+    except (FileNotFoundError, json.JSONDecodeError) as e:
+        print(f"settings.json not used: {e}")
+    return defaults
+
+
+def check_meh(state, settings):
     deal = current_deal()
     now = datetime.now(timezone.utc)
     now_et = now.astimezone(ET_ZONE)
@@ -185,6 +195,16 @@ def check_meh(state):
         prev_et = datetime.fromisoformat(state["last_change_utc"]).astimezone(ET_ZONE)
         same_day = prev_et.date() == now_et.date()
     urgent = not first_run and same_day and not is_daily_rollover(now_et)
+    today = now_et.date().isoformat()
+    if urgent and not settings.get("mehathon_alerts", True) and state.get("last_alert_date_et", today) == today:
+        # Meh-a-thon alerts are off: remember the new item quietly, no alert.
+        state.update({"last_key": key, "last_title": deal["title"], "last_price": deal["price"],
+                      "last_change_utc": now.isoformat(timespec="seconds"), "source": deal["source"]})
+        print(f"Meh: changed again today, Meh-a-thon alerts off: {deal['title']}")
+        return False
+    if not settings.get("mehathon_alerts", True):
+        urgent = False
+    state["last_alert_date_et"] = today
     import hashlib
     seq = "meh-" + hashlib.sha1(key.encode()).hexdigest()[:16]
     notify(deal, urgent, seq)
@@ -206,13 +226,17 @@ def check_once(state_path):
         state = {"meh": state}
     state.setdefault("meh", {})
     errors = []
+    settings = load_settings()
     try:
-        check_meh(state["meh"])
+        check_meh(state["meh"], settings)
     except Exception as e:
         errors.append(f"meh: {e}")
     try:
         import watchers
-        errors += watchers.run_all(state, send_push, fetch, delete_push)
+        if settings.get("toy_alerts", True):
+            errors += watchers.run_all(state, send_push, fetch, delete_push)
+        else:
+            watchers.clear_all_alerts(state, delete_push)
     except Exception as e:
         errors.append(f"watchers: {e}")
     save_state(state_path, state)

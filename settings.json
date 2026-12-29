@@ -1,0 +1,6 @@
+{
+  "_help": "Switches for the tracker. Set to true to turn a feature back on. Changes take effect within one check.",
+  "mehathon_alerts": false,
+  "toy_alerts": false,
+  "check_every_minutes": 10
+}

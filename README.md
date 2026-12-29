@@ -6,6 +6,10 @@ Checks meh.com and pushes an alert to your phone through the free ntfy app.
 - Deal changes at any other time (Meh-a-thon): urgent, loud alert, "MEH-A-THON: new item!".
 - Tap the alert to open the deal.
 
+## On/off switches
+
+`settings.json` turns features on and off: `mehathon_alerts` (loud alert for each extra Meh-a-thon item), `toy_alerts` (Slickdeals/SideDeal/Woot keyword alerts) and `check_every_minutes`. As of Dec 29, 2026 only the daily Meh deal is on. Edit the file on GitHub and set a switch to `true` to turn it back on.
+
 ## Toy deal alerts
 
 New deals on Slickdeals (front page, popular and hot deals), SideDeal and Woot alert you (high priority, gift icon) when the title matches a line in `keywords.txt`. Edit that file on GitHub to change what you watch; the change is tested right away.

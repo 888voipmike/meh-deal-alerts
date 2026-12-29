@@ -1,6 +1,6 @@
 name: Meh deal alerts
 # GitHub's own 5-minute schedule proved unreliable for this repo, so each run
-# keeps checking every 2 minutes for about 5.5 hours, then starts the next run.
+# keeps checking (every check_every_minutes in settings.json) for about 5.5 hours, then starts the next run.
 # The schedule below is only a backup that restarts the chain if it ever breaks.
 on:
   schedule:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["meh_tracker.py", "watchers.py", "keywords.txt", ".github/workflows/meh.yml"]
+    paths: ["meh_tracker.py", "watchers.py", "keywords.txt", "settings.json", ".github/workflows/meh.yml"]
 permissions:
   contents: write
   actions: write
@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check meh.com and toy deals every 2 minutes
+      - name: Check meh.com (and toy deals if on) on the interval in settings.json
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           MEH_API_KEY: ${{ secrets.MEH_API_KEY }}
@@ -40,7 +40,8 @@ jobs:
               git pull --rebase -q -X ours || git rebase --abort
               git push -q || echo "push failed, will retry next round"
             fi
-            sleep 120
+            mins=$(python -c "import json;print(int(json.load(open('settings.json')).get('check_every_minutes',10)))" 2>/dev/null || echo 10)
+            sleep $(( mins * 60 ))
           done
       - name: Start the next run
         if: always()

@@ -175,6 +175,27 @@ def expire_alerts(state, fetch, delete_push, force=False):
     state["alerts"] = keep
 
 
+def clear_all_alerts(state, delete_push):
+    """Toy alerts are switched off: remove any still on the phone, a few dozen per check."""
+    alerts = state.get("alerts", [])
+    keep = []
+    for i, a in enumerate(alerts):
+        if i >= 60:
+            keep.append(a)
+            continue
+        try:
+            delete_push(a["seq"])
+        except Exception as e:
+            print(f"Could not remove alert {a['seq']}: {e}")
+            keep.append(a)
+    if alerts:
+        print(f"Toy alerts off: removed {len(alerts) - len(keep)} old alerts, {len(keep)} left")
+    state["alerts"] = keep
+    # Forget what was seen, so turning toy alerts back on starts fresh instead of alerting on a backlog.
+    state.pop("seen", None)
+    state.pop("health", None)
+
+
 def run_all(state, send_push, fetch, delete_push=None):
     errors = []
     rx = keyword_regex(load_keywords())
