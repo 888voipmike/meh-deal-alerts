@@ -2566,6 +2566,14 @@
       "site": "slickdeals",
       "title": "$20 AMAZON Sonic Frontiers - Nintendo Switch",
       "url": "https://slickdeals.net/f/20603841-20-amazon-sonic-frontiers-nintendo-switch?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20603982",
+      "sent": 1798559162,
+      "seq": "toy-6bdb97ae94fbd3fd",
+      "site": "slickdeals",
+      "title": "Nike Air Max Phoenix x LEGO\u00c2\u00ae Collection Big Kids' Shoes in Yellow | IU3852-700 $62.97",
+      "url": "https://slickdeals.net/f/20603982-nike-air-max-phoenix-x-lego-collection-big-kids-shoes-in-yellow-iu3852-700-62-97?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2961,8 +2969,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20601843",
-      "20599287",
       "20593989",
       "20587083",
       "20601876",
@@ -3560,7 +3566,9 @@
       "20603970",
       "20603967",
       "20603949",
-      "20603940"
+      "20603940",
+      "20603982",
+      "20603979"
     ],
     "woot": [
       "forums.woot.com-topic-2767533",
