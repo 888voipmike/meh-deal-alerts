@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20572296",
-      "sent": 1797930467,
-      "seq": "toy-3915eca8a8b9886e",
-      "site": "slickdeals",
-      "title": "$4.99 | Portal: Companion Collection (Nintendo Switch Digital Download)",
-      "url": "https://slickdeals.net/f/20572296-4-99-portal-companion-collection-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20572299",
-      "sent": 1797930592,
-      "seq": "toy-e84a4ca5e17fbee6",
-      "site": "slickdeals",
-      "title": "$2.49 | GRIS (Nintendo Switch Digital Download)",
-      "url": "https://slickdeals.net/f/20572299-2-49-gris-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20572443",
       "sent": 1797932405,
       "seq": "toy-fd615aad2a6a74d3",
@@ -2621,7 +2605,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798535053,
+  "last_expiry_check": 1798536264,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
