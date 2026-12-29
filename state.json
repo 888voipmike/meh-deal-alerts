@@ -1,174 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20580108",
-      "sent": 1798054205,
-      "seq": "toy-276d7690abc21ed2",
-      "site": "slickdeals",
-      "title": "McFarlane Toys - Marvel Deadpool 1:6th Scale Collectible with Scene & Comic (Deadpool #1) 10.7\" Figure - Chase in EVERY ",
-      "url": "https://slickdeals.net/f/20580108-mcfarlane-toys-marvel-deadpool-1-6th-scale-collectible-with-scene-comic-deadpool-1-10-7-figure-chase-in-every-shipment-24-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20580225",
-      "sent": 1798056249,
-      "seq": "toy-f3d4f5d4bba4096b",
-      "site": "slickdeals",
-      "title": "McFarlane Toys - 11.3\" Marvel Black Panther 1:6th Scale Collectible with Scene (Black Panther Annual (Variant) #1) - $24",
-      "url": "https://slickdeals.net/f/20580225-mcfarlane-toys-11-3-marvel-black-panther-1-6th-scale-collectible-with-scene-black-panther-annual-variant-1-24-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20580216",
-      "sent": 1798056249,
-      "seq": "toy-f690ab7ba6b44e8b",
-      "site": "slickdeals",
-      "title": "McFarlane Toys - 7\" Marvel Rocket Raccoon 1:6th Scale Collectible with Scene (Rocket Raccoon: A Chasing Tale #1) - $24.9",
-      "url": "https://slickdeals.net/f/20580216-mcfarlane-toys-7-marvel-rocket-raccoon-1-6th-scale-collectible-with-scene-rocket-raccoon-a-chasing-tale-1-24-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20575344",
-      "sent": 1798058701,
-      "seq": "toy-7617c724938e7859",
-      "site": "slickdeals",
-      "title": "Pre-Order: Hyrule Warriors: Age of Calamity - Definitive Edition (Nintendo Switch 2) - $59.88 @ Walmart",
-      "url": "https://slickdeals.net/f/20575344-pre-order-hyrule-warriors-age-of-calamity-definitive-edition-nintendo-switch-2-59-88-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20580327",
-      "sent": 1798058701,
-      "seq": "toy-1d05e699277374ed",
-      "site": "slickdeals",
-      "title": "Melissa & Doug Kids' Dominoes Tabletop Game w/ Wooden Storage Box (28 Tiles) $13.42 + Free Shipping w/ Prime or on $35+",
-      "url": "https://slickdeals.net/f/20580327-melissa-doug-kids-dominoes-tabletop-game-w-wooden-storage-box-28-tiles-13-42-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20569068",
-      "sent": 1798061175,
-      "seq": "toy-ac12f52a3700590e",
-      "site": "slickdeals",
-      "title": "eShop: Sonic Racing: CrossWorlds - Nintendo Switch 2 Edition (Digital) $19.99",
-      "url": "https://slickdeals.net/f/20569068-eshop-sonic-racing-crossworlds-nintendo-switch-2-edition-digital-19-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20566725",
-      "sent": 1798066338,
-      "seq": "toy-3201a8c1c1961dd4",
-      "site": "slickdeals",
-      "title": "LEGO Star Wars: The Mandalorian and Grogu The Razor Crest Starship - 75447, 930 Pcs $120",
-      "url": "https://slickdeals.net/f/20566725-lego-star-wars-the-mandalorian-and-grogu-the-razor-crest-starship-75447-930-pcs-120?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20580822",
-      "sent": 1798067248,
-      "seq": "toy-db62e92c1b35ba5d",
-      "site": "slickdeals",
-      "title": "Pokemon 30th Anniversary Booster Bundle New Sealed $69",
-      "url": "https://slickdeals.net/f/20580822-pokemon-30th-anniversary-booster-bundle-new-sealed-69?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20580840",
-      "sent": 1798067495,
-      "seq": "toy-7d61910a9cc30791",
-      "site": "slickdeals",
-      "title": "LEGO DUPLO Disney Mickey & Minnie Birthday Train 10941, 22 Pieces, Ages 2+ $24",
-      "url": "https://slickdeals.net/f/20580840-lego-duplo-disney-mickey-minnie-birthday-train-10941-22-pieces-ages-2-24?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20548059",
-      "sent": 1798071132,
-      "seq": "toy-2308163496ecdf3c",
-      "site": "slickdeals",
-      "title": "ivoler 4-Pack Tempered Glass Screen Protector Designed for Nintendo Switch 2 2025 with [Alignment Frame] Screen Protecto",
-      "url": "https://slickdeals.net/f/20548059-ivoler-4-pack-tempered-glass-screen-protector-designed-for-nintendo-switch-2-2025-with-alignment-frame-screen-protector-for-switch-2-7-9-7-98?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20578632",
-      "sent": 1798071504,
-      "seq": "toy-bd91a5b664b6c4ec",
-      "site": "slickdeals",
-      "title": "Spongebob Squarepants: Battle for Bikini Bottom Rehydrated (Nintendo Switch) $17.97 + Free Shipping w/ Walmart+ or on $3",
-      "url": "https://slickdeals.net/f/20578632-spongebob-squarepants-battle-for-bikini-bottom-rehydrated-nintendo-switch-17-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20578623",
-      "sent": 1798072424,
-      "seq": "toy-b9422eb9620f7bde",
-      "site": "slickdeals",
-      "title": "Monster Jam Showdown (PS5) $14.97 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20578623-monster-jam-showdown-ps5-14-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20581170",
-      "sent": 1798073042,
-      "seq": "toy-20a0e06fdc713104",
-      "site": "slickdeals",
-      "title": "$17.99 | MARVEL Cosmic Invasion (Nintendo Switch Digital Download)",
-      "url": "https://slickdeals.net/f/20581170-17-99-marvel-cosmic-invasion-nintendo-switch-digital-download?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20581185",
-      "sent": 1798073712,
-      "seq": "toy-966292cab33f5b7b",
-      "site": "slickdeals",
-      "title": "Select Accounts: Pok\u00e9mon Legends: Z-A (Nintendo Switch 2) - $39.94 @ Walmart",
-      "url": "https://slickdeals.net/f/20581185-select-accounts-pok-mon-legends-z-a-nintendo-switch-2-39-94-walmart?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20560887",
-      "sent": 1798076650,
-      "seq": "toy-72c0c9753db8a279",
-      "site": "slickdeals",
-      "title": "Sonic the Hedgehog Boys Cosplay Cap or Jurassic Park Camo Cap - $3.99",
-      "url": "https://slickdeals.net/f/20560887-sonic-the-hedgehog-boys-cosplay-cap-or-jurassic-park-camo-cap-3-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20577168",
-      "sent": 1798080085,
-      "seq": "toy-4eb5e1048a6fe425",
-      "site": "slickdeals",
-      "title": "2-Pack Star Wars Non-Electronic Lightsaber Set (Darth Vader & Mandalorian Darksaber) $6.78 + Free Shipping w/ Prime or o",
-      "url": "https://slickdeals.net/f/20577168-2-pack-star-wars-non-electronic-lightsaber-set-darth-vader-mandalorian-darksaber-6-78-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
-      "id": "20581851",
-      "sent": 1798087176,
-      "seq": "toy-44b63f5526a0f6ab",
-      "site": "slickdeals",
-      "title": "Melissa & Doug 53-Piece Wooden Pizza Food Truck Activity Center $58.50 + Free Shipping",
-      "url": "https://slickdeals.net/f/20581851-melissa-doug-53-piece-wooden-pizza-food-truck-activity-center-58-50-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20581977",
-      "sent": 1798089809,
-      "seq": "toy-3c33311f88b69c33",
-      "site": "slickdeals",
-      "title": "Hell is Us (Nintendo Switch 2) - $30 @ Amazon",
-      "url": "https://slickdeals.net/f/20581977-hell-is-us-nintendo-switch-2-30-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20582010",
-      "sent": 1798090517,
-      "seq": "toy-b168ad07c54adb47",
-      "site": "slickdeals",
-      "title": "Persona 5 Royal (Nintendo Switch) - $23.99 @ Amazon",
-      "url": "https://slickdeals.net/f/20582010-persona-5-royal-nintendo-switch-23-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20582199",
-      "sent": 1798093036,
-      "seq": "toy-a3765774ecb338cd",
-      "site": "slickdeals",
-      "title": "Star Wars 2-Pack Non-Electronic Lightsaber Set (Darth Vader & The Mandalorian Darksaber) $6.78 + Free Shipping w/ Prime ",
-      "url": "https://slickdeals.net/f/20582199-star-wars-2-pack-non-electronic-lightsaber-set-darth-vader-the-mandalorian-darksaber-6-78-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20579883",
-      "sent": 1798093161,
-      "seq": "toy-d289ef7a1b0f87f0",
-      "site": "slickdeals",
-      "title": "$2.59: Batman: Arkham Knight Premium Edition @ Loaded",
-      "url": "https://slickdeals.net/f/20579883-2-59-batman-arkham-knight-premium-edition-loaded?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20582313",
       "sent": 1798096652,
       "seq": "toy-1160acfae19d8b1d",
@@ -241,14 +73,6 @@
       "url": "https://slickdeals.net/f/20582874-marvel-mixmashers-iron-spider-5-deluxe-mix-and-match-action-figure-10-89-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
-      "id": "20582988",
-      "sent": 1798112573,
-      "seq": "toy-8b03b9598e12b218",
-      "site": "slickdeals",
-      "title": "$39.99* | 799-Pc LEGO Icons Williams Racing FW14B & Nigel Mansell F1 Model Car Kit at Amazon",
-      "url": "https://slickdeals.net/f/20582988-39-99-799-pc-lego-icons-williams-racing-fw14b-nigel-mansell-f1-model-car-kit-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20583117",
       "sent": 1798115816,
       "seq": "toy-5bebc53f5a3def29",
@@ -263,14 +87,6 @@
       "site": "slickdeals",
       "title": "$10.99 | Teenage Mutant Ninja Turtles (Blu-ray) at Amazon",
       "url": "https://slickdeals.net/f/20583192-10-99-teenage-mutant-ninja-turtles-blu-ray-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20583171",
-      "sent": 1798117111,
-      "seq": "toy-e9e74f0ec798b708",
-      "site": "slickdeals",
-      "title": "Dragon Quest I & II HD-2D Remake (Nintendo Switch) $33.21 + Free Shipping w/ Prime or on orders over $35",
-      "url": "https://slickdeals.net/f/20583171-dragon-quest-i-ii-hd-2d-remake-nintendo-switch-33-21-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20552289",
@@ -327,14 +143,6 @@
       "site": "slickdeals",
       "title": "166-Pc. LEGO Creator 3 in 1 Cute Hamster with a Flower Building Set $6.99 + Free Shipping w/ Prime or on $35+",
       "url": "https://slickdeals.net/f/20583336-166-pc-lego-creator-3-in-1-cute-hamster-with-a-flower-building-set-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20583330",
-      "sent": 1798118879,
-      "seq": "toy-855ca9a00cdcc4e4",
-      "site": "slickdeals",
-      "title": "Unravel Two (Nintendo Switch) $14.97 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20583330-unravel-two-nintendo-switch-14-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     },
     {
       "id": "20583348",
