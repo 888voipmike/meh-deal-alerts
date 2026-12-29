@@ -1,22 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20561187",
-      "sent": 1797898460,
-      "seq": "toy-9895d5b75aaf08f6",
-      "site": "slickdeals",
-      "title": "Super Mario RPG (Switch) $36.40 or Less + Free S&H",
-      "url": "https://slickdeals.net/f/20561187-super-mario-rpg-nintendo-switch-physical-36-42-or-26-42-for-select-accts?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    },
-    {
-      "id": "20570643",
-      "sent": 1797898460,
-      "seq": "toy-192b8e1a25a0cf01",
-      "site": "slickdeals",
-      "title": "Boys Character Holiday Hoodie and Joggers, 2-Piece Set Spider-Man, Grinch, Monster Jam, Minecraft $9.49",
-      "url": "https://slickdeals.net/f/20570643-boys-character-holiday-hoodie-and-joggers-2-piece-set-spider-man-grinch-monster-jam-minecraft-9-49?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20562744",
       "sent": 1797899679,
       "seq": "toy-d74b72ea91e19d55",
@@ -2709,7 +2693,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798503146,
+  "last_expiry_check": 1798504465,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -3094,10 +3078,6 @@
       "milex-sew-easy-handheld-electric-sewing-machine-tgs"
     ],
     "slickdeals": [
-      "20599242",
-      "20599233",
-      "20542809",
-      "20570877",
       "20599248",
       "20596926",
       "20573526",
@@ -3693,7 +3673,11 @@
       "20601387",
       "20601384",
       "20601381",
-      "20601396"
+      "20601396",
+      "20588532",
+      "20601405",
+      "20601402",
+      "20601399"
     ],
     "woot": [
       "forums.woot.com-topic-2760533",
