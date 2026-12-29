@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20569467",
-      "sent": 1797909976,
-      "seq": "toy-efe84ccac2818c14",
-      "site": "slickdeals",
-      "title": "eShop: NieR:Automata The End of YoRHa Edition (Nintendo Switch Digital Download) $15.99",
-      "url": "https://slickdeals.net/f/20569467-eshop-nier-automata-the-end-of-yorha-edition-nintendo-switch-digital-download-15-99?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-    },
-    {
       "id": "20571657",
       "sent": 1797912117,
       "seq": "toy-e74ebcf8dc1eaae0",
@@ -2582,6 +2574,14 @@
       "site": "slickdeals",
       "title": "Hallmark Christmas Ornament (Marvel Spider-Man Hang from Lights) $5.49",
       "url": "https://slickdeals.net/f/20590548-hallmark-christmas-ornament-marvel-spider-man-hang-from-lights-5-49?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+    },
+    {
+      "id": "20601999",
+      "sent": 1798515581,
+      "seq": "toy-4952634a69465e30",
+      "site": "slickdeals",
+      "title": "$10.40: Paw Patrol GUND The Dino Movie Rubble 6-Inch Plush Toy",
+      "url": "https://slickdeals.net/f/20601999-10-40-paw-patrol-gund-the-dino-movie-rubble-6-inch-plush-toy?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2589,7 +2589,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798514374,
+  "last_expiry_check": 1798515582,
   "meh": {
     "last_change_utc": "2026-12-28T05:02:19+00:00",
     "last_key": "2-Pack: LocknLock Everyday 10-Piece Square Food Storage Set 2 for $24.99|https://meh.com/deals/2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj?utm_source=deals&utm_medium=rss&utm_campaign=2-pack-locknlock-everyday-10-piece-square-food-storage-set-kaj",
@@ -2974,10 +2974,6 @@
       "milex-sew-easy-handheld-electric-sewing-machine-tgs"
     ],
     "slickdeals": [
-      "20599926",
-      "20599923",
-      "20599920",
-      "20599917",
       "20599914",
       "20599896",
       "20597622",
@@ -3573,7 +3569,11 @@
       "20591535",
       "20601978",
       "20601975",
-      "20601981"
+      "20601981",
+      "20598861",
+      "20586321",
+      "20601999",
+      "20601996"
     ],
     "woot": [
       "forums.woot.com-topic-2761720",
