@@ -1,14 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20573817",
-      "sent": 1797954096,
-      "seq": "toy-7aed1d0231b91386",
-      "site": "slickdeals",
-      "title": "Bluey Boys' Toddler Long Sleeve One-Piece Pajamas (Sizes 12M-5T) $5.40 + Free Shipping w/ Walmart+ or on $35+",
-      "url": "https://slickdeals.net/f/20573817-bluey-boys-toddler-long-sleeve-one-piece-pajamas-sizes-12m-5t-5-40-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20573949",
       "sent": 1797955348,
       "seq": "toy-e9cf10c8863c3a03",
@@ -2582,6 +2574,14 @@
       "site": "slickdeals",
       "title": "Nike Dunk Low x LEGO\u00c2\u00ae Collection Big Kids' Shoes , multiple colors | IF2117-700 $48.47",
       "url": "https://slickdeals.net/f/20604021-nike-dunk-low-x-lego-collection-big-kids-shoes-multiple-colors-if2117-700-48-47?utm_source=rss&utm_content=&utm_medium=RSS2"
+    },
+    {
+      "id": "20604048",
+      "sent": 1798559909,
+      "seq": "toy-4242d760dbfe052c",
+      "site": "slickdeals",
+      "title": "301-Piece LEGO City Yellow Backhoe Loader Building Set (60480) $23.95 + Free Shipping w/ Prime or on $35+",
+      "url": "https://slickdeals.net/f/20604048-301-piece-lego-city-yellow-backhoe-loader-building-set-60480-23-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2"
     }
   ],
   "health": {
@@ -2589,7 +2589,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798558655,
+  "last_expiry_check": 1798559910,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
@@ -2977,11 +2977,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20598516",
-      "20579466",
-      "20601900",
-      "20601885",
-      "20601912",
       "20601909",
       "20601906",
       "20597073",
@@ -3576,7 +3571,12 @@
       "20604027",
       "20604024",
       "20601879",
-      "20604036"
+      "20604036",
+      "20591727",
+      "20604057",
+      "20604051",
+      "20604048",
+      "20604045"
     ],
     "woot": [
       "forums.woot.com-topic-2767532",
