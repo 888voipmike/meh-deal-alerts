@@ -1,30 +1,6 @@
 {
   "alerts": [
     {
-      "id": "20572443",
-      "sent": 1797932405,
-      "seq": "toy-fd615aad2a6a74d3",
-      "site": "slickdeals",
-      "title": "Hot Wheels or Tonka Toddler Long Sleeve One-Piece Blanket Sleeper $6",
-      "url": "https://slickdeals.net/f/20572443-hot-wheels-or-tonka-toddler-long-sleeve-one-piece-blanket-sleeper-6?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20572398",
-      "sent": 1797932405,
-      "seq": "toy-83ff53dc3941b273",
-      "site": "slickdeals",
-      "title": "Character Long Sleeve Coat Top and Pant, 2-Piece: Minecraft Lilo and Stitch Disney Princesses Pokemon Monster Jam $5.99",
-      "url": "https://slickdeals.net/f/20572398-character-long-sleeve-coat-top-and-pant-2-piece-minecraft-lilo-and-stitch-disney-princesses-pokemon-monster-jam-5-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
-      "id": "20572482",
-      "sent": 1797932654,
-      "seq": "toy-5fc06d413db1db85",
-      "site": "slickdeals",
-      "title": "Bluey Short Sleeve Top and Pant Pajama Set $6.99",
-      "url": "https://slickdeals.net/f/20572482-bluey-short-sleeve-top-and-pant-pajama-set-6-99?utm_source=rss&utm_content=&utm_medium=RSS2"
-    },
-    {
       "id": "20572608",
       "sent": 1797933897,
       "seq": "toy-18c857d8fce77a02",
@@ -2613,7 +2589,7 @@
     "slickdeals": "ok",
     "woot": "ok"
   },
-  "last_expiry_check": 1798536264,
+  "last_expiry_check": 1798537478,
   "meh": {
     "last_change_utc": "2026-12-29T05:05:55+00:00",
     "last_key": "4-Pack: JoyJolt Vacuum Insulated Tumblers with Straw & Flip Lids (20 or 24oz) 4 for $16 - $20|https://meh.com/deals/4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz?utm_source=deals&utm_medium=rss&utm_campaign=4-pack-joyjolt-vacuum-insulated-tumblers-with-straw-flip-lids-20-or-24oz-cpz",
@@ -3001,7 +2977,6 @@
       "odyssey-toys-the-ripper-remote-control-truck-gsr"
     ],
     "slickdeals": [
-      "20588406",
       "20600799",
       "20597529",
       "20600814",
@@ -3600,7 +3575,8 @@
       "20602905",
       "20599098",
       "20602908",
-      "20584065"
+      "20584065",
+      "20602923"
     ],
     "woot": [
       "forums.woot.com-topic-2766062",
